@@ -1,0 +1,426 @@
+{
+  "coordinates": "Columns A, B, C... left to right; rows 1, 2, 3... top to bottom. Letters and numbers are printed on the board edges.",
+  "glyphs": {
+    "R": "triangle",
+    "G": "square",
+    "B": "circle"
+  },
+  "sourceMarker": "Colored source: white box with its glyphs. White source: solid black box with all three glyphs knocked out in white.",
+  "beamStyles": {
+    "white": "solid line",
+    "R": "long dashes (triangle tag)",
+    "G": "dash-dot line (square tag)",
+    "B": "dots (circle tag)",
+    "overlap": "two components on the same cell edge are drawn as parallel lines"
+  },
+  "tapBadge": "Answer key: a black circle with a number next to a piece = how many times to tap it.",
+  "levels": [
+    {
+      "id": 19,
+      "chapter": 2,
+      "chapterName": {
+        "en": "Split",
+        "ko": "분열"
+      },
+      "grid": {
+        "cols": 5,
+        "rows": 5
+      },
+      "par": 3,
+      "why": {
+        "en": "Splitter in the second cell of the beam path; three taps, and the splitter beam order matters for where branches end up.",
+        "ko": "빛이 곧바로 반투명 거울을 만나는 판. 세 번 돌려 갈라진 두 갈래를 각각 결정으로 보낸다."
+      },
+      "rotate": [
+        {
+          "cell": "A3",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "B3",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "A5",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "B1",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "E3",
+          "facing": "left",
+          "name": {
+            "en": "red",
+            "ko": "빨강"
+          },
+          "components": [
+            "R"
+          ],
+          "glyphs": [
+            "triangle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "A1",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        },
+        {
+          "cell": "E5",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "19-puzzle.svg",
+        "answer": "19-answer.svg"
+      }
+    },
+    {
+      "id": 20,
+      "chapter": 2,
+      "chapterName": {
+        "en": "Split",
+        "ko": "분열"
+      },
+      "grid": {
+        "cols": 5,
+        "rows": 5
+      },
+      "par": 3,
+      "why": {
+        "en": "Two splitters and two mirrors at par 3: students decide which branch each tap redirects.",
+        "ko": "반투명 거울 둘과 거울 둘, 세 번 돌리기. 돌릴 때마다 어느 갈래가 바뀌는지 따져 본다."
+      },
+      "rotate": [
+        {
+          "cell": "A2",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D2",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "E2",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "D1",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "A5",
+          "facing": "up",
+          "name": {
+            "en": "blue",
+            "ko": "파랑"
+          },
+          "components": [
+            "B"
+          ],
+          "glyphs": [
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "E1",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "E5",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "20-puzzle.svg",
+        "answer": "20-answer.svg"
+      }
+    },
+    {
+      "id": 21,
+      "chapter": 2,
+      "chapterName": {
+        "en": "Split",
+        "ko": "분열"
+      },
+      "grid": {
+        "cols": 5,
+        "rows": 5
+      },
+      "par": 3,
+      "why": {
+        "en": "Three crystals from one beam: the first board where one beam has to feed three crystals through two splitters.",
+        "ko": "결정 셋을 빛 하나로 밝히는 첫 판. 반투명 거울 둘로 세 갈래를 만든다."
+      },
+      "rotate": [
+        {
+          "cell": "D1",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D2",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "D3",
+          "piece": "splitter"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "A4",
+          "facing": "right",
+          "name": {
+            "en": "blue",
+            "ko": "파랑"
+          },
+          "components": [
+            "B"
+          ],
+          "glyphs": [
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "E2",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "E1",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "C3",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "21-puzzle.svg",
+        "answer": "21-answer.svg"
+      }
+    },
+    {
+      "id": 25,
+      "chapter": 2,
+      "chapterName": {
+        "en": "Split",
+        "ko": "분열"
+      },
+      "grid": {
+        "cols": 5,
+        "rows": 5
+      },
+      "par": 3,
+      "why": {
+        "en": "The first chapter 2 board with a wall: a wall blocks a branch, so students find which branch to keep.",
+        "ko": "2챕터에서 벽이 처음 나오는 판. 벽이 한 갈래를 막으니 어느 갈래를 쓸지 정한다."
+      },
+      "rotate": [
+        {
+          "cell": "B4",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "B5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "D4",
+          "piece": "splitter"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "D1",
+          "facing": "down",
+          "name": {
+            "en": "red",
+            "ko": "빨강"
+          },
+          "components": [
+            "R"
+          ],
+          "glyphs": [
+            "triangle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "E5",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        },
+        {
+          "cell": "A5",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "25-puzzle.svg",
+        "answer": "25-answer.svg"
+      }
+    }
+  ]
+}
