@@ -30,6 +30,8 @@
 - [Mixing colored light](https://prism.adriven.co/en/learn/light-mixing/): Mixing colored light means overlapping lights of different colors so the eye sees a new color: overlapping two of red, green and blue light makes yellow, magenta or cyan, and all three together look white.
 - [색 필터](https://prism.adriven.co/learn/color-filters/): 색 필터는 빛 가운데 자기 색의 성분만 통과시키고 나머지는 대부분 흡수하는 투명한 재료로, 흰빛이 빨간 필터를 지나면 빨강만 남고 파란 빛은 빨간 필터를 지나지 못합니다.
 - [Color filters](https://prism.adriven.co/en/learn/color-filters/): A color filter is a transparent material that lets through only light of its own color and mostly absorbs the rest, so white light that passes a red filter comes out red, while blue light cannot pass a red filter.
+- [분광](https://prism.adriven.co/learn/spectroscopy/): 분광은 빛을 파장(색)별로 갈라 어떤 색이 얼마나 들어 있는지 살펴보는 방법입니다. 원소마다 내거나 삼키는 색이 달라서, 별빛을 갈라 보면 별의 겉층에 어떤 원소가 있는지 알 수 있습니다.
+- [Spectroscopy](https://prism.adriven.co/en/learn/spectroscopy/): Spectroscopy is a way of splitting light into its colors (wavelengths) to see which colors are present and how strong they are. Each element gives off or absorbs its own colors, so splitting starlight shows which elements are in the outer layers of a star.
 
 ## 학습지 / Printable worksheets
 
