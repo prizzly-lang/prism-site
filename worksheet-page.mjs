@@ -30,12 +30,13 @@ import reflectionTwoMirrors from './worksheets/reflection-two-mirrors.mjs';
 import reflectionChallenge from './worksheets/reflection-challenge.mjs';
 import beamSplitterBasics from './worksheets/beam-splitter-basics.mjs';
 import beamSplitterPractice from './worksheets/beam-splitter-practice.mjs';
+import beamSplitterChallenge from './worksheets/beam-splitter-challenge.mjs';
 import { harumathHref } from './crosslinks.mjs';
 import { ORIGIN, ORG, APP_ID, UI, LEARN_LANGS, esc, plain, homeOf, worksheetsPath, learnPath, prefix } from './site.mjs';
 import { page } from './ui/page.mjs';
 
 /** 학습지. 목록 페이지가 이 순서로 카드를 늘어놓는다(새 것이 앞). */
-export const WORKSHEETS = [beamSplitterPractice, beamSplitterBasics, reflectionChallenge, reflectionTwoMirrors, reflectionBasics, pathOfLight];
+export const WORKSHEETS = [beamSplitterChallenge, beamSplitterPractice, beamSplitterBasics, reflectionChallenge, reflectionTwoMirrors, reflectionBasics, pathOfLight];
 export const worksheetOf = (slug) => WORKSHEETS.find((w) => w.slug === slug);
 export const WS_LANGS = LEARN_LANGS;
 export const wsPathOf = (l, slug, answers = false) => `${worksheetsPath(l, slug)}${answers ? 'answers/' : ''}`;

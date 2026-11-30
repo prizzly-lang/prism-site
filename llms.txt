@@ -35,6 +35,8 @@
 
 ## 학습지 / Printable worksheets
 
+- [반투명 거울 많은 판 도전: 길게 갈라지는 빛 학습지 (인쇄용)](https://prism.adriven.co/worksheets/beam-splitter-challenge/): 돌려야 할 조각이 네 개에서 여섯 개인 2챕터 판 네 개에서, 길게 꺾이고 갈라지는 빛을 연필로 끝까지 따라가는 무료 인쇄용 학습지입니다. 에이드리븐의 광학 퍼즐 게임 PRISM의 판들로, 벽이 있는 판과 한 거울을 두 갈래가 함께 쓰는 판도 나옵니다. 흑백 인쇄용, 정답지 포함.
+- [Many-Piece Beam Splitter Challenge: a printable worksheet on long, branching light](https://prism.adriven.co/en/worksheets/beam-splitter-challenge/): A free printable worksheet where students trace long, bending, branching light to the end on four chapter 2 boards of PRISM, a light puzzle by A Driven, each needing four to six turns. One board has a wall and one has a mirror that two branches share. Black and white, with an answer key.
 - [갈라진 빛 모두 보내기: 반투명 거울 중급 학습지 (인쇄용)](https://prism.adriven.co/worksheets/beam-splitter-practice/): 반투명 거울이 여러 개 나오는 판 네 개에서, 갈라진 빛줄기 하나하나를 연필로 따라가며 모든 결정에 보내는 무료 인쇄용 학습지입니다. 에이드리븐의 광학 퍼즐 게임 PRISM 2챕터 판들로, 벽에 막히는 빛도 다룹니다. 흑백 인쇄용, 정답지 포함.
 - [Send Every Split Beam Home: a printable beam splitter worksheet, level 2](https://prism.adriven.co/en/worksheets/beam-splitter-practice/): A free printable worksheet where students follow every branch of a split beam of light to the crystals, on four chapter 2 boards of PRISM, a light puzzle by A Driven, including a board with a wall that stops light. Black and white, with an answer key.
 - [빛을 둘로 나누기: 반투명 거울 학습지 (인쇄용)](https://prism.adriven.co/worksheets/beam-splitter-basics/): 반투명 거울이 빛 한 줄기를 둘로 나누는 것을 판 네 개에서 연필로 따라가 보는 무료 인쇄용 학습지입니다. 에이드리븐의 광학 퍼즐 게임 PRISM 2챕터 앞쪽 판들로, 갈라진 두 빛이 각각 어디로 가는지 그려 봅니다. 흑백 인쇄용, 정답지 포함.
