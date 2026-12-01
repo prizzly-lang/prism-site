@@ -32,6 +32,8 @@
 - [Color filters](https://prism.adriven.co/en/learn/color-filters/): A color filter is a transparent material that lets through only light of its own color and mostly absorbs the rest, so white light that passes a red filter comes out red, while blue light cannot pass a red filter.
 - [분광](https://prism.adriven.co/learn/spectroscopy/): 분광은 빛을 파장(색)별로 갈라 어떤 색이 얼마나 들어 있는지 살펴보는 방법입니다. 원소마다 내거나 삼키는 색이 달라서, 별빛을 갈라 보면 별의 겉층에 어떤 원소가 있는지 알 수 있습니다.
 - [Spectroscopy](https://prism.adriven.co/en/learn/spectroscopy/): Spectroscopy is a way of splitting light into its colors (wavelengths) to see which colors are present and how strong they are. Each element gives off or absorbs its own colors, so splitting starlight shows which elements are in the outer layers of a star.
+- [편광](https://prism.adriven.co/learn/polarization/): 편광은 빛이 한쪽 방향으로만 떨리는 상태입니다. 햇빛은 온갖 방향으로 떨리지만, 편광판은 한 방향으로 떨리는 빛만 통과시켜 빛을 편광시킵니다.
+- [Polarization](https://prism.adriven.co/en/learn/polarization/): Polarization is light that shakes in only one direction. Sunlight shakes in every direction, but a polarizer lets through only light shaking one way, which polarizes the light.
 
 ## 학습지 / Printable worksheets
 
