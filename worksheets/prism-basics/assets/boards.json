@@ -1,0 +1,427 @@
+{
+  "coordinates": "Columns A, B, C... left to right; rows 1, 2, 3... top to bottom. Letters and numbers are printed on the board edges.",
+  "glyphs": {
+    "R": "triangle",
+    "G": "square",
+    "B": "circle"
+  },
+  "sourceMarker": "Colored source: white box with its glyphs. White source: solid black box with all three glyphs knocked out in white.",
+  "beamStyles": {
+    "white": "solid line",
+    "R": "long dashes (triangle tag)",
+    "G": "dash-dot line (square tag)",
+    "B": "dots (circle tag)",
+    "overlap": "two components on the same cell edge are drawn as parallel lines"
+  },
+  "tapBadge": "Answer key: a black circle with a number next to a piece = how many times to tap it.",
+  "levels": [
+    {
+      "id": 47,
+      "chapter": 3,
+      "chapterName": {
+        "en": "Disperse",
+        "ko": "분산"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 1,
+      "why": {
+        "en": "Par 1: white light splits at a prism that is already right, red and green each find a crystal, and blue leaves the board. One tap on the mirror that sends green down.",
+        "ko": "프리즘은 이미 맞게 놓여 있고, 빨강과 초록이 각각 결정을 찾으며 파랑은 판 밖으로 나간다. 초록을 아래로 보내는 거울 하나만 돌린다."
+      },
+      "rotate": [
+        {
+          "cell": "F5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "A5",
+          "piece": "prism"
+        },
+        {
+          "cell": "A6",
+          "piece": "mirror"
+        },
+        {
+          "cell": "E5",
+          "piece": "splitter"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "A1",
+          "facing": "down",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "F6",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "E6",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "47-puzzle.svg",
+        "answer": "47-answer.svg"
+      }
+    },
+    {
+      "id": 48,
+      "chapter": 3,
+      "chapterName": {
+        "en": "Disperse",
+        "ko": "분산"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 1,
+      "why": {
+        "en": "Par 1: a beam splitter first sends some white light to a white crystal, and the rest goes to the prism, where only the blue part is needed.",
+        "ko": "반투명 거울이 흰 빛 일부를 흰 결정으로 보내고, 나머지가 프리즘에서 갈라져 파랑만 쓰인다. 반투명 거울 하나만 돌린다."
+      },
+      "rotate": [
+        {
+          "cell": "E4",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "E5",
+          "piece": "mirror"
+        },
+        {
+          "cell": "F5",
+          "piece": "prism"
+        },
+        {
+          "cell": "A4",
+          "piece": "mirror"
+        },
+        {
+          "cell": "F6",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "E1",
+          "facing": "down",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "A6",
+          "needs": {
+            "name": {
+              "en": "white",
+              "ko": "흰빛"
+            },
+            "components": [
+              "R",
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "B6",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "48-puzzle.svg",
+        "answer": "48-answer.svg"
+      }
+    },
+    {
+      "id": 50,
+      "chapter": 3,
+      "chapterName": {
+        "en": "Disperse",
+        "ko": "분산"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 4,
+      "why": {
+        "en": "Par 4: two mirrors, the prism and a splitter are each turned once so the prism meets the white light base-first; red goes straight to one crystal, green is bent down to the splitter and on to the other, blue leaves the board.",
+        "ko": "거울 둘, 프리즘, 반투명 거울을 한 번씩 돌려 프리즘이 흰 빛을 밑면으로 받게 한다. 빨강은 곧게 한 결정으로, 초록은 아래 반투명 거울을 거쳐 다른 결정으로 가고, 파랑은 판 밖으로 나간다."
+      },
+      "rotate": [
+        {
+          "cell": "A4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "B4",
+          "piece": "prism",
+          "taps": 1,
+          "from": "apex down",
+          "to": "apex left"
+        },
+        {
+          "cell": "C4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "B6",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [],
+      "sources": [
+        {
+          "cell": "C1",
+          "facing": "down",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "A6",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        },
+        {
+          "cell": "F6",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "50-puzzle.svg",
+        "answer": "50-answer.svg"
+      }
+    },
+    {
+      "id": 51,
+      "chapter": 3,
+      "chapterName": {
+        "en": "Disperse",
+        "ko": "분산"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 4,
+      "why": {
+        "en": "Par 4: four turns, no splitter; red goes straight on to one crystal and green is bent left to a mirror that turns it up to the other.",
+        "ko": "반투명 거울 없이 네 번 돌린다. 빨강은 곧게 한 결정으로, 초록은 왼쪽으로 꺾여 거울을 거쳐 다른 결정으로 간다."
+      },
+      "rotate": [
+        {
+          "cell": "C2",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "F2",
+          "piece": "prism",
+          "taps": 1,
+          "from": "apex left",
+          "to": "apex up"
+        },
+        {
+          "cell": "E3",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "F3",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [],
+      "sources": [
+        {
+          "cell": "E6",
+          "facing": "up",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "C1",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "F1",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "51-puzzle.svg",
+        "answer": "51-answer.svg"
+      }
+    }
+  ]
+}
