@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-labelledby="t d">
+  <title id="t">How a glass prism disperses white light</title>
+  <desc id="d">A ray of white light enters the left face of a triangular glass prism, bends inside the glass, and leaves the right face spread into a band of colors. Red is bent the least and leaves highest; violet is bent the most and leaves lowest, closest to the base of the prism.</desc>
+  <rect width="640" height="340" fill="#f4f0e8"/>
+  <!-- prism -->
+  <polygon points="270,40 150,248 390,248" fill="#dfe7ea" fill-opacity="0.7" stroke="#1d1d1b" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- incoming white light -->
+  <line x1="20" y1="228" x2="204" y2="154" stroke="#8a8780" stroke-width="7" stroke-linecap="round"/>
+  <line x1="20" y1="228" x2="204" y2="154" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <!-- inside the glass: the colors start to separate -->
+  <polygon points="204,154 338,156 340,166" fill="#ffffff" fill-opacity="0.9" stroke="#8a8780" stroke-width="1"/>
+  <!-- outgoing spectrum: red bends least, violet most (toward the base) -->
+  <g stroke-width="4" stroke-linecap="round">
+    <line x1="338" y1="156" x2="600" y2="214" stroke="#d7262b"/>
+    <line x1="338" y1="157.5" x2="600" y2="232" stroke="#ef7d1a"/>
+    <line x1="339" y1="159" x2="600" y2="250" stroke="#e8c21a"/>
+    <line x1="339" y1="161" x2="600" y2="268" stroke="#2e9a43"/>
+    <line x1="340" y1="163" x2="600" y2="286" stroke="#2a64d6"/>
+    <line x1="340" y1="166" x2="600" y2="304" stroke="#7b3fc4"/>
+  </g>
+  <!-- labels -->
+  <g font-family="Helvetica, Arial, sans-serif" fill="#1d1d1b">
+    <text x="28" y="262" font-size="17">white light</text>
+    <text x="210" y="280" font-size="17">glass prism</text>
+    <text x="606" y="178" font-size="15" text-anchor="end">red: bent least</text>
+    <text x="606" y="304" font-size="15" text-anchor="end" dy="24">violet: bent most</text>
+  </g>
+</svg>

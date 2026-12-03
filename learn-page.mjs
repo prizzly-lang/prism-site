@@ -181,7 +181,7 @@ function conceptPage(lang, c) {
 
   return page({
     lang,
-    title: `${x.title}: ${x.subtitle} | PRISM`,
+    title: x.seoTitle ?? `${x.title}: ${x.subtitle} | PRISM`,
     h1: x.title,
     desc: x.desc,
     path,

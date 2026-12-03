@@ -28,13 +28,18 @@
  *
  * ## 쓰지 않은 것
  * - 가격, 스토어 배지. 무지개의 각도 숫자(약 42도 등). 「계정」(회원가입만 쓴다).
+ *
+ * ## 12/3 영어 손질 (Search Console: 노출 131, 평균 순위 35, 클릭 0)
+ * - 「dispersion of light」「dispersive prism」「white light dispersion」 질문에 첫 화면에서 답하도록
+ *   그림(`/img/learn/dispersion-prism-en.svg`)과 「How a prism splits white light」 절을 맨 앞에 두고, 제목은 `seoTitle`로 바꿨다.
+ * - 굴절률 1.51(빨강)·1.53(보라)은 흔한 크라운 유리(BK7 등)의 대략값이다.
  */
 export default {
   slug: 'dispersion',
   order: 3,
   chapter: 3,
   date: '2026-11-21',
-  updated: '2026-11-21',
+  updated: '2026-12-03',
   langs: ['ko', 'en'],
   worksheet: null,
   text: {
@@ -105,13 +110,28 @@ export default {
     en: {
       title: 'Dispersion of light',
       subtitle: 'PRISM chapter 3 “Dispersion”',
-      desc: 'Why a prism splits white light into colors: a flashlight and glass prism experiment, rainbows, Newton’s prism experiment and chapter 3 of the PRISM light puzzle.',
+      seoTitle: 'Dispersion of Light: How a Prism Splits White Light | PRISM',
+      desc: 'Dispersion of light: a prism splits white light into a spectrum because glass bends each color differently. With a diagram, the color order and an easy experiment.',
       definition: 'Dispersion of light is the spreading of white light into its colors, because the amount that a material bends light depends on the wavelength (color), so a prism or a drop of water separates the colors.',
       level: 'Ages 10 to 14 (extension topic)',
       minutes: '10 minutes',
       materials: 'A flashlight (torch), a glass prism with a pointed edge (or a triangular clear container filled with water), a sheet of white paper, and a dark room.',
       curriculum: 'An extension topic: England’s KS3 Light waves unit includes white light and prisms, but it does not name dispersion. NGSS MS-PS4-2 covers reflection, absorption and transmission. The page builds on reflection and refraction.',
       body: [
+        ['h2', 'How a prism splits white light'],
+        ['img', {
+          src: '/img/learn/dispersion-prism-en.svg',
+          alt: 'Diagram: a ray of white light enters the left face of a triangular glass prism, bends inside the glass and leaves the right face spread into a band of colors. Red is bent the least and leaves highest; violet is bent the most and leaves lowest, toward the base of the prism.',
+          w: 640,
+          h: 340,
+        }],
+        ['p', 'Light slows down when it passes from air into glass, and it bends at the surface. This bending is called refraction. How much the glass slows the light is measured by its <strong>refractive index</strong>, and in glass the refractive index is slightly different for each color: for common glass it is about 1.51 for red light and about 1.53 for violet light.'],
+        ['p', 'A prism bends light twice, once as it enters and again as it leaves, and both bends turn the light toward the prism’s base. Because violet light has the larger refractive index, it is bent the most; red is bent the least. White light that went in as one ray comes out as a fan of colors called a <strong>spectrum</strong>. This spreading of light by color is <strong>dispersion</strong>.'],
+        ['h3', 'What is a dispersive prism?'],
+        ['p', 'A dispersive prism is a prism used to separate light into its colors, like the triangular glass prism in the diagram. Other prisms are used only to change the direction of light by reflecting it, for example in binoculars and periscopes. Those are called reflecting prisms, and they are designed so that the colors do not separate.'],
+        ['h3', 'Order of the colors'],
+        ['p', 'From the least bent to the most bent: red, orange, yellow, green, blue, indigo and violet. Red light has the longest wavelength and violet the shortest, so in glass, the shorter the wavelength, the more the light is bent.'],
+
         ['h2', 'A small experiment'],
         ['p', 'In a dark room, shine a flashlight onto a sheet of white paper. The light looks white. Now stand a glass prism in the path of the light (a triangular clear container of water also works). Watch how the light on the paper changes.'],
         ['ol', [
@@ -123,7 +143,7 @@ export default {
 
         ['h2', 'What happened'],
         ['p', 'White light is really a mixture of many colors. Wavelengths from red to violet mix together, and the result looks white. In glass, light slows down and bends, and each color bends by a slightly different amount. So light entering at the same angle leaves in a different direction for each color, and a band of colors appears on the paper.'],
-        ['p', 'Glass bends violet and blue light more than red light. In the colored band, violet and blue are bent the most and red the least. The order across the band is red, orange, yellow, green, blue, indigo and violet.'],
+        ['p', 'As in the diagram above, violet and blue are bent the most and red the least, so red appears at one end of the band and violet at the other.'],
         ['h3', 'Rainbows in raindrops'],
         ['p', 'During or just after rain, stand with the sun behind you and look at the droplets in the air, and you can see a rainbow. Each droplet acts like a small prism, bending and reflecting light and separating its colors. Countless droplets do this together.'],
 
