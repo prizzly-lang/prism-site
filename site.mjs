@@ -217,6 +217,7 @@ export const CONCEPTS = [
   { slug: 'color-filters', ko: '색 필터', en: 'Color filters', ja: '色フィルター', 'zh-Hans': '滤色片' },
   { slug: 'spectroscopy', ko: '분광', en: 'Spectroscopy', ja: '分光', 'zh-Hans': '分光' },
   { slug: 'polarization', ko: '편광', en: 'Polarization', ja: '偏光', 'zh-Hans': '偏振' },
+  { slug: 'straight-light', ko: '빛의 직진과 그림자', en: 'Straight-line light and shadows', ja: '光の直進と影', 'zh-Hans': '光的直线传播与影子' },
 ];
 
 /** 개념·학습지 섹션이 있는 언어. 일본어·중국어는 교사 수요를 본 뒤 더한다(WORKSHEETS.md). */

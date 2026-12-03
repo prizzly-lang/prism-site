@@ -34,6 +34,8 @@
 - [Spectroscopy](https://prism.adriven.co/en/learn/spectroscopy/): Spectroscopy is a way of splitting light into its colors (wavelengths) to see which colors are present and how strong they are. Each element gives off or absorbs its own colors, so splitting starlight shows which elements are in the outer layers of a star.
 - [편광](https://prism.adriven.co/learn/polarization/): 편광은 빛이 한쪽 방향으로만 떨리는 상태입니다. 햇빛은 온갖 방향으로 떨리지만, 편광판은 한 방향으로 떨리는 빛만 통과시켜 빛을 편광시킵니다.
 - [Polarization](https://prism.adriven.co/en/learn/polarization/): Polarization is light that shakes in only one direction. Sunlight shakes in every direction, but a polarizer lets through only light shaking one way, which polarizes the light.
+- [빛의 직진과 그림자](https://prism.adriven.co/learn/straight-light/): 빛의 직진은 빛이 공기처럼 한결같은 물질 속에서 꺾이지 않고 곧은 선으로 나아가는 성질이고, 빛이 불투명한 물체에 가로막히면 그 뒤에 그 광원의 빛이 닿지 않는 어두운 부분인 그림자가 생깁니다.
+- [Light travels in straight lines](https://prism.adriven.co/en/learn/straight-light/): Light travels in straight lines through a uniform material such as air, and when an opaque object blocks the light, the dark area behind it that light from that source cannot reach is called a shadow.
 
 ## 학습지 / Printable worksheets
 
