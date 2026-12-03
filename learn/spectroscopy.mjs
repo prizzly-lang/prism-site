@@ -30,6 +30,7 @@
  * - 가격, 스토어 배지, 「계정」. 게임이 분광이나 원소 찾기를 다룬다는 말. 적색편이.
  * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
  *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
+ * - 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 스페인 LOMLOE(초등 3주기 흰빛의 분해, ESO 물리화학의 빛)와 프랑스 seconde 「Ondes et signaux」(분산, 방출 스펙트럼)에 「이어진다」 수준으로 잇고 심화 활동이라고 밝혔다. 게임이 두 언어를 지원하지 않아 원리 카드는 영어판(en-ch6.webp)을 쓰고, 원리 그림은 spectrum-es/fr.svg다.
  */
 export default {
   slug: 'spectroscopy',
@@ -37,7 +38,7 @@ export default {
   chapter: 6,
   date: '2026-11-30',
   updated: '2026-12-03',
-  langs: ['ko', 'en'],
+  langs: ['ko', 'en', 'es', 'fr'],
   worksheet: null,
   text: {
     ko: {
@@ -183,6 +184,152 @@ export default {
         'The game’s prism splits light into just three beams: red, green and blue. A real spectrum is a band of countless colors.',
         'In the game a color is simply on or off, and nothing measures how strong it is. A real spectrometer measures the strength of each color and plots it on a graph.',
         'A real spectrometer first narrows the light with a thin slit. The light source in the game starts out as a single thin beam.',
+      ],
+    },
+
+    es: {
+      title: 'Espectroscopia',
+      seoTitle: 'Qué es la espectroscopia: cómo la luz revela de qué están hechas las estrellas | PRISM',
+      subtitle: 'PRISM, capítulo 6 «Convergence» (convergencia)',
+      desc: 'Las estrellas están demasiado lejos para visitarlas, así que ¿cómo sabemos de qué están hechas? Descubre la espectroscopia, que separa la luz por colores, con un experimento con un trozo de CD, la huella dactilar de los elementos, el helio descubierto primero en el Sol y el capítulo 6 del puzle de luz PRISM.',
+      definition: 'La espectroscopia es una forma de separar la luz por longitudes de onda (colores) para ver qué colores contiene y en qué cantidad. Cada elemento emite o absorbe sus propios colores, así que al separar la luz de una estrella podemos saber qué elementos hay en sus capas exteriores.',
+      level: '5.º y 6.º de primaria · ESO',
+      minutes: '15 minutos',
+      materials: 'Un CD o DVD que ya no sirva (un trozo que un adulto haya cortado antes), papel negro, tijeras, cinta adhesiva, varias lámparas distintas (una bombilla incandescente o LED y un fluorescente) y una habitación a oscuras.',
+      curriculum: 'No hemos confirmado ningún saber básico del currículo LOMLOE que trate este tema directamente, así que puedes usar esta página como actividad de ampliación. Se relaciona con la descomposición de la luz blanca del tercer ciclo de primaria (Conocimiento del Medio Natural, Social y Cultural) y con el estudio de la luz en Física y Química de la ESO. Ayuda leer antes las páginas sobre la dispersión de la luz y los filtros de color.',
+      body: [
+        ['h2', 'Un pequeño experimento'],
+        ['p', 'La cara brillante de un CD, donde se graban los datos, tiene surcos finísimos que envían la luz de cada color en una dirección distinta. Puedes usarla en lugar de un prisma para separar la luz por colores. Solo necesitas un trozo de CD y unas cuantas lámparas.'],
+        ['ol', [
+          'Pon la cara grabada (la brillante) del trozo de CD mirando hacia una lámpara e inclínalo despacio cerca del ojo. Con cierto ángulo puede aparecer una franja de arcoíris. Si no la ves, gira el trozo y cambia el ángulo.',
+          'Junta los bordes rectos de dos hojas de papel negro dejando una separación de 1 milímetro más o menos para formar una rendija estrecha, y tapa la lámpara de modo que la luz solo salga por la rendija. Si orientas la rendija en la misma dirección que los surcos del CD (las líneas circulares), la franja de colores se ve nítida en lugar de borrosa.',
+          'Compara una bombilla incandescente o LED con un fluorescente. La incandescente y la LED blanca deberían verse como una franja de colores casi continua; en el fluorescente, busca líneas brillantes separadas encima de la franja. Dibuja en qué se diferencia la franja de cada lámpara.',
+        ]],
+        ['note', '<strong>Seguridad</strong>: no mires el Sol a través del CD; puedes dañarte los ojos. Tampoco mires fijamente una lámpara brillante durante mucho rato: hazlo solo un momento. No uses punteros láser. El CD debe cortarlo un adulto, cubriéndolo con un trapo para que no salten trozos. Los bordes del trozo cortan, así que manéjalo con cuidado. Ten cuidado también al recortar el papel con las tijeras. Según la forma de las lámparas de la habitación puede que no se vea bien; si no lo ves, cambia el ángulo y la distancia.'],
+
+        ['h2', '¿Qué ha pasado?'],
+        ['p', 'La luz blanca es una mezcla de colores, y aparatos como un prisma o un CD separan esos colores (como viste en <a href="/es/learn/dispersion/">la dispersión de la luz</a>). La banda de colores que se obtiene se llama <strong>espectro</strong>, y estudiar los espectros es la espectroscopia.'],
+        ['p', 'La luz de un sólido muy caliente, como el filamento de una bombilla incandescente, sale como una franja en la que todos los colores van seguidos, sin cortes. Pero la luz que emite un gas excitado por la electricidad es distinta. Los elementos de un gas solo emiten <strong>sus propios colores, siempre los mismos</strong>, así que en el espectro aparecen líneas brillantes. Las líneas caen en lugares distintos para cada elemento, como si fueran una huella dactilar. En un fluorescente, la sustancia fluorescente del interior emite luz de muchos colores, de modo que las líneas del vapor de mercurio aparecen encima de una franja continua. Por eso, mirando dónde están las líneas de una luz, se puede saber qué elemento la emite.'],
+        ['img', {
+          src: '/img/learn/spectrum-es.svg',
+          alt: 'Figura: La banda de arriba es el espectro continuo de la luz blanca: va sin cortes desde el violeta, cerca de 400 nm, hasta el rojo, cerca de 700 nm. La banda de abajo es la luz del hidrógeno gaseoso: sobre un fondo negro solo hay líneas brillantes en 410, 434, 486 y 656 nm. Cada elemento tiene sus líneas en lugares propios, como una huella dactilar.',
+          w: 640,
+          h: 320,
+        }],
+        ['h3', '¿Cómo sabemos qué hay dentro de una estrella?'],
+        ['p', 'Al revés, un elemento también puede <strong>absorber</strong> luz de los mismos colores que emite. Cuando una luz continua atraviesa un gas más frío, faltan, en forma de líneas oscuras, justo los colores que han absorbido los elementos de ese gas. Si separas la luz del Sol, aparecen muchas líneas oscuras: son las marcas de los colores que han absorbido los elementos de la atmósfera exterior del Sol.'],
+        ['p', 'Con este método podemos saber de qué está hecha una estrella sin ir hasta ella. El helio se conoció en 1868, durante un eclipse, como una línea amarilla desconocida en el espectro del Sol, antes que en la Tierra, y por eso recibió su nombre de «helios», la palabra griega para el Sol. En la Tierra no se encontró hasta 1895.'],
+
+        ['h2', '¿Dónde se usa la espectroscopia?'],
+        ['ul', [
+          '<strong>Astronomía</strong>: se separa la luz de las estrellas y de galaxias lejanas para averiguar su composición y su temperatura.',
+          '<strong>Ciencia forense y análisis de materiales</strong>: incluso una cantidad muy pequeña de una sustancia se puede identificar por los colores de luz que emite o absorbe.',
+          '<strong>Fuegos artificiales</strong>: los colores de los fuegos vienen de los colores que emiten los elementos que llevan dentro.',
+        ]],
+
+        ['h2', 'Una escena del juego'],
+        ['p', 'El capítulo 6 de PRISM, el puzle de luz de A Driven, se llama «Convergence» (convergencia) y <strong>no tiene piezas nuevas</strong>: combina las piezas que has aprendido hasta ahora. En la escena de la tarjeta del principio, la luz blanca atraviesa un prisma y se separa en rojo, verde y azul, y al girar un espejo solo la luz verde llega al cristal verde.'],
+        ['img', {
+          src: '/img/optics/en-ch6.webp',
+          alt: 'Tarjeta del principio del capítulo 6 de PRISM, «Convergence» (en inglés, como aparece en el juego). En el tablero de la izquierda, antes de tocar, la luz blanca del emisor atraviesa un prisma y se separa en tres rayos, rojo, verde y azul; el rayo verde choca con un espejo, se desvía hacia arriba y se aleja del cristal verde. En el tablero de la derecha, después de tocar, el espejo ha girado, el rayo verde se desvía hacia abajo y el cristal verde se enciende. Debajo hay una explicación sobre los instrumentos ópticos reales y la regla del juego.',
+          w: 680,
+          h: 1188,
+        }],
+        ['p', 'Un espectroscopio de verdad estrecha la luz, separa los colores con un prisma y mide la intensidad de cada color. Lo único que se le parece en el juego es el paso de separar los colores con un prisma. En los tableros del capítulo 6 separas los colores con un <a href="/es/learn/dispersion/">prisma</a>, divides los rayos con un <a href="/es/learn/beam-splitter/">espejo semitransparente</a> y quitas con <a href="/es/learn/color-filters/">filtros</a> los colores que sobran para enviar a cada cristal solo los que necesita. El nivel «difícil» del <a href="/es/daily/">puzle de luz del día</a> va rotando entre los capítulos 5, 6 y 7, así que cada pocos días sale un tablero del capítulo 6. En clase, antes de tocar nada, pide a tus alumnos que digan: «En este tablero, ¿qué color hay que enviar y adónde?».'],
+        ['note', 'El juego no hace análisis espectral. No tiene líneas oscuras ni sirve para identificar elementos. Es un puzle en el que buscas el camino de los rayos de luz con prismas, espejos y filtros.'],
+      ],
+      check: [
+        {
+          q: 'Si analizas con espectroscopia la luz de una bombilla incandescente y la de un fluorescente, ¿en qué se diferencian sus espectros?',
+          a: 'La luz de la bombilla incandescente se ve como una franja en la que todos los colores van seguidos, sin cortes. En el fluorescente se ven líneas brillantes de colores concretos, separadas entre sí, encima de una franja continua. Esas líneas son la luz que emite el vapor de mercurio de su interior.',
+        },
+        {
+          q: '¿Por qué mirando dónde están las líneas de un espectro se puede saber de qué elemento se trata?',
+          a: 'Porque cada elemento emite o absorbe unos colores de luz concretos, distintos de los de los demás, así que el lugar donde aparecen las líneas cambia de un elemento a otro, como una huella dactilar.',
+        },
+        {
+          q: 'En la tarjeta del principio del capítulo 6 de PRISM, ¿qué hacía falta para encender el cristal verde?',
+          a: 'Había que separar la luz blanca con el prisma y luego girar el espejo para que el rayo verde llegara al cristal verde.',
+        },
+      ],
+      differs: [
+        'En el juego no hay ningún aparato que mire un espectro para identificar un elemento. Tampoco aparecen líneas oscuras ni líneas brillantes.',
+        'El prisma del juego solo separa la luz en tres rayos: rojo, verde y azul. Un espectro real es una franja de innumerables colores seguidos.',
+        'En el juego los colores solo están encendidos o apagados; nada mide su intensidad. Un espectroscopio real mide la intensidad de cada color y la representa en una gráfica.',
+        'Un espectroscopio real empieza estrechando la luz con una rendija fina. En el juego, el emisor da desde el principio un único rayo fino.',
+      ],
+    },
+
+    fr: {
+      title: 'Spectroscopie',
+      seoTitle: 'La spectroscopie : comment la lumière révèle la composition des étoiles | PRISM',
+      subtitle: 'PRISM, chapitre 6 « Convergence » (convergence)',
+      desc: 'Les étoiles sont bien trop loin pour qu’on aille les voir : comment savoir de quoi elles sont faites ? Découvrez la spectroscopie, qui décompose la lumière par couleurs, avec une expérience au morceau de CD, l’empreinte des éléments, l’hélium découvert d’abord dans le Soleil et le chapitre 6 du puzzle de lumière PRISM.',
+      definition: 'La spectroscopie consiste à décomposer la lumière selon ses longueurs d’onde (ses couleurs) pour voir quelles couleurs elle contient et en quelle quantité. Chaque élément émet ou absorbe ses propres couleurs : en décomposant la lumière d’une étoile, on peut savoir quels éléments se trouvent dans ses couches extérieures.',
+      level: 'CM2, 6e · collège',
+      minutes: '15 minutes',
+      materials: 'Un CD ou un DVD hors d’usage (un morceau découpé à l’avance par un adulte), du papier noir, des ciseaux, du ruban adhésif, plusieurs lampes différentes (une ampoule à incandescence ou à LED et un tube fluorescent) et une pièce sombre.',
+      curriculum: 'À l’école et au collège, aucun programme français ne traite directement ce sujet : lisez cette page comme une activité d’approfondissement. Elle est en lien avec la seconde, thème « Ondes et signaux », qui aborde la lumière blanche, la dispersion par un prisme et les spectres d’émission (spectres continus et spectres de raies). Il est utile de lire d’abord les pages sur la dispersion de la lumière et les filtres colorés.',
+      body: [
+        ['h2', 'Une petite expérience'],
+        ['p', 'La face brillante d’un CD, où sont gravées les données, porte des sillons extrêmement serrés qui envoient la lumière de chaque couleur dans une direction différente. On peut s’en servir à la place d’un prisme pour décomposer la lumière par couleurs. Il suffit d’un morceau de CD et de quelques lampes.'],
+        ['ol', [
+          'Tournez la face gravée (le côté brillant) du morceau de CD vers une lampe et inclinez-le lentement près de votre œil. Sous un certain angle, une bande arc-en-ciel peut apparaître. Si vous ne la voyez pas, faites tourner le morceau et changez l’angle.',
+          'Rapprochez les bords droits de deux feuilles de papier noir en laissant un écart d’environ 1 millimètre pour former une fente étroite, et masquez la lampe pour que la lumière ne sorte que par la fente. Si vous orientez la fente dans le même sens que les sillons du CD (les lignes circulaires), la bande de couleurs devient nette au lieu d’être floue.',
+          'Comparez une ampoule à incandescence ou à LED avec un tube fluorescent. L’ampoule à incandescence et la LED blanche devraient donner une bande de couleurs presque continue ; pour le tube fluorescent, cherchez des raies brillantes espacées par-dessus la bande. Dessinez en quoi la bande diffère d’une lampe à l’autre.',
+        ]],
+        ['note', '<strong>Sécurité</strong> : ne regardez jamais le Soleil à travers le CD, vous pourriez vous abîmer les yeux. Ne fixez pas non plus longtemps une lampe vive : regardez-la seulement par moments. N’utilisez pas de pointeur laser. Un adulte découpe le CD à votre place, en le couvrant d’un tissu pour que les éclats ne volent pas. Les bords du morceau sont coupants : manipulez-le avec précaution. Faites aussi attention en découpant le papier avec les ciseaux. Selon la forme des lampes de la pièce, l’effet peut être difficile à voir ; dans ce cas, changez l’angle et la distance.'],
+
+        ['h2', 'Que s’est-il passé ?'],
+        ['p', 'La lumière blanche est un mélange de couleurs, et des objets comme un prisme ou un CD séparent ces couleurs (comme on l’a vu avec <a href="/fr/learn/dispersion/">la dispersion de la lumière</a>). La bande de couleurs ainsi obtenue s’appelle un <strong>spectre</strong>, et l’étude des spectres, c’est la spectroscopie.'],
+        ['p', 'La lumière d’un solide chauffé très fort, comme le filament d’une ampoule à incandescence, forme une bande où toutes les couleurs se suivent sans interruption. Mais la lumière émise par un gaz excité par l’électricité est différente. Les éléments d’un gaz n’émettent que <strong>leurs propres couleurs, toujours les mêmes</strong> : des raies brillantes apparaissent dans le spectre. Ces raies se trouvent à des places différentes pour chaque élément, comme une empreinte digitale. Dans un tube fluorescent, la substance fluorescente qui tapisse l’intérieur émet une lumière étalée sur beaucoup de couleurs : les raies de la vapeur de mercure apparaissent par-dessus une bande continue. C’est pourquoi la place des raies d’une lumière permet de savoir quel élément l’émet.'],
+        ['img', {
+          src: '/img/learn/spectrum-fr.svg',
+          alt: 'Figure : La bande du haut est le spectre continu de la lumière blanche : il va sans interruption du violet, vers 400 nm, au rouge, vers 700 nm. La bande du bas est la lumière de l’hydrogène gazeux : sur un fond noir, il n’y a de raies brillantes qu’à 410, 434, 486 et 656 nm. Chaque élément a ses raies à des places qui lui sont propres, comme une empreinte digitale.',
+          w: 640,
+          h: 320,
+        }],
+        ['h3', 'Comment savoir ce que contient une étoile ?'],
+        ['p', 'À l’inverse, un élément peut aussi <strong>absorber</strong> la lumière des mêmes couleurs que celles qu’il émet. Quand une lumière continue traverse un gaz plus froid, il manque, sous forme de raies sombres, exactement les couleurs absorbées par les éléments de ce gaz. Si l’on décompose la lumière du Soleil, de nombreuses raies sombres apparaissent : ce sont les traces des couleurs absorbées par les éléments de l’atmosphère extérieure du Soleil.'],
+        ['p', 'Grâce à cette méthode, on peut savoir de quoi est faite une étoile sans s’y rendre. L’hélium a été repéré en 1868, lors d’une éclipse, sous la forme d’une raie jaune inconnue dans le spectre du Soleil, avant d’être connu sur Terre ; il tire d’ailleurs son nom de « hélios », le mot grec qui désigne le Soleil. On ne l’a trouvé sur Terre qu’en 1895.'],
+
+        ['h2', 'À quoi sert la spectroscopie ?'],
+        ['ul', [
+          '<strong>Astronomie</strong> : on décompose la lumière des étoiles et des galaxies lointaines pour connaître leur composition et leur température.',
+          '<strong>Police scientifique et analyse des matériaux</strong> : même une toute petite quantité de matière peut être identifiée grâce aux couleurs de lumière qu’elle émet ou absorbe.',
+          '<strong>Feux d’artifice</strong> : les couleurs des feux viennent des couleurs émises par les éléments qu’on y a mis.',
+        ]],
+
+        ['h2', 'Une scène du jeu'],
+        ['p', 'Le chapitre 6 de PRISM, le puzzle de lumière d’A Driven, s’intitule « Convergence » (convergence) et <strong>n’apporte aucune pièce nouvelle</strong> : il combine les pièces apprises jusque-là. Dans la scène de la carte de principe, la lumière blanche traverse un prisme et se sépare en rouge, vert et bleu, puis on fait tourner un miroir pour n’envoyer que la lumière verte vers le cristal vert.'],
+        ['img', {
+          src: '/img/optics/en-ch6.webp',
+          alt: 'Carte de principe du chapitre 6 de PRISM, « Convergence » (en anglais, comme dans le jeu). Sur le plateau de gauche, avant le toucher, la lumière blanche de la source traverse un prisme et se sépare en trois faisceaux, rouge, vert et bleu ; le faisceau vert frappe un miroir, est dévié vers le haut et s’éloigne du cristal vert. Sur le plateau de droite, après le toucher, le miroir a tourné : le faisceau vert est dévié vers le bas et le cristal vert s’allume. En dessous figurent une explication sur les vrais instruments d’optique et la règle du jeu.',
+          w: 680,
+          h: 1188,
+        }],
+        ['p', 'Un vrai spectroscope rétrécit la lumière, sépare les couleurs avec un prisme et mesure l’intensité de chaque couleur. Dans le jeu, seule l’étape où le prisme sépare les couleurs lui ressemble. Dans les plateaux du chapitre 6, vous séparez les couleurs avec un <a href="/fr/learn/dispersion/">prisme</a>, divisez les faisceaux avec un <a href="/fr/learn/beam-splitter/">miroir semi-réfléchissant</a> et retirez avec des <a href="/fr/learn/color-filters/">filtres</a> les couleurs inutiles pour n’envoyer à chaque cristal que celles dont il a besoin. Le niveau « difficile » de <a href="/fr/daily/">l’énigme de lumière du jour</a> passe tour à tour par les chapitres 5, 6 et 7 : un plateau du chapitre 6 revient donc tous les quelques jours. En classe, avant de toucher quoi que ce soit, demandez aux élèves : « Sur ce plateau, quelle couleur faut-il envoyer, et où ? »'],
+        ['note', 'Le jeu ne fait pas d’analyse spectrale. Il n’y a ni raies sombres ni identification d’éléments. C’est un puzzle où l’on cherche le chemin des faisceaux de lumière avec des prismes, des miroirs et des filtres.'],
+      ],
+      check: [
+        {
+          q: 'Si l’on décompose la lumière d’une ampoule à incandescence et celle d’un tube fluorescent, en quoi leurs spectres diffèrent-ils ?',
+          a: 'La lumière de l’ampoule à incandescence forme une bande où toutes les couleurs se suivent sans interruption. Le tube fluorescent montre des raies brillantes de couleurs précises, espacées, par-dessus une bande continue. Ces raies sont la lumière émise par la vapeur de mercure qu’il contient.',
+        },
+        {
+          q: 'Pourquoi la place des raies d’un spectre permet-elle d’identifier un élément ?',
+          a: 'Parce que chaque élément émet ou absorbe des couleurs de lumière précises, différentes de celles des autres : la place des raies change d’un élément à l’autre, comme une empreinte digitale.',
+        },
+        {
+          q: 'Sur la carte de principe du chapitre 6 de PRISM, que fallait-il faire pour allumer le cristal vert ?',
+          a: 'Il fallait d’abord décomposer la lumière blanche avec le prisme, puis faire tourner le miroir pour que le faisceau vert atteigne le cristal vert.',
+        },
+      ],
+      differs: [
+        'Le jeu n’a aucun appareil qui lit un spectre pour identifier un élément. Il n’y apparaît ni raies sombres ni raies brillantes.',
+        'Le prisme du jeu ne sépare la lumière qu’en trois faisceaux : rouge, vert et bleu. Un vrai spectre est une bande d’innombrables couleurs qui se suivent.',
+        'Dans le jeu, une couleur est seulement présente ou absente ; rien ne mesure son intensité. Un vrai spectroscope mesure l’intensité de chaque couleur et la trace sur un graphique.',
+        'Un vrai spectroscope commence par rétrécir la lumière avec une fente fine. Dans le jeu, la source donne dès le départ un seul faisceau fin.',
       ],
     },
   },

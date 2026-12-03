@@ -38,6 +38,10 @@
  * ## 쓰지 않은 것
  * 가격. 꺾임 각도 숫자. 굴절·굴절률(게임이 다루지 않는다). 판 이름·풀이·뒷면 문항은 앞 학습지와 다르게 새로 썼다.
  * QR은 체험판에 프리즘이 없어서 오늘의 퍼즐(`/daily/`)로 간다.
+ *
+ * 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 스페인 LOMLOE(초등 3주기 Conocimiento del Medio의 「빛과 그 성질」,
+ * ESO Física y Química)와 프랑스(분산은 seconde 「Ondes et signaux」, cycle 3·4는 빛의 직진·색)로 이었다.
+ * 챕터 이름은 게임 화면의 영어 이름 「Disperse」를 그대로 쓰고 뜻을 덧붙였다. 삽화는 없다.
  */
 
 const BOARDS = [
@@ -246,6 +250,206 @@ const TEXT = {
       '4. The beam that goes straight down reaches the prism in F5 by way of the mirror in E5, and the beam that bends left passes D4, C4 and B4 and bends down at the mirror in A4 to light the white crystal at A6. If E4 is left in its first shape, the bent beam goes off to the right, so the white crystal at A6 goes dark. The light going to the prism is unchanged, so only the blue crystal at B6 is lit.',
     ],
     conceptAnswersH: 'Back page answers',
+  },
+
+  es: {
+    pageTitle: 'Prisma básico: ficha imprimible para separar la luz blanca en tres colores',
+    navLabel: 'Ficha imprimible: Prisma básico',
+    desc: 'Ficha imprimible gratuita para seguir a lápiz cómo la luz blanca se separa en rojo, verde y azul al entrar por la base de un prisma, en cuatro tableros del capítulo 3 de PRISM, el juego de puzles de luz de A Driven. Para imprimir en blanco y negro, con solucionario.',
+    level: '5.º y 6.º de primaria (ampliación)',
+    meta: '5.º y 6.º de primaria · 2 páginas A4 + solucionario de 1 página · Material: un lápiz',
+    intro: [
+      'Ficha hecha con cuatro tableros en los que un prisma separa la luz blanca en tres colores. Tiene una hoja A4 (2 caras) y un solucionario de una página para el profesorado. En el anverso giras piezas para que la luz blanca entre por la base del prisma y el rojo, el verde y el azul sigan cada uno su camino. En el reverso piensas en cuándo se separa la luz en un prisma, hacia dónde va cada color, los colores que no hacen falta y cómo encender un cristal blanco.',
+      'Se puede resolver en blanco y negro: cada color de luz también lleva una forma (rojo △, verde □, azul ○, y la luz blanca, las tres).',
+      'En un prisma real la luz se abre en una banda continua de colores y todos se desvían hacia el mismo lado: el rojo es el que menos, y el azul y el violeta, los que más. El juego lo simplifica en tres haces, rojo, verde y azul, que siguen recto, a la izquierda y a la derecha. Se relaciona con «la luz y sus propiedades» del 3.er ciclo de primaria (Conocimiento del Medio Natural, Social y Cultural: reflexión, refracción, descomposición de la luz blanca) y con Física y Química de ESO; el reparto en tres haces es un tema de ampliación. Algunos tableros tienen espejos semitransparentes, así que es más fácil si antes has hecho la ficha «Divide la luz en dos».',
+      'Publicada con licencia CC BY-NC 4.0: puedes imprimirla, copiarla, compartirla y adaptarla libremente sin fines comerciales, citando la fuente (PRISM, A Driven).',
+    ],
+    pdf: 'Ficha en PDF (2 páginas A4)',
+    answersPdf: 'Solucionario en PDF (1 página A4)',
+    print: 'Imprimir esta página',
+    answersLink: 'Ver soluciones y explicaciones →',
+    worksheetLink: '← Volver a la ficha',
+    guideLink: 'Cada principio con más detalle: guía para docentes',
+    learnLink: 'Concepto: la dispersión de la luz',
+
+    kicker: 'Ficha PRISM · Prisma básico',
+    title: 'Prisma básico',
+    subtitle: 'Separa la luz blanca en tres colores y llévala a los cristales',
+    fields: ['Nombre', 'Curso', 'Fecha'],
+    rulesH: 'Cómo se juega',
+    rules: [
+      'La luz blanca sale de la fuente (el cuadrado) en la dirección de su flechita. Sigue recta hasta que choca con algo.',
+      'Si la luz blanca entra en un prisma (el triángulo con un lado grueso) por su base gruesa, se separa en tres colores: el rojo sigue recto, el verde va a la izquierda y el azul a la derecha (izquierda y derecha para alguien que mira hacia donde va la luz). La luz que entra por otro lado no se separa y pasa recta.',
+      'Cada toque gira un espejo, un espejo semitransparente o un prisma 90° en el sentido de las agujas del reloj. Cristales y fuentes no se mueven. El tablero está resuelto cuando cada cristal (hexágono) recibe luz del color dibujado dentro. Algunos colores pueden no llegar a ningún cristal o salir del tablero.',
+    ],
+    legendH: 'Símbolos',
+    legend: { white: 'Fuente de luz blanca', mirror: 'Espejo', splitter: 'Espejo semitransparente', prism: 'Prisma', crystal: 'Cristal', r: 'rojo', g: 'verde', b: 'azul' },
+    task: 'Rodea las piezas que hay que girar y dibuja a lápiz el camino de la luz desde la fuente hasta los cristales. Dibuja aparte cada color que sale del prisma.',
+    boards: [
+      { name: 'Un prisma que ya está bien', goal: 'Separa la luz blanca con el prisma para encender el cristal rojo (△) y el verde (□).', taps: 'Basta con girar una pieza una vez.', hint: 'La luz blanca baja desde la esquina superior izquierda. Los dos cristales están en la fila de abajo, a la derecha. Uno de los colores del prisma sigue más allá de un espejo semitransparente.' },
+      { name: 'Apartar un haz blanco', goal: 'Usa la luz blanca para encender el cristal blanco (△□○) de la esquina inferior izquierda y el azul (○).', taps: 'Basta con girar una pieza una vez.', hint: 'La luz blanca baja desde arriba. Al cristal blanco tiene que llegar luz sin separar. El azul sale del prisma.' },
+      { name: 'Girar el prisma a su sitio', goal: 'Usa la luz blanca para encender el cristal rojo (△) y el verde (□) de los dos extremos de abajo.', taps: 'Gira cuatro piezas una vez cada una.', hint: 'La luz blanca baja desde arriba. En la fila de abajo, a la izquierda, hay un espejo semitransparente. Ayuda decidir primero por dónde irá el rojo.' },
+      { name: 'Luz blanca hacia arriba', goal: 'Usa la luz blanca para encender el cristal verde (□) y el rojo (△) de la fila de arriba.', taps: 'Gira cuatro piezas una vez cada una.', hint: 'La luz blanca sube desde abajo. Los cristales están en la fila de arriba y el prisma, arriba a la derecha. No hay cristal para el azul.' },
+    ],
+    answerLine: 'Casillas giradas',
+    extraTag: 'Ampliación',
+    appNote: 'Son los niveles 47, 48, 50 y 51 de la app PRISM, del capítulo 3, «Disperse» (dispersar).',
+
+    page2H: 'Cómo pensar los tableros con prisma',
+    concepts: [
+      {
+        h: 'Solo se separa si entra por la base',
+        body: 'Un prisma solo separa la luz en tres colores si la luz blanca entra por su base gruesa. La luz blanca que entra por otro lado, o la luz que ya tiene color, pasa recta sin separarse. Por eso importa desde qué lado mandan la luz blanca los espejos que hay antes del prisma.',
+        q: 'En el tablero 3 resuelto, la luz blanca va hacia la izquierda: ¿por qué lado entra en el prisma B4?',
+        q2: 'En el tablero 3 resuelto, si solo devuelves el prisma a su forma inicial (punta hacia abajo), ¿qué le pasa a la luz blanca? ¿Se encienden los dos cristales?',
+        lines: 4,
+      },
+      {
+        h: 'Hacia dónde va cada color',
+        body: 'De la luz separada, el rojo sigue recto y el verde y el azul se van a los lados: el verde a la izquierda de alguien que mira hacia donde va la luz, y el azul a la derecha. Así, un mismo color puede ir hacia lados distintos en el papel según de dónde venga la luz.',
+        q: 'En el tablero 4 resuelto, ¿hacia qué lado del papel (arriba, abajo, izquierda o derecha) sale del prisma F2 cada color: rojo, verde y azul?',
+        q2: 'En el tablero 1 resuelto, ¿hacia dónde van el verde y el azul desde el prisma A5? Explica en una línea por qué el verde va a otro lado que en el tablero 4.',
+        lines: 5,
+      },
+      {
+        h: 'Los colores que no usas se pueden perder',
+        body: 'Si la luz blanca entra por la base, el prisma siempre da los tres colores, pero el tablero se resuelve en cuanto cada cristal recibe el color que necesita. Un color que no usas puede salir del tablero, y elegir un camino que lo saque también es parte de resolverlo.',
+        q: 'En el tablero 1 resuelto, ¿adónde va el azul que da el prisma? ¿Por qué se resuelve aunque no haya cristal azul?',
+        q2: 'En el tablero 4 resuelto, ¿adónde va el azul después del prisma?',
+        lines: 4,
+      },
+      {
+        h: 'Cristal blanco y espejo semitransparente',
+        body: 'Un cristal blanco se enciende con luz blanca. La luz que ha pasado por un prisma va de un color en un color, así que tendrían que llegarle los tres. En este tablero es más fácil apartar un haz de luz blanca con un espejo semitransparente antes del prisma.',
+        q: 'En el tablero 2 resuelto, ¿adónde va cada uno de los dos haces del espejo semitransparente E4? ¿Cuál llega al prisma?',
+        q2: 'En el tablero 2 resuelto, si solo devuelves E4 a su forma inicial, ¿qué cristal se enciende y cuál se apaga?',
+        lines: 5,
+      },
+    ],
+    qrH: 'Pruébalo sin la app',
+    qrBody: 'Escanéalo con la cámara del móvil para jugar en el navegador al puzle de luz del día, nuevo cada día. Hay tableros con prismas.',
+    qrUrl: 'prism.adriven.co/daily',
+    curriculum: 'Los prismas son un tema de ampliación, en relación con «la luz y sus propiedades» de primaria y con Física y Química de ESO.',
+    license: 'CC BY-NC 4.0: puedes compartirla y adaptarla sin fines comerciales, citando a PRISM (A Driven).',
+    copyright: '© 2026 A Driven Inc. · PRISM',
+
+    answersTitle: 'Soluciones y explicaciones',
+    answersKicker: 'Para docentes',
+    beamLegendH: 'La luz en los dibujos de solución',
+    beamLegend: { white: 'blanca', r: 'rojo', g: 'verde', b: 'azul', tap: 'número de toques' },
+    answers: [
+      { taps: 'Gira una vez el espejo F5. Deja el prisma y las demás piezas como están.', path: 'La luz blanca baja desde A1, pasa por A2 a A4 y entra por la base del prisma A5, donde se separa en tres colores. El rojo sigue recto, gira a la derecha en el espejo A6, pasa por B6 a D6 y llega al cristal E6. El verde va a la derecha por B5 a D5 y se divide en el espejo semitransparente E5: el haz que sigue recto baja en el espejo F5 y llega al cristal F6; el que sube pasa por E4 a E1 y sale del tablero. El azul va a la izquierda y sale del tablero.' },
+      { taps: 'Gira una vez el espejo semitransparente E4. Deja las demás piezas como están.', path: 'La luz blanca baja desde E1, pasa por E2 y E3 y se divide en el espejo semitransparente E4. El haz que gira a la izquierda pasa por D4, C4 y B4, baja en el espejo A4, pasa por A5 y llega al cristal blanco A6. El que sigue bajando gira a la derecha en el espejo E5 y entra por la base del prisma F5, donde se separa. El azul baja, gira a la izquierda en el espejo F6, pasa por E6 a C6 y llega al cristal azul B6. El rojo va a la derecha y el verde hacia arriba, y los dos salen del tablero.' },
+      { taps: 'Gira una vez cada una: el espejo C4, el prisma B4, el espejo A4 y el espejo semitransparente B6.', path: 'La luz blanca baja desde C1, pasa por C2 y C3, gira a la izquierda en el espejo C4 y entra por la base del prisma B4, donde se separa. El rojo sigue recto a la izquierda, baja en el espejo A4, pasa por A5 y llega al cristal A6. El verde baja por B5 y se divide en el espejo semitransparente B6: el haz que gira a la derecha pasa por C6 a E6 y llega al cristal F6; el que sigue recto sale del tablero. El azul sube por B3 a B1 y sale del tablero.' },
+      { taps: 'Gira una vez cada una: el espejo E3, el espejo F3, el prisma F2 y el espejo C2.', path: 'La luz blanca sube desde E6, pasa por E5 y E4, gira a la derecha en el espejo E3, sube en el espejo F3 y entra por la base del prisma F2, donde se separa. El rojo sigue recto hacia arriba y llega al cristal F1. El verde va a la izquierda por E2 y D2, sube en el espejo C2 y llega al cristal C1. El azul va a la derecha y sale del tablero.' },
+    ],
+    conceptAnswersH: 'Respuestas del reverso',
+    conceptAnswers: [
+      '1. Por su lado grueso de la derecha (la base). Si solo devuelves el prisma a su forma inicial, la luz blanca no se separa: pasa recta como un solo haz, baja en el espejo A4 y llega al cristal A6. Pero la luz blanca no enciende un cristal rojo y al cristal verde no llega luz, así que los dos se quedan apagados.',
+      '2. En el prisma F2 del tablero 4, el rojo sale hacia arriba, el verde a la izquierda y el azul a la derecha (fuera del tablero). En el prisma A5 del tablero 1, con la luz que baja, el verde va a la derecha y el azul a la izquierda (fuera del tablero). El verde va siempre a la izquierda de alguien que mira hacia donde va la luz: si la luz sube, es la izquierda del papel; si baja, la derecha.',
+      '3. En el tablero 1, el azul sale del prisma hacia la izquierda y se va del tablero. Se resuelve porque los cristales solo necesitan rojo y verde. En el tablero 4, el azul también sale directamente del tablero por la derecha.',
+      '4. El haz que sigue bajando llega al prisma F5 por el espejo E5, y el que gira a la izquierda pasa por D4, C4 y B4, baja en el espejo A4 y llega al cristal blanco A6. Si E4 se queda en su forma inicial, el haz desviado se va hacia la derecha y el cristal blanco A6 se apaga; la luz que va al prisma no cambia, así que solo se enciende el cristal azul B6.',
+    ],
+  },
+
+  fr: {
+    pageTitle: 'Bases du prisme : fiche à imprimer pour séparer la lumière blanche en trois couleurs',
+    navLabel: 'Fiche à imprimer : Bases du prisme',
+    desc: 'Fiche gratuite à imprimer pour suivre au crayon la lumière blanche qui se sépare en rouge, vert et bleu en entrant par la base d’un prisme, sur quatre plateaux du chapitre 3 de PRISM, le jeu de puzzles de lumière d’A Driven. Pour impression en noir et blanc, avec corrigé.',
+    level: 'CM2 et 6e (approfondissement)',
+    meta: 'CM2 et 6e · 2 pages A4 + corrigé d’une page · Matériel : un crayon',
+    intro: [
+      'Une fiche faite de quatre plateaux où un prisme sépare la lumière blanche en trois couleurs. Elle comprend une feuille A4 (recto verso) et un corrigé d’une page pour l’enseignant. Au recto, vous tournez des pièces pour que la lumière blanche entre par la base du prisme et que le rouge, le vert et le bleu suivent chacun leur chemin. Au verso, vous réfléchissez à quand un prisme sépare la lumière, à la direction de chaque couleur, aux couleurs inutiles et à la façon d’allumer un cristal blanc.',
+      'Elle se résout en noir et blanc : chaque couleur de lumière porte aussi une forme (rouge △, vert □, bleu ○, et la lumière blanche les trois).',
+      'Dans un vrai prisme, la lumière s’étale en une bande continue de couleurs, toutes déviées du même côté : le rouge le moins, le bleu et le violet le plus. Le jeu simplifie cela en trois faisceaux, rouge, vert et bleu, qui vont tout droit, à gauche et à droite. La dispersion de la lumière blanche par un prisme est au programme de seconde (« Ondes et signaux ») : ici, c’est un approfondissement, en lien avec la lumière en « Sciences et technologie » au cycle 3 (propagation rectiligne) et en physique-chimie au cycle 4 (lumière et couleurs). Certains plateaux ont des miroirs semi-réfléchissants : c’est plus facile après la fiche « Diviser la lumière en deux ».',
+      'Publiée sous licence CC BY-NC 4.0 : vous pouvez l’imprimer, la copier, la partager et l’adapter librement sans usage commercial, en citant la source (PRISM, A Driven).',
+    ],
+    pdf: 'Fiche en PDF (2 pages A4)',
+    answersPdf: 'Corrigé en PDF (1 page A4)',
+    print: 'Imprimer cette page',
+    answersLink: 'Voir le corrigé expliqué →',
+    worksheetLink: '← Retour à la fiche',
+    guideLink: 'Chaque principe en détail : le guide pour les enseignants',
+    learnLink: 'Notion : la dispersion de la lumière',
+
+    kicker: 'Fiche PRISM · Bases du prisme',
+    title: 'Bases du prisme',
+    subtitle: 'Séparer la lumière blanche en trois couleurs et l’envoyer aux cristaux',
+    fields: ['Nom', 'Classe', 'Date'],
+    rulesH: 'Comment jouer',
+    rules: [
+      'La lumière blanche sort de la source (le carré) dans le sens de sa petite flèche. Elle va tout droit jusqu’à ce qu’elle rencontre quelque chose.',
+      'Si la lumière blanche entre dans un prisme (le triangle à un côté épais) par sa base épaisse, elle se sépare en trois couleurs : le rouge continue tout droit, le vert part à gauche et le bleu à droite (gauche et droite pour quelqu’un qui regarde dans le sens de la lumière). La lumière qui entre par un autre côté ne se sépare pas et passe tout droit.',
+      'Chaque appui tourne un miroir, un miroir semi-réfléchissant ou un prisme de 90° dans le sens des aiguilles d’une montre. Les cristaux et les sources ne bougent pas. Le plateau est résolu quand chaque cristal (hexagone) reçoit la lumière de la couleur dessinée à l’intérieur. Certaines couleurs peuvent n’atteindre aucun cristal ou sortir du plateau.',
+    ],
+    legendH: 'Symboles',
+    legend: { white: 'Source de lumière blanche', mirror: 'Miroir', splitter: 'Miroir semi-réfléchissant', prism: 'Prisme', crystal: 'Cristal', r: 'rouge', g: 'vert', b: 'bleu' },
+    task: 'Entourez les pièces à tourner, puis tracez au crayon le chemin de la lumière de la source jusqu’aux cristaux. Tracez à part chaque couleur qui sort du prisme.',
+    boards: [
+      { name: 'Un prisme déjà bien placé', goal: 'Séparez la lumière blanche avec le prisme pour allumer le cristal rouge (△) et le cristal vert (□).', taps: 'Il suffit de tourner une pièce une fois.', hint: 'La lumière blanche descend du coin en haut à gauche. Les deux cristaux sont sur la rangée du bas, à droite. Une des couleurs du prisme continue après un miroir semi-réfléchissant.' },
+      { name: 'Mettre un faisceau blanc à part', goal: 'Avec la lumière blanche, allumez le cristal blanc (△□○) du coin en bas à gauche et le cristal bleu (○).', taps: 'Il suffit de tourner une pièce une fois.', hint: 'La lumière blanche descend du haut. Le cristal blanc doit recevoir une lumière non séparée. Le bleu sort du prisme.' },
+      { name: 'Remettre le prisme dans le bon sens', goal: 'Avec la lumière blanche, allumez le cristal rouge (△) et le cristal vert (□) aux deux bouts de la rangée du bas.', taps: 'Tournez quatre pièces une fois chacune.', hint: 'La lumière blanche descend du haut. Sur la rangée du bas, à gauche, il y a un miroir semi-réfléchissant. Décidez d’abord par où passera le rouge.' },
+      { name: 'Une lumière blanche qui monte', goal: 'Avec la lumière blanche, allumez le cristal vert (□) et le cristal rouge (△) de la rangée du haut.', taps: 'Tournez quatre pièces une fois chacune.', hint: 'La lumière blanche monte depuis le bas. Les cristaux sont sur la rangée du haut et le prisme en haut à droite. Il n’y a pas de cristal pour le bleu.' },
+    ],
+    answerLine: 'Cases tournées',
+    extraTag: 'Approfondissement',
+    appNote: 'Ce sont les niveaux 47, 48, 50 et 51 de l’app PRISM, du chapitre 3, « Disperse » (disperser).',
+
+    page2H: 'Comment raisonner sur les plateaux à prisme',
+    concepts: [
+      {
+        h: 'Il ne sépare que par la base',
+        body: 'Un prisme ne sépare la lumière en trois couleurs que si la lumière blanche entre par sa base épaisse. La lumière blanche qui entre par un autre côté, ou une lumière déjà colorée, passe tout droit. Il importe donc de quel côté les miroirs placés avant le prisme envoient la lumière blanche.',
+        q: 'Sur le plateau 3 résolu, la lumière blanche va vers la gauche : par quel côté entre-t-elle dans le prisme B4 ?',
+        q2: 'Sur le plateau 3 résolu, si l’on remet seulement le prisme dans sa position de départ (pointe vers le bas), que devient la lumière blanche ? Les deux cristaux s’allument-ils ?',
+        lines: 4,
+      },
+      {
+        h: 'Où va chaque couleur',
+        body: 'Dans la lumière séparée, le rouge continue tout droit, et le vert et le bleu partent sur les côtés : le vert à gauche de quelqu’un qui regarde dans le sens de la lumière, le bleu à droite. Une même couleur peut donc aller d’un côté différent sur la feuille selon d’où vient la lumière.',
+        q: 'Sur le plateau 4 résolu, de quel côté de la feuille (haut, bas, gauche ou droite) le rouge, le vert et le bleu sortent-ils du prisme F2 ?',
+        q2: 'Sur le plateau 1 résolu, où vont le vert et le bleu à partir du prisme A5 ? En une ligne, expliquez pourquoi le vert ne va pas du même côté que sur le plateau 4.',
+        lines: 5,
+      },
+      {
+        h: 'Les couleurs inutiles peuvent se perdre',
+        body: 'Quand la lumière blanche entre par la base, le prisme donne toujours les trois couleurs, mais le plateau est résolu dès que chaque cristal reçoit sa couleur. Une couleur inutile peut sortir du plateau, et choisir un chemin qui l’envoie dehors fait aussi partie de la solution.',
+        q: 'Sur le plateau 1 résolu, où va le bleu produit par le prisme ? Pourquoi le plateau est-il résolu sans cristal bleu ?',
+        q2: 'Sur le plateau 4 résolu, où va le bleu après le prisme ?',
+        lines: 4,
+      },
+      {
+        h: 'Cristal blanc et miroir semi-réfléchissant',
+        body: 'Un cristal blanc s’allume quand de la lumière blanche l’atteint. Après un prisme, la lumière est d’une seule couleur par faisceau : il faudrait que les trois arrivent. Sur ce plateau, il est plus simple de prélever un faisceau blanc avec un miroir semi-réfléchissant avant le prisme.',
+        q: 'Sur le plateau 2 résolu, où vont les deux faisceaux du miroir semi-réfléchissant E4 ? Lequel atteint le prisme ?',
+        q2: 'Sur le plateau 2 résolu, si l’on remet seulement E4 dans sa position de départ, quel cristal s’allume et lequel s’éteint ?',
+        lines: 5,
+      },
+    ],
+    qrH: 'Essayer sans l’app',
+    qrBody: 'Scannez avec l’appareil photo d’un téléphone pour jouer dans le navigateur au puzzle de lumière du jour, nouveau chaque jour. Certains plateaux ont des prismes.',
+    qrUrl: 'prism.adriven.co/daily',
+    curriculum: 'Les prismes sont un approfondissement : la dispersion par un prisme est au programme de seconde.',
+    license: 'CC BY-NC 4.0 : partage et adaptation libres sans usage commercial, en citant PRISM (A Driven).',
+    copyright: '© 2026 A Driven Inc. · PRISM',
+
+    answersTitle: 'Corrigé expliqué',
+    answersKicker: 'Pour l’enseignant',
+    beamLegendH: 'La lumière sur les schémas du corrigé',
+    beamLegend: { white: 'blanche', r: 'rouge', g: 'vert', b: 'bleu', tap: 'nombre d’appuis' },
+    answers: [
+      { taps: 'Tournez une fois le miroir F5. Laissez le prisme et les autres pièces tels quels.', path: 'La lumière blanche descend de A1, passe par A2 à A4 et entre par la base du prisme A5, où elle se sépare en trois couleurs. Le rouge continue tout droit, tourne à droite sur le miroir A6, passe par B6 à D6 et atteint le cristal E6. Le vert part à droite par B5 à D5 et se divise sur le miroir semi-réfléchissant E5 : le faisceau qui continue tout droit descend sur le miroir F5 et atteint le cristal F6 ; celui qui monte passe par E4 à E1 et sort du plateau. Le bleu part à gauche et sort du plateau.' },
+      { taps: 'Tournez une fois le miroir semi-réfléchissant E4. Laissez les autres pièces telles quelles.', path: 'La lumière blanche descend de E1, passe par E2 et E3 et se divise sur le miroir semi-réfléchissant E4. Le faisceau qui tourne à gauche passe par D4, C4 et B4, descend sur le miroir A4, passe par A5 et atteint le cristal blanc A6. Celui qui continue à descendre tourne à droite sur le miroir E5 et entre par la base du prisme F5, où il se sépare. Le bleu descend, tourne à gauche sur le miroir F6, passe par E6 à C6 et atteint le cristal bleu B6. Le rouge part à droite et le vert vers le haut : tous deux sortent du plateau.' },
+      { taps: 'Tournez une fois chacun : le miroir C4, le prisme B4, le miroir A4 et le miroir semi-réfléchissant B6.', path: 'La lumière blanche descend de C1, passe par C2 et C3, tourne à gauche sur le miroir C4 et entre par la base du prisme B4, où elle se sépare. Le rouge continue tout droit vers la gauche, descend sur le miroir A4, passe par A5 et atteint le cristal A6. Le vert descend par B5 et se divise sur le miroir semi-réfléchissant B6 : le faisceau qui tourne à droite passe par C6 à E6 et atteint le cristal F6 ; celui qui continue tout droit sort du plateau. Le bleu monte par B3 à B1 et sort du plateau.' },
+      { taps: 'Tournez une fois chacun : le miroir E3, le miroir F3, le prisme F2 et le miroir C2.', path: 'La lumière blanche monte de E6, passe par E5 et E4, tourne à droite sur le miroir E3, monte sur le miroir F3 et entre par la base du prisme F2, où elle se sépare. Le rouge continue tout droit vers le haut et atteint le cristal F1. Le vert part à gauche par E2 et D2, monte sur le miroir C2 et atteint le cristal C1. Le bleu part à droite et sort du plateau.' },
+    ],
+    conceptAnswersH: 'Réponses du verso',
+    conceptAnswers: [
+      '1. Par son côté épais de droite (la base). Si l’on remet seulement le prisme dans sa position de départ, la lumière blanche ne se sépare pas : elle passe tout droit en un seul faisceau, descend sur le miroir A4 et atteint le cristal A6. Mais la lumière blanche n’allume pas un cristal rouge, et aucune lumière ne va au cristal vert : les deux restent éteints.',
+      '2. Au prisme F2 du plateau 4, le rouge sort vers le haut, le vert à gauche et le bleu à droite (hors du plateau). Au prisme A5 du plateau 1, pour la lumière qui descend, le vert va à droite et le bleu à gauche (hors du plateau). Le vert va toujours à gauche de quelqu’un qui regarde dans le sens de la lumière : pour une lumière qui monte, c’est la gauche de la feuille ; pour une lumière qui descend, la droite.',
+      '3. Sur le plateau 1, le bleu sort du prisme vers la gauche et quitte le plateau. Le plateau est résolu car les cristaux n’ont besoin que du rouge et du vert. Sur le plateau 4, le bleu sort lui aussi directement du plateau par la droite.',
+      '4. Le faisceau qui continue à descendre atteint le prisme F5 en passant par le miroir E5, et celui qui tourne à gauche passe par D4, C4 et B4, descend sur le miroir A4 et atteint le cristal blanc A6. Si E4 reste dans sa position de départ, le faisceau dévié part à droite et le cristal blanc A6 s’éteint ; la lumière qui va au prisme ne change pas, donc seul le cristal bleu B6 s’allume.',
+    ],
   },
 };
 

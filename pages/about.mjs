@@ -5,6 +5,8 @@
  * 회사 소개는 확인한 사실만 쓴다. 서비스 설명은 각 서비스가 자기 페이지에 쓴 말에서 왔다
  * (`site.mjs`의 FAMILY). 링크는 서비스 이름 하나만(카드 전체를 링크로 만들지 않는다:
  * 스크린 리더가 카드 글 전체를 링크 이름으로 읽는다).
+ *
+ * 2026-12-03: 스페인어·프랑스어를 더했다. 프랑스어는 「연락처 :」처럼 쌍점 앞에 줄바꿈 없는 공백을 둔다.
  */
 
 import { ORIGIN, ORG, COMPANY, LANGS, UI, EMAIL, FAMILY, esc, homeOf, aboutPath, familyName, familyNameLang, familyHref } from '../site.mjs';
@@ -56,6 +58,28 @@ const T = {
     current: '你正在浏览的网站',
     contactH: '联系',
     contact: '关于 PRISM 的问题',
+  },
+  es: {
+    title: 'A Driven',
+    sub: 'La empresa que hace PRISM',
+    desc: 'A Driven Inc. es la empresa que hace PRISM, el juego de puzles de luz. Aquí presentamos los servicios que A Driven crea y gestiona.',
+    intro: 'A Driven Inc. es la empresa coreana que hace PRISM. Estos son los servicios que A Driven crea y gestiona. Elige un nombre para ir a la web de ese servicio.',
+    servicesH: 'Servicios de A Driven',
+    prismDesc: 'Un juego de puzles de luz y material para aprender sobre la luz',
+    current: 'Estás aquí',
+    contactH: 'Contacto',
+    contact: 'Preguntas sobre PRISM',
+  },
+  fr: {
+    title: 'A Driven',
+    sub: 'L’entreprise derrière PRISM',
+    desc: 'A Driven Inc. est l’entreprise qui crée PRISM, le jeu de puzzle de lumière. Voici les services qu’A Driven conçoit et exploite.',
+    intro: 'A Driven Inc. est l’entreprise coréenne qui crée PRISM. Voici les services qu’A Driven conçoit et exploite. Sélectionnez un nom pour accéder au site du service.',
+    servicesH: 'Services d’A Driven',
+    prismDesc: 'Un jeu de puzzle de lumière et des ressources pour découvrir la lumière',
+    current: 'Vous êtes ici',
+    contactH: 'Contact',
+    contact: 'Questions sur PRISM',
   },
 };
 
@@ -134,7 +158,7 @@ ${cards.join('\n')}
       </section>
       <section class="section">
         <h2>${esc(t.contactH)}</h2>
-        <p>${esc(t.contact)}: <a href="mailto:${EMAIL}">${EMAIL}</a></p>
+        <p>${esc(t.contact)}${lang === 'fr' ? '\u00a0:' : ':'} <a href="mailto:${EMAIL}">${EMAIL}</a></p>
       </section>`,
       }),
     };

@@ -23,6 +23,10 @@
  * 글에 적으면 어느 한쪽에서 거짓이 된다. 가격은 랜딩 페이지와 JSON-LD가 한 곳에서 맡는다.
  * 같은 이유로 「인앱결제 없음」, 「완전 오프라인」도 쓰지 않고 두 버전 모두에서 참인
  * 「광고·회원가입 없음」, 「플레이 중에는 인터넷이 필요 없음」만 쓴다.
+ *
+ * 2026-12-03: 스페인어·프랑스어를 더했다. 앱에 두 언어가 없어 카드 문구는 영어·한국어 카드를
+ * 충실히 옮겼고, 원리 카드 사진은 영어판(en-chN.webp, 영어 크기)을 쓰며 알트에 카드 글이 영어라고 밝혔다.
+ * 챕터 이름은 화면의 영어 이름(«Reflect» 등)에 뜻을 붙였다. 마지막 목록은 한국어처럼 학습지 항목까지 일곱 개.
  */
 
 const S = (s) => `<strong>${s}</strong>`;
@@ -72,6 +76,20 @@ const DIVERGENCE = {
     '必须与结晶要求的颜色**完全**一致才会点亮，这是游戏规则。真实的物体多受一点光，只会更亮而已。',
     '这里的光束交叉时互不影响。真实的光会产生干涉条纹。',
     '真实的偏振片斜着转时只放行一部分光，未偏振的光穿过后会暗一半。本作的偏振片只有两个方向，光要么全部通过、要么全部被挡，亮度也不变。',
+  ],
+  es: [
+    'La luz real avanza en cualquier ángulo. Este juego la limita a cuatro direcciones (arriba, abajo, izquierda y derecha) para que encaje en la cuadrícula.',
+    'Un prisma real despliega los colores en un arcoíris continuo. Este juego lo reduce a tres haces: rojo, verde y azul. Es la misma forma en que una pantalla crea los colores.',
+    'Que un cristal solo se encienda si el color coincide **exactamente** con el que pide es una regla del juego. Un objeto real que recibe más luz simplemente se ve más brillante.',
+    'Aquí los haces se cruzan sin afectarse entre sí. En la realidad se formarían patrones de interferencia.',
+    'Un polarizador real girado en diagonal deja pasar solo una parte de la luz, y la luz no polarizada sale con la mitad de brillo. Los polarizadores de este juego solo tienen dos posiciones: la luz pasa entera o queda bloqueada entera, y su brillo no cambia.',
+  ],
+  fr: [
+    'La vraie lumière se propage selon n’importe quel angle. Ce jeu la limite à quatre directions (haut, bas, gauche, droite) pour suivre la grille.',
+    'Un vrai prisme étale les couleurs en un arc-en-ciel continu. Ce jeu le réduit à trois faisceaux : rouge, vert et bleu. C’est ainsi qu’un écran fabrique les couleurs.',
+    'Qu’un cristal ne s’allume que si la couleur correspond **exactement** à celle qu’il demande est une règle du jeu. Un objet réel qui reçoit plus de lumière devient simplement plus lumineux.',
+    'Ici, les faisceaux se croisent sans s’influencer. En réalité, ils produiraient des figures d’interférence.',
+    'Un vrai polariseur tourné en biais ne laisse passer qu’une partie de la lumière, et une lumière non polarisée en ressort deux fois moins lumineuse. Les polariseurs de ce jeu n’ont que deux positions : la lumière passe entièrement ou est entièrement bloquée, et sa luminosité ne change pas.',
   ],
 };
 
@@ -537,6 +555,238 @@ const TEXT = {
       ],
     ],
   },
+
+  es: {
+    title: 'Aprender la luz con un juego de puzles: los siete capítulos de PRISM',
+    desc: 'PRISM, el juego de puzles de luz de A Driven, dedica cada capítulo a un principio de óptica: reflexión, división del haz, dispersión con un prisma, colores primarios de la luz, filtros de color, espectroscopia y polarización. Esta guía para docentes y familias reúne, capítulo a capítulo, el principio, un ejemplo real, una pregunta para pensar y dónde simplifica el juego la óptica real.',
+    lead: `PRISM es un puzle de luz para iOS y Android creado por A Driven. Tocas una pieza para girarla, cambias el camino de la luz y el tablero se resuelve cuando cada cristal recibe exactamente el color que pide. ${S('Cada uno de los siete capítulos introduce un principio real de la óptica,')} y la primera vez que entras en un capítulo aparece una tarjeta que lo explica. Esta página reúne esas siete tarjetas en un solo lugar y añade una pregunta para plantear en clase. El juego no está en español: sus pantallas y tarjetas aparecen en inglés.`,
+    dateLabel: '12 de noviembre de 2026',
+    body: [
+      ['h2', 'De un vistazo'],
+      [
+        'table',
+        [
+          ['Capítulo', 'Principio', 'Niveles', 'Ejemplo real'],
+          ['1 «Reflect» (reflejar)', 'La reflexión en un espejo', '14', 'Una pelota que rebota en una pared'],
+          ['2 «Split» (dividir)', 'Espejo semitransparente (divisor de haz)', '32', 'El detector de ondas gravitacionales LIGO'],
+          ['3 «Disperse» (dispersar)', 'Un prisma separa la luz blanca', '44', 'El experimento del prisma de Newton'],
+          ['4 «Mix» (mezclar)', 'Mezcla aditiva de la luz (colores primarios)', '52', 'La pantalla del móvil'],
+          ['5 «Refine» (refinar)', 'Filtros de color (restan)', '53', 'El celofán rojo'],
+          ['6 «Converge» (converger)', 'Un espectroscopio hecho de piezas encadenadas', '45', 'Descubrir elementos en la luz de las estrellas'],
+          ['7 «Polarize» (polarizar)', 'Polarizadores', '60', 'Gafas de sol polarizadas, pantallas LCD'],
+        ],
+      ],
+      [
+        'p',
+        'Las piezas que aprendes en un capítulo siguen apareciendo en los siguientes. El capítulo 6 no tiene piezas nuevas: en un solo tablero usas todo lo aprendido hasta entonces.',
+      ],
+      ...chapter(
+        'Capítulo 1: Reflexión',
+        'Si lanzas una pelota en diagonal contra una pared, rebota hacia el otro lado con la misma inclinación. La luz rebota exactamente igual en un espejo. Esto se llama reflexión.',
+        'En el juego:',
+        'Al tocar un espejo, su inclinación se invierte. La luz siempre gira en ángulo recto.',
+        null,
+        'Pregunta para pensar:',
+        'Una luz horizontal llega a un espejo inclinado 45°. ¿Hacia dónde sale?',
+        'Sale en ángulo recto respecto a la dirección por la que llegó, hacia arriba o hacia abajo según la inclinación del espejo. Es porque el ángulo de llegada y el de salida miden los dos 45°. Por eso, en el juego, la luz siempre gira en ángulo recto.',
+      ),
+      ...chapter(
+        'Capítulo 2: División',
+        'Si cubres un vidrio con una capa finísima de plata, ocurre algo curioso: la mitad de la luz pasa de largo y la otra mitad rebota como en un espejo. Es un instrumento real de laboratorio.',
+        'En el juego:',
+        'El espejo semitransparente deja pasar la luz y la refleja a la vez. Un haz se convierte en dos.',
+        'La pieza clave de LIGO, el instrumento que detectó por primera vez ondas gravitacionales, es precisamente este divisor de haz. Envió la luz por dos brazos de 4 km, la volvió a juntar y así leyó la huella de un estiramiento del espacio-tiempo.',
+        'Pregunta para pensar:',
+        'Una luz atraviesa en línea recta dos espejos semitransparentes seguidos. ¿Qué parte de su brillo inicial le queda?',
+        'Una cuarta parte. Sin contar la absorción, tras cada espejo queda la mitad. El juego no tiene en cuenta el brillo, solo el camino que sigue la luz.',
+      ),
+      ...chapter(
+        'Capítulo 3: Dispersión',
+        'La luz blanca es en realidad muchos colores superpuestos. Al atravesar el vidrio, cada color se desvía de forma distinta, así que al salir de un prisma los colores se separan. El azul es el que más se desvía y el rojo, el que menos.',
+        'En el juego:',
+        'El prisma separa la luz blanca en tres haces: rojo, verde y azul. La luz que ya tiene color pasa sin cambios.',
+        'Newton demostró con un prisma que la luz blanca es una mezcla de colores. Hasta entonces se creía que el prisma «fabricaba» los colores.',
+        'Pregunta para pensar:',
+        'Si tomas solo la luz roja que sale de un prisma y la metes en un segundo prisma, ¿qué pasa?',
+        'Vuelve a desviarse, pero ya no se separa más: sale roja. Newton hizo de verdad este experimento, y fue la prueba de que el prisma no crea los colores, solo los separa. El juego se salta incluso la desviación, así que la luz de color atraviesa el prisma en línea recta.',
+      ),
+      ...chapter(
+        'Capítulo 4: Mezcla',
+        'La pintura se oscurece cuanto más la mezclas, pero la luz hace justo lo contrario: cuanto más la mezclas, más clara. Rojo y verde dan amarillo; rojo y azul, magenta; verde y azul, cian. Los tres juntos dan luz blanca.',
+        'En el juego:',
+        'Cuando dos haces llegan al mismo cristal, sus colores se suman. A un cristal amarillo hay que enviarle rojo y verde a la vez; a uno magenta, rojo y azul.',
+        'No aparece ninguna longitud de onda amarilla nueva. El ojo humano solo tiene tres tipos de células que detectan el color; cuando se estimulan a la vez las del rojo y las del verde, el cerebro lo interpreta como amarillo. Las pantallas crean todos los colores con este mismo principio. Las letras que estás leyendo ahora están hechas solo de puntos rojos, verdes y azules.',
+        'Pregunta para pensar:',
+        'Si mezclas pintura amarilla y azul, obtienes verde. ¿Qué color da juntar luz amarilla y luz azul?',
+        'Blanco. La luz amarilla es rojo más verde, así que al añadir azul se reúnen los tres colores. Es una buena pregunta para mostrar que la pintura y la luz funcionan al revés.',
+      ),
+      ...chapter(
+        'Capítulo 5: Filtros',
+        'Si te pones un celofán rojo delante del ojo, todo se ve rojo. El celofán no crea el rojo: se traga los demás colores y deja solo el rojo. Por eso, si metes luz azul en un filtro rojo, no sale nada.',
+        'En el juego:',
+        'Un filtro deja pasar solo la parte de su propio color. Si no queda ninguna parte, la luz desaparece.',
+        'Por eso, cuantos más filtros superpones, más oscuro se ve. Un filtro no suma: resta.',
+        'Pregunta para pensar:',
+        '¿Qué sale si mandas luz amarilla a un filtro rojo? ¿Y a un filtro azul?',
+        'Del filtro rojo sale solo rojo, porque solo queda la parte roja que lleva el amarillo. Del filtro azul no sale nada: el amarillo no tiene parte azul.',
+      ),
+      ...chapter(
+        'Capítulo 6: Convergencia',
+        'Un instrumento óptico real no es más que estas mismas piezas encadenadas. El aparato que estudia la luz de las estrellas estrecha el haz, separa los colores con un prisma y mide la intensidad de cada color. Cada pieza que has usado hasta ahora es un componente real.',
+        'En el juego:',
+        'No hay piezas nuevas. Usas todo lo aprendido en un solo tablero: separas la luz blanca, vuelves a juntar los colores separados y filtras lo que no necesitas.',
+        'Esta estructura responde a la pregunta de cómo sabemos de qué están hechas las estrellas. Al separar con un prisma la luz de una estrella, faltan ciertos colores, que aparecen en negro, y esos huecos indican qué elementos se tragaron esa luz. El helio se descubrió en el espectro del Sol antes de encontrarse en la Tierra.',
+        'Pregunta para pensar:',
+        'Al separar con un prisma la luz de una estrella, el lugar de algunos colores aparece vacío y negro. ¿Qué nos dice eso?',
+        'Que en la atmósfera de la estrella por la que pasó la luz hay elementos que se tragan esos colores. Cada elemento absorbe colores en lugares fijos, así que los huecos permiten saber qué elementos hay. Es la misma idea que el filtro del capítulo 5, que resta colores.',
+      ),
+      ...chapter(
+        'Capítulo 7: Polarización',
+        'La luz avanza vibrando. La luz del sol vibra en todas las direcciones, pero un polarizador solo deja pasar la luz que vibra en una dirección. Así es como las gafas de sol polarizadas eliminan los reflejos deslumbrantes del agua.',
+        'En el juego:',
+        'Un polarizador solo deja pasar la luz que vibra en la misma dirección que sus rayas. La luz que llega a unas rayas cruzadas desaparece. Una fuente de luz con rayas emite desde el principio luz que vibra en una sola dirección.',
+        'La pantalla del móvil también lleva polarizadores. Una pantalla LCD gira la dirección de vibración de la luz entre dos polarizadores para regular el brillo. Las gafas del cine 3D también ponen un polarizador distinto en cada ojo.',
+        'Pregunta para pensar:',
+        'Si superpones dos gafas de sol polarizadas y giras solo una 90°, ¿qué ves?',
+        'Casi todo negro. La luz que atraviesa la primera lente vibra en una sola dirección, y la segunda solo deja pasar la dirección perpendicular a esa. Es lo mismo que cuando, en el juego, la luz desaparece al llegar a unas rayas cruzadas.',
+      ),
+      ['h2', 'En qué se diferencia el juego de la óptica real'],
+      [
+        'p',
+        'Algunas cosas se han simplificado para poder convertirlas en reglas de juego. La pantalla «How light works» (cómo funciona la luz) de la aplicación recoge los mismos puntos. Hablar con los alumnos de «¿por qué el juego lo hace así?» también da para una buena clase.',
+      ],
+      ['ul', DIVERGENCE.es.map(bold)],
+      ['h2', 'Para usarlo en clase o en casa'],
+      [
+        'ul',
+        [
+          `Los 14 niveles del capítulo 1 se pueden jugar en el navegador sin instalar nada: <a href="/play/">prueba la demo</a> (el juego está en inglés). Viene bien para echarle un vistazo antes de clase.`,
+          `Hay una <a href="/es/worksheets/path-of-light/">ficha imprimible, «El camino de la luz»</a>, hecha con cuatro tableros de los capítulos 1 a 4. Se puede resolver impresa en blanco y negro y tiene una hoja de soluciones aparte.`,
+          'Sin anuncios ni registro. No hace falta conexión a internet mientras juegas.',
+          'Se puede completar entero aunque te cueste distinguir los colores. Cada cristal lleva grabada una forma por cada color (rojo, triángulo; verde, cuadrado; azul, círculo; un cristal amarillo lleva un triángulo y un cuadrado).',
+          'El tamaño del texto se puede cambiar en tres niveles, y el juego respeta el ajuste «Reducir movimiento» del dispositivo.',
+          'Cada tarjeta de principio aparece la primera vez que entras en su capítulo, y puedes volver a verla cuando quieras en la pantalla «How light works» de la aplicación. Las historias adicionales (LIGO, Newton, el helio, etc.) están en esa pantalla.',
+          'El juego está disponible en inglés, coreano, japonés y chino simplificado (no en español). Cada tablero tiene exactamente una solución, así que quien se atasca no puede avanzar por suerte: tiene que volver a razonar sobre la luz.',
+        ],
+      ],
+    ],
+  },
+
+  fr: {
+    title: 'Apprendre la lumière avec un jeu de puzzle : les sept chapitres de PRISM',
+    desc: 'PRISM, le jeu de puzzle lumineux d’A Driven, consacre chaque chapitre à un principe d’optique : réflexion, lame séparatrice, dispersion par un prisme, couleurs primaires de la lumière, filtres colorés, spectroscopie et polarisation. Ce guide pour les enseignants et les parents présente, chapitre par chapitre, le principe, un exemple concret, une question à poser et les simplifications que fait le jeu par rapport à l’optique réelle.',
+    lead: `PRISM est un jeu de puzzle lumineux pour iOS et Android, créé par A Driven. On touche une pièce pour la faire tourner, on change le trajet de la lumière, et un plateau est résolu quand chaque cristal reçoit exactement la couleur qu’il demande. ${S('Chacun des sept chapitres introduit un vrai principe d’optique,')} et une carte qui l’explique s’affiche la première fois que vous entrez dans ce chapitre. Cette page rassemble ces sept cartes au même endroit et propose pour chacune une question à poser en classe. Le jeu n’est pas traduit en français : ses écrans et ses cartes s’affichent en anglais.`,
+    dateLabel: '12 novembre 2026',
+    body: [
+      ['h2', 'En un coup d’œil'],
+      [
+        'table',
+        [
+          ['Chapitre', 'Principe', 'Niveaux', 'Exemple concret'],
+          ['1 « Reflect » (réfléchir)', 'La réflexion sur un miroir', '14', 'Une balle qui rebondit sur un mur'],
+          ['2 « Split » (diviser)', 'Miroir semi-réfléchissant (lame séparatrice)', '32', 'Le détecteur d’ondes gravitationnelles LIGO'],
+          ['3 « Disperse » (disperser)', 'Un prisme décompose la lumière blanche', '44', 'L’expérience du prisme de Newton'],
+          ['4 « Mix » (mélanger)', 'Synthèse additive de la lumière (couleurs primaires)', '52', 'L’écran du téléphone'],
+          ['5 « Refine » (affiner)', 'Filtres colorés (ils soustraient)', '53', 'Le papier cellophane rouge'],
+          ['6 « Converge » (converger)', 'Un spectroscope fait de pièces mises bout à bout', '45', 'Trouver les éléments dans la lumière des étoiles'],
+          ['7 « Polarize » (polariser)', 'Polariseurs', '60', 'Lunettes de soleil polarisantes, écrans LCD'],
+        ],
+      ],
+      [
+        'p',
+        'Les pièces découvertes dans un chapitre reviennent dans les suivants. Le chapitre 6 n’ajoute aucune pièce : on y utilise sur un seul plateau tout ce qui a été appris jusque-là.',
+      ],
+      ...chapter(
+        'Chapitre 1 : Réflexion',
+        'Lancez une balle en biais contre un mur : elle rebondit de l’autre côté avec la même inclinaison. La lumière rebondit exactement de la même façon sur un miroir. C’est ce qu’on appelle la réflexion.',
+        'Dans le jeu :',
+        'Toucher un miroir inverse le sens de son inclinaison. La lumière tourne toujours à angle droit.',
+        null,
+        'Question à poser :',
+        'Une lumière horizontale arrive sur un miroir incliné à 45°. Dans quelle direction repart-elle ?',
+        'À angle droit par rapport à sa direction d’arrivée, vers le haut ou vers le bas selon l’inclinaison du miroir. En effet, l’angle d’arrivée et l’angle de départ mesurent tous deux 45°. C’est pour cela que, dans le jeu, la lumière tourne toujours à angle droit.',
+      ),
+      ...chapter(
+        'Chapitre 2 : Division',
+        'Déposez une couche d’argent très fine sur du verre et il se passe quelque chose d’étonnant : la moitié de la lumière traverse tout droit, l’autre moitié rebondit comme sur un miroir. C’est un véritable instrument de laboratoire.',
+        'Dans le jeu :',
+        'Le miroir semi-réfléchissant laisse passer la lumière et la réfléchit en même temps. Un faisceau en devient deux.',
+        'La pièce maîtresse de LIGO, l’instrument qui a détecté pour la première fois des ondes gravitationnelles, est justement cette lame séparatrice. Il a envoyé la lumière dans deux bras de 4 km, l’a recombinée, et a lu ainsi la trace d’un étirement de l’espace-temps.',
+        'Question à poser :',
+        'Une lumière traverse tout droit deux miroirs semi-réfléchissants à la suite. Quelle part de sa luminosité de départ lui reste-t-il ?',
+        'Un quart. Si l’on néglige l’absorption, il en reste la moitié après chaque miroir. Le jeu ne tient pas compte de la luminosité, seulement du trajet de la lumière.',
+      ),
+      ...chapter(
+        'Chapitre 3 : Dispersion',
+        'La lumière blanche est en réalité faite de nombreuses couleurs superposées. En traversant le verre, chaque couleur est plus ou moins déviée : à la sortie d’un prisme, les couleurs sont donc séparées. Le bleu est le plus dévié, le rouge le moins.',
+        'Dans le jeu :',
+        'Le prisme sépare la lumière blanche en trois faisceaux : rouge, vert et bleu. Une lumière déjà colorée le traverse sans changer.',
+        'C’est Newton qui a prouvé avec un prisme que la lumière blanche est un mélange de couleurs. Avant lui, on croyait que le prisme « fabriquait » les couleurs.',
+        'Question à poser :',
+        'On prend seulement la lumière rouge qui sort d’un prisme et on l’envoie dans un second prisme. Que se passe-t-il ?',
+        'Elle est de nouveau déviée, mais ne se sépare plus : elle ressort rouge. Newton a réellement fait cette expérience, et elle a montré que le prisme ne crée pas les couleurs, il les sépare seulement. Le jeu supprime même la déviation : une lumière colorée traverse le prisme tout droit.',
+      ),
+      ...chapter(
+        'Chapitre 4 : Mélange',
+        'Plus on mélange de la peinture, plus elle s’assombrit ; la lumière fait exactement l’inverse : plus on la mélange, plus elle s’éclaircit. Rouge et vert donnent du jaune, rouge et bleu du magenta, vert et bleu du cyan. Les trois ensemble donnent du blanc.',
+        'Dans le jeu :',
+        'Quand deux faisceaux atteignent le même cristal, leurs couleurs s’additionnent. Il faut envoyer à la fois du rouge et du vert à un cristal jaune, du rouge et du bleu à un cristal magenta.',
+        'Aucune longueur d’onde jaune n’apparaît. L’œil humain ne possède que trois sortes de cellules sensibles aux couleurs ; quand celles du rouge et du vert sont stimulées ensemble, le cerveau interprète cela comme du jaune. Les écrans fabriquent toutes les couleurs selon ce même principe. Les lettres que vous lisez en ce moment ne sont faites que de points rouges, verts et bleus.',
+        'Question à poser :',
+        'En peinture, le jaune et le bleu donnent du vert. Et si l’on superpose une lumière jaune et une lumière bleue, quelle couleur obtient-on ?',
+        'Du blanc. La lumière jaune, c’est du rouge plus du vert : en ajoutant du bleu, on réunit les trois couleurs. C’est une bonne question pour montrer que la peinture et la lumière fonctionnent en sens inverse.',
+      ),
+      ...chapter(
+        'Chapitre 5 : Filtres',
+        'Placez un papier cellophane rouge devant votre œil : tout paraît rouge. Le cellophane ne fabrique pas le rouge ; il absorbe les autres couleurs et ne laisse que le rouge. C’est pourquoi, si l’on envoie une lumière bleue dans un filtre rouge, rien ne ressort.',
+        'Dans le jeu :',
+        'Un filtre ne laisse passer que la composante de sa propre couleur. S’il ne reste aucune composante, la lumière disparaît.',
+        'Voilà pourquoi superposer des filtres assombrit toujours davantage. Un filtre n’ajoute rien : il soustrait.',
+        'Question à poser :',
+        'Qu’est-ce qui sort quand on envoie une lumière jaune dans un filtre rouge ? Et dans un filtre bleu ?',
+        'Du filtre rouge ne sort que du rouge, car seule la composante rouge du jaune subsiste. Rien ne sort du filtre bleu : le jaune ne contient pas de composante bleue.',
+      ),
+      ...chapter(
+        'Chapitre 6 : Convergence',
+        'Un vrai instrument d’optique n’est rien d’autre que ces mêmes pièces mises bout à bout. L’appareil qui étudie la lumière des étoiles affine le faisceau, sépare les couleurs avec un prisme et mesure l’intensité de chaque couleur. Chaque pièce utilisée jusqu’ici est un vrai composant.',
+        'Dans le jeu :',
+        'Aucune pièce nouvelle. On utilise tout ce qu’on a appris sur un seul plateau : séparer la lumière blanche, réunir les couleurs séparées et filtrer ce qui ne sert pas.',
+        'Cette structure répond à la question : comment sait-on de quoi sont faites les étoiles ? Quand on sépare la lumière d’une étoile avec un prisme, certaines couleurs manquent et apparaissent en noir ; ces vides indiquent quels éléments ont absorbé cette lumière. L’hélium a été découvert dans le spectre du Soleil avant d’être trouvé sur Terre.',
+        'Question à poser :',
+        'En séparant la lumière d’une étoile avec un prisme, on voit la place de quelques couleurs vide et noire. Qu’apprend-on ainsi ?',
+        'Que l’atmosphère de l’étoile traversée par la lumière contient des éléments qui absorbent ces couleurs. Chaque élément absorbe des couleurs à des places fixes : les vides permettent donc d’identifier les éléments. C’est la même idée que le filtre du chapitre 5, qui retire des couleurs.',
+      ),
+      ...chapter(
+        'Chapitre 7 : Polarisation',
+        'La lumière avance en vibrant. La lumière du soleil vibre dans toutes les directions, mais un polariseur ne laisse passer que la lumière qui vibre dans une seule direction. C’est ainsi que les lunettes de soleil polarisantes suppriment les reflets éblouissants sur l’eau.',
+        'Dans le jeu :',
+        'Un polariseur ne laisse passer que la lumière qui vibre dans le même sens que ses rayures. La lumière qui rencontre des rayures croisées disparaît. Une source marquée de rayures émet dès le départ une lumière qui vibre dans une seule direction.',
+        'L’écran du téléphone contient lui aussi des polariseurs. Un écran LCD fait tourner la direction de vibration de la lumière entre deux polariseurs pour régler la luminosité. Les lunettes de cinéma 3D placent aussi un polariseur différent devant chaque œil.',
+        'Question à poser :',
+        'On superpose deux paires de lunettes de soleil polarisantes et on tourne l’une d’elles de 90°. Que voit-on ?',
+        'Presque le noir complet. La lumière qui a traversé le premier verre ne vibre plus que dans une direction, et le second ne laisse passer que la direction perpendiculaire. C’est comme dans le jeu, où la lumière disparaît en rencontrant des rayures croisées.',
+      ),
+      ['h2', 'Ce qui distingue le jeu de l’optique réelle'],
+      [
+        'p',
+        'Certaines choses ont été simplifiées pour en faire des règles de jeu. L’écran « How light works » (comment fonctionne la lumière) de l’application reprend les mêmes points. Discuter avec les élèves de la question « pourquoi le jeu a-t-il fait ce choix ? » fait aussi une bonne leçon.',
+      ],
+      ['ul', DIVERGENCE.fr.map(bold)],
+      ['h2', 'En classe ou à la maison'],
+      [
+        'ul',
+        [
+          `Les 14 niveaux du chapitre 1 se jouent dans le navigateur, sans rien installer : <a href="/play/">essayer la démo</a> (le jeu est en anglais). Pratique pour y jeter un œil avant le cours.`,
+          `Une <a href="/fr/worksheets/path-of-light/">fiche à imprimer, « Le chemin de la lumière »</a>, reprend quatre plateaux des chapitres 1 à 4. Elle se résout aussi imprimée en noir et blanc et a un corrigé séparé.`,
+          'Pas de publicité ni d’inscription. Aucune connexion Internet n’est nécessaire pendant la partie.',
+          'Entièrement jouable même si l’on distingue mal les couleurs. Chaque cristal porte une forme gravée pour chaque couleur (rouge : triangle, vert : carré, bleu : cercle ; un cristal jaune porte un triangle et un carré).',
+          'La taille du texte se règle sur trois niveaux, et le jeu respecte le réglage « Réduire les animations » de l’appareil.',
+          'Chaque carte de principe s’affiche la première fois que l’on entre dans son chapitre et peut être revue à tout moment depuis l’écran « How light works » de l’application. Les histoires complémentaires (LIGO, Newton, l’hélium, etc.) se trouvent sur cet écran.',
+          'Le jeu est disponible en anglais, coréen, japonais et chinois simplifié (pas en français). Chaque plateau a exactement une solution : un élève bloqué ne peut pas avancer par chance, il doit raisonner de nouveau sur la lumière.',
+        ],
+      ],
+    ],
+  },
 };
 
 /*
@@ -564,15 +814,24 @@ const CARD_ALT = {
   en: (h) => `The PRISM app's ${h} principle card: the board before and after a tap, the real physics, and the game rule`,
   ja: (h) => `PRISMアプリの「${h}」の原理カード。タップ前とタップ後の盤面、本物の物理とゲームのルール`,
   'zh-Hans': (h) => `PRISM 应用的「${h}」原理卡片：点击前后的盘面、真实的物理和游戏规则`,
+  // 스페인어·프랑스어: 앱에 그 언어가 없어 영어 카드를 보여 준다. 알트에 카드 글이 영어임을 밝힌다.
+  es: (h, n) =>
+    `Tarjeta del principio del capítulo ${n}, «${h}» (en inglés, como aparece en el juego), de la aplicación PRISM: el tablero antes y después de un toque, la física real y la regla del juego`,
+  fr: (h, n) =>
+    `Carte du principe du chapitre ${n}, « ${h} » (en anglais, comme dans le jeu), de l’application PRISM : le plateau avant et après une touche, la physique réelle et la règle du jeu`,
 };
+/** 앱에 없는 언어는 영어 카드 사진·크기·이름을 쓴다. */
+const CARD_FROM = { es: 'en', fr: 'en' };
+const EN_CARD_NAMES = ['Reflection', 'Splitting', 'Dispersion', 'Mixing', 'Filtering', 'Convergence', 'Polarization'];
 for (const [lang, t] of Object.entries(TEXT)) {
   let n = 0;
+  const imgLang = CARD_FROM[lang] ?? lang;
   t.body = t.body.map(([kind, v]) => {
     if (kind !== 'card') return [kind, v];
     n += 1;
     // 제목은 「1장 반사」, 「Chapter 1: Reflection」 꼴이다. 알트에는 원리 이름만 쓴다.
-    const name = v.replace(/^(\d+장 |Chapter \d+: |\d+章 |第 \d+ 章 )/, '');
-    return ['img', { src: `/img/optics/${lang}-ch${n}.webp`, alt: CARD_ALT[lang](name), w: 680, h: CARD_H[lang][n - 1] }];
+    const name = CARD_FROM[lang] ? EN_CARD_NAMES[n - 1] : v.replace(/^(\d+장 |Chapter \d+: |\d+章 |第 \d+ 章 )/, '');
+    return ['img', { src: `/img/optics/${imgLang}-ch${n}.webp`, alt: CARD_ALT[lang](name, n), w: 680, h: CARD_H[imgLang][n - 1] }];
   });
 }
 
@@ -582,13 +841,15 @@ const TEACHES = {
   en: ['reflection', 'beam splitting', 'dispersion', 'additive color mixing', 'color filters', 'spectroscopy', 'polarization'],
   ja: ['光の反射', 'ビームスプリッター', 'プリズムの分散', '光の加法混色', '色フィルター', '分光', '偏光'],
   'zh-Hans': ['光的反射', '分束器', '棱镜色散', '光的加色混合', '滤光片', '光谱分析', '偏振'],
+  es: ['reflexión de la luz', 'divisor de haz', 'dispersión con prisma', 'mezcla aditiva de la luz', 'filtros de color', 'espectroscopia', 'polarización'],
+  fr: ['réflexion de la lumière', 'lame séparatrice', 'dispersion par un prisme', 'synthèse additive de la lumière', 'filtres colorés', 'spectroscopie', 'polarisation'],
 };
 
 export default {
   slug: 'optics',
   date: '2026-11-12',
   updated: '2026-11-12',
-  langs: ['ko', 'en', 'ja', 'zh-Hans'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
   type: ['Article', 'LearningResource'],
   ld: (lang) => ({
     teaches: TEACHES[lang],

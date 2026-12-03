@@ -41,6 +41,10 @@
  * (뒷면 개념: 한 거울을 두 갈래가 쓴다, 결정에서 거꾸로 따라가기, 벽 곁의 갈래, par와 돌린 횟수).
  * 「푸는 방법」, 과제 문장, QR, 교육과정 문장은 공통 틀이다.
  * QR은 체험판에 반투명 거울이 없어서 오늘의 퍼즐(`/daily/`)로 간다.
+ *
+ * 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 「교과 밖 심화」로 두고 바탕이 되는 반사를 스페인 LOMLOE
+ * (초등 3주기 Conocimiento del Medio의 「빛과 그 성질」, ESO Física y Química)와 프랑스(반사 법칙은 seconde,
+ * cycle 3·4는 빛의 직진)로 이었다. 삽화는 없다.
  */
 
 const BOARDS = [
@@ -244,6 +248,206 @@ const TEXT = {
     ],
     conceptAnswers: undefined,
     conceptAnswersH: 'Back page answers',
+  },
+
+  es: {
+    pageTitle: 'Reto de espejos semitransparentes: ficha imprimible de luz que se ramifica',
+    navLabel: 'Ficha imprimible: Reto de espejos semitransparentes',
+    desc: 'Ficha imprimible gratuita para seguir a lápiz hasta el final una luz que gira y se divide muchas veces, en cuatro tableros del capítulo 2 de PRISM, el juego de puzles de luz de A Driven, con cuatro a seis piezas que girar. Hay un tablero con pared y otro con un espejo que comparten dos ramas. Para imprimir en blanco y negro, con solucionario.',
+    level: '5.º y 6.º de primaria (ampliación)',
+    meta: '5.º y 6.º de primaria · 2 páginas A4 + solucionario de 1 página · Material: un lápiz',
+    intro: [
+      'Ficha hecha con cuatro tableros del capítulo 2 en los que hay que girar de cuatro a seis piezas. Tiene una hoja A4 (2 caras) y un solucionario de una página para el profesorado. En el anverso buscas qué piezas girar para que una luz larga y ramificada llegue a todos los cristales. En el reverso piensas en dos ramas que comparten un espejo, en seguir la luz hacia atrás desde un cristal, en la luz que se divide junto a una pared y en comparar los giros con el par.',
+      'Se puede resolver en blanco y negro: cada color de luz también lleva una forma (rojo △, azul ○).',
+      'Los espejos semitransparentes son un tema de ampliación que no aparece como tal en el currículo. La reflexión de la luz en la que se basan se relaciona con «la luz y sus propiedades» del 3.er ciclo de primaria (Conocimiento del Medio Natural, Social y Cultural) y con Física y Química de ESO. Es más fácil si antes has hecho la ficha «Todos los haces a su cristal».',
+      'Publicada con licencia CC BY-NC 4.0: puedes imprimirla, copiarla, compartirla y adaptarla libremente sin fines comerciales, citando la fuente (PRISM, A Driven).',
+    ],
+    pdf: 'Ficha en PDF (2 páginas A4)',
+    answersPdf: 'Solucionario en PDF (1 página A4)',
+    print: 'Imprimir esta página',
+    answersLink: 'Ver soluciones y explicaciones →',
+    worksheetLink: '← Volver a la ficha',
+    guideLink: 'Cada principio con más detalle: guía para docentes',
+    learnLink: 'Concepto: espejos semitransparentes (divisores de haz)',
+
+    kicker: 'Ficha PRISM · Reto de espejos semitransparentes',
+    title: 'Reto de espejos semitransparentes',
+    subtitle: 'Sigue hasta el final una luz que gira y se divide',
+    fields: ['Nombre', 'Curso', 'Fecha'],
+    rulesH: 'Cómo se juega',
+    rules: [
+      'La luz sale de la fuente (el cuadrado) en la dirección de su flechita. Sigue recta hasta que choca con algo.',
+      'La luz que llega a un espejo semitransparente (la pieza de dos líneas) se convierte en dos haces: uno sigue recto y el otro gira 90° como en un espejo. Los dos tienen el mismo color. El cuadrado rayado es una pared: la luz que llega a ella se acaba ahí.',
+      'Cada toque gira un espejo o un espejo semitransparente 90°, y su forma cambia de «/» a «\\» o al revés. Cristales, fuentes y paredes no se mueven. El tablero está resuelto cuando cada cristal (hexágono) recibe luz del color dibujado dentro.',
+    ],
+    legendH: 'Símbolos',
+    legend: { source: 'Fuente de luz', mirror: 'Espejo', splitter: 'Espejo semitransparente', crystal: 'Cristal', r: 'rojo', g: 'verde', b: 'azul' },
+    task: 'Rodea las piezas que hay que girar y dibuja a lápiz el camino de la luz desde la fuente hasta los cristales. Cuando la luz se divida, dibuja los dos haces.',
+    boards: [
+      { name: 'El camino que da la vuelta', goal: 'Enciende los dos cristales con un solo haz azul (○).', taps: 'Gira cuatro piezas una vez cada una.', hint: 'La luz sale del centro del lado izquierdo hacia la derecha. Hay un cristal en la fila de abajo y otro en la de arriba. Dos de las piezas que giras son espejos semitransparentes.' },
+      { name: 'Una vuelta entera antes de dividirse', goal: 'Enciende los dos cristales de abajo con un solo haz azul (○).', taps: 'Gira cuatro piezas una vez cada una. Hay dos espejos que no se giran.', hint: 'La luz baja desde arriba. Los dos cristales están en la fila de abajo. Fíjate en cuántos espejos pasa la luz antes de llegar a un espejo semitransparente.' },
+      { name: 'Dividirse junto a una pared', goal: 'Enciende los dos cristales con un solo haz azul (○).', taps: 'Gira cinco piezas una vez cada una.', hint: 'La luz baja desde arriba. Los cristales están en la esquina superior izquierda y en la columna derecha, justo encima de la pared; la esquina inferior derecha es una pared. Dos espejos semitransparentes crean las ramas.' },
+      { name: 'El espejo donde se cruzan dos caminos', goal: 'Enciende los dos cristales de arriba a la derecha con un solo haz rojo (△).', taps: 'Gira seis piezas una vez cada una.', hint: 'La luz sube desde abajo a la izquierda. Giras dos espejos semitransparentes y cuatro espejos. Busca un sitio donde dos ramas usen el mismo espejo.' },
+    ],
+    answerLine: 'Casillas giradas',
+    extraTag: 'Ampliación',
+    appNote: 'Son los niveles 31, 36, 41 y 43 de la app PRISM. Los espejos semitransparentes también salen a menudo en el puzle del día del navegador.',
+
+    page2H: 'Cómo pensar los tableros con muchas piezas',
+    concepts: [
+      {
+        h: 'Un espejo para dos ramas',
+        body: 'Dos ramas que se separaron pueden encontrarse después con el mismo espejo, desde direcciones distintas. Si giras ese espejo una vez, las dos ramas giran hacia el otro lado: una sola pieza decide dos caminos a la vez.',
+        q: 'En el tablero 4 resuelto, la luz llega dos veces al espejo D2. ¿Hacia dónde gira la luz que iba a la derecha y hacia dónde la que iba hacia arriba?',
+        q2: 'Si solo dejas sin girar el espejo D2, ¿qué pasa con los cristales E1 y E2?',
+        lines: 4,
+      },
+      {
+        h: 'Seguir la luz hacia atrás desde el cristal',
+        body: 'Cuando el camino es largo, a veces es más fácil remontarlo desde el cristal que salir de la fuente. Si sabes hacia dónde iba la luz justo antes de llegar al cristal, puedes retroceder casilla a casilla.',
+        q: 'En el tablero 2 resuelto, sigue la luz hacia atrás desde el cristal A5. ¿Cuáles son las tres primeras piezas que encuentras? (Empieza por la más cercana al cristal.)',
+        q2: '¿Dónde están los tres espejos por los que pasa esa luz entre la fuente D1 y el espejo semitransparente C3?',
+        lines: 4,
+      },
+      {
+        h: 'Elegir la rama junto a la pared',
+        body: 'La luz que choca con una pared desaparece, y la pared no se enciende como un cristal. Aunque una rama vaya hacia la pared, el espejo semitransparente da otra rama más, y con ella puedes buscar el cristal.',
+        q: 'En el tablero 3 resuelto, ¿adónde va cada uno de los dos haces del espejo semitransparente D5?',
+        q2: 'El haz que sube se vuelve a dividir en el espejo semitransparente D4. ¿Qué cristal enciende cada uno de sus dos haces?',
+        lines: 5,
+      },
+      {
+        h: 'Los giros y el par',
+        body: 'Un espejo o un espejo semitransparente solo tiene dos formas, así que si lo giras dos veces vuelve a como estaba. Por eso girar una sola vez cada pieza que hay que cambiar es girar lo mínimo, y ese número es el par.',
+        q: 'El par del tablero 1 es 4. En el tablero resuelto, ¿cuántas piezas se giraron y cuántas veces cada una?',
+        q2: 'En el tablero 1, si no giras el espejo semitransparente D4, ¿qué cristal se apaga? ¿Y si lo giras dos veces?',
+        lines: 4,
+      },
+    ],
+    qrH: 'Pruébalo sin la app',
+    qrBody: 'Escanéalo con la cámara del móvil para jugar en el navegador al puzle de luz del día, nuevo cada día. Los espejos semitransparentes salen a menudo.',
+    qrUrl: 'prism.adriven.co/daily',
+    curriculum: 'Los espejos semitransparentes son un tema de ampliación. La reflexión en la que se basan se relaciona con «la luz y sus propiedades» de primaria.',
+    license: 'CC BY-NC 4.0: puedes compartirla y adaptarla sin fines comerciales, citando a PRISM (A Driven).',
+    copyright: '© 2026 A Driven Inc. · PRISM',
+
+    answersTitle: 'Soluciones y explicaciones',
+    answersKicker: 'Para docentes',
+    beamLegendH: 'La luz en los dibujos de solución',
+    beamLegend: { r: 'rojo', g: 'verde', b: 'azul', tap: 'número de toques' },
+    answers: [
+      { taps: 'Gira una vez cada una: el espejo semitransparente C3, el espejo E3, el espejo semitransparente D4 y el espejo E4.', path: 'La luz va a la derecha desde A3, pasa por B3 y se divide en el espejo semitransparente C3. El haz que baja pasa por C4 y llega al cristal C5. El que sigue recto pasa por D3, baja en el espejo E3, gira a la izquierda en el espejo E4 y se vuelve a dividir en el espejo semitransparente D4. El haz que sube pasa por D3 y D2 y llega al cristal D1; el que sigue recto pasa por C4, B4 y A4 y sale del tablero.' },
+      { taps: 'Gira una vez cada una: el espejo semitransparente C3, el espejo E3, el espejo E4 y el espejo semitransparente B5. Deja los espejos D4 y B3 como están.', path: 'La luz baja desde D1, pasa por D2 y D3 y gira a la derecha en el espejo D4, hacia arriba en el espejo E4 y a la izquierda en el espejo E3. Pasa por D3 y se divide en el espejo semitransparente C3. El haz que baja pasa por C4 y llega al cristal C5. El que sigue recto baja en el espejo B3, pasa por B4 y se vuelve a dividir en el espejo semitransparente B5. El haz que gira a la izquierda llega al cristal A5; el que sigue bajando sale del tablero.' },
+      { taps: 'Gira una vez cada una: el espejo A3, el espejo D3, el espejo semitransparente D4, el espejo C5 y el espejo semitransparente D5.', path: 'La luz baja desde C1, pasa por C2, C3 y C4, gira a la derecha en el espejo C5 y se divide en el espejo semitransparente D5. El haz que sigue recto choca con la pared E5 y se acaba. El que sube se vuelve a dividir en el espejo semitransparente D4. El haz que gira a la derecha llega al cristal E4. El que sigue subiendo gira a la izquierda en el espejo D3, pasa por C3 y B3, sube en el espejo A3, pasa por A2 y llega al cristal A1.' },
+      { taps: 'Gira una vez cada una: el espejo semitransparente D1, el espejo semitransparente C2, el espejo A2, el espejo D2, el espejo C3 y el espejo D3.', path: 'La luz sube desde A5, pasa por A4 y A3, gira a la derecha en el espejo A2, pasa por B2 y se divide en el espejo semitransparente C2. El haz que sigue recto sube en el espejo D2 y se vuelve a dividir en el espejo semitransparente D1. El que gira a la derecha llega al cristal E1; el que sigue subiendo sale del tablero. El haz que baja en C2 gira a la derecha en el espejo C3, sube en el espejo D3 y gira a la derecha en el espejo D2 hasta el cristal E2. Las dos ramas comparten el espejo D2.' },
+    ],
+    conceptAnswersH: 'Respuestas del reverso',
+    conceptAnswers: [
+      '1. La luz que viene de C2 hacia la derecha gira hacia arriba y va a D1; la que sube desde D3 gira a la derecha y llega al cristal E2. Si solo dejas D2 sin girar, las dos ramas giran hacia el otro lado y los cristales E1 y E2 se apagan los dos.',
+      '2. Hacia atrás desde el cristal A5 encuentras, por orden, el espejo semitransparente B5, el espejo B3 y el espejo semitransparente C3. Entre la fuente D1 y C3, la luz pasa por orden por los espejos D4, E4 y E3.',
+      '3. El haz que sigue recto choca con la pared E5 y se acaba; el que sube va al espejo semitransparente D4. Allí, el haz que gira a la derecha enciende el cristal E4, y el que sigue subiendo enciende el cristal A1 pasando por los espejos D3 y A3.',
+      '4. Se giraron 4 piezas (C3, E3, D4 y E4), una vez cada una. Si no giras D4, no hay rama que suba, así que el cristal D1 se apaga y solo se enciende C5. Girar D4 dos veces lo deja como al principio, igual que no girarlo, y solo suma dos toques.',
+    ],
+  },
+
+  fr: {
+    pageTitle: 'Défi des miroirs semi-réfléchissants : fiche à imprimer sur la lumière qui se ramifie',
+    navLabel: 'Fiche à imprimer : Défi des miroirs semi-réfléchissants',
+    desc: 'Fiche gratuite à imprimer pour suivre au crayon jusqu’au bout une lumière qui tourne et se divise souvent, sur quatre plateaux du chapitre 2 de PRISM, le jeu de puzzles de lumière d’A Driven, avec quatre à six pièces à tourner. Un plateau a un mur, un autre un miroir partagé par deux branches. Pour impression en noir et blanc, avec corrigé.',
+    level: 'CM2 et 6e (approfondissement)',
+    meta: 'CM2 et 6e · 2 pages A4 + corrigé d’une page · Matériel : un crayon',
+    intro: [
+      'Une fiche faite de quatre plateaux du chapitre 2 où il faut tourner de quatre à six pièces. Elle comprend une feuille A4 (recto verso) et un corrigé d’une page pour l’enseignant. Au recto, vous cherchez quelles pièces tourner pour qu’une longue lumière ramifiée atteigne tous les cristaux. Au verso, vous réfléchissez à deux branches qui partagent un miroir, au trajet suivi à rebours depuis un cristal, à la lumière qui se divise près d’un mur et à la comparaison entre vos rotations et le par.',
+      'Elle se résout en noir et blanc : chaque couleur de lumière porte aussi une forme (rouge △, bleu ○).',
+      'Les miroirs semi-réfléchissants sont un approfondissement hors programme. Ils reposent sur la réflexion de la lumière, dont la loi est étudiée en seconde (« Ondes et signaux ») ; au cycle 3 (« Sciences et technologie ») et au cycle 4 (physique-chimie), c’est la propagation rectiligne de la lumière qui en est la base. C’est plus facile après la fiche « Chaque faisceau à son cristal ».',
+      'Publiée sous licence CC BY-NC 4.0 : vous pouvez l’imprimer, la copier, la partager et l’adapter librement sans usage commercial, en citant la source (PRISM, A Driven).',
+    ],
+    pdf: 'Fiche en PDF (2 pages A4)',
+    answersPdf: 'Corrigé en PDF (1 page A4)',
+    print: 'Imprimer cette page',
+    answersLink: 'Voir le corrigé expliqué →',
+    worksheetLink: '← Retour à la fiche',
+    guideLink: 'Chaque principe en détail : le guide pour les enseignants',
+    learnLink: 'Notion : les miroirs semi-réfléchissants (lames séparatrices)',
+
+    kicker: 'Fiche PRISM · Défi des miroirs semi-réfléchissants',
+    title: 'Défi des miroirs semi-réfléchissants',
+    subtitle: 'Suivre jusqu’au bout une lumière qui tourne et se divise',
+    fields: ['Nom', 'Classe', 'Date'],
+    rulesH: 'Comment jouer',
+    rules: [
+      'La lumière sort de la source (le carré) dans le sens de sa petite flèche. Elle va tout droit jusqu’à ce qu’elle rencontre quelque chose.',
+      'La lumière qui atteint un miroir semi-réfléchissant (la pièce à deux traits) devient deux faisceaux : l’un continue tout droit, l’autre tourne de 90° comme sur un miroir. Les deux ont la même couleur. Le carré hachuré est un mur : la lumière qui l’atteint s’arrête là.',
+      'Chaque appui tourne un miroir ou un miroir semi-réfléchissant de 90° : sa forme passe de « / » à « \\ » ou l’inverse. Les cristaux, les sources et les murs ne bougent pas. Le plateau est résolu quand chaque cristal (hexagone) reçoit la lumière de la couleur dessinée à l’intérieur.',
+    ],
+    legendH: 'Symboles',
+    legend: { source: 'Source lumineuse', mirror: 'Miroir', splitter: 'Miroir semi-réfléchissant', crystal: 'Cristal', r: 'rouge', g: 'vert', b: 'bleu' },
+    task: 'Entourez les pièces à tourner, puis tracez au crayon le chemin de la lumière de la source jusqu’aux cristaux. Quand la lumière se divise, tracez les deux faisceaux.',
+    boards: [
+      { name: 'Le chemin qui fait le tour', goal: 'Allumez les deux cristaux avec un seul faisceau bleu (○).', taps: 'Tournez quatre pièces une fois chacune.', hint: 'La lumière part du milieu du bord gauche vers la droite. Un cristal est sur la rangée du bas, l’autre sur celle du haut. Deux des pièces à tourner sont des miroirs semi-réfléchissants.' },
+      { name: 'Un tour complet avant de se diviser', goal: 'Allumez les deux cristaux du bas avec un seul faisceau bleu (○).', taps: 'Tournez quatre pièces une fois chacune. Deux miroirs restent tels quels.', hint: 'La lumière descend du haut. Les deux cristaux sont sur la rangée du bas. Repérez combien de miroirs la lumière passe avant d’atteindre un miroir semi-réfléchissant.' },
+      { name: 'Se diviser près d’un mur', goal: 'Allumez les deux cristaux avec un seul faisceau bleu (○).', taps: 'Tournez cinq pièces une fois chacune.', hint: 'La lumière descend du haut. Les cristaux sont dans le coin en haut à gauche et dans la colonne de droite, juste au-dessus du mur ; le coin en bas à droite est un mur. Deux miroirs semi-réfléchissants créent les branches.' },
+      { name: 'Le miroir où deux chemins se croisent', goal: 'Allumez les deux cristaux en haut à droite avec un seul faisceau rouge (△).', taps: 'Tournez six pièces une fois chacune.', hint: 'La lumière monte depuis le bas à gauche. Vous tournez deux miroirs semi-réfléchissants et quatre miroirs. Cherchez un endroit où deux branches utilisent le même miroir.' },
+    ],
+    answerLine: 'Cases tournées',
+    extraTag: 'Approfondissement',
+    appNote: 'Ce sont les niveaux 31, 36, 41 et 43 de l’app PRISM. Les miroirs semi-réfléchissants reviennent souvent dans le puzzle du jour, dans le navigateur.',
+
+    page2H: 'Comment raisonner sur les plateaux à nombreuses pièces',
+    concepts: [
+      {
+        h: 'Un miroir pour deux branches',
+        body: 'Deux branches séparées peuvent ensuite rencontrer le même miroir, venant de directions différentes. Tourner ce miroir une fois dévie les deux branches de l’autre côté : une seule pièce décide de deux chemins à la fois.',
+        q: 'Sur le plateau 4 résolu, la lumière atteint deux fois le miroir D2. Où tourne la lumière qui allait vers la droite, et celle qui montait ?',
+        q2: 'Si seul le miroir D2 n’est pas tourné, que deviennent les cristaux E1 et E2 ?',
+        lines: 4,
+      },
+      {
+        h: 'Remonter depuis le cristal',
+        body: 'Quand le chemin est long, il est parfois plus simple de remonter depuis le cristal que de partir de la source. Si vous savez dans quel sens allait la lumière juste avant le cristal, vous pouvez reculer case par case.',
+        q: 'Sur le plateau 2 résolu, remontez depuis le cristal A5. Quelles sont les trois premières pièces rencontrées ? (Commencez par la plus proche du cristal.)',
+        q2: 'Où sont les trois miroirs par lesquels passe cette lumière entre la source D1 et le miroir semi-réfléchissant C3 ?',
+        lines: 4,
+      },
+      {
+        h: 'Choisir la branche près du mur',
+        body: 'La lumière qui touche un mur disparaît, et un mur ne s’allume pas comme un cristal. Même si une branche part vers le mur, le miroir semi-réfléchissant en crée une autre, qui peut aller chercher le cristal.',
+        q: 'Sur le plateau 3 résolu, où va chacun des deux faisceaux du miroir semi-réfléchissant D5 ?',
+        q2: 'Le faisceau qui monte se divise à nouveau sur le miroir semi-réfléchissant D4. Quel cristal chacun de ses deux faisceaux allume-t-il ?',
+        lines: 5,
+      },
+      {
+        h: 'Les rotations et le par',
+        body: 'Un miroir ou un miroir semi-réfléchissant n’a que deux formes : tourné deux fois, il revient à son état de départ. Tourner une seule fois chaque pièce à changer, c’est donc tourner le moins possible, et ce nombre est le par.',
+        q: 'Le par du plateau 1 est 4. Sur le plateau résolu, combien de pièces ont été tournées, et combien de fois chacune ?',
+        q2: 'Sur le plateau 1, quel cristal s’éteint si l’on ne tourne pas le miroir semi-réfléchissant D4 ? Et si on le tourne deux fois ?',
+        lines: 4,
+      },
+    ],
+    qrH: 'Essayer sans l’app',
+    qrBody: 'Scannez avec l’appareil photo d’un téléphone pour jouer dans le navigateur au puzzle de lumière du jour, nouveau chaque jour. Les miroirs semi-réfléchissants y reviennent souvent.',
+    qrUrl: 'prism.adriven.co/daily',
+    curriculum: 'Les miroirs semi-réfléchissants sont un approfondissement hors programme. La loi de la réflexion, sur laquelle ils reposent, est vue en seconde.',
+    license: 'CC BY-NC 4.0 : partage et adaptation libres sans usage commercial, en citant PRISM (A Driven).',
+    copyright: '© 2026 A Driven Inc. · PRISM',
+
+    answersTitle: 'Corrigé expliqué',
+    answersKicker: 'Pour l’enseignant',
+    beamLegendH: 'La lumière sur les schémas du corrigé',
+    beamLegend: { r: 'rouge', g: 'vert', b: 'bleu', tap: 'nombre d’appuis' },
+    answers: [
+      { taps: 'Tournez une fois chacun : le miroir semi-réfléchissant C3, le miroir E3, le miroir semi-réfléchissant D4 et le miroir E4.', path: 'La lumière part à droite de A3, passe par B3 et se divise sur le miroir semi-réfléchissant C3. Le faisceau qui descend passe par C4 et atteint le cristal C5. Celui qui continue tout droit passe par D3, descend sur le miroir E3, tourne à gauche sur le miroir E4 et se divise à nouveau sur le miroir semi-réfléchissant D4. Le faisceau qui monte passe par D3 et D2 et atteint le cristal D1 ; celui qui continue tout droit passe par C4, B4 et A4 et sort du plateau.' },
+      { taps: 'Tournez une fois chacun : le miroir semi-réfléchissant C3, le miroir E3, le miroir E4 et le miroir semi-réfléchissant B5. Laissez les miroirs D4 et B3 tels quels.', path: 'La lumière descend de D1, passe par D2 et D3, tourne à droite sur le miroir D4, vers le haut sur le miroir E4 et à gauche sur le miroir E3. Elle passe par D3 et se divise sur le miroir semi-réfléchissant C3. Le faisceau qui descend passe par C4 et atteint le cristal C5. Celui qui continue tout droit descend sur le miroir B3, passe par B4 et se divise à nouveau sur le miroir semi-réfléchissant B5. Le faisceau qui tourne à gauche atteint le cristal A5 ; celui qui continue à descendre sort du plateau.' },
+      { taps: 'Tournez une fois chacun : le miroir A3, le miroir D3, le miroir semi-réfléchissant D4, le miroir C5 et le miroir semi-réfléchissant D5.', path: 'La lumière descend de C1, passe par C2, C3 et C4, tourne à droite sur le miroir C5 et se divise sur le miroir semi-réfléchissant D5. Le faisceau qui continue tout droit touche le mur E5 et s’arrête. Celui qui monte se divise à nouveau sur le miroir semi-réfléchissant D4. Le faisceau qui tourne à droite atteint le cristal E4. Celui qui continue à monter tourne à gauche sur le miroir D3, passe par C3 et B3, monte sur le miroir A3, passe par A2 et atteint le cristal A1.' },
+      { taps: 'Tournez une fois chacun : le miroir semi-réfléchissant D1, le miroir semi-réfléchissant C2, le miroir A2, le miroir D2, le miroir C3 et le miroir D3.', path: 'La lumière monte de A5, passe par A4 et A3, tourne à droite sur le miroir A2, passe par B2 et se divise sur le miroir semi-réfléchissant C2. Le faisceau qui continue tout droit monte sur le miroir D2 et se divise à nouveau sur le miroir semi-réfléchissant D1. Celui qui tourne à droite atteint le cristal E1 ; celui qui continue à monter sort du plateau. Le faisceau qui descend en C2 tourne à droite sur le miroir C3, monte sur le miroir D3 et tourne à droite sur le miroir D2 jusqu’au cristal E2. Les deux branches partagent le miroir D2.' },
+    ],
+    conceptAnswersH: 'Réponses du verso',
+    conceptAnswers: [
+      '1. La lumière qui vient de C2 vers la droite tourne vers le haut et va en D1 ; celle qui monte depuis D3 tourne à droite et atteint le cristal E2. Si seul D2 n’est pas tourné, les deux branches partent de l’autre côté, et les cristaux E1 et E2 s’éteignent tous les deux.',
+      '2. En remontant depuis le cristal A5, on rencontre dans l’ordre le miroir semi-réfléchissant B5, le miroir B3 et le miroir semi-réfléchissant C3. Entre la source D1 et C3, la lumière passe dans l’ordre par les miroirs D4, E4 et E3.',
+      '3. Le faisceau qui continue tout droit touche le mur E5 et s’arrête ; celui qui monte va au miroir semi-réfléchissant D4. Là, le faisceau qui tourne à droite allume le cristal E4, et celui qui continue à monter allume le cristal A1 en passant par les miroirs D3 et A3.',
+      '4. 4 pièces (C3, E3, D4 et E4) ont été tournées une fois chacune. Si D4 n’est pas tourné, aucune branche ne monte : le cristal D1 s’éteint et seul C5 s’allume. Tourner D4 deux fois le ramène à sa forme de départ, comme s’il n’était pas tourné, et ajoute seulement deux appuis.',
+    ],
   },
 };
 

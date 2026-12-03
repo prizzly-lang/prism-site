@@ -63,20 +63,29 @@ export const ORG_NODE = {
 };
 
 /** 화면에 보이는 「최종 수정」 날짜와 글쓴이. JSON-LD의 dateModified·author와 같은 값을 사람에게도 보인다. */
-const UPDATED_LABEL = { ko: '최종 수정', en: 'Last updated', ja: '最終更新', 'zh-Hans': '最后更新' };
+const UPDATED_LABEL = { ko: '최종 수정', en: 'Last updated', ja: '最終更新', 'zh-Hans': '最后更新', es: 'Última actualización', fr: 'Dernière mise à jour' };
 const fmtDate = (lang, d) => {
   const [y, m, day] = d.split('-').map(Number);
   if (lang === 'ko') return `${y}년 ${m}월 ${day}일`;
-  if (lang === 'en') return new Date(Date.UTC(y, m - 1, day)).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+  const LOCALE = { en: 'en-US', es: 'es-ES', fr: 'fr-FR' };
+  if (LOCALE[lang]) return new Date(Date.UTC(y, m - 1, day)).toLocaleDateString(LOCALE[lang], { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
   return `${y}年${m}月${day}日`;
 };
 export const updatedLine = (lang, d) =>
   `<p class="page-head__date">${UPDATED_LABEL[lang]} <time datetime="${d}">${fmtDate(lang, d)}</time> · ${ORG.name}</p>`;
 
-/** 앱이 지원하는 언어와 같다. **앱이 못 하는 언어로 사이트를 만들지 않는다**(prism 저장소 docs/SITE-AEO.md). */
-export const LANGS = ['ko', 'en', 'ja', 'zh-Hans'];
-export const LANG_NAME = { ko: '한국어', en: 'English', ja: '日本語', 'zh-Hans': '简体中文' };
-const OG_LOCALE = { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP', 'zh-Hans': 'zh_CN' };
+/**
+ * 사이트 언어. 처음에는 앱이 지원하는 넷(ko·en·ja·zh-Hans)만 두었다(prism 저장소 docs/SITE-AEO.md).
+ * 2026-12-03 사용자 요청(「언어도 추가해. 스페인어, 프랑스어」)으로 es·fr을 더했다. **게임은 이 둘을
+ * 지원하지 않는다**(영어로 뜬다). 그래서 es·fr 페이지는 앱 화면 그림·영상에 영어판을 쓰고
+ * (`appLang`), 앱 언어를 말하는 문장은 「게임은 영어 등 네 언어」라고 밝힌다.
+ */
+export const LANGS = ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'];
+export const LANG_NAME = { ko: '한국어', en: 'English', ja: '日本語', 'zh-Hans': '简体中文', es: 'Español', fr: 'Français' };
+const OG_LOCALE = { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP', 'zh-Hans': 'zh_CN', es: 'es_ES', fr: 'fr_FR' };
+/** 앱(게임)이 지원하는 언어. 그 밖의 사이트 언어는 앱 화면(원리 카드 그림, 영상)을 영어판으로 보인다. */
+export const APP_LANGS = ['ko', 'en', 'ja', 'zh-Hans'];
+export const appLang = (l) => (APP_LANGS.includes(l) ? l : 'en');
 export const ogLocale = (l) => OG_LOCALE[l];
 
 /** 언어 접두어. 한국어는 루트, 나머지는 `/en` 등. */
@@ -203,6 +212,62 @@ export const UI = {
     prev: '上一个',
     next: '下一个',
   },
+  es: {
+    skip: 'Saltar al contenido principal',
+    mainNav: 'Menú principal',
+    langNav: 'Idioma',
+    crumbs: 'Estás aquí',
+    home: 'PRISM',
+    learn: 'Aprender',
+    worksheets: 'Fichas',
+    daily: 'Puzle del día',
+    play: 'Jugar',
+    app: 'App',
+    footerSite: 'PRISM',
+    footerRead: 'Lecturas',
+    footerCompany: 'A Driven',
+    about: 'Sobre A Driven',
+    privacy: 'Política de privacidad',
+    support: 'Ayuda y contacto',
+    family: 'Sitios de la familia A Driven',
+    koOnly: 'solo en coreano',
+    appStore: 'App Store',
+    googlePlay: 'Google Play',
+    getIos: 'Descárgalo en el App Store',
+    getAndroid: 'Disponible en Google Play',
+    conceptList: 'Conceptos',
+    pager: 'Concepto anterior y siguiente',
+    prev: 'Anterior',
+    next: 'Siguiente',
+  },
+  fr: {
+    skip: 'Aller au contenu principal',
+    mainNav: 'Menu principal',
+    langNav: 'Langue',
+    crumbs: 'Vous êtes ici',
+    home: 'PRISM',
+    learn: 'Apprendre',
+    worksheets: 'Fiches',
+    daily: 'Énigme du jour',
+    play: 'Jouer',
+    app: 'Appli',
+    footerSite: 'PRISM',
+    footerRead: 'À lire',
+    footerCompany: 'A Driven',
+    about: 'À propos d’A Driven',
+    privacy: 'Politique de confidentialité',
+    support: 'Assistance et contact',
+    family: 'Sites de la famille A Driven',
+    koOnly: 'en coréen uniquement',
+    appStore: 'App Store',
+    googlePlay: 'Google Play',
+    getIos: 'Télécharger dans l’App Store',
+    getAndroid: 'Disponible sur Google Play',
+    conceptList: 'Notions',
+    pager: 'Notion précédente et suivante',
+    prev: 'Précédente',
+    next: 'Suivante',
+  },
 };
 
 /**
@@ -210,24 +275,24 @@ export const UI = {
  * 게임 챕터 이름은 각 페이지의 부제로 내린다. `learn/<slug>.mjs`가 있는 것만 링크가 된다.
  */
 export const CONCEPTS = [
-  { slug: 'reflection', ko: '빛의 반사', en: 'Reflection of light', ja: '光の反射', 'zh-Hans': '光的反射' },
-  { slug: 'beam-splitter', ko: '반투명 거울', en: 'Beam splitters', ja: 'ハーフミラー', 'zh-Hans': '半透镜' },
-  { slug: 'dispersion', ko: '빛의 분산', en: 'Dispersion of light', ja: '光の分散', 'zh-Hans': '光的色散' },
-  { slug: 'light-mixing', ko: '빛의 합성', en: 'Mixing colored light', ja: '光の混色', 'zh-Hans': '色光的混合' },
-  { slug: 'color-filters', ko: '색 필터', en: 'Color filters', ja: '色フィルター', 'zh-Hans': '滤色片' },
-  { slug: 'spectroscopy', ko: '분광', en: 'Spectroscopy', ja: '分光', 'zh-Hans': '分光' },
-  { slug: 'polarization', ko: '편광', en: 'Polarization', ja: '偏光', 'zh-Hans': '偏振' },
+  { slug: 'reflection', ko: '빛의 반사', en: 'Reflection of light', ja: '光の反射', 'zh-Hans': '光的反射', es: 'Reflexión de la luz', fr: 'Réflexion de la lumière' },
+  { slug: 'beam-splitter', ko: '반투명 거울', en: 'Beam splitters', ja: 'ハーフミラー', 'zh-Hans': '半透镜', es: 'Espejos semitransparentes', fr: 'Miroirs semi-réfléchissants' },
+  { slug: 'dispersion', ko: '빛의 분산', en: 'Dispersion of light', ja: '光の分散', 'zh-Hans': '光的色散', es: 'Dispersión de la luz', fr: 'Dispersion de la lumière' },
+  { slug: 'light-mixing', ko: '빛의 합성', en: 'Mixing colored light', ja: '光の混色', 'zh-Hans': '色光的混合', es: 'Mezcla de luces de colores', fr: 'Synthèse additive des couleurs' },
+  { slug: 'color-filters', ko: '색 필터', en: 'Color filters', ja: '色フィルター', 'zh-Hans': '滤色片', es: 'Filtros de color', fr: 'Filtres colorés' },
+  { slug: 'spectroscopy', ko: '분광', en: 'Spectroscopy', ja: '分光', 'zh-Hans': '分光', es: 'Espectroscopia', fr: 'Spectroscopie' },
+  { slug: 'polarization', ko: '편광', en: 'Polarization', ja: '偏光', 'zh-Hans': '偏振', es: 'Polarización', fr: 'Polarisation' },
 ];
 
-/** 개념·학습지 섹션이 있는 언어. 일본어·중국어는 교사 수요를 본 뒤 더한다(WORKSHEETS.md). */
-export const LEARN_LANGS = ['ko', 'en'];
+/** 학습지·오늘의 퍼즐 섹션이 있는 언어. es·fr은 2026-12-03에 한국어와 같은 범위로 더했다. */
+export const LEARN_LANGS = ['ko', 'en', 'es', 'fr'];
 
 /**
- * 개념 페이지(`/learn/`)가 있는 언어. 학습지·오늘의 퍼즐은 아직 LEARN_LANGS(한·영)뿐이다.
+ * 개념 페이지(`/learn/`)가 있는 언어. 학습지·오늘의 퍼즐은 LEARN_LANGS.
  * 일본어·중국어는 2026-11-24 AI 답변 기록에서 「光の反射 わかりやすく」「光的反射 简单解释」에 우리 페이지가
  * 없어서 개념 페이지부터 연다. 개념마다 `learn/<slug>.mjs`의 `langs`에 있는 언어만 만든다.
  */
-export const CONCEPT_LANGS = ['ko', 'en', 'ja', 'zh-Hans'];
+export const CONCEPT_LANGS = ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'];
 
 export const learnPath = (l, slug) => `${prefix(l)}/learn/${slug ? `${slug}/` : ''}`;
 export const worksheetsPath = (l, slug) => `${prefix(l)}/worksheets/${slug ? `${slug}/` : ''}`;
@@ -276,6 +341,8 @@ export const FAMILY = [
       en: 'Free arithmetic worksheets made fresh for each child, grades 1 to 6',
       ja: '子どもに合わせた計算プリントを毎回新しく作る無料サービス（小1〜6）',
       'zh-Hans': '每次为孩子新出一份计算练习的免费服务（小学 1 至 6 年级）',
+      es: 'Fichas de cálculo gratuitas, nuevas cada vez y a la medida de cada niño, de 1.º a 6.º de primaria',
+      fr: 'Fiches de calcul gratuites, nouvelles à chaque fois et adaptées à chaque enfant, du CP au CM2 et en 6e',
     },
   },
   {
@@ -289,24 +356,28 @@ export const FAMILY = [
       en: 'A simple habit stamp app you can use without signing up',
       ja: '会員登録なしですぐ使える、かんたんな習慣スタンプアプリ',
       'zh-Hans': '无需注册即可使用的简单习惯打卡应用',
+      es: 'Una app sencilla de sellos de hábitos que se usa sin registrarse',
+      fr: 'Une appli simple de tampons d’habitudes, sans inscription',
     },
   },
   {
     key: 'templo',
-    name: { ko: '템플로', en: 'Templo', ja: 'Templo', 'zh-Hans': 'Templo' },
+    name: { ko: '템플로', en: 'Templo', ja: 'Templo', 'zh-Hans': 'Templo', es: 'Templo', fr: 'Templo' },
     host: 'templo.kr',
-    url: (l) => `https://templo.kr/${{ ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-CN' }[l]}`,
+    url: (l) => `https://templo.kr/${{ ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-CN', es: 'en', fr: 'en' }[l]}`,
     koOnly: false,
     desc: {
       ko: '한국 사찰 지도 · 체크인 · 순례',
       en: 'Korean temple map, check-ins and pilgrimages',
       ja: '韓国の寺院マップ・チェックイン・巡礼',
       'zh-Hans': '韩国寺院地图、打卡与巡礼',
+      es: 'Mapa de templos de Corea, registros de visita y peregrinaciones (en inglés)',
+      fr: 'Carte des temples de Corée, check-ins et pèlerinages (en anglais)',
     },
   },
   {
     key: 'adriven',
-    name: { ko: '에이드리븐', en: 'A Driven', ja: 'A Driven', 'zh-Hans': 'A Driven' },
+    name: { ko: '에이드리븐', en: 'A Driven', ja: 'A Driven', 'zh-Hans': 'A Driven', es: 'A Driven', fr: 'A Driven' },
     host: 'adriven.co',
     url: () => 'https://adriven.co/',
     koOnly: false,
@@ -315,6 +386,8 @@ export const FAMILY = [
       en: 'Company site: marketing built on data people choose to share',
       ja: '会社サイト：利用者が自ら提供するデータでマーケティングを支援',
       'zh-Hans': '公司网站：用用户主动提供的数据做营销',
+      es: 'Web de la empresa: marketing basado en datos que las personas deciden compartir',
+      fr: 'Site de l’entreprise : un marketing fondé sur les données que chacun choisit de partager',
     },
   },
 ];
@@ -338,7 +411,7 @@ export const familyHref = (f, l, content) =>
   항목 이름만 그 언어로 쓰고, 값에는 lang="ko"를 단다.
 */
 export const COMPANY = {
-  name: { ko: '에이드리븐 주식회사', en: 'A Driven Inc.', ja: 'A Driven Inc.', 'zh-Hans': 'A Driven Inc.' },
+  name: { ko: '에이드리븐 주식회사', en: 'A Driven Inc.', ja: 'A Driven Inc.', 'zh-Hans': 'A Driven Inc.', es: 'A Driven Inc.', fr: 'A Driven Inc.' },
   ceo: '김완림',
   bizNo: '150-87-01606',
   mailOrderNo: '제2022-서울강남-06176호',
@@ -357,6 +430,8 @@ export const COMPANY = {
       en: 'Main-Biz certified (management innovation SME, Korea)',
       ja: 'メインビズ認証（経営革新型中小企業、韓国）',
       'zh-Hans': 'Main-Biz 认证（韩国经营创新型中小企业）',
+      es: 'Certificación Main-Biz (pyme de innovación en gestión, Corea)',
+      fr: 'Certification Main-Biz (PME innovante en gestion, Corée)',
     },
     {
       key: 'innobiz',
@@ -364,6 +439,8 @@ export const COMPANY = {
       en: 'Inno-Biz certified (technology innovation SME, Korea)',
       ja: 'イノビズ認証（技術革新型中小企業、韓国）',
       'zh-Hans': 'Inno-Biz 认证（韩国技术创新型中小企业）',
+      es: 'Certificación Inno-Biz (pyme de innovación tecnológica, Corea)',
+      fr: 'Certification Inno-Biz (PME innovante en technologie, Corée)',
     },
     {
       key: 'iso9001',
@@ -371,6 +448,8 @@ export const COMPANY = {
       en: 'ISO 9001:2015 certified (quality management system)',
       ja: 'ISO 9001:2015認証（品質マネジメントシステム）',
       'zh-Hans': 'ISO 9001:2015 认证（质量管理体系）',
+      es: 'Certificación ISO 9001:2015 (sistema de gestión de la calidad)',
+      fr: 'Certification ISO 9001:2015 (système de management de la qualité)',
       /** 인증 세부. 바닥글에 작은 글씨로, JSON-LD Certification에 그대로. */
       id: 'QSC6320',
       issuer: { ko: '한국국제규격인증원(KIC)', en: 'Korea International Standards Certification (KIC)' },
@@ -385,6 +464,8 @@ export const COMPANY = {
         en: 'ISO 9001:2015 certificate no. QSC6320 · Korea International Standards Certification (KIC) · valid 2 November 2026 to 1 November 2029 · scope: development and service of AI solutions and marketing applications',
         ja: 'ISO 9001:2015 認証番号 QSC6320・韓国国際規格認証院（KIC）・有効期間 2026年11月2日〜2029年11月1日・範囲：AIソリューションおよびマーケティングアプリケーションの開発とサービス',
         'zh-Hans': 'ISO 9001:2015 证书编号 QSC6320 · 韩国国际规格认证院（KIC） · 有效期 2026年11月2日至2029年11月1日 · 范围：AI 解决方案及营销应用的开发与服务',
+        es: 'ISO 9001:2015, certificado n.º QSC6320 · Korea International Standards Certification (KIC) · válido del 2 de noviembre de 2026 al 1 de noviembre de 2029 · alcance: desarrollo y servicio de soluciones de IA y aplicaciones de marketing',
+        fr: 'ISO 9001:2015, certificat n° QSC6320 · Korea International Standards Certification (KIC) · valable du 2 novembre 2026 au 1er novembre 2029 · périmètre : développement et exploitation de solutions d’IA et d’applications marketing',
       },
     },
   ],
@@ -396,4 +477,6 @@ export const COMPANY_UI = {
   en: { info: 'Company information', ceo: 'CEO', bizNo: 'Business registration no.', mailOrderNo: 'Mail-order business reg. no.', address: 'Address', phone: 'Phone', email: 'Contact', ftc: '', certs: 'Certifications' },
   ja: { info: '会社情報', ceo: '代表者', bizNo: '事業者登録番号', mailOrderNo: '通信販売業申告番号', address: '所在地', phone: '電話', email: 'お問い合わせ', ftc: '', certs: '認証' },
   'zh-Hans': { info: '公司信息', ceo: '代表', bizNo: '企业登记号', mailOrderNo: '通信销售业申报号', address: '地址', phone: '电话', email: '咨询', ftc: '', certs: '认证' },
+  es: { info: 'Información de la empresa', ceo: 'Director general', bizNo: 'N.º de registro mercantil (Corea)', mailOrderNo: 'N.º de registro de venta a distancia (Corea)', address: 'Dirección', phone: 'Teléfono', email: 'Contacto', ftc: '', certs: 'Certificaciones' },
+  fr: { info: 'Informations sur l’entreprise', ceo: 'Directeur général', bizNo: 'N° d’immatriculation (Corée)', mailOrderNo: 'N° de déclaration de vente à distance (Corée)', address: 'Adresse', phone: 'Téléphone', email: 'Contact', ftc: '', certs: 'Certifications' },
 };

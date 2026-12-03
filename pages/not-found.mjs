@@ -1,6 +1,7 @@
 /**
  * 404. GitHub Pages는 없는 주소에 루트의 `/404.html`을 그대로 보여 준다(주소는 그대로 남는다).
- * 그래서 링크는 전부 절대 경로이고, 어느 언어에서 왔는지 모르니 네 언어로 한 줄씩 쓴다.
+ * 그래서 링크는 전부 절대 경로이고, 어느 언어에서 왔는지 모르니 사이트의 모든 언어로 한 줄씩 쓴다.
+ * 2026-12-03: 스페인어·프랑스어 줄을 더했다.
  * 색인하지 않는다.
  */
 
@@ -12,6 +13,8 @@ const LINE = {
   en: ['Page not found', 'The address has changed or the page does not exist.', 'Go to the PRISM home page'],
   ja: ['ページが見つかりません', 'アドレスが変わったか、存在しないページです。', 'PRISMのトップへ'],
   'zh-Hans': ['找不到页面', '地址已更改，或该页面不存在。', '前往 PRISM 首页'],
+  es: ['Página no encontrada', 'La dirección ha cambiado o la página no existe.', 'Ir a la página de inicio de PRISM'],
+  fr: ['Page introuvable', 'L’adresse a changé ou la page n’existe pas.', 'Aller à l’accueil de PRISM'],
 };
 
 export function notFoundPage() {

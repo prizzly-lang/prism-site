@@ -28,7 +28,7 @@ import { mkdirSync, writeFileSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { ORIGIN, APPSTORE, PLAYSTORE, APP_ID, ORG, updatedLine, LANGS, LANG_NAME, esc, plain, homeOf, learnPath, worksheetsPath, aboutPath, ANALYTICS, cfBeacon } from './site.mjs';
+import { ORIGIN, APPSTORE, PLAYSTORE, APP_ID, ORG, updatedLine, LANGS, appLang, LANG_NAME, esc, plain, homeOf, learnPath, worksheetsPath, aboutPath, ANALYTICS, cfBeacon } from './site.mjs';
 import { ARTICLES, articlesIn, articlePathOf } from './articles/index.mjs';
 import { articlePage, articleSitemap, articleLlmsSection } from './article-page.mjs';
 import { WS_LANGS, WORKSHEETS, wsPathOf, worksheetPages } from './worksheet-page.mjs';
@@ -62,7 +62,7 @@ const SITE_UPDATED = '2026-11-25';
   `requestAnimationFrame`이 그런 환경에서 제대로 안 돌아 애니메이션이 얼어붙은
   채로 찍히기 때문이다(자세한 경위는 prism 저장소 `docs/SITE-TODO.md` 참고).
 */
-// 영상 길이(초, 반올림). 영상을 바꾸면 ffprobe로 다시 재서 고친다.
+// 영상 길이(초, 반올림). 영상을 바꾸면 ffprobe로 다시 재서 고친다. 게임이 지원하지 않는 사이트 언어(es·fr)는 영어 영상을 쓴다(site.mjs appLang).
 const VIDEO_SEC = { ko: 27, en: 25, ja: 27, 'zh-Hans': 27 };
 
 const L = {
@@ -337,6 +337,143 @@ const L = {
       ['和其他名叫 Prism 的解谜游戏是同一个吗？', '不是。本游戏的正式名称是“PRISM：光线解谜”，由韩国 A Driven Inc.（에이드리븐）开发。App Store ID 为 6803019903，Google Play ID 为 co.adriven.prism。Prism Riddle、Prism - Daily Light Puzzle、Prism Out、Prismlight 等名字相近的光线解谜，是其他公司的其他游戏。'],
     ],
   },
+
+  /*
+    2026-12-03: 스페인어·프랑스어를 더했다. 게임은 두 언어를 지원하지 않아 화면·영상·체험판이 영어로
+    뜬다. 그래서 챕터 이름은 화면의 영어 이름을 두고 설명 앞에 뜻을 붙였고, 언어 절과 영상 설명에서
+    게임이 영어로 보인다는 것을 밝힌다. 사실(1.5 기준)은 ko·en과 같다.
+  */
+  es: {
+    title: 'PRISM: Light Puzzle · Dobla la luz y enciende los cristales',
+    desc: 'Toca y la luz cambia de dirección. Un puzle minimalista con una sola regla. 300 niveles, una única solución en cada uno. Sin anuncios, sin compras integradas, totalmente sin conexión.',
+    tagline: 'Dobla la luz y enciende los cristales',
+    what: 'Un juego de puzles de luz para iPhone, iPad y Android. Pagas una sola vez y los 300 niveles están abiertos desde el principio.',
+    videoPlay: 'Reproducir vídeo',
+    videoPause: 'Pausar vídeo',
+    heroAlt: 'Tablero resuelto: la luz blanca atraviesa un prisma, se separa en rojo y verde y enciende dos cristales',
+    cta: 'Descárgalo en el App Store',
+    ctaAndroid: 'Disponible en Google Play',
+    ctaDemo: 'Prueba primero 14 niveles (en inglés)',
+    ruleH: 'Solo hay una regla',
+    lead: 'Toca una pieza y gira 90°; la luz encuentra al instante un camino nuevo. Cuando todos los cristales reciben a la vez exactamente el color que piden, el tablero queda resuelto. Esa es toda la regla, y no hay manual: los niveles te la enseñan.',
+    videoH: 'En 30 segundos sabes de qué va el juego',
+    videoCap: 'Partida real (el juego aparece en inglés). Sin sonido.',
+    ruleCap: 'El primer nivel. Se resuelve tocando una vez el espejo.',
+    facts: [
+      '<strong>300</strong> puzles en siete capítulos',
+      'Cada puzle tiene <strong>una única solución</strong>',
+      'El mínimo de toques que se muestra es el <strong>mínimo real, demostrado por búsqueda exhaustiva</strong>',
+      'Sin anuncios · sin compras integradas · sin registro',
+      'No usa la red. Totalmente sin conexión',
+    ],
+    stats: [
+      ['300', 'puzles'],
+      ['7', 'capítulos'],
+      ['1', 'solución por tablero'],
+      ['0', 'anuncios · compras · registros'],
+    ],
+    chaptersH: 'Siete capítulos',
+    chaptersLead: 'Los niveles enseñan óptica en orden. Cada capítulo añade una sola pieza nueva. Los nombres aparecen en inglés, como en el juego.',
+    chapters: [
+      ['Reflect', 'Reflejar: un espejo gira la luz 90 grados'],
+      ['Split', 'Dividir: un espejo semitransparente deja pasar la luz y a la vez la refleja'],
+      ['Disperse', 'Dispersar: un prisma separa la luz blanca en rojo, verde y azul'],
+      ['Mix', 'Mezclar: dos haces que coinciden en un cristal forman un color nuevo'],
+      ['Refine', 'Refinar: un filtro deja solo el componente que quieres'],
+      ['Converge', 'Converger: todo lo aprendido se reúne en un mismo tablero'],
+      ['Polarize', 'Polarizar: dos polarizadores con las rayas cruzadas borran la luz'],
+    ],
+    opticsH: 'Óptica de verdad',
+    opticsP: 'El ángulo de reflexión de un espejo, la dispersión en un prisma, la mezcla aditiva de la luz y la luz que desaparece entre dos polarizadores cruzados son física real. Cada capítulo abre una tarjeta del principio que muestra el tablero antes y después de un toque, en dos imágenes una al lado de la otra (en el juego, las tarjetas están en inglés). Está escrita para que la pueda leer un niño de primaria. También explicamos en qué se aparta el juego de la física real.',
+    a11yH: 'Puedes terminarlo aunque te cueste distinguir los colores',
+    a11yP: 'Cada cristal lleva grabado, además del color que pide, una forma. En los colores mezclados, las formas de sus componentes aparecen juntas: un cristal amarillo lleva un triángulo y un cuadrado. Aunque no veas ningún color, puedes resolver los 300 puzles.',
+    a11yMore: [
+      'Puedes elegir el tamaño del texto: normal, grande o muy grande',
+      'Si activas «Reducir movimiento» en el dispositivo, hay menos efectos en pantalla',
+      'Si el toque se desvía un poco, gira la pieza más cercana',
+    ],
+    mixCap: 'Si envías rojo y verde juntos, obtienes amarillo. Por eso el cristal lleva un triángulo y un cuadrado.',
+    glyphs: [['rojo', 'triángulo'], ['verde', 'cuadrado'], ['azul', 'círculo']],
+    langsH: 'El juego, en cuatro idiomas',
+    langsP: 'El juego está en cuatro idiomas: coreano, inglés, japonés y chino simplificado. No está en español: en un dispositivo configurado en español, se muestra en inglés. También puedes elegir el idioma en Ajustes.',
+    faqH: 'Preguntas frecuentes',
+    faq: [
+      ['¿De verdad no tiene anuncios?', 'No tiene. Tampoco compras integradas, registro ni inicio de sesión. Con un solo pago, los 300 puzles están abiertos desde el principio. Si buscabas un juego de puzles sin anuncios, por eso existe este.'],
+      ['¿Funciona sin internet?', 'Sí. No usa la red en absoluto: es un juego totalmente sin conexión. Funciona en un avión, en el metro o donde no haya cobertura. Tu progreso se guarda solo en este dispositivo y no se envía a ningún sitio.'],
+      ['¿Puedo jugar si soy daltónico?', 'Sí. Cada cristal lleva grabado también el color que pide en forma de figura (el rojo es un triángulo; el verde, un cuadrado; el azul, un círculo), así que puedes resolver los 300 tableros sin distinguir ningún color.'],
+      ['¿Cuántos niveles tiene y qué dificultad?', 'Siete capítulos y 300 tableros. Cada tablero tiene una única solución, así que nada se resuelve por suerte, y si te atascas siempre hay un motivo. El mínimo de toques que se muestra es el mínimo real, demostrado por búsqueda exhaustiva.'],
+      ['¿Hay versión para Android?', 'Sí. Está en iOS y en Android, al mismo precio y con los mismos 300 tableros.'],
+      ['¿Cuánto ocupa?', 'Menos de 5 MB, porque no lleva ni un solo archivo de imagen. La luz y las formas de la pantalla se dibujan con código.'],
+      ['¿Se puede usar en clase?', 'Sí. Los siete capítulos tratan uno a uno la reflexión, la división de un haz, la dispersión en un prisma, los colores primarios de la luz, los filtros de color, la espectroscopia y la polarización, y al empezar cada capítulo una tarjeta explica la física real y lo que el juego simplifica. En esta web hay una guía para docentes con el principio de cada capítulo y preguntas para hacer al alumnado.'],
+      ['¿Es el mismo juego que otros puzles llamados Prism?', 'No. El nombre oficial de este juego es «PRISM: Light Puzzle» y lo hace A Driven Inc., una empresa de Corea. Su ID en el App Store es 6803019903 y en Google Play, co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out y Prismlight son otros juegos de puzles de luz, de otras empresas.'],
+    ],
+  },
+
+  fr: {
+    title: 'PRISM: Light Puzzle · Pliez la lumière, éveillez les cristaux',
+    desc: 'Touchez, et la lumière change de direction. Un puzzle minimaliste avec une seule règle. 300 niveaux, une seule solution pour chacun. Sans publicité, sans achats intégrés, entièrement hors ligne.',
+    tagline: 'Pliez la lumière, éveillez les cristaux',
+    what: 'Un jeu de puzzle de lumière pour iPhone, iPad et Android. Un seul achat, et les 300 niveaux sont ouverts dès le départ.',
+    videoPlay: 'Lire la vidéo',
+    videoPause: 'Mettre la vidéo en pause',
+    heroAlt: 'Plateau résolu : la lumière blanche traverse un prisme, se sépare en rouge et en vert et allume deux cristaux',
+    cta: 'Télécharger dans l’App Store',
+    ctaAndroid: 'Disponible sur Google Play',
+    ctaDemo: 'Essayer d’abord 14 niveaux (en anglais)',
+    ruleH: 'Une seule règle',
+    lead: 'Touchez une pièce : elle tourne de 90°, et la lumière trouve aussitôt un nouveau chemin. Quand chaque cristal reçoit en même temps exactement la couleur demandée, le plateau est résolu. C’est la seule règle, et il n’y a pas de mode d’emploi : ce sont les niveaux qui l’enseignent.',
+    videoH: 'Trente secondes pour comprendre le jeu',
+    videoCap: 'Partie réelle (le jeu s’affiche en anglais). Sans son.',
+    ruleCap: 'Le premier niveau. Un seul toucher sur le miroir suffit.',
+    facts: [
+      '<strong>300</strong> puzzles répartis en sept chapitres',
+      'Chaque puzzle a <strong>une seule solution</strong>',
+      'Le nombre minimal de touchers affiché est le <strong>vrai minimum, prouvé par recherche exhaustive</strong>',
+      'Sans publicité · sans achats intégrés · sans inscription',
+      'Aucune connexion réseau. Entièrement hors ligne',
+    ],
+    stats: [
+      ['300', 'puzzles'],
+      ['7', 'chapitres'],
+      ['1', 'solution par plateau'],
+      ['0', 'pub · achats · inscription'],
+    ],
+    chaptersH: 'Sept chapitres',
+    chaptersLead: 'Les niveaux enseignent l’optique dans l’ordre. Chaque chapitre n’introduit qu’une seule nouvelle pièce. Les noms s’affichent en anglais, comme dans le jeu.',
+    chapters: [
+      ['Reflect', 'Réfléchir : un miroir fait tourner la lumière de 90 degrés'],
+      ['Split', 'Diviser : un miroir semi-réfléchissant laisse passer la lumière et la réfléchit en même temps'],
+      ['Disperse', 'Disperser : un prisme sépare la lumière blanche en rouge, vert et bleu'],
+      ['Mix', 'Mélanger : deux faisceaux qui se rejoignent sur un cristal donnent une nouvelle couleur'],
+      ['Refine', 'Affiner : un filtre ne garde que la composante voulue'],
+      ['Converge', 'Converger : tout ce que vous avez appris se retrouve sur un même plateau'],
+      ['Polarize', 'Polariser : deux polariseurs aux rayures croisées font disparaître la lumière'],
+    ],
+    opticsH: 'De la vraie optique',
+    opticsP: 'L’angle de réflexion d’un miroir, la dispersion par un prisme, la synthèse additive des couleurs et la lumière qui disparaît entre deux polariseurs croisés relèvent de la vraie physique. Chaque chapitre ouvre une carte du principe qui montre le plateau avant et après un toucher, en deux images côte à côte (dans le jeu, les cartes sont en anglais). Elle est écrite pour qu’un écolier puisse la lire. Nous indiquons aussi où le jeu s’écarte de la physique réelle.',
+    a11yH: 'Jouable jusqu’au bout, même si vous distinguez mal les couleurs',
+    a11yP: 'Chaque cristal porte aussi la couleur demandée sous forme de symbole. Pour une couleur mélangée, les symboles de ses composantes sont côte à côte : un cristal jaune porte un triangle et un carré. Même sans voir aucune couleur, vous pouvez résoudre les 300 puzzles.',
+    a11yMore: [
+      'La taille du texte se règle sur normal, grand ou très grand',
+      'Si vous activez « Réduire les animations » sur l’appareil, les effets à l’écran sont réduits',
+      'Un toucher un peu à côté fait tout de même tourner la pièce la plus proche',
+    ],
+    mixCap: 'Envoyez du rouge et du vert ensemble, et vous obtenez du jaune. C’est pourquoi le cristal porte à la fois un triangle et un carré.',
+    glyphs: [['rouge', 'triangle'], ['vert', 'carré'], ['bleu', 'cercle']],
+    langsH: 'Le jeu en quatre langues',
+    langsP: 'Le jeu est disponible en quatre langues : coréen, anglais, japonais et chinois simplifié. Il n’existe pas en français : sur un appareil réglé en français, il s’affiche en anglais. Vous pouvez aussi choisir la langue dans les Réglages.',
+    faqH: 'Questions fréquentes',
+    faq: [
+      ['Il n’y a vraiment aucune publicité ?', 'Aucune. Pas d’achats intégrés, pas d’inscription, pas d’identification. Un seul achat ouvre les 300 puzzles dès le départ. Si vous cherchiez un jeu de puzzle sans publicité, c’est pour cela qu’il existe.'],
+      ['Fonctionne-t-il sans Internet ?', 'Oui. Il n’utilise jamais le réseau : c’est un jeu entièrement hors ligne. Il fonctionne en avion, dans le métro, partout où il n’y a pas de signal. Votre progression est enregistrée uniquement sur cet appareil et n’est envoyée nulle part.'],
+      ['Puis-je jouer si je suis daltonien ?', 'Oui. Chaque cristal porte aussi la couleur demandée sous forme de symbole (rouge : triangle, vert : carré, bleu : cercle), si bien que les 300 plateaux peuvent être résolus sans distinguer aucune couleur.'],
+      ['Combien de niveaux, et quelle difficulté ?', 'Sept chapitres, 300 plateaux. Chaque plateau a une seule solution : rien ne se résout par chance, et si vous bloquez, il y a toujours une raison. Le nombre minimal de touchers affiché est le vrai minimum, prouvé par recherche exhaustive.'],
+      ['Existe-t-il une version Android ?', 'Oui. Le jeu est disponible sur iOS et sur Android, au même prix, avec les mêmes 300 plateaux.'],
+      ['Quelle taille fait-il ?', 'Moins de 5 Mo, car il ne contient aucun fichier image. La lumière et les formes à l’écran sont toutes dessinées par le code.'],
+      ['Peut-on l’utiliser en classe ?', 'Oui. Les sept chapitres abordent un à un la réflexion, la séparation d’un faisceau, la dispersion par un prisme, les couleurs primaires de la lumière, les filtres colorés, la spectroscopie et la polarisation, et chaque chapitre s’ouvre sur une carte qui explique la vraie physique et ce que le jeu simplifie. Ce site propose un guide pour les enseignants qui présente le principe de chaque chapitre et une question à poser aux élèves.'],
+      ['Est-ce le même jeu que d’autres puzzles appelés Prism ?', 'Non. Le nom officiel de ce jeu est « PRISM: Light Puzzle », et il est conçu par A Driven Inc., une entreprise coréenne. Son identifiant App Store est 6803019903 et son identifiant Google Play est co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out et Prismlight sont d’autres jeux de puzzle de lumière, créés par d’autres éditeurs.'],
+    ],
+  },
 };
 
 /** 도형 범례. 색은 CSS(glyph--r 등)가 토큰으로 칠한다. 앱의 palette.ts와 같은 색이다. */
@@ -366,6 +503,8 @@ const DESC_LEAD = {
   en: 'PRISM, a light puzzle game.',
   ja: '光のパズルゲームPRISM：鏡とプリズムで光を曲げ、すべての目標を照らします。',
   'zh-Hans': '光线解谜游戏 PRISM：用镜子和棱镜让光拐弯，点亮所有目标。',
+  es: 'PRISM, un juego de puzles de luz: desvía la luz con espejos y prismas para iluminar todos los objetivos.',
+  fr: 'PRISM, un jeu de puzzle de lumière : déviez la lumière avec des miroirs et des prismes pour éclairer toutes les cibles.',
 };
 
 function homePage(lang) {
@@ -429,11 +568,11 @@ function homePage(lang) {
       '@type': 'VideoObject',
       name: t.videoH,
       description: t.videoCap,
-      thumbnailUrl: `${ORIGIN}/media/preview-${lang}.jpg`,
-      contentUrl: `${ORIGIN}/media/preview-${lang}.mp4`,
+      thumbnailUrl: `${ORIGIN}/media/preview-${appLang(lang)}.jpg`,
+      contentUrl: `${ORIGIN}/media/preview-${appLang(lang)}.mp4`,
       uploadDate: '2026-10-27',
-      duration: `PT${VIDEO_SEC[lang]}S`,
-      inLanguage: lang,
+      duration: `PT${VIDEO_SEC[appLang(lang)]}S`,
+      inLanguage: appLang(lang),
     },
   ];
 
@@ -472,7 +611,7 @@ ${t.stats.map(([v, k]) => `          <li><b>${esc(v)}</b><span>${esc(k)}</span><
           방문자에게는 저절로 틀지 않는다. 스크립트가 없으면 기본 컨트롤을 그대로 보인다.
         -->
         <figure class="video-preview">
-          <video src="/media/preview-${lang}.mp4" poster="/media/preview-${lang}.jpg" width="540" height="818" muted loop playsinline preload="metadata" controls></video>
+          <video src="/media/preview-${appLang(lang)}.mp4" poster="/media/preview-${appLang(lang)}.jpg" width="540" height="818" muted loop playsinline preload="metadata" controls></video>
           <button class="video-preview__toggle" type="button" hidden data-play="${esc(t.videoPlay)}" data-pause="${esc(t.videoPause)}"></button>
           <figcaption>${esc(t.videoCap)}</figcaption>
         </figure>

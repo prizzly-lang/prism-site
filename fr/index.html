@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PRISM: Light Puzzle · Pliez la lumière, éveillez les cristaux</title>
+    <meta name="description" content="PRISM, un jeu de puzzle de lumière : déviez la lumière avec des miroirs et des prismes pour éclairer toutes les cibles. Touchez, et la lumière change de direction. Un puzzle minimaliste avec une seule règle. 300 niveaux, une seule solution pour chacun. Sans publicité, sans achats intégrés, entièrement hors ligne." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/fr/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/" />
+    <meta property="og:title" content="PRISM: Light Puzzle · Pliez la lumière, éveillez les cristaux" />
+    <meta property="og:description" content="PRISM, un jeu de puzzle de lumière : déviez la lumière avec des miroirs et des prismes pour éclairer toutes les cibles. Touchez, et la lumière change de direction. Un puzzle minimaliste avec une seule règle. 300 niveaux, une seule solution pour chacun. Sans publicité, sans achats intégrés, entièrement hors ligne." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://prism.adriven.co/fr/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/board-prism.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prism.adriven.co/#website",
+      "name": "PRISM",
+      "alternateName": "PRISM by A Driven",
+      "url": "https://prism.adriven.co/",
+      "inLanguage": [
+        "ko",
+        "en",
+        "ja",
+        "zh-Hans",
+        "es",
+        "fr"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://prism.adriven.co/#app",
+      "name": "PRISM",
+      "sameAs": [
+        "https://apps.apple.com/app/id6803019903",
+        "https://play.google.com/store/apps/details?id=co.adriven.prism"
+      ],
+      "alternateName": [
+        "PRISM: Light Puzzle",
+        "PRISM: Light Puzzle · Pliez la lumière, éveillez les cristaux"
+      ],
+      "description": "Touchez, et la lumière change de direction. Un puzzle minimaliste avec une seule règle. 300 niveaux, une seule solution pour chacun. Sans publicité, sans achats intégrés, entièrement hors ligne.",
+      "url": "https://prism.adriven.co/fr/",
+      "inLanguage": "fr",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "PuzzleGame",
+      "operatingSystem": "iOS 15.0 or later, Android 7.0 or later",
+      "downloadUrl": [
+        "https://apps.apple.com/kr/app/id6803019903",
+        "https://play.google.com/store/apps/details?id=co.adriven.prism"
+      ],
+      "installUrl": [
+        "https://apps.apple.com/kr/app/id6803019903",
+        "https://play.google.com/store/apps/details?id=co.adriven.prism"
+      ],
+      "fileSize": "5MB",
+      "softwareVersion": "1.5",
+      "availableOnDevice": [
+        "iPhone",
+        "iPad",
+        "Android"
+      ],
+      "countriesSupported": "Worldwide",
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "3900",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/kr/app/id6803019903"
+        },
+        {
+          "@type": "Offer",
+          "price": "3900",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock",
+          "url": "https://play.google.com/store/apps/details?id=co.adriven.prism"
+        }
+      ],
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "screenshot": [
+        "https://prism.adriven.co/img/board-prism.png",
+        "https://prism.adriven.co/img/board-rule.png",
+        "https://prism.adriven.co/img/board-mixing.png"
+      ],
+      "featureList": [
+        "300 puzzles répartis en sept chapitres",
+        "Chaque puzzle a une seule solution",
+        "Le nombre minimal de touchers affiché est le vrai minimum, prouvé par recherche exhaustive",
+        "Sans publicité · sans achats intégrés · sans inscription",
+        "Aucune connexion réseau. Entièrement hors ligne"
+      ],
+      "accessibilityFeature": [
+        "highContrastDisplay",
+        "largePrint",
+        "reducedMotion"
+      ],
+      "accessibilityHazard": [
+        "noFlashingHazard",
+        "noMotionSimulationHazard",
+        "noSoundHazard"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "fr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Il n’y a vraiment aucune publicité ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aucune. Pas d’achats intégrés, pas d’inscription, pas d’identification. Un seul achat ouvre les 300 puzzles dès le départ. Si vous cherchiez un jeu de puzzle sans publicité, c’est pour cela qu’il existe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fonctionne-t-il sans Internet ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Il n’utilise jamais le réseau : c’est un jeu entièrement hors ligne. Il fonctionne en avion, dans le métro, partout où il n’y a pas de signal. Votre progression est enregistrée uniquement sur cet appareil et n’est envoyée nulle part."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je jouer si je suis daltonien ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Chaque cristal porte aussi la couleur demandée sous forme de symbole (rouge : triangle, vert : carré, bleu : cercle), si bien que les 300 plateaux peuvent être résolus sans distinguer aucune couleur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de niveaux, et quelle difficulté ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sept chapitres, 300 plateaux. Chaque plateau a une seule solution : rien ne se résout par chance, et si vous bloquez, il y a toujours une raison. Le nombre minimal de touchers affiché est le vrai minimum, prouvé par recherche exhaustive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Existe-t-il une version Android ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Le jeu est disponible sur iOS et sur Android, au même prix, avec les mêmes 300 plateaux."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle taille fait-il ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Moins de 5 Mo, car il ne contient aucun fichier image. La lumière et les formes à l’écran sont toutes dessinées par le code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Peut-on l’utiliser en classe ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Les sept chapitres abordent un à un la réflexion, la séparation d’un faisceau, la dispersion par un prisme, les couleurs primaires de la lumière, les filtres colorés, la spectroscopie et la polarisation, et chaque chapitre s’ouvre sur une carte qui explique la vraie physique et ce que le jeu simplifie. Ce site propose un guide pour les enseignants qui présente le principe de chaque chapitre et une question à poser aux élèves."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Est-ce le même jeu que d’autres puzzles appelés Prism ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Le nom officiel de ce jeu est « PRISM: Light Puzzle », et il est conçu par A Driven Inc., une entreprise coréenne. Son identifiant App Store est 6803019903 et son identifiant Google Play est co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out et Prismlight sont d’autres jeux de puzzle de lumière, créés par d’autres éditeurs."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "Trente secondes pour comprendre le jeu",
+      "description": "Partie réelle (le jeu s’affiche en anglais). Sans son.",
+      "thumbnailUrl": "https://prism.adriven.co/media/preview-en.jpg",
+      "contentUrl": "https://prism.adriven.co/media/preview-en.mp4",
+      "uploadDate": "2026-10-27",
+      "duration": "PT25S",
+      "inLanguage": "en"
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu principal</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/fr/" aria-current="page">PRISM</a>
+        <nav class="site-nav" aria-label="Menu principal">
+          <ul>
+          <li><a href="/fr/learn/">Apprendre</a></li>
+          <li><a href="/fr/worksheets/">Fiches</a></li>
+          <li><a href="/fr/daily/">Énigme du jour</a></li>
+          <li><a href="/play/">Jouer</a></li>
+          <li><a href="/fr/" aria-current="page">Appli</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Langue"><ul><li><a href="/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" aria-current="true">Français</a></li></ul></nav>
+      </div>
+    </header>
+    <main id="main" class="page" tabindex="-1">
+      <header class="hero">
+        <img class="hero__board" src="/img/board-prism.png" alt="Plateau résolu : la lumière blanche traverse un prisme, se sépare en rouge et en vert et allume deux cristaux" width="720" height="720" />
+        <h1>PRISM</h1>
+        <p class="tagline">Pliez la lumière, éveillez les cristaux</p>
+        <p class="hero__what">Un jeu de puzzle de lumière pour iPhone, iPad et Android. Un seul achat, et les 300 niveaux sont ouverts dès le départ.</p>
+        <p class="store-links">
+          <a class="button" href="https://apps.apple.com/kr/app/id6803019903?pt=125735609&ct=site-fr-home-top&mt=8">Télécharger dans l’App Store</a>
+          <a class="button button--secondary" href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-fr-home-top">Disponible sur Google Play</a>
+        </p>
+        <!--
+          체험판 링크. 설치도 결제도 없이 브라우저에서 바로 돌아간다. 스토어 버튼 아래에
+          밑줄 링크로 둔다. 살 사람의 길이 먼저 보여야 하고, 체험판은 그 길을 지나친 사람에게만 필요하다.
+        -->
+        <p class="hero__demo"><a href="/play/">Essayer d’abord 14 niveaux (en anglais)</a></p>
+        <!-- 숫자 넷으로 제품 전체를 말한다. 답변 엔진이 인용할 때 집는 것도 이 숫자들이다. -->
+        <ul class="stats">
+          <li><b>300</b><span>puzzles</span></li>
+          <li><b>7</b><span>chapitres</span></li>
+          <li><b>1</b><span>solution par plateau</span></li>
+          <li><b>0</b><span>pub · achats · inscription</span></li>
+        </ul>
+      </header>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>Trente secondes pour comprendre le jeu</h2>
+        <!--
+          영상: 소리 없이 저절로 돌지만 멈출 수 있어야 한다(WCAG 2.2.2). 「동작 줄이기」를 켠
+          방문자에게는 저절로 틀지 않는다. 스크립트가 없으면 기본 컨트롤을 그대로 보인다.
+        -->
+        <figure class="video-preview">
+          <video src="/media/preview-en.mp4" poster="/media/preview-en.jpg" width="540" height="818" muted loop playsinline preload="metadata" controls></video>
+          <button class="video-preview__toggle" type="button" hidden data-play="Lire la vidéo" data-pause="Mettre la vidéo en pause"></button>
+          <figcaption>Partie réelle (le jeu s’affiche en anglais). Sans son.</figcaption>
+        </figure>
+        <script>
+          (function () {
+            var f = document.currentScript.previousElementSibling;
+            var v = f.querySelector('video');
+            var b = f.querySelector('button');
+            var label = function () { b.textContent = v.paused ? b.dataset.play : b.dataset.pause; };
+            v.removeAttribute('controls');
+            b.hidden = false;
+            b.onclick = function () { v.paused ? v.play() : v.pause(); };
+            v.onplay = v.onpause = label;
+            label();
+            if (!matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(label);
+          })();
+        </script>
+      </section>
+
+      <section class="section">
+        <h2>Une seule règle</h2>
+        <p class="lead">Touchez une pièce : elle tourne de 90°, et la lumière trouve aussitôt un nouveau chemin. Quand chaque cristal reçoit en même temps exactement la couleur demandée, le plateau est résolu. C’est la seule règle, et il n’y a pas de mode d’emploi : ce sont les niveaux qui l’enseignent.</p>
+        <figure class="board-figure">
+          <img src="/img/board-rule.png" alt="Le premier niveau. Un seul toucher sur le miroir suffit." width="720" height="720" loading="lazy" />
+          <figcaption>Le premier niveau. Un seul toucher sur le miroir suffit.</figcaption>
+        </figure>
+        <ul class="facts">
+          <li><strong>300</strong> puzzles répartis en sept chapitres</li>
+          <li>Chaque puzzle a <strong>une seule solution</strong></li>
+          <li>Le nombre minimal de touchers affiché est le <strong>vrai minimum, prouvé par recherche exhaustive</strong></li>
+          <li>Sans publicité · sans achats intégrés · sans inscription</li>
+          <li>Aucune connexion réseau. Entièrement hors ligne</li>
+        </ul>
+      </section>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>Sept chapitres</h2>
+        <p>Les niveaux enseignent l’optique dans l’ordre. Chaque chapitre n’introduit qu’une seule nouvelle pièce. Les noms s’affichent en anglais, comme dans le jeu.</p>
+        <ol class="chapters">
+          <li class="chapter chapter--1"><span class="chapter__num">I</span><strong class="chapter__name">Reflect</strong><span class="chapter__desc">Réfléchir : un miroir fait tourner la lumière de 90 degrés</span></li>
+          <li class="chapter chapter--2"><span class="chapter__num">II</span><strong class="chapter__name">Split</strong><span class="chapter__desc">Diviser : un miroir semi-réfléchissant laisse passer la lumière et la réfléchit en même temps</span></li>
+          <li class="chapter chapter--3"><span class="chapter__num">III</span><strong class="chapter__name">Disperse</strong><span class="chapter__desc">Disperser : un prisme sépare la lumière blanche en rouge, vert et bleu</span></li>
+          <li class="chapter chapter--4"><span class="chapter__num">IV</span><strong class="chapter__name">Mix</strong><span class="chapter__desc">Mélanger : deux faisceaux qui se rejoignent sur un cristal donnent une nouvelle couleur</span></li>
+          <li class="chapter chapter--5"><span class="chapter__num">V</span><strong class="chapter__name">Refine</strong><span class="chapter__desc">Affiner : un filtre ne garde que la composante voulue</span></li>
+          <li class="chapter chapter--6"><span class="chapter__num">VI</span><strong class="chapter__name">Converge</strong><span class="chapter__desc">Converger : tout ce que vous avez appris se retrouve sur un même plateau</span></li>
+          <li class="chapter chapter--7"><span class="chapter__num">VII</span><strong class="chapter__name">Polarize</strong><span class="chapter__desc">Polariser : deux polariseurs aux rayures croisées font disparaître la lumière</span></li>
+        </ol>
+      </section>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>De la vraie optique</h2>
+        <p>L’angle de réflexion d’un miroir, la dispersion par un prisme, la synthèse additive des couleurs et la lumière qui disparaît entre deux polariseurs croisés relèvent de la vraie physique. Chaque chapitre ouvre une carte du principe qui montre le plateau avant et après un toucher, en deux images côte à côte (dans le jeu, les cartes sont en anglais). Elle est écrite pour qu’un écolier puisse la lire. Nous indiquons aussi où le jeu s’écarte de la physique réelle.</p>
+      </section>
+
+      <section class="section">
+        <h2>Jouable jusqu’au bout, même si vous distinguez mal les couleurs</h2>
+        <p>Chaque cristal porte aussi la couleur demandée sous forme de symbole. Pour une couleur mélangée, les symboles de ses composantes sont côte à côte : un cristal jaune porte un triangle et un carré. Même sans voir aucune couleur, vous pouvez résoudre les 300 puzzles.</p>
+        <ul class="shape-legend">
+          <li><svg class="glyph glyph--r" viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,3 18,17 2,17" /></svg>rouge = triangle</li>
+          <li><svg class="glyph glyph--g" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2" /></svg>vert = carré</li>
+          <li><svg class="glyph glyph--b" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" /></svg>bleu = cercle</li>
+        </ul>
+        <figure class="board-figure">
+          <img src="/img/board-mixing.png" alt="Envoyez du rouge et du vert ensemble, et vous obtenez du jaune. C’est pourquoi le cristal porte à la fois un triangle et un carré." width="720" height="720" loading="lazy" />
+          <figcaption>Envoyez du rouge et du vert ensemble, et vous obtenez du jaune. C’est pourquoi le cristal porte à la fois un triangle et un carré.</figcaption>
+        </figure>
+        <ul class="facts">
+          <li>La taille du texte se règle sur normal, grand ou très grand</li>
+          <li>Si vous activez « Réduire les animations » sur l’appareil, les effets à l’écran sont réduits</li>
+          <li>Un toucher un peu à côté fait tout de même tourner la pièce la plus proche</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Le jeu en quatre langues</h2>
+        <p>Le jeu est disponible en quatre langues : coréen, anglais, japonais et chinois simplifié. Il n’existe pas en français : sur un appareil réglé en français, il s’affiche en anglais. Vous pouvez aussi choisir la langue dans les Réglages.</p>
+      </section>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>Questions fréquentes</h2>
+        <!-- 접어 둔다. 첫 문답만 열어 무엇이 접혀 있는지 보이게 한다. 답은 DOM에 그대로 있다. -->
+        <div><details class="disclosure" open><summary>Il n’y a vraiment aucune publicité ?</summary><div class="disclosure__body"><p>Aucune. Pas d’achats intégrés, pas d’inscription, pas d’identification. Un seul achat ouvre les 300 puzzles dès le départ. Si vous cherchiez un jeu de puzzle sans publicité, c’est pour cela qu’il existe.</p></div></details><details class="disclosure"><summary>Fonctionne-t-il sans Internet ?</summary><div class="disclosure__body"><p>Oui. Il n’utilise jamais le réseau : c’est un jeu entièrement hors ligne. Il fonctionne en avion, dans le métro, partout où il n’y a pas de signal. Votre progression est enregistrée uniquement sur cet appareil et n’est envoyée nulle part.</p></div></details><details class="disclosure"><summary>Puis-je jouer si je suis daltonien ?</summary><div class="disclosure__body"><p>Oui. Chaque cristal porte aussi la couleur demandée sous forme de symbole (rouge : triangle, vert : carré, bleu : cercle), si bien que les 300 plateaux peuvent être résolus sans distinguer aucune couleur.</p></div></details><details class="disclosure"><summary>Combien de niveaux, et quelle difficulté ?</summary><div class="disclosure__body"><p>Sept chapitres, 300 plateaux. Chaque plateau a une seule solution : rien ne se résout par chance, et si vous bloquez, il y a toujours une raison. Le nombre minimal de touchers affiché est le vrai minimum, prouvé par recherche exhaustive.</p></div></details><details class="disclosure"><summary>Existe-t-il une version Android ?</summary><div class="disclosure__body"><p>Oui. Le jeu est disponible sur iOS et sur Android, au même prix, avec les mêmes 300 plateaux.</p></div></details><details class="disclosure"><summary>Quelle taille fait-il ?</summary><div class="disclosure__body"><p>Moins de 5 Mo, car il ne contient aucun fichier image. La lumière et les formes à l’écran sont toutes dessinées par le code.</p></div></details><details class="disclosure"><summary>Peut-on l’utiliser en classe ?</summary><div class="disclosure__body"><p>Oui. Les sept chapitres abordent un à un la réflexion, la séparation d’un faisceau, la dispersion par un prisme, les couleurs primaires de la lumière, les filtres colorés, la spectroscopie et la polarisation, et chaque chapitre s’ouvre sur une carte qui explique la vraie physique et ce que le jeu simplifie. Ce site propose un guide pour les enseignants qui présente le principe de chaque chapitre et une question à poser aux élèves.</p></div></details><details class="disclosure"><summary>Est-ce le même jeu que d’autres puzzles appelés Prism ?</summary><div class="disclosure__body"><p>Non. Le nom officiel de ce jeu est « PRISM: Light Puzzle », et il est conçu par A Driven Inc., une entreprise coréenne. Son identifiant App Store est 6803019903 et son identifiant Google Play est co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out et Prismlight sont d’autres jeux de puzzle de lumière, créés par d’autres éditeurs.</p></div></details></div>
+      </section>
+
+      <section class="closer">
+        <p class="closer__line">Pliez la lumière, éveillez les cristaux</p>
+        <p class="store-links store-links--lg">
+          <a class="button" href="https://apps.apple.com/kr/app/id6803019903?pt=125735609&ct=site-fr-home-end&mt=8">Télécharger dans l’App Store</a>
+          <a class="button button--secondary" href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-fr-home-end">Disponible sur Google Play</a>
+        </p>
+        <p class="page-head__date">Dernière mise à jour <time datetime="2026-11-25">25 novembre 2026</time> · A Driven Inc.</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/fr/learn/">Apprendre</a></li><li><a href="/fr/worksheets/">Fiches</a></li><li><a href="/fr/daily/">Énigme du jour</a></li><li><a href="/play/">Jouer</a></li><li><a href="https://apps.apple.com/kr/app/id6803019903?pt=125735609&ct=site-fr-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-fr-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="À lire">
+            <h2>À lire</h2>
+            <ul><li><a href="/fr/optics/">Apprendre la lumière avec un jeu de puzzle : les sept chapitres de PRISM</a></li><li><a href="/fr/teach-reflection/">Réflexion de la lumière : séance de 20 minutes</a></li><li><a href="/fr/proven-unique/">Je n’ai pas construit les niveaux à la main</a></li><li><a href="/fr/light-beam-games/">Jeux de lumière comme Lazors</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/fr/about/">À propos d’A Driven</a></li><li><a href="/fr/support.html">Assistance et contact</a></li><li><a href="/fr/privacy.html">Politique de confidentialité</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="Sites de la famille A Driven">
+          <h2>Sites de la famille A Driven</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(en coréen uniquement)</span><span class="family__desc">Fiches de calcul gratuites, nouvelles à chaque fois et adaptées à chaque enfant, du CP au CM2 et en 6e</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(en coréen uniquement)</span><span class="family__desc">Une appli simple de tampons d’habitudes, sans inscription</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">Carte des temples de Corée, check-ins et pèlerinages (en anglais)</span><span class="family__host">templo.kr</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">Site de l’entreprise : un marketing fondé sur les données que chacun choisit de partager</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="Informations sur l’entreprise">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>Directeur général</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>N° d’immatriculation (Corée)</dt><dd>150-87-01606</dd></div><div><dt>N° de déclaration de vente à distance (Corée)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>Adresse</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>Téléphone</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>Contact</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="Certifications"><li>Certification Main-Biz (PME innovante en gestion, Corée)</li><li>Certification Inno-Biz (PME innovante en technologie, Corée)</li><li>Certification ISO 9001:2015 (système de management de la qualité)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015, certificat n° QSC6320 · Korea International Standards Certification (KIC) · valable du 2 novembre 2026 au 1er novembre 2029 · périmètre : développement et exploitation de solutions d’IA et d’applications marketing</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

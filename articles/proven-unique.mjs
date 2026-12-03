@@ -10,6 +10,8 @@
  * 이 글의 독자는 개발자 커뮤니티고 그 커뮤니티는 두 언어에 있다. 일본어·중국어
  * 커뮤니티에 올릴 계획이 생기면 그때 번역한다. 미리 하지 않는다.
  *
+ * 2026-12-03: 스페인어·프랑스어를 더했다(요청에 따라). 한국어판 구조를 따랐고, 챕터 이름은 게임 화면의 영어 이름(Reflect 등)에 뜻을 괄호로 붙였다. 그림은 없다.
+ *
  * 본문에 적힌 사실은 전부 코드에서 확인한 것이다. 근거 파일을 각 절에 적어뒀다.
  * 숫자가 바뀌면 `prism` 저장소의 `tools/level-stats.ts`를 다시 돌려 고친다.
  */
@@ -294,13 +296,275 @@ for (let state = 0; state < total; state++) {
       ],
     ],
   },
+
+  es: {
+    title: 'No diseñé a mano los tableros del puzle',
+    desc: 'Los niveles de PRISM se generan hacia atrás a partir de la solución. Un tablero solo se publica después de demostrar por búsqueda exhaustiva que tiene exactamente una solución, y el número mínimo de toques que se muestra es el mínimo real, calculado con búsqueda en anchura.',
+    lead: 'Lo más caro de hacer un juego de puzles no es diseñar el tablero, sino <strong>comprobar que ese tablero de verdad tiene solución</strong>. Con 240 tableros, no es algo que pueda hacer una persona. Así que le di la vuelta al orden.',
+    dateLabel: '22 de septiembre de 2026',
+    update: 'Añadido (12 de noviembre de 2026): la versión 1.5 incorporó un séptimo capítulo, «Polarize» (polarización), con 60 tableros más, así que ahora hay 300. Los nuevos pasaron por el mismo generador y las mismas comprobaciones. Lo que sigue es el registro de cómo se hicieron los primeros 240.',
+    body: [
+      ['h2', 'El problema: lo que se hace a mano no se puede verificar'],
+      [
+        'p',
+        'PRISM tiene una sola regla. Al tocar una pieza, gira 90 grados y la luz encuentra al instante un nuevo camino. Si todos los cristales reciben a la vez exactamente el color que piden, el tablero queda resuelto.',
+      ],
+      [
+        'p',
+        'Que la regla sea sencilla no significa que diseñar tableros sea fácil. Para comprobar si unas piezas colocadas a mano «tienen solución», una persona tiene que acabar resolviéndolas ella misma, y si no lo consigue, no hay forma de saber si el tablero es <em>difícil</em> o <em>imposible</em>. Así no se pueden hacer 240 tableros.',
+      ],
+
+      ['h2', 'Darle la vuelta: empezar por la solución'],
+      [
+        'p',
+        'Usé el enfoque habitual de los generadores de puzles de rotación. En lugar de construir un tablero y buscar su solución, <strong>primero se construye la solución y luego se desordena.</strong>',
+      ],
+      [
+        'ol',
+        [
+          'Se colocan las fuentes de luz y las piezas, y se deja correr la luz.',
+          'Se pone un cristal de ese color <strong>allí donde la luz llega de verdad</strong>. En ese momento, el estado resuelto queda completo por construcción.',
+          'Se desordena girando las piezas hacia atrás tantas veces como el número de toques objetivo.',
+        ],
+      ],
+      [
+        'p',
+        'Así <strong>no puede existir un nivel sin solución</strong>, porque se partió de la solución. Deshacer los giros del desorden es, precisamente, la solución.',
+      ],
+
+      ['h2', '«Tiene solución» no basta'],
+      [
+        'p',
+        'Si te paras ahí, salen muchos puzles malos, porque se cuelan tableros que tienen solución pero <strong>más de una</strong>. Si hay dos soluciones, la lógica no permite descartar opciones, y acabas acertando a base de girar piezas al azar.',
+      ],
+      [
+        'p',
+        'Por eso cada candidato se revisa de forma exhaustiva. Se prueban <strong>todas las combinaciones</strong> de las piezas que pueden girar y se cuenta cuántos estados resueltos hay. Si no es exactamente 1, el candidato se descarta.',
+      ],
+      [
+        'pre',
+        `let total = 1;
+for (let i = 0; i < n; i++) {
+  total *= radix[i];          // multiplica el número de giros posibles de cada pieza
+  if (total > maxStates) return null;
+}
+for (let state = 0; state < total; state++) {
+  // traduce state al giro de cada pieza y
+  if (tracer.isSolved(scratch)) count++;
+}`,
+      ],
+      [
+        'p',
+        'Si el espacio de estados supera los 200.000, se deja de contar y <strong>ese candidato también se descarta.</strong> Nada pasa con un «seguramente es única». Un tablero que no se ha podido demostrar no se publica.',
+      ],
+      [
+        'p',
+        'Esta comprobación tuvo un efecto secundario que no esperaba: <strong>elimina automáticamente las piezas que no hacen nada.</strong> Una pieza a la que no llega la luz da el mismo resultado la gires como la gires. Entonces los estados resueltos se multiplican por su número de giros, hay 2 soluciones o más y el tablero queda descartado. Todas las piezas giratorias que ves en pantalla se usan sí o sí.',
+      ],
+
+      ['h2', 'El número mínimo de toques no es una estimación'],
+      [
+        'p',
+        'Cada nivel muestra un número mínimo de toques. Si lo resuelves dentro de ese número, consigues «Perfect» (perfecto). Ese valor no es un objetivo aproximado, sino <strong>el mínimo real</strong>.',
+      ],
+      [
+        'p',
+        'Aquí vuelve a trabajar el hecho de que la solución sea única. Si solo hay una solución, la suma de «cuántos giros más necesita cada pieza para llegar a la solución» es exactamente el número mínimo de toques. Por eso el generador no tiene que <em>estimar</em> ese número: lo puede <strong>fijar</strong>. Basta con elegir un objetivo y girar hacia atrás justo esa cantidad.',
+      ],
+      [
+        'p',
+        'Y luego <strong>se comprueba de forma independiente</strong> que el valor fijado es correcto. El tablero desordenado se resuelve desde cero con búsqueda en anchura y, si la longitud más corta encontrada no coincide con el valor fijado, el candidato se descarta. Si el generador tiene un error, aquí salta.',
+      ],
+
+      ['h2', 'La mayoría se descarta'],
+      [
+        'p',
+        'Pasar la demostración no sirve de nada si el tablero no es divertido. Por eso hay más filtros de calidad. Se descartan los tableros demasiado fáciles, los que ya empiezan resueltos, los que tienen pocos cristales, aquellos en los que la luz no cambia de dirección ni una vez y aquellos en los que no llega a ocurrir el fenómeno que quiere enseñar el capítulo (dispersión, mezcla de colores).',
+      ],
+      [
+        'p',
+        'La tasa de aprobados es baja. En los últimos capítulos hay más piezas, escasean las casillas vacías por donde puede pasar la luz y colocar los cristales se lleva la mayoría de los intentos. <strong>Completar los 45 tableros del capítulo 6 requiere del orden de un millón de intentos.</strong> Es un script que se ejecuta una vez al preparar cada versión, así que importa más el resultado que el tiempo.',
+      ],
+      [
+        'p',
+        'El generador cuenta y muestra cuántos candidatos ha descartado cada filtro, porque es la única base que hay para ajustar la configuración de cada capítulo.',
+      ],
+
+      ['h2', 'Se vuelve a demostrar sobre lo publicado'],
+      [
+        'p',
+        'Que el generador haya funcionado bien y que <strong>el archivo que se ha publicado sea correcto</strong> son dos hechos distintos. Por eso las mismas comprobaciones se repiten sobre los datos finales de los niveles. En cada commit se verifican tres cosas en los 240 tableros: si tiene solución, si al tocar siguiendo el camino que da el solucionador se resuelve de verdad, y si la solución es exactamente una.',
+      ],
+      [
+        'p',
+        'Por no tener esta prueba, una vez hubo un accidente. Una mejora de <em>renderizado</em> que cortaba el rayo un poco antes de las piezas que absorben la luz hizo que los extremos de los segmentos de luz dejaran de ser números enteros, y el filtro del generador decidía «¿ha llegado aquí la luz?» según si el extremo era entero. Desde ese momento, todos los niveles con paredes quedaban descartados. Aun así, todas las pruebas seguían en verde, <strong>porque solo verificaban los resultados ya guardados y no las reglas de generación.</strong>',
+      ],
+      [
+        'p',
+        'Ahora la llegada de la luz no se decide por las coordenadas del extremo, sino por <strong>la posición y la dirección de avance</strong>. Ya da igual lo corto que el renderizado dibuje el rayo.',
+      ],
+
+      ['h2', 'El resultado'],
+      [
+        'p',
+        '240 tableros en 6 capítulos. El número mínimo de toques medio crece de forma monótona de un capítulo al siguiente.',
+      ],
+      [
+        'table',
+        [
+          ['Capítulo', 'Tableros', 'Mínimo de toques', 'Media'],
+          ['I «Reflect» (reflexión)', '14', '1–4', '2,6'],
+          ['II «Split» (división)', '32', '1–6', '3,7'],
+          ['III «Disperse» (dispersión)', '44', '1–8', '5,1'],
+          ['IV «Mix» (mezcla)', '52', '1–8', '5,7'],
+          ['V «Refine» (filtrado)', '53', '1–11', '7,2'],
+          ['VI «Converge» (convergencia)', '45', '2–11', '8,3'],
+        ],
+      ],
+      [
+        'p',
+        'Para quien juega, todo esto significa una sola cosa: <strong>si te atascas, siempre hay un motivo.</strong> Ningún tablero se resuelve por suerte, y el número de toques que se muestra se puede alcanzar de verdad. Si hay un tablero que no consigues resolver, no es un error del juego, sino una lógica que todavía no has visto.',
+      ],
+    ],
+  },
+
+  fr: {
+    title: 'Je n’ai pas construit les niveaux à la main',
+    desc: 'Les niveaux de PRISM sont générés à rebours à partir de la solution. Un plateau n’est publié qu’une fois prouvé, par recherche exhaustive, qu’il a exactement une solution, et le nombre minimal de touches affiché est le vrai minimum, calculé par un parcours en largeur.',
+    lead: 'Le plus coûteux, quand on fait un jeu de réflexion, n’est pas de dessiner le plateau, mais de <strong>vérifier que ce plateau a vraiment une solution</strong>. Avec 240 plateaux, ce n’est pas à la portée d’une personne. Alors j’ai inversé l’ordre.',
+    dateLabel: '22 septembre 2026',
+    update: 'Ajout (12 novembre 2026) : la version 1.5 a ajouté un septième chapitre, « Polarize » (polarisation), avec 60 plateaux de plus ; il y en a donc 300 aujourd’hui. Les nouveaux sont passés par le même générateur et les mêmes contrôles. Ce qui suit raconte la fabrication des 240 premiers.',
+    body: [
+      ['h2', 'Le problème : ce qui est fait à la main ne se vérifie pas'],
+      [
+        'p',
+        'PRISM n’a qu’une règle. Touchez une pièce : elle tourne de 90 degrés et la lumière trouve aussitôt un nouveau chemin. Quand tous les cristaux reçoivent en même temps exactement la couleur demandée, le plateau est résolu.',
+      ],
+      [
+        'p',
+        'Une règle simple ne rend pas les plateaux faciles à concevoir. Pour vérifier qu’une disposition de pièces « a une solution », il faut finir par la résoudre soi-même, et en cas d’échec, impossible de savoir si le plateau est <em>difficile</em> ou <em>impossible</em>. On ne peut pas faire 240 plateaux comme ça.',
+      ],
+
+      ['h2', 'Inverser : partir de la solution'],
+      [
+        'p',
+        'J’ai utilisé l’approche classique des générateurs de casse-têtes à rotation. Au lieu de construire un plateau puis d’en chercher la solution, <strong>on construit d’abord la solution, puis on la mélange.</strong>',
+      ],
+      [
+        'ol',
+        [
+          'On place les sources de lumière et les pièces, et on laisse la lumière se propager.',
+          'On pose un cristal de cette couleur <strong>là où la lumière arrive réellement</strong>. À cet instant, l’état résolu est complet par construction.',
+          'On mélange en faisant tourner les pièces à rebours autant de fois que le nombre de touches visé.',
+        ],
+      ],
+      [
+        'p',
+        'De cette façon, <strong>un niveau sans solution ne peut pas exister</strong>, puisqu’on est parti de la solution. Annuler les rotations du mélange, c’est justement la solution.',
+      ],
+
+      ['h2', '« A une solution » ne suffit pas'],
+      [
+        'p',
+        'S’arrêter là donne beaucoup de mauvais casse-têtes, car il s’y glisse des plateaux qui ont une solution, mais <strong>plusieurs</strong>. Avec deux solutions, la logique ne permet plus de trancher, et on finit par tomber sur la réponse en tournant les pièces au hasard.',
+      ],
+      [
+        'p',
+        'Chaque candidat est donc examiné de façon exhaustive. On essaie <strong>toutes les combinaisons</strong> des pièces orientables et on compte les états résolus. Si ce n’est pas exactement 1, le candidat est rejeté.',
+      ],
+      [
+        'pre',
+        `let total = 1;
+for (let i = 0; i < n; i++) {
+  total *= radix[i];          // multiplie le nombre d'orientations de chaque pièce
+  if (total > maxStates) return null;
+}
+for (let state = 0; state < total; state++) {
+  // décode state en orientation de chaque pièce, puis
+  if (tracer.isSolved(scratch)) count++;
+}`,
+      ],
+      [
+        'p',
+        'Si l’espace des états dépasse 200 000, on renonce à compter et <strong>ce candidat est rejeté lui aussi.</strong> Rien ne passe avec un « elle est sans doute unique ». Un plateau qui n’a pas pu être prouvé n’est pas publié.',
+      ],
+      [
+        'p',
+        'Ce contrôle a eu un effet secondaire imprévu : <strong>il élimine automatiquement les pièces inutiles.</strong> Une pièce que la lumière n’atteint pas donne le même résultat quelle que soit son orientation. Les états résolus sont alors multipliés par son nombre d’orientations, il y a 2 solutions ou plus, et le plateau est éliminé. Toutes les pièces orientables visibles à l’écran servent forcément.',
+      ],
+
+      ['h2', 'Le nombre minimal de touches n’est pas une estimation'],
+      [
+        'p',
+        'Chaque niveau affiche un nombre minimal de touches. Le résoudre dans cette limite donne « Perfect » (parfait). Cette valeur n’est pas un objectif approximatif, c’est <strong>le vrai minimum</strong>.',
+      ],
+      [
+        'p',
+        'L’unicité de la solution sert encore ici. S’il n’y a qu’une solution, la somme de « combien de rotations il reste à chaque pièce pour atteindre la solution » est exactement le nombre minimal de touches. Le générateur n’a donc pas à <em>estimer</em> ce nombre : il peut le <strong>fixer</strong>. Il suffit de choisir une cible et de tourner à rebours d’autant.',
+      ],
+      [
+        'p',
+        'Ensuite, <strong>on vérifie ce choix de façon indépendante.</strong> Le plateau mélangé est résolu depuis zéro par un parcours en largeur, et si la longueur la plus courte trouvée diffère de la valeur fixée, le candidat est rejeté. Si le générateur a un bogue, c’est ici qu’il apparaît.',
+      ],
+
+      ['h2', 'La plupart sont rejetés'],
+      [
+        'p',
+        'Passer la preuve ne sert à rien si le plateau n’est pas amusant. D’autres filtres de qualité s’ajoutent donc. Sont éliminés les plateaux trop faciles, ceux qui sont déjà résolus au départ, ceux qui ont trop peu de cristaux, ceux où la lumière ne change jamais de direction et ceux où le phénomène que le chapitre veut enseigner (dispersion, mélange des couleurs) ne se produit pas réellement.',
+      ],
+      [
+        'p',
+        'Le taux de réussite est faible. Dans les derniers chapitres, il y a plus de pièces, les cases vides où la lumière peut passer se font rares et le placement des cristaux absorbe la plupart des essais. <strong>Remplir les 45 plateaux du chapitre 6 demande de l’ordre d’un million d’essais.</strong> C’est un script lancé une fois lors de la préparation d’une version : le résultat compte plus que le temps.',
+      ],
+      [
+        'p',
+        'Le générateur compte et affiche combien de candidats chaque filtre a rejetés, car c’est la seule base dont on dispose pour régler les paramètres d’un chapitre.',
+      ],
+
+      ['h2', 'On refait la preuve sur ce qui est publié'],
+      [
+        'p',
+        'Que le générateur ait bien fonctionné et que <strong>le fichier réellement publié soit correct</strong> sont deux faits différents. Les mêmes contrôles sont donc refaits sur les données finales des niveaux. À chaque commit, on vérifie trois choses sur les 240 plateaux : a-t-il une solution, le chemin donné par le solveur résout-il vraiment le plateau quand on le suit, et la solution est-elle unique.',
+      ],
+      [
+        'p',
+        'L’absence de ce test a causé un incident une fois. Une amélioration du <em>rendu</em>, qui arrêtait le rayon un peu avant les pièces absorbantes, a rendu non entières les extrémités des segments de lumière, alors que le filtre du générateur décidait « la lumière est-elle arrivée ici ? » en regardant si l’extrémité était entière. À partir de là, tous les niveaux comportant un mur étaient rejetés. Pourtant, tous les tests restaient au vert, <strong>parce qu’ils vérifiaient seulement les résultats déjà enregistrés, jamais les règles de génération.</strong>',
+      ],
+      [
+        'p',
+        'Aujourd’hui, l’arrivée de la lumière se décide non plus par les coordonnées de l’extrémité, mais par <strong>la position et la direction de propagation</strong>. Peu importe désormais à quel point le rendu raccourcit le rayon.',
+      ],
+
+      ['h2', 'Le résultat'],
+      [
+        'p',
+        '240 plateaux répartis en 6 chapitres. Le nombre minimal de touches moyen augmente de façon monotone d’un chapitre à l’autre.',
+      ],
+      [
+        'table',
+        [
+          ['Chapitre', 'Plateaux', 'Minimum de touches', 'Moyenne'],
+          ['I « Reflect » (réflexion)', '14', '1–4', '2,6'],
+          ['II « Split » (séparation)', '32', '1–6', '3,7'],
+          ['III « Disperse » (dispersion)', '44', '1–8', '5,1'],
+          ['IV « Mix » (mélange)', '52', '1–8', '5,7'],
+          ['V « Refine » (filtrage)', '53', '1–11', '7,2'],
+          ['VI « Converge » (convergence)', '45', '2–11', '8,3'],
+        ],
+      ],
+      [
+        'p',
+        'Pour le joueur, tout cela se résume à une chose : <strong>si vous êtes bloqué, il y a forcément une raison.</strong> Aucun plateau ne se résout par chance, et le nombre de touches affiché est réellement atteignable. Si un plateau vous résiste, ce n’est pas un bogue, c’est une logique que vous n’avez pas encore vue.',
+      ],
+    ],
+  },
 };
 
 export default {
   slug: SLUG,
   date: DATE,
   updated: UPDATED,
-  langs: ['ko', 'en'],
+  langs: ['ko', 'en', 'es', 'fr'],
   type: 'TechArticle',
   sources: SOURCES,
   text: TEXT,

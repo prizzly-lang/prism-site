@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" role="img" aria-labelledby="t d" xml:lang="fr">
+  <title id="t">Comment un filtre rouge ne laisse passer qu’une partie de la lumière</title>
+  <desc id="d">En haut : la lumière blanche traverse un filtre rouge et il n’en sort que de la lumière rouge. En bas : la lumière bleue est absorbée par le filtre rouge et ne passe pas.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+    <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+  </defs>
+  <rect width="640" height="310" fill="#f4f0e8"/>
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif">
+<line x1="30" y1="95" x2="300" y2="95" stroke="#8a8780" stroke-width="10" stroke-linecap="round"/><line x1="30" y1="95" x2="300" y2="95" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/><line x1="30" y1="95" x2="178.5" y2="95" stroke="none" marker-end="url(#mid)"/>
+    <line x1="330" y1="95" x2="600" y2="95" stroke="#d7262b" stroke-width="7" stroke-linecap="round"/><line x1="330" y1="95" x2="478.5" y2="95" stroke="none" marker-end="url(#mid)"/>
+    <line x1="30" y1="210" x2="300" y2="210" stroke="#2a64d6" stroke-width="7" stroke-linecap="round"/><line x1="30" y1="210" x2="178.5" y2="210" stroke="none" marker-end="url(#mid)"/>
+    <rect x="300" y="40" width="30" height="220" rx="3" fill="#d7262b" fill-opacity="0.55" stroke="#1d1d1b" stroke-width="2"/>
+    <g stroke="#1d1d1b" stroke-width="3" stroke-linecap="round"><line x1="348" y1="198" x2="372" y2="222"/><line x1="372" y1="198" x2="348" y2="222"/></g>
+    <text x="40" y="75" font-size="18" text-anchor="start" fill="#1d1d1b">lumière blanche</text>
+    <text x="40" y="190" font-size="18" text-anchor="start" fill="#1d1d1b">lumière bleue</text>
+    <text x="315" y="286" font-size="18" text-anchor="middle" fill="#1d1d1b">filtre rouge</text>
+    <text x="600" y="59" font-size="18" text-anchor="end" fill="#1d1d1b"><tspan x="600" dy="0">seul le rouge</tspan><tspan x="600" dy="22.5">passe</tspan></text>
+    <text x="390" y="204" font-size="18" text-anchor="start" fill="#1d1d1b"><tspan x="390" dy="0">ne passe pas</tspan><tspan x="390" dy="22.5">(absorbée)</tspan></text>
+  </g>
+</svg>

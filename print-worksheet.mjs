@@ -64,10 +64,14 @@ const print = (url, out) =>
   `node print-worksheet.mjs <slug>…`이면 그 학습지만, 없으면 전부. 날마다 하나씩 늘리므로
   새 학습지만 찍을 수 있어야 한다.
 */
-const only = process.argv.slice(2);
+/* `--lang=es,fr`이면 그 언어만 찍는다(2026-12-03 es·fr을 더할 때 ko·en PDF를 다시 찍지 않으려고). */
+const langArg = process.argv.find((a) => a.startsWith('--lang='));
+const langs = langArg ? langArg.slice(7).split(',') : WS_LANGS;
+for (const l of langs) if (!WS_LANGS.includes(l)) throw new Error(`학습지 언어가 아니다: ${l}`);
+const only = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 for (const s of only) if (!WORKSHEETS.some((w) => w.slug === s)) throw new Error(`그런 학습지가 없다: ${s}`);
 for (const { slug } of WORKSHEETS.filter((w) => !only.length || only.includes(w.slug))) {
-  for (const lang of WS_LANGS) {
+  for (const lang of langs) {
     for (const answers of [false, true]) {
       const out = resolve(HERE, 'worksheets', slug, wsPdf(slug, lang, answers));
       await print(base + wsPathOf(lang, slug, answers), out);

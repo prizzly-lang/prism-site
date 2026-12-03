@@ -35,6 +35,10 @@
  * - 굴절률 1.51(빨강)·1.53(보라)은 흔한 크라운 유리(BK7 등)의 대략값이다.
  * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
  *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
+ * - 2026-12-03: 스페인어·프랑스어를 더했다. 구조는 ko를 따랐다(그림은 「무슨 일이 일어났나」 절 안,
+ *   `dispersion-prism-es/fr.svg`). 교육과정은 스페인 LOMLOE(초등 5~6학년 Conocimiento del Medio,
+ *   ESO Física y Química)와 프랑스(cycle 3·4, 분산은 seconde 「Ondes et signaux」)에 이어 심화로 썼다.
+ *   게임은 영어로 뜨므로 챕터 이름은 화면 이름 「Disperse」에 뜻을 붙였다.
  */
 export default {
   slug: 'dispersion',
@@ -42,7 +46,7 @@ export default {
   chapter: 3,
   date: '2026-11-21',
   updated: '2026-12-03',
-  langs: ['ko', 'en'],
+  langs: ['ko', 'en', 'es', 'fr'],
   worksheet: null,
   text: {
     ko: {
@@ -192,6 +196,148 @@ export default {
         'In the game, white light splits only when it enters through the base side. A real prism splits light through any face, and a change in the angle of entry changes the angles of the colors.',
         'In the game, the split beams leave only in fixed directions (straight, left, or right), in 90-degree steps. In reality, they leave at any angle.',
         'In a real prism, the colored band does not start from one point, and its brightness varies from color to color. The game does not model brightness.',
+      ],
+    },
+
+    es: {
+      title: 'La dispersión de la luz',
+      seoTitle: 'Dispersión de la luz: cómo un prisma descompone la luz blanca en colores | PRISM',
+      subtitle: 'PRISM, capítulo 3 «Disperse» (dispersar)',
+      desc: 'Por qué la luz se separa en colores al atravesar un prisma: un experimento con linterna y prisma de vidrio, el arcoíris, el experimento del prisma de Newton y el capítulo 3 del puzle de luz PRISM.',
+      definition: 'La dispersión de la luz es el fenómeno por el que la luz blanca se separa en varios colores al atravesar un objeto como un prisma, porque dentro de un material la luz se desvía (se refracta) más o menos según su longitud de onda (su color).',
+      level: '5.º y 6.º de primaria · ESO (ampliación)',
+      minutes: '10 minutos',
+      materials: 'Una linterna, un prisma de vidrio con una arista en punta (o, si no tienes, un recipiente transparente triangular lleno de agua), una hoja de papel blanco y una habitación oscura.',
+      curriculum: 'En el currículo de España (LOMLOE), la luz aparece en 5.º y 6.º de primaria, en «Conocimiento del Medio Natural, Social y Cultural» (la luz y sus propiedades: propagación, reflexión, refracción y descomposición de la luz blanca), y en «Física y Química» de 2.º y 3.º de ESO (la luz, la reflexión y la refracción, las ondas). Esta página se relaciona con la descomposición de la luz blanca y va un poco más allá: explica por qué cada color se desvía de forma distinta. La base, la propagación de la luz y la reflexión, se trabaja antes; la refracción, en ESO.',
+      body: [
+        ['h2', 'Un pequeño experimento'],
+        ['p', 'En una habitación oscura, ilumina una hoja de papel blanco con una linterna. La luz se ve blanca. Ahora coloca de pie un prisma de vidrio con una arista en punta en el camino de la luz (si no tienes, también sirve un recipiente transparente triangular lleno de agua). Observa cómo cambia la luz sobre el papel.'],
+        ['ol', [
+          'Tumba la linterna sobre la mesa de modo que su luz llegue al papel blanco. Comprueba que ves una sola mancha de luz blanca.',
+          'Coloca el prisma de pie en mitad del haz. Haz que la luz entre de forma inclinada por una de sus caras.',
+          'Gira el prisma despacio. Fíjate en el orden de los colores de la franja de luz que aparece en el papel. Si los colores son tan pálidos que apenas se ven, oscurece más la habitación.',
+        ]],
+        ['note', '<strong>Seguridad</strong>: las aristas del vidrio son afiladas, así que ten cuidado de no cortarte. No dirijas la luz, ni la luz reflejada en el vidrio, directamente a los ojos de nadie. No uses un puntero láser.'],
+
+        ['h2', 'Qué ha pasado'],
+        ['p', 'La luz blanca es en realidad una mezcla de luces de muchos colores. Muchas longitudes de onda, del rojo al violeta, se juntan y se ven blancas. Dentro del vidrio, la luz va más despacio que en el aire y cambia de dirección, pero cada color se desvía una cantidad un poco distinta. Por eso, aunque la luz entre con el mismo ángulo, cada color sale en una dirección diferente y en el papel aparece una franja de colores.'],
+        ['p', 'El vidrio desvía la luz violeta y azul más que la roja. Por eso, en la franja, el violeta y el azul salen muy desviados y el rojo es el que menos se desvía. El orden de los colores es: rojo, naranja, amarillo, verde, azul, añil y violeta.'],
+        ['img', {
+          src: '/img/learn/dispersion-prism-es.svg',
+          alt: 'Figura: Un rayo de luz blanca entra por la cara izquierda de un prisma triangular de vidrio, se desvía dentro del vidrio y, al salir por la cara derecha, se abre en una banda de colores. El rojo es el que menos se desvía y sale más arriba; el violeta es el que más se desvía y sale más abajo, hacia la base del prisma.',
+          w: 640,
+          h: 340,
+        }],
+        ['h3', 'El arcoíris de las gotas de agua'],
+        ['p', 'Mientras llueve o justo después de la lluvia, si te pones de espaldas al sol y miras las gotas de agua que hay en el aire, puedes ver un arcoíris. Cada gota actúa como un pequeño prisma: refracta y refleja la luz y separa sus colores. Lo que ves es el trabajo de muchísimas gotas a la vez.'],
+
+        ['h2', 'El experimento del prisma de Newton'],
+        ['p', 'A finales del siglo XVII, Isaac Newton dejó entrar la luz del sol en una habitación oscura por un agujero pequeño y la hizo pasar por un prisma. En la pared apareció una franja de colores. Después eligió un solo color de la franja y lo hizo pasar por un segundo prisma. Ese color ya no se separó más. Por último, volvió a reunir la franja de colores en un punto y obtuvo de nuevo luz blanca.'],
+        ['p', 'Este experimento muestra que la luz blanca es la suma de muchos colores. Antes, mucha gente pensaba que el prisma «fabricaba» los colores. Los resultados de Newton se recogieron en su libro <em>Opticks</em> (Óptica), publicado en 1704.'],
+
+        ['h2', '¿Para qué sirve la dispersión?'],
+        ['ul', [
+          '<strong>Espectroscopios</strong>: abren la luz por colores para averiguar qué luz contiene. Los astrónomos abren así la luz de las estrellas, buscan los colores que faltan y descubren de qué están hechas.',
+          '<strong>Objetivos de cámara</strong>: cada color se enfoca en un punto un poco distinto, y a veces aparecen bordes de color en los extremos de la foto. Los buenos objetivos combinan varios vidrios para reducir esa diferencia.',
+          '<strong>Comunicaciones por fibra óptica</strong>: cada color (longitud de onda) viaja a una velocidad un poco distinta, y eso hace que la señal se ensanche. Quienes las diseñan tienen presente esta diferencia.',
+        ]],
+        ['p', 'En las páginas sobre <a href="/es/learn/reflection/">la reflexión de la luz</a> y <a href="/es/learn/beam-splitter/">el espejo semitransparente</a> solo vimos la dirección de la luz. La dispersión añade algo más: una misma luz puede cambiar de dirección según su color.'],
+
+        ['h2', 'Una escena del juego'],
+        ['p', 'El puzle de luz PRISM, de A Driven, presenta el prisma en el capítulo 3, «Disperse» (dispersar). El prisma tiene forma de triángulo, y la dirección hacia la que apunta su vértice viene fijada en cada nivel. Al tocarlo, el vértice gira hacia una de cuatro direcciones.'],
+        ['p', 'Si la luz blanca entra en el prisma <strong>por el lado de la base</strong>, se separa en tres rayos. El rojo sigue recto en la misma dirección, el verde gira a la izquierda y el azul gira a la derecha. La luz blanca que entra por otra cara del prisma no se separa y sale como un solo rayo. La luz que ya tiene color, por ejemplo una luz solo roja, tampoco se separa y sale como un solo rayo.'],
+        ['p', 'En los niveles del capítulo 3 tienes que girar bien el prisma y elegir la cara por la que entra la luz para que los tres colores lleguen a sus cristales. Cuando cada color tiene que encender un cristal distinto, la clave está en por qué cara y desde qué dirección haces entrar la luz blanca. En el <a href="/es/daily/">puzle de luz del día</a> aparecen a menudo niveles con prismas. En clase, antes de resolver el nivel, pide a los alumnos que dibujen primero «¿a dónde llegará cada uno de los tres rayos de esta luz blanca?».'],
+      ],
+      check: [
+        {
+          q: 'Cuando la luz blanca atraviesa un prisma, ¿qué color sale más desviado y cuál sale menos desviado?',
+          a: 'El violeta y el azul son los que más se desvían, y el rojo es el que menos. Esto ocurre porque el índice de refracción del vidrio es un poco mayor cuanto más corta es la longitud de onda de la luz.',
+        },
+        {
+          q: '¿Qué pasa si iluminas un prisma con una luz que solo es roja?',
+          a: 'No se abre en una franja de colores: sale como un solo rayo, aunque el vidrio la desvía un poco. La dispersión forma una franja de colores a partir de la luz blanca, que es una mezcla de muchos colores. En PRISM, la luz que ya tiene color tampoco se separa.',
+        },
+        {
+          q: '¿Cómo se forma un arcoíris? ¿Dónde está el mismo principio que en el experimento del prisma?',
+          a: 'Mientras llueve o justo después, la luz del sol se refracta y se refleja dentro de las gotas de agua del aire, y cada color sale en una dirección distinta, así que lo vemos como una franja de colores. Cada gota separa los colores como un pequeño prisma.',
+        },
+      ],
+      differs: [
+        'En el vidrio real, la dispersión es suave y continua: todas las longitudes de onda, del rojo al violeta, se desvían de forma un poco distinta. El prisma del juego separa la luz solo en tres rayos: rojo, verde y azul.',
+        'En el juego, la luz blanca solo se separa cuando entra por el lado de la base. Un prisma real separa los colores entre por la cara que entre, y si cambia el ángulo de entrada, también cambia el ángulo de los colores.',
+        'En el juego, los rayos separados solo salen en direcciones fijas (recto, a la izquierda o a la derecha). En la realidad pueden salir con cualquier ángulo.',
+        'En un prisma real, la franja de colores no empieza en un solo punto, sino que los colores están un poco desplazados, y el brillo también cambia de un color a otro. El juego no representa el brillo.',
+      ],
+    },
+
+    fr: {
+      title: 'La dispersion de la lumière',
+      seoTitle: 'Dispersion de la lumière : comment un prisme décompose la lumière blanche | PRISM',
+      subtitle: 'PRISM, chapitre 3 « Disperse » (disperser)',
+      desc: 'Pourquoi la lumière se sépare en couleurs en traversant un prisme : une expérience avec une lampe de poche et un prisme en verre, l’arc-en-ciel, l’expérience du prisme de Newton et le chapitre 3 du puzzle de lumière PRISM.',
+      definition: 'La dispersion de la lumière est le phénomène par lequel la lumière blanche se sépare en plusieurs couleurs en traversant un objet comme un prisme, parce que, dans un matériau, la lumière est plus ou moins déviée (réfractée) selon sa longueur d’onde (sa couleur).',
+      level: 'CM2, 6e · collège (approfondissement)',
+      minutes: '10 minutes',
+      materials: 'Une lampe de poche, un prisme en verre avec une arête pointue (à défaut, un récipient transparent triangulaire rempli d’eau), une feuille de papier blanc et une pièce sombre.',
+      curriculum: 'En France, la lumière est abordée au cycle 3 (CM1, CM2, 6e) en « Sciences et technologie » (sources de lumière, propagation rectiligne, ombres), puis au cycle 4 (5e à 3e) en physique-chimie, dans le thème « Des signaux pour observer et communiquer » (propagation, vitesse de la lumière, modèle du rayon lumineux, couleurs). La réfraction, les lois de Snell-Descartes et la dispersion de la lumière blanche par un prisme sont étudiées formellement en seconde, dans « Ondes et signaux ». Pour un élève de collège, cette page est donc un approfondissement, en lien avec la propagation de la lumière et la lumière blanche.',
+      body: [
+        ['h2', 'Une petite expérience'],
+        ['p', 'Dans une pièce sombre, éclairez une feuille de papier blanc avec une lampe de poche. La lumière paraît blanche. Placez maintenant un prisme en verre à arête pointue, debout, sur le trajet de la lumière (à défaut, un récipient transparent triangulaire rempli d’eau convient aussi). Observez comment la lumière change sur le papier.'],
+        ['ol', [
+          'Couchez la lampe de poche sur la table pour que sa lumière éclaire le papier blanc. Vérifiez que vous voyez une seule tache de lumière blanche.',
+          'Placez le prisme debout au milieu du faisceau. Faites entrer la lumière en biais par l’une de ses faces.',
+          'Tournez lentement le prisme. Regardez l’ordre des couleurs de la bande de lumière qui apparaît sur le papier. Si les couleurs sont trop pâles, assombrissez davantage la pièce.',
+        ]],
+        ['note', '<strong>Sécurité</strong> : les arêtes du verre sont coupantes, faites attention à ne pas vous couper. Ne dirigez jamais la lumière, ni la lumière réfléchie par le verre, directement vers les yeux de quelqu’un. N’utilisez pas de pointeur laser.'],
+
+        ['h2', 'Que s’est-il passé ?'],
+        ['p', 'La lumière blanche est en réalité un mélange de lumières de nombreuses couleurs. De nombreuses longueurs d’onde, du rouge au violet, se superposent et paraissent blanches. Dans le verre, la lumière va moins vite que dans l’air et change de direction, mais chaque couleur est déviée d’une quantité légèrement différente. Ainsi, même si la lumière entre sous le même angle, chaque couleur ressort dans une direction différente, et une bande de couleurs apparaît sur le papier.'],
+        ['p', 'Le verre dévie davantage la lumière violette et bleue que la lumière rouge. Dans la bande, le violet et le bleu ressortent donc très déviés, et le rouge est le moins dévié. L’ordre des couleurs est : rouge, orange, jaune, vert, bleu, indigo et violet.'],
+        ['img', {
+          src: '/img/learn/dispersion-prism-fr.svg',
+          alt: 'Figure : Un rayon de lumière blanche entre par la face gauche d’un prisme triangulaire en verre, est dévié dans le verre puis, en sortant par la face droite, s’étale en une bande de couleurs. Le rouge est le moins dévié et sort le plus haut ; le violet est le plus dévié et sort le plus bas, du côté de la base du prisme.',
+          w: 640,
+          h: 340,
+        }],
+        ['h3', 'L’arc-en-ciel des gouttes d’eau'],
+        ['p', 'Pendant la pluie ou juste après, si vous tournez le dos au soleil et regardez les gouttes d’eau en suspension dans l’air, vous pouvez voir un arc-en-ciel. Chaque goutte agit comme un petit prisme : elle réfracte et réfléchit la lumière et en sépare les couleurs. D’innombrables gouttes font ce travail ensemble.'],
+
+        ['h2', 'L’expérience du prisme de Newton'],
+        ['p', 'À la fin du XVIIe siècle, Isaac Newton fit entrer la lumière du soleil dans une pièce sombre par un petit trou et la fit passer à travers un prisme. Une bande de couleurs apparut sur le mur. Il choisit ensuite une seule couleur de cette bande et la fit passer à travers un second prisme. Cette couleur ne se sépara pas davantage. Enfin, il rassembla la bande de couleurs en un point et retrouva de la lumière blanche.'],
+        ['p', 'Cette expérience montre que la lumière blanche est la somme de plusieurs couleurs. Auparavant, beaucoup pensaient que le prisme « fabriquait » les couleurs. Les résultats de Newton ont été réunis dans son livre <em>Opticks</em> (Optique), publié en 1704.'],
+
+        ['h2', 'À quoi sert la dispersion ?'],
+        ['ul', [
+          '<strong>Spectroscopes</strong> : ils étalent la lumière couleur par couleur pour savoir quelles lumières elle contient. Les astronomes étalent de la même façon la lumière des étoiles, cherchent les couleurs manquantes et en déduisent la composition des étoiles.',
+          '<strong>Objectifs d’appareil photo</strong> : chaque couleur fait sa mise au point en un point légèrement différent, si bien que des franges colorées apparaissent parfois sur les bords des photos. Les bons objectifs associent plusieurs verres pour réduire cet écart.',
+          '<strong>Communications par fibre optique</strong> : chaque couleur (longueur d’onde) se propage à une vitesse légèrement différente, ce qui étale le signal. Les ingénieurs prennent cet écart en considération lors de la conception.',
+        ]],
+        ['p', 'Les pages sur <a href="/fr/learn/reflection/">la réflexion de la lumière</a> et <a href="/fr/learn/beam-splitter/">le miroir semi-réfléchissant</a> ne traitaient que de la direction de la lumière. La dispersion ajoute qu’une même lumière peut changer de direction selon sa couleur.'],
+
+        ['h2', 'Une scène du jeu'],
+        ['p', 'Le puzzle de lumière PRISM, d’A Driven, introduit le prisme au chapitre 3, « Disperse » (disperser). Le prisme est triangulaire, et la direction vers laquelle pointe son sommet est fixée dans chaque niveau. En le touchant, on fait tourner le sommet vers l’une des quatre directions.'],
+        ['p', 'Quand la lumière blanche entre dans le prisme <strong>du côté de la base</strong>, elle se sépare en trois faisceaux. Le rouge continue tout droit, le vert tourne à gauche et le bleu tourne à droite. La lumière blanche qui entre par une autre face du prisme ne se sépare pas et ressort en un seul faisceau. Une lumière déjà colorée, par exemple une lumière uniquement rouge, ne se sépare pas non plus et ressort en un seul faisceau.'],
+        ['p', 'Dans les niveaux du chapitre 3, il faut bien orienter le prisme et choisir la face par laquelle entre la lumière pour que les trois couleurs atteignent leurs cristaux cibles. Quand les trois couleurs doivent allumer des cristaux différents, tout l’enjeu est de savoir par quelle face, et depuis quelle direction, faire entrer la lumière blanche. Le <a href="/fr/daily/">puzzle de lumière du jour</a> propose souvent des niveaux avec un prisme. En classe, avant de résoudre le niveau, demandez d’abord aux élèves de dessiner « où arrivera chacun des trois faisceaux de cette lumière blanche ? ».'],
+      ],
+      check: [
+        {
+          q: 'Quand la lumière blanche traverse un prisme, quelle couleur ressort la plus déviée, et laquelle la moins déviée ?',
+          a: 'Le violet et le bleu sont les plus déviés, et le rouge le moins dévié. En effet, l’indice de réfraction du verre est un peu plus grand pour les lumières de plus courte longueur d’onde.',
+        },
+        {
+          q: 'Que se passe-t-il si l’on éclaire un prisme avec une lumière uniquement rouge ?',
+          a: 'Elle ne s’étale pas en bande de couleurs : elle ressort en un seul faisceau, même si le verre la dévie un peu. La dispersion forme une bande de couleurs à partir de la lumière blanche, qui est un mélange de plusieurs couleurs. Dans PRISM aussi, une lumière déjà colorée ne se sépare pas.',
+        },
+        {
+          q: 'Comment se forme un arc-en-ciel ? Où retrouve-t-on le même principe que dans l’expérience du prisme ?',
+          a: 'Pendant la pluie ou juste après, la lumière du soleil est réfractée et réfléchie dans les gouttes d’eau de l’air, et chaque couleur ressort dans une direction différente : on la voit alors comme une bande de couleurs. Chaque goutte sépare les couleurs comme un petit prisme.',
+        },
+      ],
+      differs: [
+        'Dans le verre réel, la dispersion est progressive et continue : toutes les longueurs d’onde, du rouge au violet, sont déviées de façon légèrement différente. Le prisme du jeu ne sépare la lumière qu’en trois faisceaux : rouge, vert et bleu.',
+        'Dans le jeu, la lumière blanche ne se sépare que lorsqu’elle entre du côté de la base. Un prisme réel sépare les couleurs quelle que soit la face d’entrée, et si l’angle d’entrée change, l’angle des couleurs change aussi.',
+        'Dans le jeu, les faisceaux séparés ne sortent que dans des directions fixes (tout droit, à gauche ou à droite). En réalité, ils peuvent sortir sous n’importe quel angle.',
+        'Dans un prisme réel, la bande de couleurs ne part pas d’un seul point : les couleurs sont légèrement décalées, et leur luminosité varie d’une couleur à l’autre. Le jeu ne représente pas la luminosité.',
       ],
     },
   },

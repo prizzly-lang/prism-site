@@ -5,6 +5,9 @@
  * 되돌려 두었다. 1.6 출시일에 그 커밋을 revert하면 1.6 문구(iOS 무료+앱 안 결제)로 돌아온다.
  * `privacy.mjs`는 1.6 심사가 이 주소를 보므로 1.6 기준 그대로 둔다.
  * 블록: ['h2', 글] ['h3', 글] ['p', HTML] ['ul', [HTML…]].
+ *
+ * 2026-12-03: 스페인어·프랑스어를 더했다. 한국어 FAQ를 그대로(1.5 판매 방식 문구 그대로) 옮겼고,
+ * 답장 언어에 대한 약속은 원문에 없어 더하지 않았다.
  */
 
 export default {
@@ -92,6 +95,48 @@ export default {
         ['p', '不会。我们不会加入广告和订阅。一次付款就是全部。'],
         ['h3', '我想申请退款。'],
         ['p', 'App Store 购买的退款由 Apple 处理，您可以在 <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a> 申请。Google Play 购买的退款遵循 Google Play 的退款政策。请参阅<a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">Google Play 帮助中心的退款说明</a>，如需帮助，请发送邮件至 <a href="mailto:prism@adriven.co">prism@adriven.co</a>。'],
+      ],
+    },
+
+    es: {
+      title: 'Soporte y contacto',
+      desc: 'Contacto de PRISM y preguntas frecuentes.',
+      summary: 'Escríbenos sobre cualquier cosa a <a href="mailto:prism@adriven.co">prism@adriven.co</a>. Respondemos en un plazo de dos días hábiles.',
+      body: [
+        ['h2', 'Preguntas frecuentes'],
+        ['h3', 'No consigo resolver un puzle. ¿Es un nivel imposible?'],
+        ['p', 'No. Los 300 niveles se incluyeron <strong>después de comprobar por ordenador que tienen exactamente una solución</strong>. El número mínimo de toques que aparece en pantalla tampoco es una estimación: es el mínimo real, hallado por búsqueda exhaustiva. Además, para que no te quedes atascado en un nivel, no hace falta superar en orden los niveles abiertos: puedes pasar directamente al siguiente puzle desde la lista de niveles.'],
+        ['h3', 'La luz llega a un cristal, pero no se enciende.'],
+        ['p', 'Un cristal solo se enciende cuando el color coincide <strong>exactamente con el que pide</strong>. Si a un cristal que pide rojo le llegan rojo y verde a la vez, se forma amarillo y no se enciende. Revisa el camino de la luz por si se está mezclando luz que no hace falta. No es un error: es la regla.'],
+        ['h3', 'Me cuesta distinguir los colores.'],
+        ['p', 'Cada cristal lleva grabado también con una figura el color que pide: <strong>el rojo es un triángulo, el verde un cuadrado y el azul un círculo</strong>. Un color mezclado, como el amarillo, muestra un triángulo y un cuadrado uno al lado del otro. Puedes resolver los 300 puzles sin ver los colores en absoluto. Si hay algo que podamos mejorar, dínoslo: las sugerencias de accesibilidad son nuestra máxima prioridad.'],
+        ['h3', 'He perdido mi progreso.'],
+        ['p', 'El progreso se guarda solo en el dispositivo y no se copia en ningún servidor (no hay registro ni comunicaciones de red). Si eliminas la app, el progreso se elimina con ella. Al cambiar de dispositivo, puede pasar al nuevo con la copia de seguridad del dispositivo en iCloud (iPhone y iPad) o con la copia de seguridad del dispositivo Android.'],
+        ['h3', '¿Habrá anuncios o suscripciones?'],
+        ['p', 'No. No pondremos anuncios ni suscripciones. Un único pago es todo.'],
+        ['h3', 'Quiero un reembolso.'],
+        ['p', 'Los reembolsos de las compras en el App Store los gestiona Apple. Puedes solicitarlo en <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. Los reembolsos de las compras en Google Play siguen la política de reembolsos de Google Play. Consulta <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">la información sobre reembolsos del Centro de Ayuda de Google Play</a> y, si necesitas ayuda, escríbenos a <a href="mailto:prism@adriven.co">prism@adriven.co</a>.'],
+      ],
+    },
+
+    fr: {
+      title: 'Assistance et contact',
+      desc: 'Contacter PRISM et questions fréquentes.',
+      summary: 'Pour toute question, écrivez à <a href="mailto:prism@adriven.co">prism@adriven.co</a>. Nous répondons sous deux jours ouvrés.',
+      body: [
+        ['h2', 'Questions fréquentes'],
+        ['h3', 'Je n’arrive pas à résoudre une énigme. Ce niveau est-il impossible ?'],
+        ['p', 'Non. Les 300 niveaux ont tous été intégrés <strong>après qu’une machine a prouvé qu’ils ont exactement une solution</strong>. Le nombre minimal de touches affiché n’est pas non plus une estimation : c’est le minimum réel, obtenu par une recherche exhaustive. Par ailleurs, pour que vous ne restiez pas bloqué sur un niveau, les niveaux ouverts n’ont pas à être terminés dans l’ordre : vous pouvez passer directement à l’énigme suivante depuis la liste des niveaux.'],
+        ['h3', 'La lumière atteint un cristal, mais il ne s’allume pas.'],
+        ['p', 'Un cristal ne s’allume que si la couleur correspond <strong>exactement à celle demandée</strong>. Si un cristal qui demande du rouge reçoit à la fois du rouge et du vert, cela donne du jaune, et c’est un échec. Vérifiez le trajet de la lumière pour voir si une lumière inutile s’y mêle. Ce n’est pas un bug : c’est la règle.'],
+        ['h3', 'J’ai du mal à distinguer les couleurs.'],
+        ['p', 'Sur chaque cristal, la couleur demandée est aussi gravée sous forme de figure : <strong>le rouge est un triangle, le vert un carré, le bleu un cercle</strong>. Une couleur mélangée comme le jaune affiche un triangle et un carré côte à côte. Les 300 énigmes peuvent toutes être résolues sans voir du tout les couleurs. Si quelque chose peut encore être amélioré, dites-le-nous : les suggestions d’accessibilité sont notre priorité absolue.'],
+        ['h3', 'Ma progression a disparu.'],
+        ['p', 'La progression est enregistrée uniquement sur l’appareil et n’est sauvegardée sur aucun serveur (il n’y a ni inscription ni communication réseau). Si vous supprimez l’application, la progression est supprimée avec elle. Lors d’un changement d’appareil, elle peut être transférée avec la sauvegarde iCloud de l’appareil (iPhone et iPad) ou la sauvegarde de l’appareil Android.'],
+        ['h3', 'Y aura-t-il des publicités ou un abonnement ?'],
+        ['p', 'Non. Nous n’ajouterons ni publicité ni abonnement. Un paiement unique, et c’est tout.'],
+        ['h3', 'Je souhaite être remboursé.'],
+        ['p', 'Les remboursements des achats effectués sur l’App Store sont traités par Apple. Vous pouvez en faire la demande sur <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. Les remboursements des achats effectués sur Google Play suivent la politique de remboursement de Google Play. Consultez <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">les informations sur les remboursements dans l’aide Google Play</a> et, si vous avez besoin d’aide, écrivez à <a href="mailto:prism@adriven.co">prism@adriven.co</a>.'],
       ],
     },
   },

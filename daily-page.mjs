@@ -10,6 +10,9 @@
  *
  * 검색: `/daily/`는 색인하고, 날짜별 보관 페이지는 얕은 페이지로 보이지 않게 noindex로 두고
  * sitemap에서 뺀다(SITE-UX-PLAN 6절). 연속 기록과 푼 판은 그 기기의 브라우저에만 저장한다.
+ *
+ * 2026-12-03: 스페인어·프랑스어를 더했다. 게임이 두 언어를 지원하지 않아 챕터 이름은 영어 화면 이름에
+ * 뜻을 붙이고(CHAPTER_GLOSS), 구조화 데이터의 학년·주제 문구도 언어별 표(t.ld)로 옮겼다. 하루연산 안내는 한국어만.
  */
 
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
@@ -20,6 +23,12 @@ import { page } from './ui/page.mjs';
 import { harumathHref } from './crosslinks.mjs';
 
 const DIFFS = ['easy', 'normal', 'hard'];
+
+/** 게임은 스페인어·프랑스어를 지원하지 않아 챕터 이름이 영어로 뜬다. 영어 이름 옆에 붙일 뜻. */
+const CHAPTER_GLOSS = {
+  es: { Reflect: 'reflejar', Split: 'dividir', Disperse: 'dispersar', Mix: 'mezclar', Refine: 'refinar', Converge: 'converger', Polarize: 'polarizar' },
+  fr: { Reflect: 'réfléchir', Split: 'diviser', Disperse: 'disperser', Mix: 'mélanger', Refine: 'affiner', Converge: 'converger', Polarize: 'polariser' },
+};
 
 const T = {
   ko: {
@@ -69,6 +78,7 @@ const T = {
     play: '앱의 1챕터를 브라우저에서 해 보기',
     harumath: (href) => `매일 하는 연산 연습은 같은 회사(에이드리븐)의 <a href="${href}">하루연산</a>에서 할 수 있습니다.`,
     printFoot: '정답은 다음 날 prism.adriven.co/daily/ 에 나옵니다.',
+    ld: { level: '초등 5학년 이상', teaches: ['빛의 반사', '빛의 분산', '빛의 합성'], about: '광학' },
   },
   en: {
     title: 'Daily light puzzle',
@@ -117,10 +127,109 @@ const T = {
     play: 'Play chapter 1 of the app in your browser',
     harumath: () => '',
     printFoot: 'Answers appear the next day at prism.adriven.co/en/daily/',
+    ld: { level: 'Ages 10 and up', teaches: ['Reflection of light', 'Dispersion of light', 'Mixing colored light'], about: 'Optics' },
+  },
+  es: {
+    title: 'Puzle de luz del día',
+    desc: 'Tres puzles de luz nuevos cada día (fácil, medio y difícil). Gira espejos y prismas para llevar la luz hasta los cristales. Resuélvelos en el navegador o imprímelos en A4, y consulta las soluciones al día siguiente. Sin registro.',
+    lead: 'Cada día salen tres tableros nuevos. Al tocar una pieza como un espejo o un prisma, gira 90°. El tablero queda resuelto cuando se encienden todos los cristales. Cada tablero tiene una sola solución, y las soluciones aparecen en esta página al día siguiente.',
+    legend: [
+      'Las figuras pequeñas indican el color de la luz: el triángulo (▲) es rojo, el cuadrado (■) es verde y el círculo (●) es azul. Si hay dos figuras, es el color que resulta de mezclar esas dos luces.',
+      'Las cajas son fuentes de luz. Una caja blanca emite luz del color de la figura que tiene dentro; una caja negra rellena emite luz blanca. La luz sale por el lado en punta de la caja.',
+      'Un cristal (hexágono) se enciende solo si toda la luz que le llega, sumada, da exactamente el color de la figura que tiene dentro. Si le llega aunque sea un color de más, no se enciende.',
+    ],
+    legendBeams: 'Las líneas son el camino de la luz: la luz blanca es una línea continua; la roja, guiones largos; la verde, una línea de puntos y rayas alternados; y la azul, una línea de puntos.',
+    legendSplitter: 'Una placa con gris entre dos líneas es un espejo semitransparente. La luz lo atraviesa en línea recta y, a la vez, se refleja como en un espejo, así que se divide en dos.',
+    legendPrism: 'El triángulo gris es un prisma. Si la luz blanca entra por su base gruesa, el rojo sale recto y el verde y el azul se desvían a cada lado. Cualquier otra luz lo atraviesa sin cambios.',
+    legendFilter: 'El círculo gris es un filtro de color. Solo deja pasar el color que indica la figura de dentro y retiene los demás.',
+    legendPolarizer: 'El círculo con rayas es un polarizador. La luz no polarizada lo atraviesa y sale polarizada en la dirección de las rayas; la luz que ya está polarizada solo pasa si su dirección coincide con la de las rayas. Una fuente con rayas grises en la caja emite luz ya polarizada.',
+    diff: { easy: 'Fácil', normal: 'Medio', hard: 'Difícil' },
+    chapter: (n, name) => `Piezas del capítulo ${n} del juego, «${name}»${CHAPTER_GLOSS.es[name] ? ` (${CHAPTER_GLOSS.es[name]})` : ''}`,
+    par: (n) => `Mínimo: ${n} toques`,
+    taps: 'Toques',
+    lit: 'Cristales {n}/{total}',
+    reset: 'Empezar de nuevo',
+    solved: '¡Resuelto! {n} toques (mínimo {par})',
+    writeTaps: '¿Cuántos toques has dado? ______ toques',
+    streak: 'Días seguidos: {n}',
+    streakNote: 'Muestra cuántos días seguidos has resuelto los tres tableros. El registro se guarda solo en el navegador de este dispositivo y no se envía a ningún sitio.',
+    share: 'Compartir resultado',
+    print: 'Imprimir en A4',
+    shareTitle: 'PRISM: puzle de luz del día {date}',
+    shareLine: '{name} {n} toques (mínimo {par})',
+    shareUnsolved: '{name} aún sin resolver',
+    copied: 'Resultado copiado. Pégalo donde quieras para enviarlo.',
+    copyFailed: 'Este navegador no ha podido compartir ni copiar el resultado.',
+    noscript: 'JavaScript está desactivado, así que no puedes resolver los tableros en pantalla. Imprime la página y resuélvelos en papel.',
+    pieces: { mirror: 'espejo', splitter: 'espejo semitransparente', prism: 'prisma', polarizer: 'polarizador' },
+    yesterday: (d) => `Soluciones de ayer (${d})`,
+    answersFor: (d) => `Soluciones del ${d}`,
+    answerNote: 'El círculo negro con un número indica cuántas veces hay que tocar esa pieza. Las líneas muestran el camino de la luz cuando el tablero está resuelto. Si el tablero es grande y los números quedan muy juntos, consulta la lista que hay debajo de cada imagen.',
+    tapList: 'Piezas que tocar',
+    times: (n) => `${n} ${n === 1 ? 'vez' : 'veces'}`,
+    archive: 'Puzles anteriores',
+    archiveTitle: (d) => `Puzles de luz del ${d}`,
+    archiveDesc: (d) => `Los tres puzles de luz del ${d}, con sus soluciones.`,
+    toToday: 'Ir al puzle de hoy',
+    more: 'Sigue explorando',
+    learn: 'Aprende cómo se comporta la luz',
+    play: 'Juega en el navegador al capítulo 1 de la app (el juego está en inglés)',
+    harumath: () => '',
+    printFoot: 'Las soluciones aparecen al día siguiente en prism.adriven.co/es/daily/',
+    ld: { level: 'A partir de 5.º de primaria', teaches: ['Reflexión de la luz', 'Dispersión de la luz', 'Mezcla de luces de colores'], about: 'Óptica' },
+  },
+  fr: {
+    title: 'Énigme lumineuse du jour',
+    desc: 'Trois nouvelles énigmes de lumière chaque jour (facile, moyen, difficile). Faites tourner miroirs et prismes pour envoyer la lumière jusqu’aux cristaux. Résolvez-les dans le navigateur ou imprimez-les en A4, puis vérifiez les solutions le lendemain. Sans inscription.',
+    lead: 'Trois nouvelles grilles chaque jour. Touchez une pièce comme un miroir ou un prisme pour la faire tourner de 90°. La grille est résolue quand tous les cristaux s’allument. Chaque grille n’a qu’une seule solution, et les solutions paraissent sur cette page le lendemain.',
+    legend: [
+      'Les petites formes indiquent la couleur de la lumière : le triangle (▲) est rouge, le carré (■) vert et le cercle (●) bleu. Deux formes ensemble désignent le mélange de ces deux lumières.',
+      'Les boîtes sont des sources de lumière. Une boîte blanche émet une lumière de la couleur de la forme qu’elle contient ; une boîte entièrement noire émet de la lumière blanche. La lumière sort par le côté pointu de la boîte.',
+      'Un cristal (hexagone) ne s’allume que si toute la lumière qui l’atteint, additionnée, donne exactement la couleur de la forme qu’il contient. Une seule couleur en trop, et il reste éteint.',
+    ],
+    legendBeams: 'Les traits montrent le trajet de la lumière : la lumière blanche en trait plein, le rouge en longs tirets, le vert en trait mixte (points et tirets alternés), le bleu en pointillés.',
+    legendSplitter: 'Une plaque grise entre deux traits est un miroir semi-transparent. La lumière le traverse tout droit et, en même temps, se réfléchit comme sur un miroir : elle se sépare donc en deux.',
+    legendPrism: 'Le triangle gris est un prisme. Si la lumière blanche entre par sa base épaisse, le rouge ressort tout droit, tandis que le vert et le bleu partent de chaque côté. Toute autre lumière le traverse sans changer.',
+    legendFilter: 'Le cercle gris est un filtre coloré. Il ne laisse passer que la couleur indiquée par la forme qu’il contient et arrête les autres.',
+    legendPolarizer: 'Le cercle rayé est un polariseur. La lumière non polarisée le traverse et ressort polarisée dans la direction des rayures ; une lumière déjà polarisée ne passe que si sa direction est celle des rayures. Une source dont la boîte porte des rayures grises émet une lumière déjà polarisée.',
+    diff: { easy: 'Facile', normal: 'Moyen', hard: 'Difficile' },
+    chapter: (n, name) => `Pièces du chapitre ${n} du jeu, « ${name} »${CHAPTER_GLOSS.fr[name] ? ` (${CHAPTER_GLOSS.fr[name]})` : ''}`,
+    par: (n) => `Minimum : ${n} coups`,
+    taps: 'Coups',
+    lit: 'Cristaux {n}/{total}',
+    reset: 'Recommencer',
+    solved: 'Résolu ! {n} coups (minimum {par})',
+    writeTaps: 'Combien de coups ? ______ coups',
+    streak: 'Jours d’affilée : {n}',
+    streakNote: 'Le nombre de jours de suite où vous avez résolu les trois grilles. Ce suivi est enregistré uniquement dans le navigateur de cet appareil et n’est envoyé nulle part.',
+    share: 'Partager le résultat',
+    print: 'Imprimer en A4',
+    shareTitle: 'PRISM : énigme lumineuse du jour {date}',
+    shareLine: '{name} {n} coups (minimum {par})',
+    shareUnsolved: '{name} pas encore résolue',
+    copied: 'Résultat copié. Collez-le où vous voulez pour l’envoyer.',
+    copyFailed: 'Ce navigateur n’a pas pu partager ni copier le résultat.',
+    noscript: 'JavaScript est désactivé : impossible de résoudre les grilles à l’écran. Imprimez la page et résolvez-les sur papier.',
+    pieces: { mirror: 'miroir', splitter: 'miroir semi-transparent', prism: 'prisme', polarizer: 'polariseur' },
+    yesterday: (d) => `Solutions d’hier (${d})`,
+    answersFor: (d) => `Solutions du ${d}`,
+    answerNote: 'Un cercle noir portant un nombre indique combien de fois toucher cette pièce. Les traits montrent le trajet de la lumière une fois la grille résolue. Sur les grandes grilles où les nombres se chevauchent, consultez la liste sous chaque image.',
+    tapList: 'Pièces à toucher',
+    times: (n) => `${n} fois`,
+    archive: 'Énigmes précédentes',
+    archiveTitle: (d) => `Énigmes lumineuses du ${d}`,
+    archiveDesc: (d) => `Les trois énigmes lumineuses du ${d}, avec leurs solutions.`,
+    toToday: 'Vers l’énigme du jour',
+    more: 'Pour aller plus loin',
+    learn: 'Découvrir comment se comporte la lumière',
+    play: 'Jouer au chapitre 1 de l’application dans le navigateur (le jeu est en anglais)',
+    harumath: () => '',
+    printFoot: 'Les solutions paraissent le lendemain sur prism.adriven.co/fr/daily/',
+    ld: { level: 'À partir du CM2', teaches: ['Réflexion de la lumière', 'Dispersion de la lumière', 'Synthèse additive des couleurs'], about: 'Optique' },
   },
 };
 
-const LOCALE = { ko: 'ko-KR', en: 'en-US' };
+const LOCALE = { ko: 'ko-KR', en: 'en-US', es: 'es-ES', fr: 'fr-FR' };
 const longDate = (lang, d) =>
   new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' }).format(new Date(`${d}T00:00:00Z`));
 const shortDate = (lang, d) =>
@@ -156,7 +265,7 @@ function boardCard(lang, day, b, i) {
   const alt = `${t.diff[b.difficulty]} ${b.grid.cols}×${b.grid.rows}`;
   return `        <section class="daily-board" data-board="${i}" aria-labelledby="daily-${b.difficulty}">
           <h2 id="daily-${b.difficulty}">${esc(t.diff[b.difficulty])}</h2>
-          <p class="daily-board__meta">${esc(t.chapter(b.chapter, b.chapterName[lang]))} · ${esc(t.par(b.par))}</p>
+          <p class="daily-board__meta">${esc(t.chapter(b.chapter, b.chapterName[lang] ?? b.chapterName.en))} · ${esc(t.par(b.par))}</p>
           <div class="daily-board__stage screen-only" data-stage><img src="${asset(day.date, `${b.difficulty}-puzzle.svg`)}" alt="${esc(alt)}" width="300" height="300" /></div>
           <img class="daily-board__paper print-only" src="${asset(day.date, `${b.difficulty}-puzzle.svg`)}" alt="${esc(alt)}" />
           <p class="daily-board__stats screen-only">${esc(t.taps)} <strong data-taps>0</strong> · <span data-lit></span></p>
@@ -230,12 +339,12 @@ function todayPage(lang, days) {
       inLanguage: lang,
       url: ORIGIN + path,
       learningResourceType: 'Puzzle',
-      educationalLevel: lang === 'ko' ? '초등 5학년 이상' : 'Ages 10 and up',
+      educationalLevel: t.ld.level,
       isAccessibleForFree: true,
       dateModified: day.date,
       publisher: ORG,
-      teaches: lang === 'ko' ? ['빛의 반사', '빛의 분산', '빛의 합성'] : ['Reflection of light', 'Dispersion of light', 'Mixing colored light'],
-      about: { '@type': 'Thing', name: lang === 'ko' ? '광학' : 'Optics' },
+      teaches: t.ld.teaches,
+      about: { '@type': 'Thing', name: t.ld.about },
     }],
     main: `      <header class="page-head">
         <h1>${esc(t.title)}</h1>
@@ -300,7 +409,7 @@ ${legendHtml(t, day.boards)}
       <div class="daily-boards">
 ${day.boards.map((b) => `        <figure class="daily-answer">
           <img src="${asset(day.date, `${b.difficulty}-puzzle.svg`)}" alt="${esc(`${t.diff[b.difficulty]} ${b.grid.cols}×${b.grid.rows}`)}" />
-          <figcaption><strong>${esc(t.diff[b.difficulty])}</strong> · ${esc(t.chapter(b.chapter, b.chapterName[lang]))} · ${esc(t.par(b.par))}</figcaption>
+          <figcaption><strong>${esc(t.diff[b.difficulty])}</strong> · ${esc(t.chapter(b.chapter, b.chapterName[lang] ?? b.chapterName.en))} · ${esc(t.par(b.par))}</figcaption>
         </figure>`).join('\n')}
       </div>
 ${answersHtml(lang, day, t.answersFor(d))}

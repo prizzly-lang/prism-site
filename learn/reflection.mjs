@@ -33,6 +33,10 @@
  *   쓰지 않는다.
  * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
  *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
+ * - 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 스페인 LOMLOE(초등 3주기 Conocimiento del Medio, ESO Física y Química)와
+ *   프랑스 cycle 3·cycle 4·seconde(반사 법칙은 seconde 「Ondes et signaux」)에 「se relaciona con / en lien avec」로만 이었고,
+ *   프랑스판 「중학교」 절 제목은 「Pour aller plus loin」으로 했다. 원리 카드는 게임이 두 언어를 지원하지 않아 영어 카드(en-ch1)를,
+ *   반사 법칙 그림은 -es/-fr.svg를 쓴다.
  */
 export default {
   slug: 'reflection',
@@ -40,7 +44,7 @@ export default {
   chapter: 1,
   date: '2026-11-17',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
   worksheet: 'path-of-light',
   text: {
     ko: {
@@ -330,6 +334,158 @@ export default {
         '真实的镜子对任何角度射来的光都按“反射角等于入射角”反射，镜子也可以一点点转动。游戏里光只沿上下左右传播，镜子每点一次在相差 90 度的两个方向之间切换，所以光总是正好转 90 度。',
         '家里的镜子是在玻璃背面镀了一层薄金属，只有一面能反光。游戏里的镜子两面都能反射光。',
         '真实的镜子会吸收一点光，反射光比入射光稍暗。游戏不计算光的亮度，镜子也不会改变光的颜色。',
+      ],
+    },
+
+    es: {
+      title: 'La reflexión de la luz',
+      seoTitle: 'Reflexión de la luz y ley de la reflexión: ángulo de incidencia y de reflexión con dibujo | PRISM',
+      subtitle: 'Entiéndela fácil con un experimento con un espejo de mano · PRISM, capítulo 1 «Reflect» (reflejar)',
+      desc: 'Qué es la reflexión de la luz, explicado con un experimento con un espejo de mano y una linterna para que lo entienda cualquier estudiante de primaria, y cómo llegar desde ahí a la ley de la reflexión de la ESO (ángulo de incidencia = ángulo de reflexión) y a los espejos del capítulo 1 del puzle de luz PRISM.',
+      definition: 'La reflexión de la luz es el fenómeno por el que la luz que avanza choca contra la superficie de un objeto, como un espejo, cambia de dirección y vuelve hacia atrás; en una superficie lisa, el ángulo de incidencia y el ángulo de reflexión son iguales.',
+      level: '5.º y 6.º de primaria · ESO',
+      minutes: '10 minutos',
+      materials: 'Un espejo de mano y una linterna. Para la actividad de medir ángulos: papel, un lápiz, un transportador y una cartulina gruesa.',
+      curriculum: 'Se relaciona con el currículo de la LOMLOE. En el tercer ciclo de Educación Primaria (5.º y 6.º), el área de Conocimiento del Medio Natural, Social y Cultural trata la luz y sus propiedades: la propagación en línea recta, la reflexión y la refracción. En primaria el trabajo es sobre todo de observación de estos fenómenos. En la ESO, la materia de Física y Química (2.º y 3.º) estudia la luz con más detalle, y ahí encajan la ley de la reflexión (el ángulo de incidencia es igual al ángulo de reflexión) y el uso de rayos para representar cómo vemos los objetos. A ese nivel corresponde el apartado «ESO: la ley de la reflexión» de esta página.',
+      body: [
+        ['h2', 'Un pequeño experimento'],
+        ['p', 'Solo necesitas un espejo de mano y una linterna. Se ve mejor si oscureces un poco la habitación.'],
+        ['ol', [
+          'Deja el espejo de mano tumbado sobre la mesa. Sujeta la linterna inclinada y apunta al centro del espejo. Busca el <strong>punto de luz brillante</strong> que aparece en el techo o en una pared.',
+          'Ve poniendo la linterna cada vez más vertical y luego vuelve a inclinarla. Fíjate hacia dónde se mueve el punto de luz.',
+          'Ahora deja la linterna quieta y levanta un poco el borde del espejo más cercano a la linterna, metiendo una goma de borrar debajo. Observa qué le pasa al punto de luz.',
+        ]],
+        ['note', '<strong>Seguridad</strong>: no apuntes nunca a los ojos de nadie con la luz de la linterna ni con la luz reflejada en el espejo. Si pones la linterna casi vertical, la luz reflejada vuelve hacia tu cara, así que no te asomes por encima del espejo. No uses un espejo agrietado.'],
+
+        ['h2', '¿Qué ha pasado?'],
+        ['p', 'La luz avanza en línea recta. Cuando choca con el espejo, no puede atravesarlo, así que cambia de dirección y sale rebotada. Esto es la <strong>reflexión de la luz</strong>. El punto del techo es el lugar al que llega la luz reflejada. Puedes comprobarlo tapando el espejo con la mano: el punto desaparece.'],
+        ['p', 'Al inclinar la linterna, el punto de luz se movió. Si cambia la dirección de la luz que entra en el espejo, también cambia la dirección de la luz que sale de él. Cuanto más vertical pones la linterna, más se acerca el punto al lugar justo encima del espejo; cuanto más la inclinas, más se aleja hacia el lado contrario a la linterna.'],
+        ['p', 'Aunque la linterna se quedó quieta, el punto también se movió al inclinar solo el espejo. Si cambias la orientación del espejo, cambia también el lugar adonde va la luz reflejada. Eso es justo lo que ocurre cuando tocas un espejo en el juego.'],
+        ['p', 'Prueba a iluminar una hoja de papel blanco en lugar del espejo. En el techo no aparece ningún punto nítido. Vista al microscopio, la superficie del papel está llena de irregularidades y esparce la luz reflejada en muchas direcciones. Por eso mismo podemos ver objetos que no producen luz propia, como un libro o una cara: la luz que reflejan entra en nuestros ojos. Y como esa luz se esparce en todas direcciones, puedes ver el objeto desde cualquier lugar de la habitación.'],
+
+        ['h2', 'ESO: la ley de la reflexión'],
+        ['p', 'La recta perpendicular a la superficie del espejo en el punto donde llega la luz se llama <strong>normal</strong>. El ángulo que forma con la normal la luz que llega al espejo (rayo incidente) es el <strong>ángulo de incidencia</strong>, y el ángulo que forma con la normal la luz que sale del espejo (rayo reflejado) es el <strong>ángulo de reflexión</strong>.'],
+        ['p', '<strong>Ley de la reflexión</strong>: el ángulo de incidencia y el ángulo de reflexión son siempre iguales. Además, el rayo incidente, el rayo reflejado y la normal están en un mismo plano. Incluso en una superficie rugosa como el papel, cada una de sus diminutas caras cumple esta ley.'],
+        ['img', {
+          src: '/img/learn/reflection-law-es.svg',
+          alt: 'Figura: Un rayo de luz llega inclinado a un espejo plano y se refleja. La línea de puntos perpendicular al espejo en el punto donde llega la luz es la normal. El ángulo entre el rayo incidente y la normal es el ángulo de incidencia; el ángulo entre el rayo reflejado y la normal es el ángulo de reflexión. Los dos ángulos son iguales.',
+          w: 640,
+          h: 340,
+        }],
+        ['ul', [
+          'Los dos ángulos se miden desde la <strong>normal</strong>, no desde la superficie del espejo. Medirlos desde el espejo es un error muy frecuente.',
+          'Si iluminas el espejo en perpendicular, el ángulo de incidencia es de 0°. El ángulo de reflexión también es de 0°, así que la luz vuelve exactamente por el mismo camino por el que llegó.',
+          'Si giras el espejo un cierto ángulo, la normal gira con él. Por eso la luz reflejada gira el <strong>doble</strong> de ese ángulo. Es una de las razones por las que, en el paso 3, el punto de luz se movió tanto al levantar el espejo solo un poco. Además, cuanto más lejos está el techo, más se desplaza el punto para un mismo ángulo.',
+        ]],
+        ['p', '<strong>Mídelo sobre el papel.</strong> Tapa la parte delantera de la linterna con una cartulina gruesa dejando solo una rendija estrecha: así obtienes un haz de luz fino. Coloca el espejo de pie sobre una hoja, perpendicular al papel, y traza con el lápiz una línea a lo largo de su cara trasera (la plateada). Ilumina de forma que el haz roce el papel y llegue al espejo. Repasa con el lápiz la luz que entra y la que sale, dibuja la normal y mide con el transportador el ángulo de incidencia y el de reflexión. Verás que los dos son casi iguales: la diferencia es de pocos grados.'],
+
+        ['h2', 'En el juego'],
+        ['p', 'PRISM, el puzle de luz de A Driven, empieza con espejos en el capítulo 1, «Reflect» (reflejar). Los tableros de este capítulo solo tienen tres tipos de pieza: fuentes de luz, espejos y cristales. Una fuente de luz lanza en una dirección un rayo de un color: rojo, verde o azul. Un cristal se enciende cuando recibe luz de su mismo color. Cuando enciendes todos los cristales, el tablero queda resuelto.'],
+        ['p', 'Cada espejo está colocado en diagonal dentro de una casilla de la cuadrícula. Si lo tocas, gira 90° y cambia entre la forma «/» y la forma «\\». Esas son sus dos únicas posiciones. La luz solo avanza hacia arriba, abajo, izquierda o derecha, así que siempre llega al espejo a 45° y siempre gira 90°. Hacia qué lado gira lo decide la inclinación del espejo.'],
+        ['img', {
+          src: '/img/optics/en-ch1.webp',
+          alt: 'Tarjeta del principio del capítulo 1, «Reflect» (reflejar), de PRISM (en inglés, como aparece en el juego). Arriba está el objetivo «Light every crystal to finish a level. Tap a piece to steer the beam.» (enciende todos los cristales para terminar un nivel; toca una pieza para dirigir el rayo). En el tablero «Before tap» (antes de tocar), el rayo azul de una fuente de luz situada a la izquierda choca con un espejo en forma de «\\» y gira hacia abajo, sin llegar al cristal de arriba. En el tablero «After tap» (después de tocar), el espejo ha pasado a tener forma de «/», el rayo gira hacia arriba y el cristal azul se enciende. Debajo hay una breve explicación de la reflexión y la regla del juego.',
+          w: 680,
+          h: 1084,
+        }],
+        ['p', 'Según la ley de la reflexión de la ESO, el ángulo de incidencia y el de reflexión miden los dos 45°, así que entre la luz que entra y la que sale hay 90°. Y si el espejo gira 90°, la luz reflejada gira el doble, 180°. En la tarjeta de arriba, la luz que iba hacia abajo pasa a ir hacia arriba con un solo toque: es un ejemplo de ello.'],
+        ['p', 'En la <a href="/play/">versión de prueba para el navegador</a> puedes resolver los 14 tableros del capítulo 1 sin instalar nada ni registrarte (el juego está en inglés). En clase, pide al alumnado que diga hacia dónde girará la luz <em>antes</em> de tocar. Así practican cómo predecir la dirección de la luz reflejada. La secuencia de la clase, minuto a minuto, está en el <a href="/es/teach-reflection/">plan de clase de 20 minutos</a>.'],
+      ],
+      check: [
+        {
+          q: 'Si iluminas con la linterna un espejo en perpendicular a su superficie, ¿adónde va la luz reflejada?',
+          a: 'Vuelve hacia la linterna por el mismo camino por el que llegó. La luz llega siguiendo la normal, así que el ángulo de incidencia es de 0°, y el ángulo de reflexión también es de 0°.',
+        },
+        {
+          q: 'Si el ángulo de incidencia es de 30°, ¿cuánto mide el ángulo de reflexión? ¿Y el ángulo entre el rayo incidente y el rayo reflejado?',
+          a: 'El ángulo de reflexión mide 30°. Los dos ángulos se miden a cada lado de la normal, así que el ángulo entre los dos rayos es 30° + 30° = 60°.',
+        },
+        {
+          q: 'En PRISM, un rayo que va hacia la derecha se encuentra con un espejo en forma de «/». ¿Hacia dónde va? ¿Y si tocas el espejo una vez?',
+          a: 'Gira hacia arriba. Si tocas una vez, el espejo pasa a tener forma de «\\» y la luz gira hacia abajo. En los dos casos la luz llega al espejo a 45°, así que gira 90°.',
+        },
+      ],
+      differs: [
+        'Un espejo real refleja la luz que llega con cualquier ángulo, siempre con un ángulo de reflexión igual al de incidencia. Además, puedes girar el espejo poco a poco. En el juego, la luz solo avanza hacia arriba, abajo, izquierda o derecha, y cada toque hace que el espejo alterne entre dos posiciones separadas 90°, así que la luz siempre gira exactamente 90°.',
+        'Los espejos de casa son un vidrio con una fina capa de metal por detrás, cubierta de pintura, así que solo una cara funciona como espejo. Los espejos del juego reflejan la luz por las dos caras.',
+        'Un espejo real absorbe un poco de luz, así que la luz reflejada es algo más débil que la que llegó. El juego no tiene en cuenta el brillo de la luz, y los espejos tampoco cambian su color.',
+        'En la realidad casi todos los objetos reflejan la luz, y las superficies rugosas la esparcen en muchas direcciones. En el juego, las únicas piezas que reflejan la luz son los espejos y los espejos semitransparentes del capítulo 2; los cristales, las fuentes de luz y las paredes absorben la luz que les llega.',
+      ],
+    },
+
+    fr: {
+      title: 'La réflexion de la lumière',
+      seoTitle: 'Réflexion de la lumière : loi de la réflexion, angle d’incidence et angle de réflexion en schéma | PRISM',
+      subtitle: 'Comprendre facilement avec un miroir de poche · PRISM, chapitre 1 « Reflect » (réfléchir)',
+      desc: 'Ce qu’est la réflexion de la lumière, expliqué avec une expérience au miroir de poche et à la lampe de poche pour que les élèves de primaire la comprennent facilement, puis la loi de la réflexion (angle d’incidence = angle de réflexion) et les miroirs du chapitre 1 du jeu de lumière PRISM.',
+      definition: 'La réflexion de la lumière est le phénomène par lequel la lumière qui se propage rencontre la surface d’un objet, comme un miroir, change de direction et repart ; sur une surface lisse, l’angle de réflexion est égal à l’angle d’incidence.',
+      level: 'CM2, 6e · collège',
+      minutes: '10 minutes',
+      materials: 'Un miroir de poche et une lampe de poche. Pour mesurer les angles : du papier, un crayon, un rapporteur et un morceau de carton épais.',
+      curriculum: 'En lien avec les programmes de l’Éducation nationale. Au cycle 3 (CM1, CM2, 6e), en « Sciences et technologie », les élèves étudient la lumière : sources de lumière, propagation rectiligne, ombres. Au cycle 4 (de la 5e à la 3e), en physique-chimie, le thème « Des signaux pour observer et communiquer » aborde la propagation rectiligne de la lumière, sa vitesse et le modèle du rayon lumineux, qui sert à représenter la façon dont on voit un objet. La loi de la réflexion (égalité de l’angle d’incidence et de l’angle de réflexion) est étudiée de façon formelle en seconde, dans le thème « Ondes et signaux », avec les lois de Snell-Descartes. La partie « Pour aller plus loin : la loi de la réflexion » de cette page correspond à ce niveau.',
+      body: [
+        ['h2', 'Une petite expérience'],
+        ['p', 'Il suffit d’un miroir de poche et d’une lampe de poche. On voit mieux dans une pièce un peu assombrie.'],
+        ['ol', [
+          'Posez le miroir de poche à plat sur une table. Tenez la lampe de poche inclinée et éclairez le milieu du miroir. Cherchez la <strong>tache lumineuse</strong> qui apparaît au plafond ou sur un mur.',
+          'Redressez peu à peu la lampe, puis inclinez-la de nouveau. Regardez dans quel sens la tache se déplace.',
+          'Cette fois, gardez la lampe immobile et soulevez légèrement le bord du miroir situé du côté de la lampe en glissant une gomme dessous. Observez ce que devient la tache.',
+        ]],
+        ['note', '<strong>Sécurité</strong> : ne dirigez jamais la lumière de la lampe, ni la lumière réfléchie par le miroir, vers les yeux de quelqu’un. Si vous tenez la lampe presque verticale, la lumière réfléchie revient vers votre visage : ne vous penchez donc pas au-dessus du miroir. N’utilisez pas de miroir fêlé.'],
+
+        ['h2', 'Que s’est-il passé ?'],
+        ['p', 'La lumière se propage en ligne droite. Quand elle rencontre le miroir, elle ne peut pas le traverser : elle change de direction et repart. C’est la <strong>réflexion de la lumière</strong>. La tache au plafond est l’endroit où arrive la lumière réfléchie. Pour le vérifier, cachez le miroir avec la main : la tache disparaît.'],
+        ['p', 'Quand vous avez incliné la lampe, la tache s’est déplacée. Si la direction de la lumière qui arrive sur le miroir change, la direction de la lumière qui en repart change aussi. Plus la lampe est redressée, plus la tache se rapproche du point situé juste au-dessus du miroir ; plus elle est inclinée, plus la tache s’éloigne, du côté opposé à la lampe.'],
+        ['p', 'Même avec la lampe immobile, la tache a bougé quand vous avez seulement incliné le miroir. Si l’on change l’orientation du miroir, on change aussi l’endroit où va la lumière réfléchie. C’est exactement ce qui se passe quand on touche un miroir dans le jeu.'],
+        ['p', 'Essayez d’éclairer une feuille de papier blanc à la place du miroir. Aucune tache nette n’apparaît au plafond. Vue au microscope, la surface du papier est pleine de creux et de bosses : elle renvoie la lumière dans de nombreuses directions. C’est aussi pour cela que l’on peut voir des objets qui ne produisent pas de lumière, comme un livre ou un visage : la lumière qu’ils renvoient entre dans nos yeux. Et comme cette lumière part dans toutes les directions, on voit l’objet de n’importe quel endroit de la pièce.'],
+
+        ['h2', 'Pour aller plus loin : la loi de la réflexion'],
+        ['p', 'La droite perpendiculaire à la surface du miroir, au point où arrive la lumière, s’appelle la <strong>normale</strong>. L’angle entre la lumière qui arrive sur le miroir (le rayon incident) et la normale est l’<strong>angle d’incidence</strong> ; l’angle entre la lumière qui repart du miroir (le rayon réfléchi) et la normale est l’<strong>angle de réflexion</strong>.'],
+        ['p', '<strong>Loi de la réflexion</strong> : l’angle d’incidence et l’angle de réflexion sont toujours égaux. De plus, le rayon incident, le rayon réfléchi et la normale sont dans un même plan. Même sur une surface rugueuse comme le papier, chacune des minuscules facettes respecte cette loi.'],
+        ['img', {
+          src: '/img/learn/reflection-law-fr.svg',
+          alt: 'Figure : Un rayon de lumière arrive en biais sur un miroir plan et se réfléchit. La ligne pointillée perpendiculaire au miroir, au point où arrive la lumière, est la normale. L’angle entre le rayon incident et la normale est l’angle d’incidence ; l’angle entre le rayon réfléchi et la normale est l’angle de réflexion. Les deux angles sont égaux.',
+          w: 640,
+          h: 340,
+        }],
+        ['ul', [
+          'Les deux angles se mesurent à partir de la <strong>normale</strong>, et non à partir de la surface du miroir. Les mesurer à partir du miroir est une erreur très fréquente.',
+          'Si l’on éclaire le miroir perpendiculairement, l’angle d’incidence vaut 0°. L’angle de réflexion vaut aussi 0° : la lumière repart exactement par le chemin d’où elle est venue.',
+          'Si l’on tourne le miroir d’un certain angle, la normale tourne avec lui. La lumière réfléchie tourne donc du <strong>double</strong> de cet angle. C’est l’une des raisons pour lesquelles, à l’étape 3, la tache a beaucoup bougé alors que le miroir n’était qu’un peu soulevé. Et plus le plafond est loin, plus la tache se déplace pour un même angle.',
+        ]],
+        ['p', '<strong>Mesurer sur une feuille.</strong> Couvrez l’avant de la lampe avec du carton épais en ne laissant qu’une fente étroite : vous obtenez un mince faisceau de lumière. Posez le miroir debout sur la feuille, perpendiculaire au papier, et tracez au crayon un trait le long de sa face arrière (la face argentée). Éclairez de façon que le faisceau rase le papier et atteigne le miroir. Repassez au crayon la lumière qui arrive et celle qui repart, tracez la normale, puis mesurez au rapporteur l’angle d’incidence et l’angle de réflexion. Les deux angles sont presque égaux : l’écart ne dépasse pas quelques degrés.'],
+
+        ['h2', 'Dans le jeu'],
+        ['p', 'PRISM, le jeu de casse-tête lumineux d’A Driven, commence par des miroirs au chapitre 1, « Reflect » (réfléchir). Les niveaux de ce chapitre ne comportent que trois sortes de pièces : des sources de lumière, des miroirs et des cristaux. Une source de lumière émet dans une direction un faisceau d’une seule couleur : rouge, vert ou bleu. Un cristal s’allume quand il reçoit une lumière de sa couleur. Quand tous les cristaux sont allumés, le niveau est résolu.'],
+        ['p', 'Chaque miroir est posé en diagonale dans une case de la grille. Quand on le touche, il tourne de 90° et passe de la forme « / » à la forme « \\ », et inversement. Ce sont ses deux seules positions. La lumière ne va que vers le haut, le bas, la gauche ou la droite : elle arrive donc toujours sur le miroir à 45° et tourne toujours de 90°. C’est l’inclinaison du miroir qui décide de quel côté elle tourne.'],
+        ['img', {
+          src: '/img/optics/en-ch1.webp',
+          alt: 'Carte du principe du chapitre 1, « Reflect » (réfléchir), de PRISM (en anglais, comme dans le jeu). En haut, l’objectif : « Light every crystal to finish a level. Tap a piece to steer the beam. » (allumez tous les cristaux pour finir un niveau ; touchez une pièce pour diriger le faisceau). Dans le plateau « Before tap » (avant de toucher), le faisceau bleu d’une source de lumière située à gauche rencontre un miroir en forme de « \\ » et part vers le bas, sans atteindre le cristal du haut. Dans le plateau « After tap » (après avoir touché), le miroir a pris la forme « / », le faisceau part vers le haut et le cristal bleu s’allume. En bas, une courte explication de la réflexion et la règle du jeu.',
+          w: 680,
+          h: 1084,
+        }],
+        ['p', 'Avec la loi de la réflexion, l’angle d’incidence et l’angle de réflexion valent tous deux 45° : il y a donc 90° entre la lumière qui arrive et celle qui repart. Et quand le miroir tourne de 90°, la lumière réfléchie tourne du double, soit 180°. Sur la carte ci-dessus, la lumière qui partait vers le bas part vers le haut après une seule touche : en voici un exemple.'],
+        ['p', 'Dans la <a href="/play/">version d’essai pour navigateur</a>, on peut jouer tout de suite aux 14 niveaux du chapitre 1, sans installation ni inscription (le jeu est en anglais). En classe, demandez aux élèves de dire de quel côté la lumière va tourner <em>avant</em> de toucher le miroir. C’est un bon entraînement pour prévoir la direction de la lumière réfléchie. Le déroulé minute par minute se trouve dans la <a href="/fr/teach-reflection/">séance de 20 minutes</a>.'],
+      ],
+      check: [
+        {
+          q: 'Si l’on éclaire un miroir avec une lampe de poche perpendiculairement à sa surface, où va la lumière réfléchie ?',
+          a: 'Elle revient vers la lampe par le même chemin. La lumière arrive le long de la normale : l’angle d’incidence vaut 0°, et l’angle de réflexion vaut aussi 0°.',
+        },
+        {
+          q: 'Si l’angle d’incidence vaut 30°, combien vaut l’angle de réflexion ? Et l’angle entre le rayon incident et le rayon réfléchi ?',
+          a: 'L’angle de réflexion vaut 30°. Les deux angles se mesurent de part et d’autre de la normale : l’angle entre les deux rayons vaut donc 30° + 30° = 60°.',
+        },
+        {
+          q: 'Dans PRISM, une lumière qui va vers la droite rencontre un miroir en forme de « / ». Dans quelle direction part-elle ? Et après avoir touché le miroir une fois ?',
+          a: 'Elle part vers le haut. Après une touche, le miroir prend la forme « \\ » et la lumière part vers le bas. Dans les deux cas, la lumière arrive sur le miroir à 45° : elle tourne donc de 90°.',
+        },
+      ],
+      differs: [
+        'Un vrai miroir réfléchit la lumière quel que soit l’angle sous lequel elle arrive, avec un angle de réflexion égal à l’angle d’incidence, et on peut le tourner petit à petit. Dans le jeu, la lumière ne va que vers le haut, le bas, la gauche ou la droite, et chaque touche fait passer le miroir d’une position à l’autre, à 90° d’écart : la lumière tourne donc toujours d’exactement 90°.',
+        'Un miroir de maison est une plaque de verre recouverte au dos d’une fine couche de métal, elle-même peinte : une seule face sert de miroir. Les miroirs du jeu réfléchissent la lumière des deux côtés.',
+        'Un vrai miroir absorbe un peu de lumière : la lumière réfléchie est un peu moins vive que la lumière qui arrive. Le jeu ne tient pas compte de l’intensité de la lumière, et les miroirs ne changent pas non plus sa couleur.',
+        'En réalité, presque tous les objets réfléchissent la lumière, et les surfaces rugueuses la renvoient dans de nombreuses directions. Dans le jeu, les seules pièces qui réfléchissent la lumière sont les miroirs et les miroirs semi-réfléchissants du chapitre 2 ; les cristaux, les sources de lumière et les murs absorbent la lumière qui les atteint.',
       ],
     },
   },

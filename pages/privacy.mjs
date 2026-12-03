@@ -8,6 +8,9 @@
  * (prism 저장소 docs/ROADMAP-1.6.md). 판매 방식이 바뀌면 이 파일과 `support.mjs`를 같이 고친다.
  *
  * 블록: ['h2', 글] ['p', HTML] ['ul', [HTML…]]. HTML은 이 파일에서만 오므로 이스케이프하지 않는다.
+ *
+ * 2026-12-03: 스페인어·프랑스어를 더했다. 한국어 절을 그대로 옮겼고(ANALYTICS 분기 포함), 사업자 줄의
+ * 한글 상호는 빼고 국가(Corea del Sur / Corée du Sud)를 적었다.
  */
 
 import { ANALYTICS } from '../site.mjs';
@@ -213,6 +216,106 @@ export default {
         ['p', '如本政策发生变更，我们会更新本页面的最后更新日期，并在应用的更新说明中注明。我们没有开始收集信息的计划。'],
         ['h2', '联系我们'],
         ['p', '隐私相关咨询：<a href="mailto:prism@adriven.co">prism@adriven.co</a><br />运营方：A Driven Inc.（에이드리븐(주)）'],
+      ],
+    },
+
+    es: {
+      title: 'Política de privacidad',
+      desc: 'PRISM no recopila ningún dato personal.',
+      updatedLabel: 'Última actualización: 26 de noviembre de 2026',
+      summary: 'PRISM no recopila ningún dato personal.',
+      body: [
+        ['h2', 'Información que recopilamos'],
+        ['p', 'Ninguna. PRISM <strong>no</strong>:'],
+        ['ul', [
+          'pide ni guarda ningún dato de identificación personal, como el nombre, la dirección de correo electrónico o el número de teléfono',
+          'exige registrarse ni iniciar sesión',
+          'lee el identificador de publicidad (IDFA en iOS, ID de publicidad en Android)',
+          'incluye herramientas de analítica que recopilen el historial de uso, los patrones de juego o eventos',
+          'incluye herramientas de informes de errores (crash reporting)',
+          'accede a la ubicación, los contactos, las fotos, el micrófono ni la cámara',
+          'usa cookies ni tecnologías de seguimiento similares',
+        ]],
+        ['h2', 'Comunicaciones de red'],
+        ['p', 'PRISM no se comunica con ningún servidor, salvo cuando realizas un pago en iOS. El pago se hace a través del App Store del dispositivo (Apple StoreKit). La app de Android no se comunica con ningún servidor. El juego funciona por completo aunque no haya conexión a internet.'],
+        ['h2', 'Qué se guarda en tu dispositivo'],
+        ['p', 'La app guarda la siguiente información <strong>solo en tu dispositivo</strong>:'],
+        ['ul', [
+          'el número mínimo de toques con que has superado cada nivel',
+          'los ajustes de sonido, vibración, idioma y tamaño del texto',
+          'qué indicaciones (como las tarjetas de principios) ya has visto, y si ya se ha mostrado la petición de valoración en la tienda',
+          '(iOS) si el juego está desbloqueado (porque pagaste una vez o porque lo obtuviste cuando era una app de pago)',
+          '(Android) una marca de que se ha instalado y ejecutado una copia de pago en este dispositivo',
+        ]],
+        ['p', 'Esta información se guarda en el almacenamiento estándar de apps en iOS (UserDefaults) y en el almacenamiento propio de la app en Android (SharedPreferences), y no se envía a ninguna parte. Si eliminas la app, se elimina con ella. Puede incluirse en las copias de seguridad de iCloud o del dispositivo Android, pero esas son funciones de copia de seguridad de Apple y de Google, no una transmisión de datos por parte de PRISM.'],
+        ['h2', 'La demo web y este sitio web'],
+        ['p', 'La demo para navegador (prism.adriven.co/play/) guarda el mismo progreso y los mismos ajustes en el almacenamiento del navegador (localStorage), solo en ese navegador. No se envían a ningún servidor y se borran al borrar los datos del sitio en el navegador.'],
+        ['p', ANALYTICS
+          ? 'Este sitio web y la demo usan Cloudflare Web Analytics (Cloudflare, Inc.) para contar las visitas. No usa cookies ni el almacenamiento del navegador, no te identifica y no te sigue por otros sitios. Lo que se envía es la dirección de la página vista, la dirección de procedencia (referente), el tipo de navegador y de dispositivo y el tiempo que tardó en cargarse la página; el país se estima a partir de la conexión. Cloudflare declara que no identifica a las personas por su dirección IP ni por los datos del navegador (según la política de privacidad de Cloudflare). A Driven solo ve totales por página y por procedencia. No hay scripts de publicidad. El sitio web se sirve mediante GitHub Pages (GitHub, Inc.), que puede tratar registros técnicos, como la dirección IP de los visitantes, para el funcionamiento y la seguridad del servicio (según la declaración de privacidad de GitHub). PRISM y A Driven no reciben esos registros.'
+          : 'Este sitio web y la demo no tienen scripts de analítica ni de publicidad, ni cookies. El sitio web se sirve mediante GitHub Pages (GitHub, Inc.), que puede tratar registros técnicos, como la dirección IP de los visitantes, para el funcionamiento y la seguridad del servicio (según la declaración de privacidad de GitHub). PRISM y A Driven no reciben esos registros.'],
+        ['h2', 'Cesión a terceros'],
+        ['p', 'Como no hay información que ceder, no se cede ninguna información a terceros. PRISM no contiene ningún SDK de terceros que recopile datos. Para los pagos usa un plugin de código abierto (@capgo/native-purchases) que llama a Apple StoreKit; este plugin no realiza ninguna comunicación de red por su cuenta.'],
+        ['h2', 'Pagos'],
+        ['p', 'En iOS, PRISM se descarga gratis y todo lo que viene después del capítulo 1 se desbloquea con un único pago (una compra dentro de la app no consumible). La compra se hace a través del App Store y la gestiona Apple. PRISM no accede a datos de pago como el número de tarjeta, el nombre o el Apple ID; la app solo registra en el dispositivo si está desbloqueada. Si obtuviste PRISM cuando era una app de pago (hasta la versión 1.5), la app lo reconoce en el propio dispositivo a partir de la información de transacción de la app que Apple proporciona al dispositivo (la versión que descargaste por primera vez) y se desbloquea automáticamente. Esta información tampoco se envía a ninguna parte.'],
+        ['p', 'En Android, PRISM es una app de pago único. La compra se hace a través de Google Play y la gestiona Google. La app de Android no tiene compras dentro de la app.'],
+        ['h2', 'Datos personales de menores'],
+        ['p', 'PRISM es apta para todas las edades (4+). Como no recopila información de nadie, tampoco recopila información de menores. No realiza ningún tratamiento que requiera el consentimiento de los padres o tutores legales según la COPPA (Estados Unidos) o la Ley de Protección de Información Personal de Corea del Sur.'],
+        ['h2', 'Tus derechos'],
+        ['p', 'Como no se recopila ni se conserva ningún dato personal, no existe información sobre la que solicitar el acceso, la rectificación, la supresión o la limitación del tratamiento. Si quieres borrar el progreso guardado en tu dispositivo, elimina la app.'],
+        ['h2', 'Cambios en esta política'],
+        ['p', 'Si esta política cambia, actualizaremos la fecha de última actualización de esta página e indicaremos el cambio en las notas de la actualización de la app. No hay planes de empezar a recopilar información.'],
+        ['h2', 'Contacto'],
+        ['p', 'Consultas sobre privacidad: <a href="mailto:prism@adriven.co">prism@adriven.co</a><br />Responsable: A Driven Inc. (Corea del Sur)'],
+      ],
+    },
+
+    fr: {
+      title: 'Politique de confidentialité',
+      desc: 'PRISM ne collecte aucune donnée personnelle.',
+      updatedLabel: 'Dernière mise à jour : 26 novembre 2026',
+      summary: 'PRISM ne collecte aucune donnée personnelle.',
+      body: [
+        ['h2', 'Informations collectées'],
+        ['p', 'Aucune. PRISM <strong>ne fait pas</strong> ce qui suit :'],
+        ['ul', [
+          'demander ou conserver une quelconque donnée d’identification personnelle, comme le nom, l’adresse e-mail ou le numéro de téléphone',
+          'exiger une inscription ou une connexion',
+          'lire l’identifiant publicitaire (IDFA sur iOS, identifiant publicitaire sur Android)',
+          'intégrer des outils d’analyse qui collectent l’historique d’utilisation, les habitudes de jeu ou des événements',
+          'intégrer des outils de rapport de plantage',
+          'accéder à la localisation, aux contacts, aux photos, au micro ou à l’appareil photo',
+          'utiliser des cookies ou des technologies de suivi similaires',
+        ]],
+        ['h2', 'Communications réseau'],
+        ['p', 'PRISM ne communique avec aucun serveur, sauf lors d’un paiement sur iOS. Le paiement passe par l’App Store de l’appareil (Apple StoreKit). L’application Android ne communique avec aucun serveur. Le jeu fonctionne entièrement, même sans connexion à Internet.'],
+        ['h2', 'Ce qui est enregistré sur votre appareil'],
+        ['p', 'L’application enregistre les informations suivantes <strong>uniquement sur votre appareil</strong> :'],
+        ['ul', [
+          'le nombre minimal de touches avec lequel vous avez terminé chaque niveau',
+          'les réglages du son, des vibrations, de la langue et de la taille du texte',
+          'les indications déjà vues (comme les cartes de principe), et si la demande d’évaluation dans la boutique a déjà été affichée',
+          '(iOS) si le jeu est déverrouillé (paiement unique effectué, ou téléchargement à l’époque où l’application était payante)',
+          '(Android) une marque indiquant qu’une copie payante a été installée et lancée sur cet appareil',
+        ]],
+        ['p', 'Ces informations sont conservées dans l’espace de stockage standard des applications sur iOS (UserDefaults) et dans l’espace de stockage propre à l’application sur Android (SharedPreferences), et ne sont transmises nulle part. Elles sont supprimées en même temps que l’application. Elles peuvent figurer dans les sauvegardes iCloud ou les sauvegardes de l’appareil Android, mais il s’agit des fonctions de sauvegarde d’Apple et de Google, et non d’une transmission de données par PRISM.'],
+        ['h2', 'La démo web et ce site'],
+        ['p', 'La démo pour navigateur (prism.adriven.co/play/) enregistre la même progression et les mêmes réglages dans le stockage du navigateur (localStorage), uniquement dans ce navigateur. Rien n’est envoyé à un serveur, et ces données sont effacées lorsque vous effacez les données du site dans le navigateur.'],
+        ['p', ANALYTICS
+          ? 'Ce site et la démo utilisent Cloudflare Web Analytics (Cloudflare, Inc.) pour compter les visites. Ce service n’utilise ni cookies ni stockage du navigateur, ne vous identifie pas et ne vous suit pas d’un site à l’autre. Les éléments transmis sont l’adresse de la page consultée, l’adresse de provenance (référent), le type de navigateur et d’appareil et le temps de chargement de la page ; le pays est estimé à partir de la connexion. Cloudflare indique ne pas identifier les personnes par leur adresse IP ni par les informations du navigateur (selon la politique de confidentialité de Cloudflare). A Driven ne consulte que des totaux par page et par provenance. Il n’y a aucun script publicitaire. Le site est hébergé par GitHub Pages (GitHub, Inc.), qui peut traiter des journaux techniques, comme l’adresse IP des visiteurs, pour le fonctionnement et la sécurité du service (selon la déclaration de confidentialité de GitHub). PRISM et A Driven ne reçoivent pas ces journaux.'
+          : 'Ce site et la démo ne contiennent aucun script d’analyse ou publicitaire, ni cookie. Le site est hébergé par GitHub Pages (GitHub, Inc.), qui peut traiter des journaux techniques, comme l’adresse IP des visiteurs, pour le fonctionnement et la sécurité du service (selon la déclaration de confidentialité de GitHub). PRISM et A Driven ne reçoivent pas ces journaux.'],
+        ['h2', 'Communication à des tiers'],
+        ['p', 'Comme il n’y a aucune information à communiquer, aucune information n’est communiquée à des tiers. PRISM ne contient aucun SDK tiers qui collecte des données. Pour les paiements, l’application utilise un plugin open source (@capgo/native-purchases) qui fait appel à Apple StoreKit ; ce plugin n’effectue lui-même aucune communication réseau.'],
+        ['h2', 'Paiement'],
+        ['p', 'Sur iOS, PRISM se télécharge gratuitement, et tout ce qui suit le chapitre 1 se débloque par un paiement unique (un achat intégré non consommable). L’achat passe par l’App Store et est traité par Apple. PRISM n’a pas accès aux informations de paiement telles que le numéro de carte, le nom ou l’identifiant Apple ; l’application enregistre seulement, sur l’appareil, si elle est déverrouillée. Si vous avez obtenu PRISM lorsque l’application était payante (jusqu’à la version 1.5), l’application le reconnaît sur l’appareil grâce aux informations de transaction de l’application qu’Apple fournit à l’appareil (la version téléchargée en premier) et se déverrouille automatiquement. Ces informations ne sont pas non plus envoyées où que ce soit.'],
+        ['p', 'Sur Android, PRISM est une application payante à l’achat unique. L’achat passe par Google Play et est traité par Google. L’application Android ne comporte aucun achat intégré.'],
+        ['h2', 'Données personnelles des enfants'],
+        ['p', 'PRISM convient à tous les âges (4+). Comme elle ne collecte aucune information auprès de qui que ce soit, elle n’en collecte pas non plus auprès des enfants. Elle n’effectue aucun traitement qui nécessiterait le consentement des parents ou du représentant légal au titre de la COPPA (États-Unis) ou de la loi sud-coréenne sur la protection des informations personnelles (Personal Information Protection Act).'],
+        ['h2', 'Vos droits'],
+        ['p', 'Comme aucune donnée personnelle n’est collectée ni conservée, il n’existe aucune information pour laquelle demander l’accès, la rectification, l’effacement ou la limitation du traitement. Pour effacer la progression enregistrée sur votre appareil, supprimez l’application.'],
+        ['h2', 'Modifications de cette politique'],
+        ['p', 'Si cette politique change, nous mettrons à jour la date de dernière mise à jour de cette page et signalerons la modification dans les notes de mise à jour de l’application. Il n’est pas prévu de commencer à collecter des informations.'],
+        ['h2', 'Contact'],
+        ['p', 'Questions relatives à la confidentialité : <a href="mailto:prism@adriven.co">prism@adriven.co</a><br />Éditeur : A Driven Inc. (Corée du Sud)'],
       ],
     },
   },

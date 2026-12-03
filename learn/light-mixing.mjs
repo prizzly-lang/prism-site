@@ -26,6 +26,10 @@
  * - 가격, 스토어 배지, 물감(감산혼합)의 자세한 설명(다음 개념 「색 필터」에서). 「계정」.
  * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
  *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
+ * - 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 스페인 LOMLOE(초등 5~6학년 Conocimiento del Medio,
+ *   ESO Física y Química)와 프랑스(cycle 3 Sciences et technologie, cycle 4 「Des signaux pour observer et
+ *   communiquer」의 색)에 「이어진다」 수준으로 썼다. 원리 그림은 `light-mixing-es/fr.svg`, 게임 카드는 영어판
+ *   `en-ch4.webp`(카드 글이 영어임을 alt에 밝혔다). 챕터 이름은 화면 이름 「Mix」에 뜻을 붙였다.
  */
 export default {
   slug: 'light-mixing',
@@ -33,7 +37,7 @@ export default {
   chapter: 4,
   date: '2026-11-26',
   updated: '2026-12-03',
-  langs: ['ko', 'en'],
+  langs: ['ko', 'en', 'es', 'fr'],
   worksheet: null,
   text: {
     ko: {
@@ -177,6 +181,150 @@ export default {
         'Each color in the game is simply on or off, with no brightness. In reality, changing the strength of the three lights makes many more colors, such as orange, pink and lime.',
         'In the game, beams do not mix in mid air and combine only at crystals. In reality too, light beams pass through each other in mid air without mixing. The combined color appears where both lights land on the same wall or enter the same eye. In the game, the crystal plays that role.',
         'A game crystal lights only on an exact color match. A real eye can treat similar colors as the same color.',
+      ],
+    },
+
+    es: {
+      title: 'La mezcla de luces de colores',
+      seoTitle: 'Mezcla aditiva de la luz y colores primarios: rojo, verde y azul | PRISM',
+      subtitle: 'PRISM, capítulo 4 «Mix» (mezclar)',
+      desc: '¿Por qué al superponer luz roja, verde y azul se obtiene amarillo, magenta, cian y blanco? Lo descubrimos con un experimento con linternas, los tres tipos de conos del ojo, los colores de las pantallas y el capítulo 4 del puzle de luz PRISM.',
+      definition: 'La mezcla de luces (mezcla aditiva) consiste en superponer luces de colores distintos para que se vea un color nuevo: al superponer dos de las luces roja, verde y azul se obtiene amarillo, magenta o cian, y al superponer las tres se ve una luz casi blanca.',
+      level: 'ESO (en 5.º y 6.º de primaria, como experimento)',
+      minutes: '10 minutos',
+      materials: 'Tres linternas, papel celofán rojo, verde y azul (o lámina transparente de color), gomas elásticas, una pared blanca o una hoja de papel blanco y una habitación oscura.',
+      curriculum: 'En el currículo de España (LOMLOE), la luz y sus propiedades se trabajan en 5.º y 6.º de primaria, en «Conocimiento del Medio Natural, Social y Cultural», y la luz vuelve a estudiarse en «Física y Química» de 2.º y 3.º de ESO. Esta página se relaciona con esos contenidos sobre la luz y el color: el experimento sirve en primaria, y las secciones «Qué ha pasado» y «¿La luz amarilla es de verdad amarilla?» encajan en ESO como ampliación sobre la mezcla aditiva y la visión del color.',
+      body: [
+        ['h2', 'Un pequeño experimento'],
+        ['p', 'Tapa la parte delantera de tres linternas con celofán rojo, verde y azul, uno en cada una, y sujétalo con una goma elástica. En una habitación oscura, apunta las tres linternas a una pared blanca. Primero enciéndelas de una en una, después de dos en dos y, por último, superpón las tres.'],
+        ['ol', [
+          'Enciende una sola linterna cada vez. En la pared aparece una mancha de luz roja, una verde y una azul.',
+          'Ilumina el mismo punto con la linterna roja y la verde a la vez. Mira qué color se forma. Haz lo mismo con la roja y la azul, y con la verde y la azul.',
+          'Superpón las tres linternas en el mismo punto. Mira cómo se ve el color. Si colocas las linternas a 1 m de la pared, apoyadas en libros o sujetas con cinta adhesiva, te costará menos juntar la luz en un mismo punto. Usa una sola capa de celofán (con dos capas la luz se oscurece mucho). Aunque no salga un blanco perfecto, si se ve casi blanco, ¡lo has conseguido!',
+        ]],
+        ['note', '<strong>Seguridad</strong>: no dirijas la luz de las linternas directamente a los ojos de nadie. No uses un puntero láser. Para que el celofán no se caliente, usa linternas que den poco calor, como las de LED.'],
+
+        ['h2', 'Qué ha pasado'],
+        ['p', 'Donde se superponen el rojo y el verde se ve <strong>amarillo</strong>; donde se superponen el rojo y el azul, <strong>magenta</strong> (un rosa púrpura), y donde se superponen el verde y el azul, <strong>cian</strong> (un azul verdoso). Si superpones las tres luces, se ve casi <strong>blanco</strong>. El rojo, el verde y el azul se llaman <strong>colores primarios de la luz</strong>.'],
+        ['img', {
+          src: '/img/learn/light-mixing-es.svg',
+          alt: 'Figura: Tres círculos de luz roja, verde y azul se superponen sobre un fondo oscuro. Donde se cruzan el rojo y el verde la luz es amarilla; el verde y el azul dan cian; el rojo y el azul dan magenta, y el centro, donde se superponen los tres, es blanco.',
+          w: 640,
+          h: 380,
+        }],
+        ['p', 'Esta mezcla es lo contrario de mezclar pinturas. Las pinturas se oscurecen cuanto más se mezclan, pero la luz se vuelve más brillante cuanto más se superpone. Esta mezcla en la que se suman luces se llama «mezcla aditiva» (síntesis aditiva). Si <a href="/es/learn/dispersion/">la dispersión de la luz</a>, que vimos antes, separa la luz blanca en colores, la mezcla aditiva vuelve a reunir esos colores para obtener luz blanca.'],
+        ['h3', '¿La luz amarilla es de verdad amarilla?'],
+        ['p', 'El amarillo de la pared no aparece porque se cree una luz nueva con longitud de onda amarilla. La retina del ojo humano tiene tres tipos de <strong>conos</strong>, las células que distinguen los colores; cada tipo responde mejor a la luz de la gama del rojo, del verde o del azul, y sus gamas se solapan. Cuando la luz roja y la verde llegan juntas y estimulan a la vez dos tipos de conos, el cerebro interpreta esa señal como amarillo. Así que un mismo amarillo puede ser una sola longitud de onda amarilla o la suma de rojo y verde.'],
+
+        ['h2', '¿Dónde se usa la mezcla de luces?'],
+        ['ul', [
+          '<strong>Pantallas de televisión, móvil y ordenador</strong>: forman todos los colores ajustando el brillo de tres tipos de puntitos: rojos, verdes y azules. Si miras una pantalla con una lupa, puedes ver esos puntos.',
+          '<strong>Iluminación de escenarios</strong>: se cambia la intensidad de focos rojos, verdes y azules para conseguir luz del color que se quiera.',
+          '<strong>Las impresoras y las pinturas</strong> funcionan con otro principio. Los colores absorben luz y, al mezclarlos, el resultado se oscurece. Lo verás en el siguiente concepto, «Filtros de color».',
+        ]],
+
+        ['h2', 'Una escena del juego'],
+        ['p', 'El puzle de luz PRISM, de A Driven, trabaja a fondo los cristales amarillos, magenta y cian en el capítulo 4, «Mix» (mezclar). Cada cristal tiene un color objetivo que hay que encender. Al cristal rojo le tiene que llegar luz roja, y al cristal amarillo, <strong>luz roja y verde a la vez</strong>.'],
+        ['img', {
+          src: '/img/optics/en-ch4.webp',
+          alt: 'Tarjeta del principio del capítulo 4 de PRISM, «Mixing» (mezcla), con el texto en inglés, como aparece en el juego. En el tablero de la izquierda, antes de tocar, el rayo rojo del emisor de la izquierda va hacia la derecha hasta un cristal amarillo, pero el rayo verde que sale de abajo a la derecha se desvía hacia abajo en un espejo y no llega al cristal, así que el cristal sigue apagado. En el tablero de la derecha, después de tocar, el espejo ha girado y el rayo verde sube hasta el mismo cristal, que se enciende. Debajo hay una explicación de la mezcla de luces y la regla del juego.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Hay dos reglas. Primera: los rayos de luz no se mezclan en el aire. Los colores solo se suman cuando la luz llega a un cristal. Segunda: un cristal solo se enciende cuando el color sumado es <strong>exactamente igual</strong> a su color objetivo. Si al cristal amarillo solo le llega luz roja, falta color y sigue apagado; si le llegan la roja, la verde y la azul, el resultado es blanco, no amarillo, así que también sigue apagado.'],
+        ['p', 'Por eso, en el capítulo 4 hay que resolver a la vez dos preguntas: «¿qué luz de color mando a cada cristal?» y «¿quién bloquea los colores que no deben llegar a este cristal?». Si divides un rayo con un <a href="/es/learn/beam-splitter/">espejo semitransparente</a>, puedes mandar el mismo color a dos cristales, así que también se usa el concepto anterior. En el <a href="/es/daily/">puzle de luz del día</a> aparecen a menudo cristales de color. En clase, antes de tocar nada, pide a los alumnos que digan primero «¿qué color de luz necesita este cristal y qué colores no deben llegarle?».'],
+      ],
+      check: [
+        {
+          q: 'Si superpones luz roja y verde, ¿qué color se obtiene? ¿Y si superpones azul y verde?',
+          a: 'El rojo y el verde dan amarillo, y el verde y el azul dan cian (un azul verdoso). El rojo y el azul dan magenta (un rosa púrpura).',
+        },
+        {
+          q: '¿En qué se diferencia mezclar pinturas de mezclar luces?',
+          a: 'Las pinturas absorben más luz cuanto más se mezclan, así que se oscurecen; la luz, en cambio, se vuelve más brillante cuanto más se superpone. Por eso, al superponer los tres colores primarios de la luz no se obtiene un color oscuro, sino luz blanca.',
+        },
+        {
+          q: 'En PRISM, si a un cristal amarillo le llegan luz roja, verde y azul, ¿se enciende?',
+          a: 'No se enciende. Los tres colores juntos dan blanco, que no es el amarillo del objetivo. Un cristal solo se enciende cuando el color sumado es exactamente igual a su color objetivo.',
+        },
+      ],
+      differs: [
+        'En el juego solo hay rojo, verde y azul y sus cuatro combinaciones (amarillo, magenta, cian y blanco). La luz real tiene infinitas longitudes de onda y niveles de brillo.',
+        'En el juego, cada color está solo encendido o apagado, sin niveles de brillo. En la realidad, si cambias la intensidad de las tres luces puedes conseguir muchos más colores, como naranja, rosa o verde lima.',
+        'En el juego, los rayos no se mezclan en el aire y solo se suman en los cristales. En la realidad, los rayos de luz tampoco se mezclan en el aire: se cruzan y siguen su camino. Pero cuando dos luces llegan a la misma pared o al mismo ojo, en ese punto se ve el color sumado. En el juego, el cristal hace el papel de ese punto.',
+        'Los cristales del juego solo se encienden si el color sumado es exactamente igual. El ojo real a veces ve como iguales dos colores parecidos.',
+      ],
+    },
+
+    fr: {
+      title: 'La synthèse additive de la lumière',
+      seoTitle: 'Synthèse additive des couleurs : rouge, vert et bleu donnent du blanc | PRISM',
+      subtitle: 'PRISM, chapitre 4 « Mix » (mélanger)',
+      desc: 'Pourquoi des lumières rouge, verte et bleue superposées donnent-elles du jaune, du magenta, du cyan et du blanc ? Une expérience avec des lampes de poche, les trois types de cônes de l’œil, les couleurs des écrans et le chapitre 4 du puzzle de lumière PRISM.',
+      definition: 'La synthèse additive consiste à superposer des lumières de couleurs différentes pour faire voir une couleur nouvelle : en superposant deux des lumières rouge, verte et bleue, on obtient du jaune, du magenta ou du cyan, et en superposant les trois, on voit une lumière presque blanche.',
+      level: 'collège (en CM2 et 6e, sous forme d’expérience)',
+      minutes: '10 minutes',
+      materials: 'Trois lampes de poche, du papier cellophane rouge, vert et bleu (à défaut, du film transparent coloré), des élastiques, un mur blanc ou une feuille de papier blanc et une pièce sombre.',
+      curriculum: 'En France, la lumière est abordée au cycle 3 (CM1, CM2, 6e) en « Sciences et technologie » (sources de lumière, propagation rectiligne), puis au cycle 4 (5e à 3e) en physique-chimie, dans le thème « Des signaux pour observer et communiquer », qui traite notamment des couleurs. Cette page est en lien avec ce thème : l’expérience convient dès le cycle 3, et les parties « Que s’est-il passé ? » et « La lumière jaune est-elle vraiment jaune ? » prolongent au collège l’étude de la lumière et des couleurs.',
+      body: [
+        ['h2', 'Une petite expérience'],
+        ['p', 'Couvrez l’avant de trois lampes de poche avec du cellophane rouge, vert et bleu, une couleur par lampe, et fixez-le avec un élastique. Dans une pièce sombre, dirigez les trois lampes vers un mur blanc. Allumez-les d’abord une à une, puis deux par deux, et enfin superposez les trois.'],
+        ['ol', [
+          'Allumez une seule lampe à la fois. Une tache de lumière rouge, une verte et une bleue apparaissent sur le mur.',
+          'Éclairez le même endroit avec la lampe rouge et la lampe verte en même temps. Regardez quelle couleur apparaît. Faites de même avec le rouge et le bleu, puis avec le vert et le bleu.',
+          'Superposez les trois lampes au même endroit. Regardez la couleur obtenue. Placez les lampes à environ 1 m du mur, calées sur des livres ou fixées avec du ruban adhésif : il sera plus facile de réunir la lumière au même endroit. N’utilisez qu’une seule épaisseur de cellophane (avec deux épaisseurs, la lumière devient beaucoup plus sombre). Même si le blanc n’est pas parfait, c’est réussi s’il paraît presque blanc.',
+        ]],
+        ['note', '<strong>Sécurité</strong> : ne dirigez jamais la lumière d’une lampe directement vers les yeux de quelqu’un. N’utilisez pas de pointeur laser. Pour que le cellophane ne chauffe pas, utilisez des lampes qui dégagent peu de chaleur, comme les lampes à LED.'],
+
+        ['h2', 'Que s’est-il passé ?'],
+        ['p', 'Là où le rouge et le vert se superposent, on voit du <strong>jaune</strong> ; là où le rouge et le bleu se superposent, du <strong>magenta</strong> (un rose violacé) ; et là où le vert et le bleu se superposent, du <strong>cyan</strong> (un bleu-vert). Quand les trois lumières se superposent, on voit presque du <strong>blanc</strong>. Le rouge, le vert et le bleu sont appelés les <strong>couleurs primaires de la lumière</strong>.'],
+        ['img', {
+          src: '/img/learn/light-mixing-fr.svg',
+          alt: 'Figure : Trois disques de lumière rouge, verte et bleue se superposent sur un fond sombre. Là où le rouge et le vert se rencontrent, la lumière est jaune ; le vert et le bleu donnent du cyan ; le rouge et le bleu donnent du magenta, et le centre, où les trois se superposent, est blanc.',
+          w: 640,
+          h: 380,
+        }],
+        ['p', 'Ce mélange est l’inverse de celui des peintures. Les peintures s’assombrissent à mesure qu’on les mélange, alors que la lumière devient plus claire à mesure qu’on la superpose. Ce mélange où l’on ajoute des lumières s’appelle la « synthèse additive ». Si <a href="/fr/learn/dispersion/">la dispersion de la lumière</a>, vue plus haut, sépare la lumière blanche en couleurs, la synthèse additive rassemble ces couleurs pour retrouver la lumière blanche.'],
+        ['h3', 'La lumière jaune est-elle vraiment jaune ?'],
+        ['p', 'Le jaune sur le mur n’apparaît pas parce qu’une nouvelle lumière de longueur d’onde jaune serait créée. La rétine de l’œil humain possède trois types de <strong>cônes</strong>, les cellules qui distinguent les couleurs ; chacun réagit le mieux aux lumières de la gamme du rouge, du vert ou du bleu, et leurs gammes se chevauchent. Quand de la lumière rouge et de la lumière verte arrivent ensemble et stimulent à la fois deux types de cônes, le cerveau interprète ce signal comme du jaune. Un même jaune peut donc être une seule longueur d’onde jaune, ou la somme du rouge et du vert.'],
+
+        ['h2', 'Où utilise-t-on la synthèse additive ?'],
+        ['ul', [
+          '<strong>Écrans de télévision, de téléphone et d’ordinateur</strong> : ils fabriquent toutes les couleurs en réglant la luminosité de trois sortes de petits points, rouges, verts et bleus. En regardant un écran à la loupe, on voit ces points.',
+          '<strong>Éclairage de scène</strong> : on fait varier l’intensité de projecteurs rouges, verts et bleus pour obtenir une lumière de la couleur voulue.',
+          '<strong>Les imprimantes et les peintures</strong> fonctionnent selon un autre principe. Les couleurs absorbent la lumière, et leur mélange s’assombrit. La suite au concept suivant, « Filtres colorés ».',
+        ]],
+
+        ['h2', 'Une scène du jeu'],
+        ['p', 'Le puzzle de lumière PRISM, d’A Driven, fait travailler en profondeur les cristaux jaunes, magenta et cyan au chapitre 4, « Mix » (mélanger). Chaque cristal a une couleur cible à allumer. Un cristal rouge doit recevoir de la lumière rouge, et un cristal jaune doit recevoir <strong>de la lumière rouge et verte à la fois</strong>.'],
+        ['img', {
+          src: '/img/optics/en-ch4.webp',
+          alt: 'Carte du principe du chapitre 4 de PRISM, « Mixing » (mélange), avec le texte en anglais, tel qu’il apparaît dans le jeu. Sur le plateau de gauche, avant de toucher, le faisceau rouge de l’émetteur de gauche va vers la droite jusqu’à un cristal jaune, mais le faisceau vert venu d’en bas à droite est dévié vers le bas par un miroir et manque le cristal, qui reste éteint. Sur le plateau de droite, après avoir touché, le miroir a tourné et le faisceau vert monte jusqu’au même cristal, qui s’allume. En dessous figurent une explication de la synthèse additive et la règle du jeu.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Il y a deux règles. Premièrement, les faisceaux ne se mélangent pas dans l’air. Les couleurs ne s’additionnent que lorsque la lumière atteint un cristal. Deuxièmement, un cristal ne s’allume que si la couleur obtenue est <strong>exactement identique</strong> à sa couleur cible. Si seul le rouge atteint un cristal jaune, il manque une couleur et le cristal reste éteint ; si le rouge, le vert et le bleu l’atteignent tous, on obtient du blanc, qui n’est pas du jaune, et il reste éteint lui aussi.'],
+        ['p', 'Le chapitre 4 demande donc de résoudre ensemble deux questions : « quelle lumière colorée envoyer vers quel cristal ? » et « qui bloque les couleurs qui ne doivent pas atteindre ce cristal ? ». En divisant un faisceau avec un <a href="/fr/learn/beam-splitter/">miroir semi-réfléchissant</a>, on peut envoyer la même couleur vers deux cristaux : la notion précédente sert donc aussi ici. Le <a href="/fr/daily/">puzzle de lumière du jour</a> contient souvent des cristaux colorés. En classe, avant de toucher quoi que ce soit, demandez d’abord aux élèves de dire « de quelle couleur de lumière ce cristal a-t-il besoin, et quelles couleurs ne doivent pas l’atteindre ? ».'],
+      ],
+      check: [
+        {
+          q: 'Quelle couleur obtient-on en superposant de la lumière rouge et de la lumière verte ? Et en superposant du bleu et du vert ?',
+          a: 'Le rouge et le vert donnent du jaune, et le vert et le bleu donnent du cyan (un bleu-vert). Le rouge et le bleu donnent du magenta (un rose violacé).',
+        },
+        {
+          q: 'Quelle différence y a-t-il entre mélanger des peintures et mélanger des lumières ?',
+          a: 'Plus on mélange des peintures, plus elles absorbent de lumière et s’assombrissent ; plus on superpose des lumières, plus elles deviennent claires. C’est pourquoi, en superposant les trois couleurs primaires de la lumière, on n’obtient pas une couleur sombre, mais de la lumière blanche.',
+        },
+        {
+          q: 'Dans PRISM, un cristal jaune s’allume-t-il si les lumières rouge, verte et bleue l’atteignent toutes ?',
+          a: 'Non. Les trois couleurs réunies donnent du blanc, qui est différent du jaune visé. Un cristal ne s’allume que si la couleur obtenue est exactement identique à sa couleur cible.',
+        },
+      ],
+      differs: [
+        'Le jeu ne connaît que le rouge, le vert et le bleu et leurs quatre combinaisons (jaune, magenta, cyan et blanc). La lumière réelle possède une infinité de longueurs d’onde et de luminosités.',
+        'Dans le jeu, chaque couleur est seulement allumée ou éteinte, sans notion de luminosité. En réalité, en faisant varier l’intensité des trois lumières, on peut obtenir bien d’autres couleurs, comme l’orange, le rose ou le vert pomme.',
+        'Dans le jeu, les faisceaux ne se mélangent pas dans l’air et ne s’additionnent que dans les cristaux. En réalité aussi, les faisceaux lumineux ne se mélangent pas dans l’air : ils se croisent et poursuivent leur chemin. Mais quand deux lumières arrivent sur le même mur ou dans le même œil, on y voit la couleur obtenue par leur somme. Dans le jeu, c’est le cristal qui joue ce rôle.',
+        'Les cristaux du jeu ne s’allument que si la couleur obtenue est exactement identique. Un œil réel voit parfois deux couleurs proches comme une seule et même couleur.',
       ],
     },
   },

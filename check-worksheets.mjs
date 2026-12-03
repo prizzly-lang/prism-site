@@ -82,6 +82,9 @@ function textOf(html) {
 const BANNED = {
   ko: [/가격/, /₩/, /\d[\d,]*원/, /계정/, /\$\s?\d/],
   en: [/\bprices?\b/i, /\$\s?\d/, /₩/, /\b(?:an?|your|my|free|create|new|sign[- ]in|log[- ]in)\s+accounts?\b/i, /\baccounts\b/i, /\bUSD\b/],
+  // es·fr(2026-12-03): 가격·통화, 「계정」 뜻의 cuenta/compte. 「darse cuenta」「tenir compte」 같은 관용구는 걸리지 않게 앞말로 좁힌다.
+  es: [/\bprecios?\b/i, /€|\$\s?\d|₩/, /\b(?:una|tu|su|mi|crear|nueva|sin)\s+cuentas?\b/i, /\bcuentas? de usuario\b/i],
+  fr: [/\bprix\b/i, /€|\$\s?\d|₩/, /\b(?:un|votre|mon|créer|nouveau|sans)\s+comptes?\b/i, /\bcomptes? utilisateur\b/i],
 };
 
 const coverage = JSON.parse(readFileSync(resolve(HERE, 'fonts/coverage.json'), 'utf8')).hangul;

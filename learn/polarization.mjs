@@ -27,6 +27,9 @@
  * - 가격, 스토어 배지, 「계정」. 게임이 비스듬한 각도나 밝기 변화를 다룬다는 말.
  * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
  *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
+ * - 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 스페인(LOMLOE 초등·ESO)·프랑스(cycle 3·4, seconde)에서도
+ *   편광을 직접 다루는 내용을 확인하지 못해 「심화」로 썼다. 게임이 두 언어를 지원하지 않아 원리 카드는 영어판(en-ch7),
+ *   원리 그림은 polarization-es/-fr.svg.
  */
 export default {
   slug: 'polarization',
@@ -34,7 +37,7 @@ export default {
   chapter: 7,
   date: '2026-12-02',
   updated: '2026-12-03',
-  langs: ['ko', 'en'],
+  langs: ['ko', 'en', 'es', 'fr'],
   worksheet: null,
   text: {
     ko: {
@@ -178,6 +181,150 @@ export default {
         'A real polarizer can be turned to any angle and pass part of the light, but the polarizers in the game have just two positions, vertical and horizontal.',
         'Real unpolarized light comes out about half as bright after a polarizer. In the game, light keeps its brightness when it passes.',
         'In the game, matching stripes pass everything and crossed stripes block everything. In real life, slipping a third polarizer at a slant between a crossed pair lets light through again, and the game has no such case.',
+      ],
+    },
+
+    es: {
+      title: 'Polarización',
+      seoTitle: 'Polarización de la luz: cómo funcionan las gafas de sol polarizadas | PRISM',
+      subtitle: 'PRISM, capítulo 7: «Polarize»',
+      desc: '¿Cómo reducen las gafas de sol polarizadas los reflejos del agua? Descubre la polarización, que deja pasar solo la luz que vibra en una dirección, con un experimento de girar dos gafas superpuestas, la pantalla del móvil y el capítulo 7 del puzle de luz PRISM.',
+      definition: 'La polarización es el estado de la luz que vibra en una sola dirección. La luz del sol vibra en todas direcciones, pero un polarizador solo deja pasar la luz que vibra en una dirección y así la polariza.',
+      level: 'De 5.º y 6.º de primaria a ESO',
+      minutes: '15 minutos',
+      materials: 'Gafas de sol polarizadas (dos lentes, o dos gafas), la pantalla de un móvil o de un ordenador, un vaso con agua o una bandeja, y una lámpara potente.',
+      curriculum: 'No hemos encontrado en el currículo español (LOMLOE), ni en Conocimiento del Medio Natural, Social y Cultural de primaria ni en Física y Química de la ESO, un contenido que trate la polarización directamente. Por eso puedes usar esta página como actividad de ampliación. Antes ayuda leer la página sobre la reflexión de la luz, que es la base.',
+      body: [
+        ['h2', 'Un pequeño experimento'],
+        ['p', 'Con unas gafas de sol polarizadas puedes ver con tus propios ojos en qué dirección vibra la luz. Solo necesitas dos lentes polarizadas (dos gafas de sol, o unas gafas y un trozo de lámina polarizadora) y la pantalla de un móvil. Con unas gafas de sol normales, que no sean polarizadas, el experimento no funciona.'],
+        ['ol', [
+          'Pon una lente delante de una lámpara potente y mira a través de ella. La lámpara se ve un poco más oscura.',
+          'Superpón las dos lentes, mira la misma lámpara y gira una de ellas despacio. Al girarla, la luz se hace más brillante y luego más oscura, y el punto más oscuro está a 90° del más brillante. En una vuelta completa esto ocurre dos veces.',
+          'Ahora mira la pantalla de un móvil o de un ordenador a través de una sola lente. Si giras la lente despacio, puede haber una posición en la que la pantalla se oscurece o desaparece. Depende de la pantalla y de la lente, así que si no lo ves, gira el móvil entre horizontal y vertical.',
+          'Mira el reflejo de la lámpara en una bandeja con agua o en un suelo liso desde un ángulo bajo, de lado, y gira la lente. Si miras justo desde arriba no funciona bien. Busca si hay una posición en la que el reflejo se vuelve más débil.',
+        ]],
+        ['note', '<strong>Seguridad</strong>: no mires el Sol a través de las lentes. Las lentes polarizadas tampoco te protegen si miras el Sol directamente. No mires una lámpara potente durante mucho rato, solo un momento cada vez. Ten cuidado de que el vaso no se rompa.'],
+
+        ['h2', '¿Qué ha pasado?'],
+        ['p', 'La luz avanza vibrando en dirección perpendicular a la dirección en que viaja. La luz del sol o de una bombilla es una mezcla de luz que vibra en todas direcciones. Un <strong>polarizador</strong> tiene una dirección fija de paso y solo deja pasar la luz que vibra en esa dirección. La luz filtrada para que vibre en una sola dirección se llama <strong>luz polarizada</strong>. Cuando la luz no polarizada atraviesa un polarizador, su brillo se reduce más o menos a la mitad.'],
+        ['p', 'Al girar la segunda lente, si las dos lentes tienen la misma dirección la luz pasa tal cual, y si están a 90° la luz que ha salido de la primera lente queda casi toda bloqueada en la segunda. Que dos polarizadores cruzados bloqueen la luz es la imagen más básica de la polarización. Curiosamente, si entre los dos polarizadores cruzados pones un tercero inclinado unos 45°, parte de la luz bloqueada vuelve a pasar (puedes probarlo si tienes tres lentes).'],
+        ['img', {
+          src: '/img/learn/polarization-es.svg',
+          alt: 'Figura: A la izquierda, la luz vibra en todas las direcciones. Después de un polarizador vertical solo queda la luz que vibra de arriba abajo. Esa luz casi no puede atravesar un polarizador horizontal, así que dos polarizadores cruzados se ven oscuros.',
+          w: 640,
+          h: 310,
+        }],
+        ['h3', '¿Cómo reducen los reflejos las gafas de sol polarizadas?'],
+        ['p', 'La luz reflejada en una superficie lisa, como el agua o una carretera mojada, tiene mucha luz que vibra en dirección paralela a esa superficie. Las gafas de sol polarizadas están hechas para bloquear esa dirección, así que reducen los reflejos molestos y dejan pasar buena parte del resto de la luz. Por eso se usan mucho para pescar, conducir y esquiar. Este también es un caso de <a href="/es/learn/reflection/">reflexión</a>, lo mismo que ocurre en un espejo.'],
+
+        ['h2', '¿Dónde se usa la polarización?'],
+        ['ul', [
+          '<strong>Pantallas de cristal líquido (LCD)</strong>: en muchas pantallas de móviles y ordenadores, el cristal líquido cambia la dirección de vibración de la luz entre dos polarizadores para regular el brillo.',
+          '<strong>Gafas de cine 3D</strong>: cada ojo lleva un polarizador distinto, así que a cada ojo le llega una imagen diferente.',
+          '<strong>Filtros polarizadores de cámara</strong>: se colocan delante del objetivo para reducir los reflejos del agua y del cristal y sacar el cielo más intenso.',
+        ]],
+
+        ['h2', 'Una escena del juego'],
+        ['p', 'En el capítulo 7 del puzle de luz PRISM, de A Driven, aparece el <strong>polarizador</strong>. En el juego, que está en inglés, el capítulo se llama «Polarize» (polarizar). El polarizador tiene dos posiciones, rayas verticales y rayas horizontales, y al tocarlo cambia de una a otra. Una fuente de luz con rayas dibujadas en el cuerpo emite desde el principio luz que vibra en una sola dirección. El polarizador solo deja pasar la luz que vibra en la misma dirección que sus rayas, y la luz que llega a unas rayas cruzadas desaparece allí. Los espejos y los espejos semitransparentes no cambian la dirección de vibración de la luz. En la escena de la tarjeta del principio, la luz azul de una fuente con rayas queda bloqueada por un polarizador de rayas horizontales y el cristal está apagado; al girar el polarizador a rayas verticales, la luz pasa y el cristal se enciende.'],
+        ['img', {
+          src: '/img/optics/en-ch7.webp',
+          alt: 'Tarjeta del principio del capítulo 7 de PRISM, «Polarize» (en inglés, como aparece en el juego). En el tablero de la izquierda, antes de tocar, una fuente de luz con rayas verticales emite luz azul, pero un polarizador de rayas horizontales la bloquea y el cristal azul sigue apagado. En el tablero de la derecha, después de tocar, el polarizador ha girado a rayas verticales, la luz azul pasa y el cristal azul se enciende. Debajo hay una explicación de la polarización real y de la regla del juego.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Los tableros del capítulo 7 usan los polarizadores junto con <a href="/es/learn/reflection/">espejos</a> y <a href="/es/learn/beam-splitter/">espejos semitransparentes</a>. Todos los tableros del capítulo 7 tienen una fuente de luz con rayas, y en muchos hay que dividir el haz y hacer pasar cada rama por un polarizador con las rayas adecuadas para que se encienda el cristal. En clase, antes de tocar nada, pide que digan primero: «¿En qué polarizador se va a bloquear ahora esta luz?». Los tableros del capítulo 7 también salen como puzle «difícil» en los <a href="/es/daily/">puzles de luz del día</a>.'],
+        ['note', 'El juego no reproduce la polarización por completo. Un polarizador real también funciona girado en ángulo, pero los polarizadores del juego solo tienen dos posiciones. Además, en el juego la luz mantiene su brillo al pasar.'],
+      ],
+      check: [
+        {
+          q: 'Si superpones dos lentes polarizadas y giras una, ¿por qué hay posiciones en las que se oscurece?',
+          a: 'Si las dos lentes tienen la misma dirección, la luz pasa. Pero si están a 90°, la luz que sale de la primera lente vibra en una sola dirección, y la segunda lente solo deja pasar la luz que vibra en la dirección perpendicular a esa.',
+        },
+        {
+          q: '¿Por qué las gafas de sol polarizadas reducen los reflejos del agua?',
+          a: 'Porque la luz reflejada en una superficie lisa tiene mucha luz que vibra en dirección paralela a esa superficie, y las gafas bloquean la luz que vibra en esa dirección.',
+        },
+        {
+          q: 'En el capítulo 7 de PRISM, ¿qué hay que hacer para que pase la luz que bloquea un polarizador de rayas horizontales?',
+          a: 'Tocar el polarizador para girarlo hasta que sus rayas coincidan con las rayas de la fuente de luz. Si las rayas coinciden, la luz pasa.',
+        },
+      ],
+      differs: [
+        'Un polarizador real se puede girar en ángulo y dejar pasar solo parte de la luz, pero los polarizadores del juego solo tienen dos posiciones, vertical y horizontal.',
+        'En la realidad, la luz no polarizada sale más o menos con la mitad de brillo después de un polarizador. En el juego, la luz mantiene su brillo al pasar.',
+        'En el juego, las rayas iguales lo dejan pasar todo y las rayas cruzadas lo bloquean todo. En la realidad, si pones un polarizador inclinado entre dos cruzados, la luz vuelve a pasar, pero en el juego no existe ese caso.',
+      ],
+    },
+
+    fr: {
+      title: 'Polarisation',
+      seoTitle: 'Polarisation de la lumière : comment fonctionnent les lunettes polarisantes | PRISM',
+      subtitle: 'PRISM, chapitre 7 : « Polarize »',
+      desc: 'Comment les lunettes de soleil polarisantes réduisent-elles les reflets éblouissants sur l’eau ? Découvrez la polarisation, qui ne laisse passer que la lumière vibrant dans une seule direction, avec une expérience de lunettes superposées que l’on fait tourner, un écran de téléphone et le chapitre 7 du puzzle de lumière PRISM.',
+      definition: 'La polarisation est l’état d’une lumière qui vibre dans une seule direction. La lumière du soleil vibre dans toutes les directions, mais un polariseur ne laisse passer que la lumière qui vibre dans une direction et polarise ainsi la lumière.',
+      level: 'Du CM2 et de la 6e au collège',
+      minutes: '15 minutes',
+      materials: 'Des lunettes de soleil polarisantes (deux verres, ou deux paires), un écran de téléphone ou d’ordinateur, un verre d’eau ou un plateau, et une lampe lumineuse.',
+      curriculum: 'Nous n’avons pas trouvé, dans les programmes français du cycle 3 (Sciences et technologie), du cycle 4 (Physique-chimie) ni de seconde (Ondes et signaux), de notion qui traite directement de la polarisation. Vous pouvez donc utiliser cette page comme activité d’approfondissement. Il est utile de lire d’abord la page sur la réflexion de la lumière, qui en est la base.',
+      body: [
+        ['h2', 'Une petite expérience'],
+        ['p', 'Avec des lunettes de soleil polarisantes, vous pouvez voir de vos propres yeux dans quelle direction vibre la lumière. Il suffit de deux verres polarisants (deux paires de lunettes, ou une paire et un morceau de film polarisant) et d’un écran de téléphone. Avec des lunettes de soleil ordinaires, non polarisantes, l’expérience ne marche pas.'],
+        ['ol', [
+          'Placez un verre devant une lampe lumineuse et regardez à travers. La lampe paraît un peu plus sombre.',
+          'Superposez les deux verres, regardez la même lampe et faites tourner lentement l’un des deux. En tournant, la lumière devient plus vive puis plus sombre, et la position la plus sombre se trouve à 90° de la plus lumineuse. En un tour complet, cela se produit deux fois.',
+          'Regardez maintenant un écran de téléphone ou d’ordinateur à travers un seul verre. En tournant lentement le verre, il peut y avoir une position où l’écran s’assombrit ou disparaît. Cela dépend de l’écran et du verre : si vous ne voyez rien, tournez le téléphone entre la position horizontale et la position verticale.',
+          'Regardez le reflet de la lampe sur un plateau d’eau ou sur un sol lisse, de biais et sous un angle rasant, en faisant tourner le verre. En regardant juste d’au-dessus, cela marche mal. Cherchez s’il existe une position où le reflet devient le plus faible.',
+        ]],
+        ['note', '<strong>Sécurité</strong> : ne regardez jamais le Soleil à travers les verres. Les verres polarisants ne protègent pas non plus quand on regarde le Soleil en face. Ne fixez pas longtemps une lampe lumineuse, seulement quelques instants à la fois. Faites attention à ne pas casser le verre d’eau.'],
+
+        ['h2', 'Que s’est-il passé ?'],
+        ['p', 'La lumière avance en vibrant perpendiculairement à sa direction de propagation. La lumière du soleil ou d’une ampoule est un mélange de lumière qui vibre dans toutes les directions. Un <strong>polariseur</strong> a une direction de passage fixe et ne laisse passer que la lumière qui vibre dans cette direction. Une lumière filtrée pour ne vibrer que dans une seule direction s’appelle une <strong>lumière polarisée</strong>. Quand une lumière non polarisée traverse un polariseur, sa luminosité est réduite à peu près de moitié.'],
+        ['p', 'Quand vous faites tourner le second verre, la lumière passe telle quelle si les deux verres ont la même direction ; s’ils sont décalés de 90°, la lumière sortie du premier verre est presque entièrement arrêtée par le second. Deux polariseurs croisés qui bloquent la lumière : c’est l’image la plus simple de la polarisation. Curieusement, si l’on glisse un troisième polariseur incliné d’environ 45° entre les deux polariseurs croisés, une partie de la lumière bloquée passe de nouveau (vous pouvez l’essayer si vous avez trois verres).'],
+        ['img', {
+          src: '/img/learn/polarization-fr.svg',
+          alt: 'Figure : À gauche, la lumière vibre dans toutes les directions. Après un polariseur vertical, il ne reste que la lumière qui vibre de haut en bas. Cette lumière ne peut presque pas traverser un polariseur horizontal : deux polariseurs croisés paraissent donc sombres.',
+          w: 640,
+          h: 310,
+        }],
+        ['h3', 'Comment les lunettes polarisantes réduisent-elles l’éblouissement ?'],
+        ['p', 'La lumière réfléchie par une surface lisse, comme l’eau ou une route mouillée, contient beaucoup de lumière qui vibre parallèlement à cette surface. Les lunettes de soleil polarisantes sont conçues pour bloquer cette direction : elles réduisent les reflets éblouissants et laissent passer une bonne partie du reste de la lumière. C’est pourquoi on les utilise beaucoup pour la pêche, la conduite et le ski. C’est aussi un phénomène de <a href="/fr/learn/reflection/">réflexion</a>, le même que sur un miroir.'],
+
+        ['h2', 'À quoi sert la polarisation ?'],
+        ['ul', [
+          '<strong>Écrans à cristaux liquides (LCD)</strong> : dans beaucoup d’écrans de téléphones et d’ordinateurs, les cristaux liquides changent la direction de vibration de la lumière entre deux polariseurs pour régler la luminosité.',
+          '<strong>Lunettes de cinéma 3D</strong> : chaque œil a un polariseur différent, si bien que chaque œil reçoit une image différente.',
+          '<strong>Filtres polarisants d’appareil photo</strong> : placés devant l’objectif, ils réduisent les reflets sur l’eau et le verre et rendent le ciel plus profond sur la photo.',
+        ]],
+
+        ['h2', 'Une scène du jeu'],
+        ['p', 'Le chapitre 7 du puzzle de lumière PRISM, d’A Driven, introduit le <strong>polariseur</strong>. Dans le jeu, qui est en anglais, ce chapitre s’appelle « Polarize » (polariser). Le polariseur a deux positions, rayures verticales et rayures horizontales, et un toucher fait passer de l’une à l’autre. Une source de lumière dont le corps porte des rayures émet dès le départ une lumière qui vibre dans une seule direction. Le polariseur ne laisse passer que la lumière qui vibre dans la même direction que ses rayures ; la lumière qui rencontre des rayures croisées disparaît à cet endroit. Les miroirs et les miroirs semi-réfléchissants ne changent pas la direction de vibration de la lumière. Dans la scène de la carte du principe, la lumière bleue d’une source à rayures est arrêtée par un polariseur à rayures horizontales et le cristal reste éteint ; quand on tourne le polariseur sur les rayures verticales, la lumière passe et le cristal s’allume.'],
+        ['img', {
+          src: '/img/optics/en-ch7.webp',
+          alt: 'Carte du principe du chapitre 7 de PRISM, « Polarize » (en anglais, comme dans le jeu). Sur le plateau de gauche, avant le toucher, une source de lumière à rayures verticales émet une lumière bleue, mais un polariseur à rayures horizontales la bloque et le cristal bleu reste éteint. Sur le plateau de droite, après le toucher, le polariseur est passé aux rayures verticales, la lumière bleue passe et le cristal bleu s’allume. En dessous, une explication de la vraie polarisation et de la règle du jeu.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Les plateaux du chapitre 7 utilisent les polariseurs avec des <a href="/fr/learn/reflection/">miroirs</a> et des <a href="/fr/learn/beam-splitter/">miroirs semi-réfléchissants</a>. Tous les plateaux du chapitre 7 ont une source de lumière à rayures, et dans beaucoup d’entre eux il faut diviser le faisceau puis faire passer chaque branche par un polariseur aux rayures adaptées pour allumer le cristal. En classe, avant de toucher quoi que ce soit, demandez d’abord aux élèves : « Sur quel polariseur cette lumière va-t-elle être arrêtée ? ». Les plateaux du chapitre 7 apparaissent aussi comme puzzle « difficile » dans les <a href="/fr/daily/">puzzles de lumière du jour</a>.'],
+        ['note', 'Le jeu ne reproduit pas complètement la polarisation. Un vrai polariseur fonctionne aussi quand on le tourne en biais, mais les polariseurs du jeu n’ont que deux positions. De plus, dans le jeu, la lumière garde sa luminosité en passant.'],
+      ],
+      check: [
+        {
+          q: 'Quand on superpose deux verres polarisants et qu’on en fait tourner un, pourquoi y a-t-il des positions où tout s’assombrit ?',
+          a: 'Si les deux verres ont la même direction, la lumière passe. Mais s’ils sont décalés de 90°, la lumière sortie du premier verre ne vibre que dans une direction, et le second verre ne laisse passer que la lumière qui vibre perpendiculairement à celle-ci.',
+        },
+        {
+          q: 'Pourquoi les lunettes de soleil polarisantes réduisent-elles les reflets éblouissants sur l’eau ?',
+          a: 'Parce que la lumière réfléchie par une surface lisse contient beaucoup de lumière qui vibre parallèlement à cette surface, et que les lunettes bloquent la lumière qui vibre dans cette direction.',
+        },
+        {
+          q: 'Dans le chapitre 7 de PRISM, que faut-il faire pour laisser passer la lumière arrêtée par un polariseur à rayures horizontales ?',
+          a: 'Toucher le polariseur pour le tourner jusqu’à ce que ses rayures soient les mêmes que celles de la source de lumière. Quand les rayures sont les mêmes, la lumière passe.',
+        },
+      ],
+      differs: [
+        'Un vrai polariseur peut être tourné en biais et ne laisser passer qu’une partie de la lumière, mais les polariseurs du jeu n’ont que deux positions, verticale et horizontale.',
+        'En réalité, une lumière non polarisée ressort à peu près deux fois moins lumineuse après un polariseur. Dans le jeu, la lumière garde sa luminosité en passant.',
+        'Dans le jeu, des rayures identiques laissent tout passer et des rayures croisées bloquent tout. En réalité, si l’on glisse un polariseur incliné entre deux polariseurs croisés, la lumière passe de nouveau, mais ce cas n’existe pas dans le jeu.',
       ],
     },
   },

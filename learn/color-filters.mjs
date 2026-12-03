@@ -25,6 +25,7 @@
  * - 가격, 스토어 배지, 「계정」. 게임에 없는 노랑·시안 필터를 게임이 다룬다는 말.
  * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
  *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
+ * - 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 한국·NGSS·KS3 대신 스페인 LOMLOE(초등 3주기·ESO 물리화학)와 프랑스(cycle 4 물리화학, seconde 「Ondes et signaux」)에 「이어진다」 수준으로 잇고 심화 활동이라고 밝혔다. 게임이 두 언어를 지원하지 않아 원리 카드는 영어판(en-ch5.webp)을 쓰고, 원리 그림은 color-filter-es/fr.svg다.
  */
 export default {
   slug: 'color-filters',
@@ -32,7 +33,7 @@ export default {
   chapter: 5,
   date: '2026-11-28',
   updated: '2026-12-03',
-  langs: ['ko', 'en'],
+  langs: ['ko', 'en', 'es', 'fr'],
   worksheet: null,
   text: {
     ko: {
@@ -180,6 +181,154 @@ export default {
         'Light in the game has no brightness, only colors that are on or off. In reality the light gets weaker every time it passes a filter.',
         'The game has no yellow or cyan filters. A real yellow filter lets red and green through together.',
         'A real filter passes a fairly wide range of wavelengths, not one exact color. The game simplifies this into red, green and blue.',
+      ],
+    },
+
+    es: {
+      title: 'Filtros de color',
+      seoTitle: 'Cómo funcionan los filtros de color: experimento con papel celofán | PRISM',
+      subtitle: 'PRISM, capítulo 5 «Filtering» (filtrar)',
+      desc: '¿Por qué el mundo se ve rojo a través de un papel celofán rojo? Descubre cómo un filtro de color separa la luz con un experimento de linterna y celofán, por qué se oscurece al superponer filtros y cómo los usa el capítulo 5 del puzle de luz PRISM.',
+      definition: 'Un filtro de color es un material transparente que deja pasar solo la luz de su propio color y absorbe casi todo lo demás: la luz blanca que atraviesa un filtro rojo sale roja, y la luz azul no consigue atravesar un filtro rojo.',
+      level: '5.º y 6.º de primaria · ESO',
+      minutes: '10 minutos',
+      materials: 'Una linterna LED de luz blanca, papel celofán rojo, verde y azul (si tienes amarillo y cian, mejor), gomas elásticas, una pared blanca o una hoja de papel blanco, algunos objetos de colores (un vaso rojo, una hoja verde, etc.) y una habitación a oscuras.',
+      curriculum: 'El currículo LOMLOE no tiene un saber básico dedicado solo a los filtros de color, así que puedes usar esta página como actividad de ampliación. Se relaciona con la luz y sus propiedades, incluida la descomposición de la luz blanca, en el tercer ciclo de primaria (5.º y 6.º, Conocimiento del Medio Natural, Social y Cultural), y con el estudio de la luz en Física y Química de la ESO: el color de un objeto depende de qué luz absorbe y qué luz refleja.',
+      body: [
+        ['h2', 'Un pequeño experimento'],
+        ['p', 'Tapa la parte delantera de una linterna blanca con papel celofán rojo, sujétalo con una goma elástica y, en una habitación a oscuras, apunta a una pared blanca. La linterna da luz blanca, pero en la pared aparece una mancha de luz roja. Cambia el celofán y prueba los pasos siguientes.'],
+        ['ol', [
+          'Ilumina la pared a través de una capa de celofán rojo. Fíjate en si aparece una mancha roja. Prueba también con celofán verde y azul.',
+          'Pon una capa de celofán verde encima del rojo, tapa con las dos la linterna e ilumina la pared. Mira lo brillante que es la mancha y compárala con la de una sola capa. El celofán no es perfecto, así que puede que no quede totalmente a oscuras, pero se nota claramente más oscura.',
+          'Apaga la linterna y enciende la luz de la habitación. Ponte el celofán rojo delante del ojo y mira un objeto rojo y uno verde. Di cuál se ve más brillante y cuál más oscuro.',
+          '(Para ir más allá) Si tienes celofán amarillo y cian, superponlos e ilumina la pared blanca. Verás un color parecido al verde.',
+        ]],
+        ['note', '<strong>Seguridad</strong>: no apuntes con la linterna directamente a los ojos de nadie. No uses punteros láser. Usa una linterna que dé poco calor, como una LED, para que el celofán no se caliente.'],
+
+        ['h2', '¿Qué ha pasado?'],
+        ['p', 'La luz blanca es una mezcla de luces de muchos colores (como viste en <a href="/es/learn/dispersion/">la dispersión de la luz</a>, un prisma separa esos colores). El celofán rojo <strong>deja pasar el rojo y absorbe los demás colores</strong>. Por eso a la pared solo llega el rojo. El celofán no ha creado el rojo: ha quitado los otros colores.'],
+        ['img', {
+          src: '/img/learn/color-filter-es.svg',
+          alt: 'Figura: Arriba: la luz blanca atraviesa un filtro rojo y solo sale luz roja. Abajo: la luz azul es absorbida por el filtro rojo y no pasa.',
+          w: 640,
+          h: 310,
+        }],
+        ['p', 'En el segundo paso, la mancha se oscurece al añadir el celofán verde por la misma razón. La luz que ha atravesado el celofán rojo es casi solo roja, y el celofán verde absorbe el rojo. Cada capa que añades solo puede quitar luz, nunca añadirla, así que cuantos más filtros superpones, más oscuro queda. El celofán amarillo deja pasar el rojo y el verde, y el cian deja pasar el verde y el azul; si los superpones, solo queda el verde, el color que dejan pasar los dos.'],
+        ['p', 'Esto va en sentido contrario a <a href="/es/learn/light-mixing/">la mezcla de luces</a>. Al mezclar luces se suman colores y todo se vuelve más brillante; con los filtros se restan colores y todo se oscurece. A esta mezcla que quita luz se la llama «sustractiva». Que las pinturas y las tintas de impresora se oscurezcan al mezclarlas es un fenómeno del mismo tipo.'],
+        ['h3', '¿El color de los objetos funciona de forma parecida?'],
+        ['p', 'En el tercer paso, a través del celofán rojo el objeto rojo se ve brillante y el verde se ve oscuro. El objeto rojo refleja bien la luz roja, y el verde refleja muy poca luz roja. El color de un objeto también depende de «qué colores de luz refleja y cuáles absorbe».'],
+
+        ['h2', '¿Dónde se usan los filtros?'],
+        ['ul', [
+          '<strong>Fotografía y cine</strong>: se pone un filtro de color delante del objetivo para cambiar el ambiente o reducir un color que no interesa.',
+          '<strong>Iluminación de teatro</strong>: se coloca una lámina de color delante de un foco blanco para conseguir luz roja, azul, etc.',
+          '<strong>Semáforos</strong>: una tapa de color solo deja salir un color determinado de la luz de la lámpara.',
+        ]],
+
+        ['h2', 'Una escena del juego'],
+        ['p', 'En PRISM, el puzle de luz de A Driven, las piezas de filtro aparecen por primera vez en el capítulo 5, «Filtering» (filtrar). Un filtro no desvía la luz: la deja pasar en línea recta, pero <strong>solo conserva el color del filtro</strong>. La luz blanca que atraviesa un filtro rojo se vuelve roja, y si la luz azul llega a un filtro rojo no queda nada, así que el rayo termina allí mismo. El juego tiene tres filtros: rojo, verde y azul.'],
+        ['img', {
+          src: '/img/optics/en-ch5.webp',
+          alt: 'Tarjeta del principio del capítulo 5 de PRISM, «Filtering» (en inglés, como aparece en el juego). En el tablero de la izquierda, antes de tocar, la luz blanca del emisor de la izquierda se desvía hacia abajo en un espejo y se aleja del filtro rojo y del cristal rojo. En el tablero de la derecha, después de tocar, el espejo ha girado y la luz blanca sube, atraviesa el filtro rojo, solo queda el rojo y el cristal rojo se enciende. Debajo hay una explicación del filtrado y la regla del juego.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Como aprendiste en el capítulo 4, un cristal solo se enciende cuando el color combinado es <strong>exactamente igual</strong> a su objetivo. Si la luz blanca llega directamente a un cristal rojo, contiene rojo, verde y azul, así que el cristal sigue apagado. Tiene que atravesar antes un filtro rojo para que solo quede el rojo. El filtro es «la pieza que impide que llegue a un cristal un color que no debe recibir».'],
+        ['p', 'La tarjeta del principio muestra un solo filtro, pero en todos los tableros del capítulo 5 hay que separar la luz blanca en colores con un <a href="/es/learn/dispersion/">prisma</a>, dividir los rayos con un <a href="/es/learn/beam-splitter/">espejo semitransparente</a> y elegir con filtros solo los colores necesarios para enviarlos a cada cristal. Los filtros también aparecen en el capítulo 6, y puedes encontrarlos en <a href="/es/daily/">el puzle de luz del día</a>. En clase, antes de tocar nada, pide a tus alumnos que digan: «Si esta luz atraviesa el filtro, ¿qué color queda? Y si no queda nada, ¿dónde termina?».'],
+      ],
+      check: [
+        {
+          q: 'Si iluminas un filtro rojo con luz blanca, ¿de qué color es la luz que sale? ¿Y qué pasa si lo iluminas con luz azul?',
+          a: 'De la luz blanca solo queda el rojo, así que sale luz roja. La luz azul es absorbida por el filtro rojo y casi no sale nada.',
+        },
+        {
+          q: '¿Por qué se oscurece la luz cuantos más filtros de color superpones?',
+          a: 'Un filtro solo absorbe y elimina la luz que no es de su color; no puede crear luz nueva. Cada capa solo reduce la luz que pasa, así que todo se oscurece.',
+        },
+        {
+          q: 'En PRISM, ¿se enciende un cristal rojo si le llega directamente luz blanca? ¿Qué hace falta para encenderlo?',
+          a: 'No se enciende. La luz blanca tiene rojo, verde y azul a la vez, y eso es distinto del color objetivo, el rojo. Primero tiene que atravesar un filtro rojo para que solo quede el rojo.',
+        },
+      ],
+      differs: [
+        'En el juego hay tres filtros (rojo, verde y azul) que conservan su propio color tal cual y eliminan por completo los demás. Un filtro real también absorbe un poco de la luz de su propio color, así que la oscurece algo, y deja pasar un poco de los otros colores.',
+        'En el juego la luz no tiene brillo: los colores solo están encendidos o apagados. En la realidad, la intensidad de la luz disminuye cada vez que atraviesa un filtro.',
+        'En el juego no hay filtros amarillos ni cian. Un filtro amarillo real deja pasar el rojo y el verde a la vez.',
+        'Un filtro real no deja pasar un único color, sino un intervalo de longitudes de onda bastante amplio. El juego lo simplifica en tres colores: rojo, verde y azul.',
+      ],
+    },
+
+    fr: {
+      title: 'Filtres colorés',
+      seoTitle: 'Comment fonctionne un filtre coloré : l’expérience du papier cellophane | PRISM',
+      subtitle: 'PRISM, chapitre 5 « Filtering » (filtrer)',
+      desc: 'Pourquoi le monde paraît-il rouge à travers un papier cellophane rouge ? Découvrez comment un filtre coloré trie la lumière grâce à une expérience avec une lampe de poche et du cellophane, pourquoi superposer des filtres assombrit tout, et comment le chapitre 5 du puzzle de lumière PRISM s’en sert.',
+      definition: 'Un filtre coloré est un matériau transparent qui ne laisse passer que la lumière de sa propre couleur et absorbe presque tout le reste : la lumière blanche qui traverse un filtre rouge en ressort rouge, et la lumière bleue ne peut pas traverser un filtre rouge.',
+      level: 'CM2, 6e · collège',
+      minutes: '10 minutes',
+      materials: 'Une lampe de poche à LED blanche, du papier cellophane rouge, vert et bleu (jaune et cyan en plus si vous en avez), des élastiques, un mur blanc ou une feuille de papier blanc, quelques objets colorés (un gobelet rouge, une feuille verte…) et une pièce sombre.',
+      curriculum: 'Les programmes français ne consacrent pas de notion propre aux filtres colorés à l’école et au collège : lisez cette page comme une activité d’approfondissement. Elle est en lien avec le cycle 4 en physique-chimie, thème « Des signaux pour observer et communiquer » (lumière, couleurs), et avec la seconde, thème « Ondes et signaux » (lumière blanche, lumière colorée). L’idée que la couleur d’un objet dépend de la lumière qu’il absorbe et qu’il diffuse y trouve sa place.',
+      body: [
+        ['h2', 'Une petite expérience'],
+        ['p', 'Couvrez l’avant d’une lampe de poche blanche avec du papier cellophane rouge, fixez-le avec un élastique, puis, dans une pièce sombre, éclairez un mur blanc. La lampe donne une lumière blanche, et pourtant la tache sur le mur est rouge. Changez de cellophane et essayez les étapes suivantes.'],
+        ['ol', [
+          'Éclairez le mur à travers une seule épaisseur de cellophane rouge. Regardez si une tache rouge apparaît. Essayez aussi avec du cellophane vert et bleu.',
+          'Superposez une épaisseur de cellophane vert sur le rouge, couvrez la lampe avec les deux et éclairez le mur. Observez la luminosité de la tache et comparez-la avec celle d’une seule épaisseur. Le cellophane n’est pas parfait, la tache ne devient donc pas forcément tout à fait noire, mais elle est nettement plus sombre.',
+          'Éteignez la lampe et allumez la lumière de la pièce. Placez le cellophane rouge devant votre œil et regardez un objet rouge et un objet vert. Dites lequel paraît le plus clair et lequel paraît sombre.',
+          '(Pour aller plus loin) Si vous avez du cellophane jaune et cyan, superposez-les et éclairez le mur blanc. Vous voyez une couleur proche du vert.',
+        ]],
+        ['note', '<strong>Sécurité</strong> : n’éclairez jamais directement les yeux de quelqu’un avec la lampe. N’utilisez pas de pointeur laser. Prenez une lampe qui chauffe peu, comme une lampe à LED, pour que le cellophane ne chauffe pas.'],
+
+        ['h2', 'Que s’est-il passé ?'],
+        ['p', 'La lumière blanche est un mélange de lumières de plusieurs couleurs (comme on l’a vu avec <a href="/fr/learn/dispersion/">la dispersion de la lumière</a>, un prisme sépare ces couleurs). Le cellophane rouge <strong>laisse passer le rouge et absorbe les autres couleurs</strong>. Seul le rouge arrive donc sur le mur. Le cellophane n’a pas fabriqué du rouge : il a retiré les autres couleurs.'],
+        ['img', {
+          src: '/img/learn/color-filter-fr.svg',
+          alt: 'Figure : En haut : la lumière blanche traverse un filtre rouge et il n’en sort que de la lumière rouge. En bas : la lumière bleue est absorbée par le filtre rouge et ne passe pas.',
+          w: 640,
+          h: 310,
+        }],
+        ['p', 'Dans la deuxième étape, la tache s’assombrit quand on ajoute le cellophane vert pour la même raison. La lumière qui a traversé le cellophane rouge est presque uniquement rouge, et le cellophane vert absorbe le rouge. Chaque épaisseur ajoutée ne peut que retirer de la lumière, jamais en ajouter : plus on superpose de filtres, plus c’est sombre. Le cellophane jaune laisse passer le rouge et le vert, le cyan laisse passer le vert et le bleu ; en les superposant, il ne reste que le vert, la couleur que les deux laissent passer.'],
+        ['p', 'C’est l’inverse de <a href="/fr/learn/light-mixing/">la synthèse des lumières</a>. Quand on mélange des lumières, on ajoute des couleurs et tout devient plus lumineux ; avec des filtres, on retire des couleurs et tout s’assombrit. Ce mélange qui retire de la lumière s’appelle la « synthèse soustractive ». Les peintures et les encres d’imprimante qui s’assombrissent quand on les mélange relèvent du même phénomène.'],
+        ['h3', 'La couleur des objets suit-elle la même idée ?'],
+        ['p', 'Dans la troisième étape, à travers le cellophane rouge, l’objet rouge paraît clair et l’objet vert paraît sombre. L’objet rouge renvoie bien la lumière rouge, alors que l’objet vert en renvoie très peu. La couleur d’un objet vient elle aussi de « quelles couleurs de lumière il renvoie et lesquelles il absorbe ».'],
+
+        ['h2', 'À quoi servent les filtres ?'],
+        ['ul', [
+          '<strong>Photographie et cinéma</strong> : on place un filtre coloré devant l’objectif pour changer l’ambiance ou atténuer une couleur indésirable.',
+          '<strong>Éclairage de scène</strong> : on glisse une feuille colorée devant un projecteur blanc pour obtenir une lumière rouge, bleue, etc.',
+          '<strong>Feux de circulation</strong> : un cache coloré ne laisse sortir qu’une couleur précise de la lumière de la lampe.',
+        ]],
+
+        ['h2', 'Une scène du jeu'],
+        ['p', 'Dans PRISM, le puzzle de lumière d’A Driven, les filtres apparaissent pour la première fois au chapitre 5, « Filtering » (filtrer). Un filtre ne dévie pas la lumière : il la laisse passer en ligne droite, mais <strong>ne garde que la couleur du filtre</strong>. La lumière blanche qui traverse un filtre rouge devient rouge, et quand une lumière bleue arrive sur un filtre rouge, il ne reste rien : le rayon s’arrête là. Le jeu propose trois filtres : rouge, vert et bleu.'],
+        ['img', {
+          src: '/img/optics/en-ch5.webp',
+          alt: 'Carte de principe du chapitre 5 de PRISM, « Filtering » (en anglais, comme dans le jeu). Sur le plateau de gauche, avant le toucher, la lumière blanche de la source de gauche est déviée vers le bas par un miroir et s’éloigne du filtre rouge et du cristal rouge. Sur le plateau de droite, après le toucher, le miroir a tourné : la lumière blanche monte, traverse le filtre rouge, il ne reste que le rouge et le cristal rouge s’allume. En dessous figurent une explication du filtrage et la règle du jeu.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Comme au chapitre 4, un cristal ne s’allume que si la couleur reçue est <strong>exactement</strong> sa couleur cible. Si la lumière blanche arrive directement sur un cristal rouge, elle contient du rouge, du vert et du bleu : le cristal reste éteint. Elle doit d’abord traverser un filtre rouge pour qu’il ne reste que le rouge. Le filtre est « la pièce qui empêche une couleur d’atteindre un cristal qui ne doit pas la recevoir ».'],
+        ['p', 'La carte de principe ne montre qu’un seul filtre, mais dans tous les plateaux du chapitre 5, il faut séparer la lumière blanche en couleurs avec un <a href="/fr/learn/dispersion/">prisme</a>, diviser les faisceaux avec un <a href="/fr/learn/beam-splitter/">miroir semi-réfléchissant</a> et choisir avec des filtres les seules couleurs utiles pour les envoyer à chaque cristal. Les filtres reviennent au chapitre 6, et vous pouvez aussi les retrouver dans <a href="/fr/daily/">l’énigme de lumière du jour</a>. En classe, avant de toucher quoi que ce soit, demandez aux élèves : « Si cette lumière traverse le filtre, quelle couleur reste-t-il ? Et s’il ne reste rien, où s’arrête-t-elle ? »'],
+      ],
+      check: [
+        {
+          q: 'Si l’on éclaire un filtre rouge avec de la lumière blanche, de quelle couleur est la lumière qui en sort ? Et avec de la lumière bleue ?',
+          a: 'Il ne reste que le rouge de la lumière blanche : il en sort une lumière rouge. La lumière bleue est absorbée par le filtre rouge, et presque rien n’en sort.',
+        },
+        {
+          q: 'Pourquoi la lumière s’assombrit-elle quand on superpose plusieurs filtres colorés ?',
+          a: 'Un filtre se contente d’absorber la lumière qui n’est pas de sa couleur ; il ne peut pas créer de lumière. Chaque épaisseur ne fait que réduire la lumière qui passe : tout s’assombrit.',
+        },
+        {
+          q: 'Dans PRISM, un cristal rouge s’allume-t-il si la lumière blanche l’atteint directement ? Que faut-il pour l’allumer ?',
+          a: 'Non. La lumière blanche contient à la fois du rouge, du vert et du bleu, ce qui n’est pas la couleur cible, le rouge. Elle doit d’abord traverser un filtre rouge pour qu’il ne reste que le rouge.',
+        },
+      ],
+      differs: [
+        'Le jeu a trois filtres (rouge, vert et bleu) qui gardent leur propre couleur intacte et suppriment complètement les autres. Un vrai filtre absorbe aussi un peu de sa propre couleur, ce qui l’assombrit légèrement, et laisse passer un peu des autres couleurs.',
+        'Dans le jeu, la lumière n’a pas d’intensité : une couleur est seulement présente ou absente. En réalité, l’intensité de la lumière diminue à chaque filtre traversé.',
+        'Le jeu n’a pas de filtre jaune ni cyan. Un vrai filtre jaune laisse passer à la fois le rouge et le vert.',
+        'Un vrai filtre ne laisse pas passer une seule couleur, mais une plage de longueurs d’onde assez large. Le jeu simplifie cela en trois couleurs : rouge, vert et bleu.',
       ],
     },
   },

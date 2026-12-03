@@ -8,6 +8,9 @@
  *
  * 그림 속 사실은 각 `learn/<개념>.mjs` 본문과 맞춘다. 수소 선 스펙트럼의 파장(410·434·486·656nm)은
  * 발머 계열의 보이는 네 선이다.
+ *
+ * 2026-12-03: 스페인어·프랑스어(es·fr) 글자를 더했다. desc는 각 개념 페이지 es·fr 블록의 그림 alt와 같은 문장이다
+ * (alt 앞에 「Figura: 」「Figure : 」만 붙는다). 프랑스어는 쌍점·쌍반점 앞에 공백을 둔다.
  */
 import { writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
@@ -19,7 +22,7 @@ const OUT = join(ROOT, 'img/learn');
 const INK = '#1d1d1b';
 const BG = '#f4f0e8';
 const FONT = "Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif";
-const LANG_ATTR = { ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-Hans' };
+const LANG_ATTR = { ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-Hans', es: 'es', fr: 'fr' };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -69,6 +72,10 @@ const REFLECTION = {
     desc: '平らな鏡に光がななめに入って反射する図。光が当たった点で鏡の面に垂直な点線が法線です。入射光と法線の間の角が入射角、反射光と法線の間の角が反射角で、2つの角は等しくなります。' },
   'zh-Hans': { title: '光的反射定律：入射角与反射角', mirror: '镜面', normal: '法线', inRay: '入射光线', outRay: '反射光线', i: ['入射角'], r: ['反射角'], law: '反射角 = 入射角',
     desc: '一束光斜着照到平面镜上并被反射。在入射点垂直于镜面的虚线是法线。入射光线与法线的夹角是入射角，反射光线与法线的夹角是反射角，两个角相等。' },
+  es: { title: 'La ley de la reflexión: ángulo de incidencia y ángulo de reflexión', mirror: 'espejo', normal: 'normal', inRay: 'rayo incidente', outRay: 'rayo reflejado', i: ['ángulo de', 'incidencia'], r: ['ángulo de', 'reflexión'], law: 'ángulo de incidencia = ángulo de reflexión',
+    desc: 'Un rayo de luz llega inclinado a un espejo plano y se refleja. La línea de puntos perpendicular al espejo en el punto donde llega la luz es la normal. El ángulo entre el rayo incidente y la normal es el ángulo de incidencia; el ángulo entre el rayo reflejado y la normal es el ángulo de reflexión. Los dos ángulos son iguales.' },
+  fr: { title: 'La loi de la réflexion : angle d’incidence et angle de réflexion', mirror: 'miroir', normal: 'normale', inRay: 'rayon incident', outRay: 'rayon réfléchi', i: ['angle', 'd’incidence'], r: ['angle de', 'réflexion'], law: 'angle d’incidence = angle de réflexion',
+    desc: 'Un rayon de lumière arrive en biais sur un miroir plan et se réfléchit. La ligne pointillée perpendiculaire au miroir, au point où arrive la lumière, est la normale. L’angle entre le rayon incident et la normale est l’angle d’incidence ; l’angle entre le rayon réfléchi et la normale est l’angle de réflexion. Les deux angles sont égaux.' },
 };
 
 function reflection(lang) {
@@ -108,6 +115,10 @@ const SPLIT = {
     desc: '왼쪽에서 들어온 빛줄기가 45도로 놓인 반투명 거울에 닿아 두 줄기로 나뉩니다. 일부는 거울을 통과해 그대로 오른쪽으로 나아가고, 일부는 반사되어 위로 꺾입니다. 나뉜 두 빛줄기는 들어온 빛보다 가늘게 그렸습니다.' },
   en: { title: 'A beam splitter (half-silvered mirror) turning one beam into two', inc: 'incoming light', thru: ['transmitted', '(part)'], refl: 'reflected (part)', part: 'beam splitter',
     desc: 'A beam of light comes in from the left and hits a beam splitter set at 45 degrees. Part of the light passes straight through and carries on to the right; part is reflected and turns upward. The two outgoing beams are drawn thinner than the incoming beam.' },
+  es: { title: 'Un espejo semitransparente (divisor de haz) que convierte un haz en dos', inc: 'luz que llega', thru: ['luz que pasa', '(una parte)'], refl: 'luz reflejada (una parte)', part: 'espejo semitransparente',
+    desc: 'Un haz de luz llega por la izquierda y choca con un espejo semitransparente colocado a 45 grados. Una parte de la luz lo atraviesa en línea recta y sigue hacia la derecha; otra parte se refleja y gira hacia arriba. Los dos haces que salen se dibujan más finos que el haz que llega.' },
+  fr: { title: 'Un miroir semi-réfléchissant (lame séparatrice) qui fait deux faisceaux d’un seul', inc: 'lumière qui arrive', thru: ['lumière transmise', '(une partie)'], refl: 'lumière réfléchie (une partie)', part: 'miroir semi-réfléchissant',
+    desc: 'Un faisceau de lumière arrive par la gauche sur un miroir semi-réfléchissant placé à 45 degrés. Une partie de la lumière le traverse tout droit et continue vers la droite ; une autre partie est réfléchie et part vers le haut. Les deux faisceaux qui sortent sont dessinés plus fins que le faisceau qui arrive.' },
 };
 
 function beamSplitter(lang) {
@@ -134,6 +145,10 @@ const MIX = {
     desc: '어두운 바탕에 빨강, 초록, 파랑 빛의 동그라미 셋이 겹쳐 있습니다. 빨강과 초록이 겹친 곳은 노랑, 초록과 파랑은 시안, 빨강과 파랑은 마젠타, 셋이 모두 겹친 가운데는 흰색입니다.' },
   en: { title: 'Mixing colored light: overlapping red, green and blue', names: ['red', 'green', 'blue', 'yellow', 'cyan', 'magenta', 'white'],
     desc: 'Three circles of red, green and blue light overlap on a dark background. Where red and green overlap the light is yellow, green and blue make cyan, red and blue make magenta, and the center where all three overlap is white.' },
+  es: { title: 'Mezcla de luces de colores: rojo, verde y azul superpuestos', names: ['rojo', 'verde', 'azul', 'amarillo', 'cian', 'magenta', 'blanco'],
+    desc: 'Tres círculos de luz roja, verde y azul se superponen sobre un fondo oscuro. Donde se cruzan el rojo y el verde la luz es amarilla; el verde y el azul dan cian; el rojo y el azul dan magenta, y el centro, donde se superponen los tres, es blanco.' },
+  fr: { title: 'Synthèse additive : lumières rouge, verte et bleue superposées', names: ['rouge', 'vert', 'bleu', 'jaune', 'cyan', 'magenta', 'blanc'],
+    desc: 'Trois disques de lumière rouge, verte et bleue se superposent sur un fond sombre. Là où le rouge et le vert se rencontrent, la lumière est jaune ; le vert et le bleu donnent du cyan ; le rouge et le bleu donnent du magenta, et le centre, où les trois se superposent, est blanc.' },
 };
 
 function lightMixing(lang) {
@@ -163,6 +178,10 @@ const FILTER = {
     desc: '위: 흰빛이 빨간 필터를 지나면 빨간 빛만 남아 나옵니다. 아래: 파란 빛은 빨간 필터에 흡수되어 지나가지 못합니다.' },
   en: { title: 'How a red color filter removes light', white: 'white light', blue: 'blue light', filter: 'red filter', pass: ['only red', 'gets through'], stop: ['blocked', '(absorbed)'],
     desc: 'Top: white light passes through a red filter and only red light comes out. Bottom: blue light is absorbed by the red filter and does not get through.' },
+  es: { title: 'Cómo un filtro rojo deja pasar solo una parte de la luz', white: 'luz blanca', blue: 'luz azul', filter: 'filtro rojo', pass: ['solo pasa', 'la luz roja'], stop: ['no pasa', '(se absorbe)'],
+    desc: 'Arriba: la luz blanca atraviesa un filtro rojo y solo sale luz roja. Abajo: la luz azul es absorbida por el filtro rojo y no pasa.' },
+  fr: { title: 'Comment un filtre rouge ne laisse passer qu’une partie de la lumière', white: 'lumière blanche', blue: 'lumière bleue', filter: 'filtre rouge', pass: ['seul le rouge', 'passe'], stop: ['ne passe pas', '(absorbée)'],
+    desc: 'En haut : la lumière blanche traverse un filtre rouge et il n’en sort que de la lumière rouge. En bas : la lumière bleue est absorbée par le filtre rouge et ne passe pas.' },
 };
 
 function colorFilter(lang) {
@@ -190,6 +209,10 @@ const POL = {
     desc: '왼쪽의 빛은 온갖 방향으로 떨립니다. 세로 편광판을 지나면 세로로만 떨리는 빛이 남습니다. 그 빛은 가로 편광판을 거의 지나가지 못해서, 두 장을 엇갈려 겹치면 어둡게 보입니다.' },
   en: { title: 'Why two crossed polarizers block light', un: ['light shaking in', 'every direction'], pol: ['light shaking in', 'one direction only'], p1: ['vertical', 'polarizer'], p2: ['horizontal', 'polarizer'], dark: ['almost no light', 'gets through'],
     desc: 'On the left, light shakes in every direction. After a vertical polarizer, only light shaking up and down is left. Almost none of that light can pass a horizontal polarizer, so two crossed polarizers look dark.' },
+  es: { title: 'Por qué dos polarizadores cruzados bloquean la luz', un: ['luz que vibra en', 'todas direcciones'], pol: ['luz que vibra en', 'una sola dirección'], p1: ['polarizador', '(vertical)'], p2: ['polarizador', '(horizontal)'], dark: ['casi no pasa', 'luz'],
+    desc: 'A la izquierda, la luz vibra en todas las direcciones. Después de un polarizador vertical solo queda la luz que vibra de arriba abajo. Esa luz casi no puede atravesar un polarizador horizontal, así que dos polarizadores cruzados se ven oscuros.' },
+  fr: { title: 'Pourquoi deux polariseurs croisés arrêtent la lumière', un: ['lumière qui vibre', 'dans tous les sens'], pol: ['lumière qui vibre', 'dans un seul sens'], p1: ['polariseur', '(vertical)'], p2: ['polariseur', '(horizontal)'], dark: ['presque aucune', 'lumière ne passe'],
+    desc: 'À gauche, la lumière vibre dans toutes les directions. Après un polariseur vertical, il ne reste que la lumière qui vibre de haut en bas. Cette lumière ne peut presque pas traverser un polariseur horizontal : deux polariseurs croisés paraissent donc sombres.' },
 };
 
 function polarization(lang) {
@@ -228,6 +251,10 @@ const SPEC = {
     desc: '위 띠는 흰빛을 갈라 본 연속 스펙트럼으로, 보라(400nm 근처)부터 빨강(700nm 근처)까지 색이 끊기지 않고 이어집니다. 아래 띠는 수소 기체가 내는 빛을 갈라 본 것으로, 검은 바탕에 410, 434, 486, 656nm 네 곳에만 밝은 선이 있습니다. 원소마다 선의 위치가 달라 지문처럼 쓰입니다.' },
   en: { title: 'A continuous spectrum and the line spectrum of hydrogen', cont: 'White light (sunlight, a bulb) split up: every color in one unbroken band', lines: 'Light from hydrogen gas split up: just four lines of set colors', nm: 'wavelength (nm)',
     desc: 'The top band is the continuous spectrum of white light, running without a break from violet near 400 nm to red near 700 nm. The bottom band is light from hydrogen gas: on a black background there are bright lines only at 410, 434, 486 and 656 nm. Each element has lines in its own places, like a fingerprint.' },
+  es: { title: 'Un espectro continuo y el espectro de líneas del hidrógeno', cont: 'Luz blanca (Sol, bombilla): todos los colores, sin cortes', lines: 'Luz del hidrógeno gaseoso descompuesta: solo cuatro líneas de colores fijos', nm: 'longitud de onda (nm)',
+    desc: 'La banda de arriba es el espectro continuo de la luz blanca: va sin cortes desde el violeta, cerca de 400 nm, hasta el rojo, cerca de 700 nm. La banda de abajo es la luz del hidrógeno gaseoso: sobre un fondo negro solo hay líneas brillantes en 410, 434, 486 y 656 nm. Cada elemento tiene sus líneas en lugares propios, como una huella dactilar.' },
+  fr: { title: 'Un spectre continu et le spectre de raies de l’hydrogène', cont: 'Lumière blanche (Soleil, ampoule) : toutes les couleurs, sans coupure', lines: 'Lumière de l’hydrogène gazeux décomposée : quatre raies de couleurs fixes', nm: 'longueur d’onde (nm)',
+    desc: 'La bande du haut est le spectre continu de la lumière blanche : il va sans interruption du violet, vers 400 nm, au rouge, vers 700 nm. La bande du bas est la lumière de l’hydrogène gazeux : sur un fond noir, il n’y a de raies brillantes qu’à 410, 434, 486 et 656 nm. Chaque élément a ses raies à des places qui lui sont propres, comme une empreinte digitale.' },
 };
 
 function spectroscopy(lang) {
@@ -258,6 +285,10 @@ function spectroscopy(lang) {
 const DISP = {
   ko: { title: '유리 프리즘이 흰빛을 여러 색으로 나누는 모습', white: '흰빛', prism: '유리 프리즘', red: '빨강: 가장 덜 꺾임', violet: '보라: 가장 많이 꺾임',
     desc: '흰빛 한 줄기가 삼각기둥 유리 프리즘의 왼쪽 면으로 들어가 유리 안에서 꺾이고, 오른쪽 면으로 나오면서 여러 색의 띠로 퍼집니다. 빨강은 가장 덜 꺾여 가장 위로, 보라는 가장 많이 꺾여 프리즘 밑면 쪽 가장 아래로 나옵니다.' },
+  es: { title: 'Un prisma de vidrio descompone la luz blanca en colores', white: 'luz blanca', prism: 'prisma de vidrio', red: 'rojo: menos desvío', violet: 'violeta: más desvío',
+    desc: 'Un rayo de luz blanca entra por la cara izquierda de un prisma triangular de vidrio, se desvía dentro del vidrio y, al salir por la cara derecha, se abre en una banda de colores. El rojo es el que menos se desvía y sale más arriba; el violeta es el que más se desvía y sale más abajo, hacia la base del prisma.' },
+  fr: { title: 'Un prisme en verre décompose la lumière blanche en couleurs', white: ['lumière', 'blanche'], prism: 'prisme en verre', red: 'rouge : moins dévié', violet: 'violet : plus dévié',
+    desc: 'Un rayon de lumière blanche entre par la face gauche d’un prisme triangulaire en verre, est dévié dans le verre puis, en sortant par la face droite, s’étale en une bande de couleurs. Le rouge est le moins dévié et sort le plus haut ; le violet est le plus dévié et sort le plus bas, du côté de la base du prisme.' },
 };
 
 function dispersion(lang) {

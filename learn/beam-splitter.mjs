@@ -32,6 +32,9 @@
  * - 편광에 따라 반사율이 달라지는 이야기(7챕터 개념 페이지에서 다룬다).
  * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
  *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
+ * - 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 한국어판처럼 「교과 밖 심화」로 쓰고, 바탕인 반사만 스페인 LOMLOE
+ *   (초등 3주기 Conocimiento del Medio, ESO Física y Química)와 프랑스 cycle 3·cycle 4·seconde 「Ondes et signaux」에 이었다.
+ *   원리 카드는 게임이 두 언어를 지원하지 않아 영어 카드(en-ch2, 680×1052)를, 원리 그림은 -es/-fr.svg를 쓴다.
  */
 export default {
   slug: 'beam-splitter',
@@ -39,7 +42,7 @@ export default {
   chapter: 2,
   date: '2026-11-19',
   updated: '2026-12-03',
-  langs: ['ko', 'en'],
+  langs: ['ko', 'en', 'es', 'fr'],
   worksheet: 'path-of-light',
   text: {
     ko: {
@@ -199,6 +202,166 @@ export default {
         'A real plate has thickness, so its back surface adds a second, weaker reflection, and a beam passing through at a slant comes out shifted slightly sideways. In the game the beam divides cleanly at the center of the square.',
         'A real beam splitter can be set at any angle. In the game it has only the two positions “/” and “\\”, like a mirror, so the turned beam always leaves at 90 degrees.',
         'When real beams that have been divided are brought back together, they can make a pattern of bright and dark bands called interference, which is what an interferometer measures. There is no interference in the game.',
+      ],
+    },
+
+    es: {
+      title: 'Espejo semitransparente (divisor de haz)',
+      seoTitle: 'Espejo semitransparente o divisor de haz: cómo divide la luz en dos | PRISM',
+      subtitle: 'PRISM, capítulo 2 «Split» (dividir)',
+      desc: 'Cómo un espejo semitransparente (divisor de haz) divide un haz de luz en dos: un experimento con una lámina transparente y una linterna, la ventana de noche, el teleprónter, LIGO y el capítulo 2 del puzle de luz PRISM.',
+      definition: 'Un espejo semitransparente (divisor de haz) es una pieza óptica que deja pasar una parte de la luz que le llega y refleja otra parte, de modo que divide un haz de luz en dos.',
+      level: '5.º y 6.º de primaria · ESO (ampliación, fuera del currículo)',
+      minutes: '10 minutos',
+      materials: 'Una linterna, una lámina de plástico transparente (la tapa de una caja de CD vacía o una lámina rígida transparente) y una hoja de papel blanco.',
+      curriculum: 'El currículo de la LOMLOE no trata directamente los espejos semitransparentes: es un tema de ampliación. La base, la reflexión de la luz, se relaciona con el estudio de la luz y sus propiedades en el tercer ciclo de Educación Primaria (5.º y 6.º, Conocimiento del Medio Natural, Social y Cultural) y con la luz y la reflexión en Física y Química de la ESO (2.º y 3.º).',
+      body: [
+        ['h2', 'Un pequeño experimento'],
+        ['p', 'No hace falta un espejo semitransparente de verdad, porque una lámina de plástico transparente también refleja un poco de luz. Cuanto más oscura esté la habitación, mejor se ve.'],
+        ['ol', [
+          'Deja la linterna tumbada sobre la mesa e ilumina una pared. Localiza el <strong>punto de luz</strong> que aparece en la pared.',
+          'Sujeta la lámina transparente de pie entre la linterna y la pared, de modo que la luz llegue a ella inclinada (unos 45°). Comprueba si el punto de la pared sigue ahí.',
+          'Imagina que la lámina es una puerta entreabierta. Si la cara que ves desde la linterna está girada hacia la izquierda, coloca de pie la hoja blanca a la izquierda de la lámina; si está girada hacia la derecha, a la derecha. Deja la hoja a un palmo de la lámina. Busca en la hoja un <strong>segundo punto de luz</strong>. Es mucho más débil que el de la pared. Si no lo ves, mueve la hoja despacio alrededor de la lámina hasta encontrarlo.',
+          'Gira la lámina muy poco a poco. Fíjate en cuál de los dos puntos de luz se mueve. Si el punto se sale de la hoja, mueve la hoja para seguirlo.',
+        ]],
+        ['note', '<strong>Seguridad</strong>: usa una lámina de plástico en lugar de un trozo de vidrio, que podría romperse. No apuntes nunca a los ojos de nadie con la luz de la linterna ni con la luz reflejada en la lámina. No uses un puntero láser.'],
+
+        ['h2', '¿Qué ha pasado?'],
+        ['p', 'Al llegar a la lámina, un único haz de luz se dividió en dos. La mayor parte <strong>atravesó</strong> la lámina y siguió recta hasta la pared, y una parte se <strong>reflejó</strong> en su superficie y llegó a la hoja de al lado. Ni siquiera un objeto que parece transparente deja pasar toda la luz.'],
+        ['img', {
+          src: '/img/learn/beam-splitter-es.svg',
+          alt: 'Figura: Un haz de luz llega por la izquierda y choca con un espejo semitransparente colocado a 45 grados. Una parte de la luz lo atraviesa en línea recta y sigue hacia la derecha; otra parte se refleja y gira hacia arriba. Los dos haces que salen se dibujan más finos que el haz que llega.',
+          w: 640,
+          h: 300,
+        }],
+        ['p', 'Al girar la lámina, solo se mueve el punto de la hoja; el de la pared se queda casi en el mismo sitio. La luz reflejada sigue la orientación de la lámina, pero la luz que la atraviesa continúa en la dirección que traía.'],
+        ['p', 'El vidrio y el plástico transparente reflejan, en cada superficie, alrededor del 4 % de la luz que les llega casi de frente. Una lámina tiene una cara delantera y una cara trasera, así que en total es cerca de un 8 %, y algo más si la luz llega inclinada. Por eso el punto de la hoja es tan débil. Hay una reflexión en la cara delantera y otra en la trasera, pero con el punto de una linterna las dos casi coinciden y se ven como una sola.'],
+        ['p', '<strong>La ventana de noche.</strong> Puedes ver lo mismo todas las noches. Si de noche miras la ventana desde una habitación con la luz encendida, ves tu reflejo. De día el vidrio refleja igual, pero la luz que entra desde fuera es mucho más intensa y tapa ese reflejo tan débil.'],
+
+        ['h2', 'Espejos semitransparentes de verdad'],
+        ['p', 'Aunque se llamen semitransparentes, no son turbios como el papel vegetal. Son láminas a través de las que se ve con claridad y que, a la vez, reflejan como un espejo.'],
+        ['p', 'Los espejos semitransparentes de laboratorio se fabrican cubriendo una placa de vidrio con una capa finísima de metal o apilando varias capas transparentes. Ajustando el grosor y el material de esas capas se decide qué proporción de luz se refleja y cuál pasa. Lo más habitual es repartirla a partes iguales (50:50), pero también los hay desiguales a propósito, como 70:30 o 90:10. Como dividen (en inglés, split) un haz de luz (beam), también se llaman divisores de haz, en inglés beam splitter.'],
+        ['p', 'Se reparta como se reparta, no aparece luz nueva. <strong>La luz que pasa, la luz reflejada y la poca luz que absorbe la placa suman siempre la luz que llegó.</strong> Por eso los dos haces son más débiles que la luz que llegó. Con un espejo semitransparente 50:50, cada haz tiene más o menos la mitad del brillo inicial.'],
+        ['h3', '¿Dónde se usan?'],
+        ['ul', [
+          '<strong>Teleprónter</strong>: es el aparato que permite a quien presenta las noticias leer el texto mientras mira a la cámara. Un vidrio inclinado delante del objetivo de la cámara refleja hacia el presentador las letras de una pantalla situada debajo. La cámara, detrás del vidrio, graba al presentador con la luz que atraviesa el vidrio.',
+          '<strong>Espejos espía (que solo dejan ver desde un lado)</strong>: se coloca un vidrio con una fina capa de metal entre una sala iluminada y otra a oscuras. En la sala iluminada, el reflejo de su propia luz es mucho más intenso, así que el vidrio parece un espejo; en la sala oscura, la luz que llega del otro lado es más intensa, así que parece una ventana. Es el mismo principio que la ventana de noche.',
+          '<strong>Pantallas en el parabrisas del coche (head-up display)</strong>: proyectan datos como la velocidad sobre el parabrisas. El vidrio refleja esa luz hacia quien conduce, y la luz que llega de la carretera lo atraviesa sin más.',
+          '<strong>Interferómetros</strong>: si divides la luz en dos con un espejo semitransparente, envías cada parte por un camino distinto y luego las vuelves a juntar, puedes detectar un cambio minúsculo en la longitud de cualquiera de los dos caminos. LIGO, que detectó por primera vez ondas gravitacionales el 14 de septiembre de 2015, es un interferómetro de este tipo. Cada uno de sus dos brazos mide 4 km.',
+        ]],
+
+        ['h2', 'En el juego'],
+        ['p', 'PRISM, el puzle de luz de A Driven, presenta por primera vez los espejos semitransparentes en el capítulo 2, «Split» (dividir). Igual que los espejos, se colocan en diagonal dentro de una casilla de la cuadrícula, y al tocarlos cambian entre la forma «/» y la forma «\\». Se dibujan con dos líneas para distinguirlos de los espejos.'],
+        ['p', 'Cuando un rayo llega a un espejo semitransparente, se convierte en dos. Uno <strong>sigue recto</strong> en la dirección que traía, y el otro <strong>gira 90°</strong>, igual que si encontrara un espejo con la misma forma. Los dos tienen el mismo color que el rayo que llegó. Al tocarlo, solo cambia de lado el rayo que gira; el que sigue recto no cambia. Es lo mismo que en el experimento, cuando el punto de la pared no se movía al girar la lámina.'],
+        ['img', {
+          src: '/img/optics/en-ch2.webp',
+          alt: 'Tarjeta del principio del capítulo 2, «Split» (dividir), de PRISM (en inglés, como aparece en el juego). En el tablero «Before tap» (antes de tocar), un espejo semitransparente en forma de «\\» divide en dos el rayo verde de una fuente de luz situada a la izquierda: un rayo sigue recto hacia la derecha y el otro gira hacia abajo. El cristal de arriba está apagado. En el tablero «After tap» (después de tocar), el espejo semitransparente ha pasado a tener forma de «/». El rayo recto no cambia, y el otro ahora gira hacia arriba y enciende el cristal verde. Debajo hay una breve explicación de los espejos semitransparentes y la regla del juego.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Como aumenta el número de rayos, una sola fuente de luz puede encender varios cristales. Al pasar por un espejo semitransparente la luz se divide en dos ramas, y si una de ellas pasa por otro espejo semitransparente, en tres. Los 32 tableros del capítulo 2 plantean la misma pregunta: «¿dónde hay que dividir esta luz para que llegue a todos los cristales?». Algunos tableros tienen también paredes. Una pared absorbe la luz que le llega, así que el rayo se acaba ahí.'],
+        ['p', 'La <a href="/play/">versión de prueba para el navegador</a> llega hasta el capítulo 1, que solo tiene espejos (el juego está en inglés). Los espejos semitransparentes aparecen a menudo en el <a href="/es/daily/">puzle de luz del día</a>, con tres tableros nuevos cada día, y también en el segundo tablero de la ficha imprimible de abajo. En clase, pide al alumnado que dibuje, <em>antes</em> de tocar, en cuántos rayos se dividirá la luz y adónde llegará cada uno.'],
+      ],
+      check: [
+        {
+          q: 'Un espejo semitransparente refleja el 30 % de la luz que le llega. Si no tienes en cuenta la luz que absorbe la placa, ¿qué porcentaje de la luz lo atraviesa?',
+          a: 'El 70 %. La luz que pasa y la luz reflejada tienen que sumar la luz que llegó, así que 100 % - 30 % = 70 %. En realidad la placa absorbe un poco, así que la cifra real es algo menor.',
+        },
+        {
+          q: 'De noche, en una habitación con la luz encendida, ves tu reflejo en la ventana. ¿Por qué de día casi no se ve?',
+          a: 'El vidrio refleja la misma parte de la luz de día y de noche. De día, la luz que entra desde fuera a través del vidrio es mucho más intensa, y el reflejo, tan débil, pasa desapercibido. De noche fuera está oscuro y solo queda tu reflejo.',
+        },
+        {
+          q: 'En PRISM, un rayo que va hacia la derecha se encuentra con un espejo semitransparente en forma de «\\». ¿Qué pasa? ¿Y si lo tocas una vez?',
+          a: 'El rayo se divide en dos: uno sigue hacia la derecha y el otro gira hacia abajo. Si lo tocas una vez, pasa a tener forma de «/»: el rayo que va hacia la derecha no cambia y solo el que gira pasa a ir hacia arriba.',
+        },
+      ],
+      differs: [
+        'Después de un espejo semitransparente real, los dos haces son más débiles que el que llegó. El juego no tiene en cuenta el brillo de la luz: por muchas veces que dividas un rayo, cada rama enciende un cristal por completo.',
+        'En los espejos semitransparentes reales, la proporción en que se reparte la luz cambia de un modelo a otro, y también varía un poco según el ángulo con que llega la luz y su color. Además, la placa absorbe algo de luz. En el juego, el espejo semitransparente divide siempre la luz de cualquier color de la misma forma: un rayo que sigue recto y otro que gira.',
+        'Una placa real tiene grosor, así que su cara trasera produce otra reflexión más débil, y la luz que la atraviesa inclinada sale un poco desplazada hacia un lado. En el juego, el rayo se divide exactamente en dos en el centro de la casilla.',
+        'En la realidad, un espejo semitransparente se puede colocar con cualquier ángulo. En el juego, igual que los espejos, solo tiene dos posiciones, «/» y «\\», así que el rayo que gira siempre sale a 90°.',
+        'Si en la realidad vuelves a juntar en un mismo lugar la luz que has dividido, pueden aparecer franjas claras y oscuras de interferencia, y los interferómetros aprovechan este efecto. En el juego no hay interferencia.',
+      ],
+    },
+
+    fr: {
+      title: 'Le miroir semi-réfléchissant (lame séparatrice)',
+      seoTitle: 'Miroir semi-réfléchissant (lame séparatrice) : comment il sépare la lumière en deux | PRISM',
+      subtitle: 'PRISM, chapitre 2 « Split » (diviser)',
+      desc: 'Comment un miroir semi-réfléchissant (lame séparatrice) sépare un faisceau de lumière en deux : une expérience avec une plaque transparente et une lampe de poche, la vitre la nuit, le prompteur, LIGO et le chapitre 2 du jeu de lumière PRISM.',
+      definition: 'Un miroir semi-réfléchissant (lame séparatrice) est un composant optique qui laisse passer une partie de la lumière qu’il reçoit et en réfléchit une autre partie, de sorte qu’un faisceau de lumière est séparé en deux.',
+      level: 'CM2, 6e · collège (approfondissement hors programme)',
+      minutes: '10 minutes',
+      materials: 'Une lampe de poche, une plaque de plastique transparent (le couvercle d’un boîtier de CD vide ou un sous-main transparent) et une feuille de papier blanc.',
+      curriculum: 'Les programmes français ne traitent pas directement le miroir semi-réfléchissant : c’est un sujet d’approfondissement. Il s’appuie sur la réflexion de la lumière, en lien avec l’étude de la lumière au cycle 3 (« Sciences et technologie », CM1, CM2, 6e) et au cycle 4 (physique-chimie, thème « Des signaux pour observer et communiquer »), la loi de la réflexion étant étudiée de façon formelle en seconde, dans le thème « Ondes et signaux ».',
+      body: [
+        ['h2', 'Une petite expérience'],
+        ['p', 'Pas besoin d’un vrai miroir semi-réfléchissant : une plaque de plastique transparent réfléchit elle aussi un peu de lumière. Plus la pièce est sombre, mieux on voit.'],
+        ['ol', [
+          'Posez la lampe de poche couchée sur la table et éclairez un mur. Repérez la <strong>tache lumineuse</strong> sur le mur.',
+          'Tenez la plaque transparente debout entre la lampe et le mur, de façon que la lumière l’atteigne en biais (à environ 45°). Regardez si la tache est toujours sur le mur.',
+          'Imaginez que la plaque est une porte entrouverte. Si la face que l’on voit depuis la lampe est tournée vers la gauche, placez la feuille blanche debout à gauche de la plaque ; si elle est tournée vers la droite, à droite. Gardez la feuille à environ une main de distance de la plaque. Cherchez sur la feuille une <strong>deuxième tache lumineuse</strong>. Elle est beaucoup plus pâle que celle du mur. Si vous ne la voyez pas, déplacez lentement la feuille autour de la plaque.',
+          'Tournez la plaque très peu à la fois. Regardez laquelle des deux taches se déplace. Si une tache sort de la feuille, déplacez la feuille pour la suivre.',
+        ]],
+        ['note', '<strong>Sécurité</strong> : utilisez une plaque en plastique plutôt qu’un morceau de verre qui pourrait se briser. Ne dirigez jamais la lumière de la lampe, ni la lumière réfléchie par la plaque, vers les yeux de quelqu’un. N’utilisez pas de pointeur laser.'],
+
+        ['h2', 'Que s’est-il passé ?'],
+        ['p', 'Un seul faisceau de lumière s’est séparé en deux sur la plaque. La plus grande partie a <strong>traversé</strong> la plaque et a continué tout droit jusqu’au mur ; une petite partie a été <strong>réfléchie</strong> par sa surface et est arrivée sur la feuille à côté. Même un objet qui paraît transparent ne laisse pas passer toute la lumière.'],
+        ['img', {
+          src: '/img/learn/beam-splitter-fr.svg',
+          alt: 'Figure : Un faisceau de lumière arrive par la gauche sur un miroir semi-réfléchissant placé à 45 degrés. Une partie de la lumière le traverse tout droit et continue vers la droite ; une autre partie est réfléchie et part vers le haut. Les deux faisceaux qui sortent sont dessinés plus fins que le faisceau qui arrive.',
+          w: 640,
+          h: 300,
+        }],
+        ['p', 'Quand on tourne la plaque, seule la tache sur la feuille bouge ; celle du mur reste presque à la même place. La lumière réfléchie suit l’orientation de la plaque, alors que la lumière qui la traverse garde la direction qu’elle avait.'],
+        ['p', 'Le verre et le plastique transparent réfléchissent, sur chaque surface, environ 4 % de la lumière qui arrive presque de face. Une plaque a une face avant et une face arrière, ce qui fait environ 8 % au total, et un peu plus quand la lumière arrive en biais. Voilà pourquoi la tache sur la feuille est pâle. Il y a une réflexion sur la face avant et une sur la face arrière, mais avec la tache d’une lampe de poche, les deux se superposent presque et on n’en voit qu’une.'],
+        ['p', '<strong>La vitre la nuit.</strong> On peut observer la même chose tous les soirs. La nuit, dans une pièce éclairée, on voit son reflet dans la fenêtre. Le jour, la vitre réfléchit tout autant, mais la lumière qui vient de dehors est bien plus forte et noie ce reflet pâle.'],
+
+        ['h2', 'Les vrais miroirs semi-réfléchissants'],
+        ['p', 'Malgré leur nom, ils ne sont pas troubles comme du papier calque. Ce sont des plaques à travers lesquelles on voit nettement, et qui réfléchissent aussi comme un miroir.'],
+        ['p', 'Au laboratoire, on fabrique un miroir semi-réfléchissant en déposant une couche de métal très fine sur une plaque de verre, ou en empilant plusieurs couches transparentes. En choisissant l’épaisseur et le matériau de ces couches, on fixe la part de lumière réfléchie et la part de lumière transmise. Le partage moitié-moitié (50:50) est le plus courant, mais il en existe de volontairement déséquilibrés, comme 70:30 ou 90:10. Comme il sépare un faisceau (en anglais beam) en deux (split), on l’appelle en anglais beam splitter ; en français, on parle aussi de lame séparatrice.'],
+        ['p', 'Quelle que soit la façon de partager la lumière, aucune lumière n’est créée. <strong>La lumière transmise, la lumière réfléchie et le peu de lumière absorbée par la plaque font toujours, ensemble, la lumière qui est arrivée.</strong> Les deux faisceaux sont donc chacun moins lumineux que la lumière de départ. Avec un miroir semi-réfléchissant 50:50, chaque faisceau a environ la moitié de l’intensité de départ.'],
+        ['h3', 'À quoi sert-il ?'],
+        ['ul', [
+          '<strong>Le prompteur</strong> : cet appareil permet au présentateur du journal télévisé de lire son texte tout en regardant la caméra. Une vitre inclinée devant l’objectif réfléchit vers le présentateur le texte affiché sur un écran placé en dessous. La caméra, derrière la vitre, filme le présentateur grâce à la lumière qui traverse la vitre.',
+          '<strong>Le miroir sans tain</strong> : une vitre recouverte d’une fine couche de métal sépare une pièce éclairée d’une pièce sombre. Dans la pièce éclairée, le reflet de sa propre lumière est bien plus fort : la vitre ressemble à un miroir. Dans la pièce sombre, c’est la lumière venue de l’autre côté qui domine : la vitre ressemble à une fenêtre. C’est le même principe que la vitre la nuit.',
+          '<strong>L’affichage tête haute en voiture</strong> : des informations comme la vitesse sont projetées sur le pare-brise. Le verre réfléchit cette lumière vers le conducteur, tandis que la lumière qui vient de la route le traverse.',
+          '<strong>L’interféromètre</strong> : si l’on sépare la lumière en deux avec un miroir semi-réfléchissant, qu’on envoie chaque partie sur un chemin différent puis qu’on les réunit, on peut détecter une variation infime de la longueur de l’un des deux chemins. LIGO, qui a détecté pour la première fois des ondes gravitationnelles le 14 septembre 2015, est un interféromètre de ce type. Chacun de ses deux bras mesure 4 km.',
+        ]],
+
+        ['h2', 'Dans le jeu'],
+        ['p', 'PRISM, le jeu de casse-tête lumineux d’A Driven, introduit le miroir semi-réfléchissant au chapitre 2, « Split » (diviser). Comme un miroir, il est posé en diagonale dans une case de la grille, et chaque touche le fait passer de la forme « / » à la forme « \\ », et inversement. Il est dessiné avec deux traits pour qu’on le distingue d’un miroir.'],
+        ['p', 'Quand un faisceau atteint un miroir semi-réfléchissant, il devient deux faisceaux. L’un <strong>continue tout droit</strong> dans sa direction ; l’autre <strong>tourne de 90°</strong>, exactement comme s’il rencontrait un miroir de même forme. Les deux gardent la couleur du faisceau d’arrivée. Quand on touche la pièce, seul le faisceau qui tourne change de côté ; celui qui va tout droit ne change pas. C’est comme dans l’expérience : la tache du mur restait en place quand on tournait la plaque.'],
+        ['img', {
+          src: '/img/optics/en-ch2.webp',
+          alt: 'Carte du principe du chapitre 2, « Split » (diviser), de PRISM (en anglais, comme dans le jeu). Dans le plateau « Before tap » (avant de toucher), le faisceau vert d’une source de lumière située à gauche est séparé par un miroir semi-réfléchissant en forme de « \\ » : un faisceau continue tout droit vers la droite et l’autre part vers le bas. Le cristal du haut est éteint. Dans le plateau « After tap » (après avoir touché), le miroir semi-réfléchissant a pris la forme « / ». Le faisceau qui va tout droit ne change pas, et l’autre part maintenant vers le haut et allume le cristal vert. En bas, une courte explication des miroirs semi-réfléchissants et la règle du jeu.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Comme les faisceaux se multiplient, une seule source de lumière peut allumer plusieurs cristaux. Après un miroir semi-réfléchissant, la lumière forme deux branches ; si l’une d’elles traverse un autre miroir semi-réfléchissant, il y en a trois. Les 32 niveaux du chapitre 2 posent tous la même question : « Où faut-il séparer cette lumière pour qu’elle atteigne tous les cristaux ? » Quelques niveaux comportent aussi un mur. Un mur absorbe la lumière qui l’atteint : le faisceau s’arrête là.'],
+        ['p', 'La <a href="/play/">version d’essai pour navigateur</a> s’arrête au chapitre 1, qui ne comporte que des miroirs (le jeu est en anglais). Les miroirs semi-réfléchissants apparaissent souvent dans le <a href="/fr/daily/">casse-tête lumineux du jour</a>, avec trois nouveaux niveaux chaque jour, ainsi que dans le deuxième niveau de la fiche à imprimer ci-dessous. En classe, demandez aux élèves de dessiner, <em>avant</em> de toucher, en combien de faisceaux la lumière va se séparer et où chacun va arriver.'],
+      ],
+      check: [
+        {
+          q: 'Un miroir semi-réfléchissant réfléchit 30 % de la lumière qu’il reçoit. Si l’on néglige la lumière absorbée par la plaque, quel pourcentage de la lumière le traverse ?',
+          a: '70 %. La lumière transmise et la lumière réfléchie doivent faire ensemble la lumière qui est arrivée : 100 % - 30 % = 70 %. En réalité, la plaque absorbe un peu de lumière, donc la valeur réelle est légèrement inférieure.',
+        },
+        {
+          q: 'La nuit, dans une pièce éclairée, on voit son reflet dans la vitre. Pourquoi le voit-on mal pendant la journée ?',
+          a: 'La vitre réfléchit la même part de lumière le jour et la nuit. Le jour, la lumière qui vient de dehors à travers la vitre est bien plus forte, si bien que le reflet pâle passe inaperçu. La nuit, il fait noir dehors et il ne reste que le reflet.',
+        },
+        {
+          q: 'Dans PRISM, une lumière qui va vers la droite rencontre un miroir semi-réfléchissant en forme de « \\ ». Que se passe-t-il ? Et après l’avoir touché une fois ?',
+          a: 'La lumière se sépare en deux : un faisceau continue vers la droite et l’autre part vers le bas. Après une touche, la pièce prend la forme « / » : le faisceau qui va vers la droite ne change pas, et seul celui qui tourne part maintenant vers le haut.',
+        },
+      ],
+      differs: [
+        'Après un vrai miroir semi-réfléchissant, les deux faisceaux sont moins lumineux que le faisceau d’arrivée. Le jeu ne tient pas compte de l’intensité de la lumière : on a beau séparer un faisceau plusieurs fois, chaque branche allume complètement un cristal.',
+        'Dans un vrai miroir semi-réfléchissant, la proportion du partage varie d’un modèle à l’autre, et change aussi un peu selon l’angle sous lequel arrive la lumière et selon sa couleur. La plaque absorbe aussi un peu de lumière. Dans le jeu, le miroir semi-réfléchissant sépare toujours la lumière de n’importe quelle couleur de la même façon : un faisceau tout droit et un faisceau qui tourne.',
+        'Une vraie plaque a une épaisseur : sa face arrière produit une deuxième réflexion, plus faible, et la lumière qui la traverse en biais ressort légèrement décalée sur le côté. Dans le jeu, le faisceau se sépare exactement en deux au centre de la case.',
+        'En réalité, on peut placer un miroir semi-réfléchissant sous n’importe quel angle. Dans le jeu, comme le miroir, il n’a que deux positions, « / » et « \\ » : le faisceau qui tourne part donc toujours à 90°.',
+        'En réalité, si l’on réunit en un même endroit des lumières que l’on a séparées, des franges d’interférence claires et sombres peuvent apparaître ; les interféromètres s’en servent. Il n’y a pas d’interférences dans le jeu.',
       ],
     },
   },

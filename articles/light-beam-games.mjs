@@ -15,6 +15,8 @@
  * Software, 무료 공개(2007) / Laser Puzzle: Mirror & Light, Play net.bohush.lasers.logic.puzzle /
  * Prism Out, Play com.vibeinc.prismout / Prism Riddle, prismriddle.com / Lumear, lumear.app.
  * 다음 점검 때 각 게임이 아직 있는지 본다.
+ *
+ * 2026-12-03: 스페인어·프랑스어를 더했다. 한국어판 구조를 따랐고, 게임 이름은 화면에 뜨는 영어 이름(PRISM: Light Puzzle)으로 적었다. 그림은 없다.
  */
 
 const SLUG = 'light-beam-games';
@@ -260,13 +262,131 @@ const TEXT = {
       ],
     ],
   },
+
+  es: {
+    title: 'Juegos como Lazors y God of Light: 8 juegos de puzles en los que reflejas la luz',
+    navTitle: 'Juegos de luz como Lazors',
+    desc: 'Una selección de juegos de puzles en los que guías la luz con espejos y prismas, como Lazors y God of Light. Comparamos en una tabla las plataformas, las reglas y a quién le va mejor cada uno. Este artículo lo ha escrito A Driven, el estudio que crea PRISM.',
+    lead: 'Si te gustan los puzles en los que haces rebotar un láser o un rayo de luz en espejos hasta que llega a su objetivo, tienes bastantes juegos donde elegir. Aquí están los que se pueden jugar en el móvil y en el ordenador. <strong>Este artículo lo ha escrito A Driven, el estudio que crea el juego de puzles de luz PRISM.</strong> Nuestro juego también está en la lista, pero hemos dicho con claridad cuándo otro juego encaja mejor.',
+    dateLabel: '24 de noviembre de 2026',
+    body: [
+      ['h2', 'De un vistazo'],
+      [
+        'table',
+        [
+          ['Juego', 'Creado por', 'Plataformas', 'Ideal para'],
+          ['Lazors', 'Pyrosphere', 'iPhone, iPad, Android, PC (Steam)', 'El clásico: mover bloques para que el láser llegue a todos los objetivos'],
+          ['God of Light', 'Playmous', 'iPhone, iPad, Android, Switch y Xbox (Remastered)', 'Puzles de luz con historia y ambientación'],
+          ['Chromatron', 'Silver Spaceship Software', 'Windows', 'Puzles clásicos de PC que envían rayos de colores a objetivos del mismo color'],
+          ['Laser Puzzle: Mirror & Light', 'Bohush', 'Android', 'Puzles de girar espejos con muchísimos niveles'],
+          ['Prism Out', 'Vibe Inc.', 'Android', 'Separar la luz blanca y acertar los objetivos por colores'],
+          ['Prism Riddle', 'prismriddle.com', 'Navegador web', 'Puzles de óptica en el navegador que incluyen lentes y refracción'],
+          ['Lumear', 'lumear.app', 'Navegador web', 'Un puzle de láser al día, con filtros de color'],
+          ['PRISM: Light Puzzle', 'A Driven (autor de este artículo)', 'iPhone, iPad, Android', 'Tableros con una sola solución y capítulos que siguen el orden real de la óptica'],
+        ],
+      ],
+      ['h2', 'Lazors'],
+      ['p', `Mueves bloques para hacer rebotar un láser, y el nivel se resuelve cuando la luz llega a todos los objetivos. Tiene más de cien niveles y además un puzle diario. Si buscas «juegos como Lazors», estas son las reglas de referencia. Está en la <a href="${LAZORS}">App Store</a>, Google Play y Steam.`],
+      ['h2', 'God of Light'],
+      ['p', `Ayudas a un espíritu de luz llamado «Shiny» a llevar los rayos hasta su meta con espejos, prismas, divisores y filtros. Te irá bien si, además de los puzles, te importan el ambiente y la progresión. Hay <a href="${GOL}">versión para móvil</a> y una edición Remastered para Switch y Xbox.`],
+      ['h2', 'Chromatron'],
+      ['p', 'Un clásico de Windows creado por Sean Barrett. Colocas espejos y divisores para enviar rayos de colores a objetivos del mismo color. Los cuatro juegos se publicaron gratis en 2007. Si te gustan los puzles de separar y mezclar colores, la idea viene de aquí.'],
+      ['h2', 'Laser Puzzle: Mirror & Light'],
+      ['p', 'Un puzle para Android en el que tocas los espejos para girarlos y guiar un láser hasta la meta. Según la descripción de la tienda, tiene más de 300 niveles hechos a mano. Merece la pena si lo que más te importa es tener muchos niveles.'],
+      ['h2', 'Prism Out y Prism Riddle (nombres parecidos, juegos distintos)'],
+      ['p', 'Hay varios puzles de luz que se llaman «Prism». Prism Out es un juego para Android en el que separas la luz blanca con espejos, prismas y lentes para acertar los objetivos por colores, y Prism Riddle es un juego de navegador que llega a tratar lentes y refracción. Ninguno de los dos es el PRISM de A Driven.'],
+      ['h2', 'Lumear'],
+      ['p', 'Un puzle de láser en el navegador, uno al día. Usa espejos, prismas y filtros de color. Va bien para una partida corta sin instalar nada.'],
+      ['h2', 'PRISM: Light Puzzle (nuestro juego)'],
+      ['p', 'Al tocar una pieza, gira 90 grados y la luz encuentra enseguida su nuevo camino. El tablero se resuelve cuando cada cristal recibe exactamente el color que pide. Se diferencia de los demás en tres cosas.'],
+      [
+        'ul',
+        [
+          '<strong>Cada tablero tiene una sola solución.</strong> Los 300 están demostrados por búsqueda exhaustiva, y el número mínimo de toques que se muestra es el mínimo real (<a href="/es/proven-unique/">cómo los hicimos</a>).',
+          '<strong>Los capítulos siguen el orden real de la óptica.</strong> Reflexión, espejos semitransparentes, dispersión, mezcla de colores, filtros, espectroscopia y polarización. Cada capítulo tiene una tarjeta con el principio físico, así que también se usa en clase (<a href="/es/optics/">guía para docentes</a>).',
+          '<strong>Puedes terminarlo aunque no distingas los colores.</strong> En cada cristal, el color también se indica con una forma (rojo, triángulo; verde, cuadrado; azul, círculo). No tiene anuncios y se juega sin internet.',
+        ],
+      ],
+      ['p', '<a href="/es/">Presentación de PRISM y enlaces a las tiendas</a>'],
+      ['h2', 'Cómo elegir'],
+      [
+        'ul',
+        [
+          'Quieres más de lo mismo que Lazors: Laser Puzzle: Mirror & Light, Lumear',
+          'Ambientación e historia: God of Light',
+          'Puzles de separar y mezclar colores: Chromatron, Prism Out, PRISM',
+          'Para jugar con un niño o aprender cómo funciona la luz: PRISM',
+          'Si tienes daltonismo: PRISM (los colores también se muestran con formas)',
+        ],
+      ],
+    ],
+  },
+
+  fr: {
+    title: 'Jeux comme Lazors et God of Light : 8 jeux de réflexion où l’on fait rebondir la lumière',
+    navTitle: 'Jeux de lumière comme Lazors',
+    desc: 'Une sélection de jeux de réflexion où l’on guide la lumière avec des miroirs et des prismes, comme Lazors et God of Light. Un tableau compare les plateformes, les règles et le public de chacun. Cet article est écrit par A Driven, le studio qui crée PRISM.',
+    lead: 'Si vous aimez les casse-têtes où l’on fait rebondir un laser ou un rayon de lumière sur des miroirs jusqu’à sa cible, le choix est plus large qu’on ne le croit. Voici ceux auxquels on peut jouer sur téléphone et sur ordinateur. <strong>Cet article est écrit par A Driven, le studio qui crée le jeu de réflexion lumineux PRISM.</strong> Notre jeu figure dans la liste, mais nous indiquons franchement quand un autre jeu vous conviendra mieux.',
+    dateLabel: '24 novembre 2026',
+    body: [
+      ['h2', 'En un coup d’œil'],
+      [
+        'table',
+        [
+          ['Jeu', 'Créé par', 'Plateformes', 'Pour qui'],
+          ['Lazors', 'Pyrosphere', 'iPhone, iPad, Android, PC (Steam)', 'Le classique : déplacer des blocs pour que le laser atteigne toutes les cibles'],
+          ['God of Light', 'Playmous', 'iPhone, iPad, Android, Switch et Xbox (Remastered)', 'Des énigmes lumineuses avec une histoire et une ambiance'],
+          ['Chromatron', 'Silver Spaceship Software', 'Windows', 'Casse-têtes PC classiques : envoyer des rayons colorés vers des cibles de la même couleur'],
+          ['Laser Puzzle: Mirror & Light', 'Bohush', 'Android', 'Des miroirs à faire pivoter, avec un très grand nombre de niveaux'],
+          ['Prism Out', 'Vibe Inc.', 'Android', 'Décomposer la lumière blanche et atteindre les cibles par couleur'],
+          ['Prism Riddle', 'prismriddle.com', 'Navigateur web', 'Énigmes d’optique dans le navigateur, avec lentilles et réfraction'],
+          ['Lumear', 'lumear.app', 'Navigateur web', 'Une énigme laser par jour, avec des filtres colorés'],
+          ['PRISM: Light Puzzle', 'A Driven (auteur de cet article)', 'iPhone, iPad, Android', 'Une seule solution par plateau, des chapitres qui suivent l’ordre réel de l’optique'],
+        ],
+      ],
+      ['h2', 'Lazors'],
+      ['p', `On déplace des blocs pour faire rebondir un laser, et le niveau est résolu quand la lumière atteint toutes les cibles. Plus d’une centaine de niveaux, plus une énigme quotidienne. Si vous cherchez « jeux comme Lazors », ce sont ces règles qui servent de référence. Disponible sur l’<a href="${LAZORS}">App Store</a>, Google Play et Steam.`],
+      ['h2', 'God of Light'],
+      ['p', `On aide un esprit de lumière nommé « Shiny » à guider les rayons jusqu’à leur but avec des miroirs, des prismes, des séparateurs et des filtres. Un bon choix si l’ambiance et la progression comptent autant pour vous que les énigmes. Il existe une <a href="${GOL}">version mobile</a> et une édition Remastered pour Switch et Xbox.`],
+      ['h2', 'Chromatron'],
+      ['p', 'Un classique Windows de Sean Barrett. On place des miroirs et des séparateurs pour envoyer des rayons colorés vers des cibles de la même couleur. Les quatre jeux ont été rendus gratuits en 2007. Si vous aimez les casse-têtes où l’on sépare et mélange les couleurs, c’est de là que vient l’idée.'],
+      ['h2', 'Laser Puzzle: Mirror & Light'],
+      ['p', 'Un jeu Android où l’on touche les miroirs pour les faire pivoter et guider un laser jusqu’à l’arrivée. D’après sa fiche sur la boutique, il propose plus de 300 niveaux faits à la main. À retenir si le nombre de niveaux est ce qui compte le plus pour vous.'],
+      ['h2', 'Prism Out et Prism Riddle (noms proches, jeux différents)'],
+      ['p', 'Plusieurs jeux de lumière s’appellent « Prism ». Prism Out est un jeu Android où l’on décompose la lumière blanche avec des miroirs, des prismes et des lentilles pour atteindre les cibles par couleur ; Prism Riddle est un jeu sur navigateur qui va jusqu’aux lentilles et à la réfraction. Ni l’un ni l’autre n’est le PRISM d’A Driven.'],
+      ['h2', 'Lumear'],
+      ['p', 'Une énigme laser par jour, dans le navigateur. On y utilise des miroirs, des prismes et des filtres colorés. Idéal pour une courte partie sans rien installer.'],
+      ['h2', 'PRISM: Light Puzzle (notre jeu)'],
+      ['p', 'Touchez une pièce : elle tourne de 90 degrés et la lumière trouve aussitôt son nouveau chemin. Le plateau est résolu quand chaque cristal reçoit exactement la couleur demandée. Trois choses le distinguent des autres.'],
+      [
+        'ul',
+        [
+          '<strong>Chaque plateau n’a qu’une seule solution.</strong> Les 300 ont été prouvés par recherche exhaustive, et le nombre minimal de touches affiché est le vrai minimum (<a href="/fr/proven-unique/">comment nous les avons construits</a>).',
+          '<strong>Les chapitres suivent l’ordre réel de l’optique.</strong> Réflexion, miroirs semi-réfléchissants, dispersion, synthèse additive des couleurs, filtres, spectroscopie et polarisation. Chaque chapitre s’ouvre sur une carte expliquant le principe physique, si bien que des enseignants l’utilisent en classe (<a href="/fr/optics/">guide pour les enseignants</a>).',
+          '<strong>On peut le finir sans distinguer les couleurs.</strong> Sur chaque cristal, la couleur est aussi indiquée par une forme (rouge : triangle, vert : carré, bleu : cercle). Il n’y a pas de publicité et on joue sans connexion internet.',
+        ],
+      ],
+      ['p', '<a href="/fr/">Présentation de PRISM et liens vers les boutiques</a>'],
+      ['h2', 'Comment choisir'],
+      [
+        'ul',
+        [
+          'Encore plus de jeux à la Lazors : Laser Puzzle: Mirror & Light, Lumear',
+          'Ambiance et histoire : God of Light',
+          'Séparer et mélanger les couleurs : Chromatron, Prism Out, PRISM',
+          'Jouer avec un enfant, ou apprendre comment fonctionne la lumière : PRISM',
+          'Si vous êtes daltonien : PRISM (les couleurs sont aussi indiquées par des formes)',
+        ],
+      ],
+    ],
+  },
 };
 
 export default {
   slug: SLUG,
   date: DATE,
   updated: UPDATED,
-  langs: ['ko', 'en', 'ja', 'zh-Hans'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
   type: 'Article',
   text: TEXT,
 };

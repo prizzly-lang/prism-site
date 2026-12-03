@@ -56,13 +56,28 @@ const LIST = {
     desc: 'Free printable worksheets built from PRISM puzzle boards: reflection, half-silvered mirrors, prisms and color mixing. Made for black-and-white printing.',
     lead: 'A4 worksheets to print for the classroom or at home. They work in black and white, and each has a separate answer key for teachers.',
   },
+  es: {
+    title: 'Fichas de óptica para imprimir',
+    desc: 'Fichas gratuitas para imprimir hechas con tableros de PRISM, el juego de puzles de luz: reflexión, espejos semitransparentes, prismas y mezcla de luces de colores, para resolver a lápiz. Pensadas para imprimir en blanco y negro, con solucionario aparte.',
+    lead: 'Fichas A4 para imprimir y usar en clase o en casa. Se pueden resolver en blanco y negro, y cada una tiene un solucionario aparte para el profesorado.',
+  },
+  fr: {
+    title: 'Fiches d’optique à imprimer',
+    desc: 'Fiches gratuites à imprimer, faites à partir des plateaux de PRISM, le jeu de puzzles de lumière : réflexion, miroirs semi-réfléchissants, prismes et synthèse des couleurs, à résoudre au crayon. Conçues pour une impression en noir et blanc, avec un corrigé à part.',
+    lead: 'Des fiches A4 à imprimer pour la classe ou la maison. Elles se résolvent en noir et blanc, et chacune a un corrigé à part pour l’enseignant.',
+  },
 };
 /*
   이용 허락: CC BY-NC 4.0(사용자 결정 2026-11-10). 교사가 커뮤니티·클래스룸에 올려 나누는 것이
   학습지가 퍼지는 길이라(인디스쿨은 업체 홍보 금지), 표준 라이선스로 공유·수정을 분명히 허락한다.
 */
 const LICENSE = 'https://creativecommons.org/licenses/by-nc/4.0/';
-const licenseDeed = (l) => `${LICENSE}deed.${l === 'ko' ? 'ko' : 'en'}`;
+/** 라이선스 설명 페이지(deed)는 CC가 번역해 둔 언어로. 없는 언어는 영어. */
+const DEED = { ko: 'ko', es: 'es', fr: 'fr' };
+const licenseDeed = (l) => `${LICENSE}deed.${DEED[l] ?? 'en'}`;
+
+/** 학습지에 level이 없을 때 JSON-LD educationalLevel. */
+const LEVEL = { ko: '초등 5~6학년, 중학교', en: 'Ages 10 to 14', es: '10 a 14 años', fr: '10 à 14 ans' };
 
 export function worksheetPages(HERE) {
   const out = [];
@@ -193,7 +208,7 @@ function sheetPages(HERE, sheet) {
       url: ORIGIN + path,
       dateModified: updated,
       learningResourceType: answers ? 'answer key' : 'worksheet',
-      educationalLevel: w.level ?? (lang === 'ko' ? '초등 5~6학년, 중학교' : 'Ages 10 to 14'),
+      educationalLevel: w.level ?? (LEVEL[lang] ?? LEVEL.en),
       teaches: w.concepts.map((c) => c.h),
       isAccessibleForFree: true,
       license: LICENSE,
