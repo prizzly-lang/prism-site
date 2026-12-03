@@ -34,6 +34,7 @@ import { articlePage, articleSitemap, articleLlmsSection } from './article-page.
 import { WS_LANGS, WORKSHEETS, wsPathOf, worksheetPages } from './worksheet-page.mjs';
 import { learnPages, LEARN } from './learn-page.mjs';
 import { dailyPages } from './daily-page.mjs';
+import { playPages } from './play-page.mjs';
 import { docPages } from './pages/doc-page.mjs';
 import { aboutPages } from './pages/about.mjs';
 import { notFoundPage } from './pages/not-found.mjs';
@@ -568,6 +569,7 @@ const PAGES = [
   ...learnPages().map((p) => ({ ...p, sitemap: 'learn' })),
   ...worksheetPages(HERE).map((p) => ({ ...p, sitemap: p.noindex ? undefined : 'worksheets' })),
   ...dailyPages(HERE).map((p) => ({ ...p, sitemap: p.noindex ? undefined : 'daily' })),
+  ...playPages(HERE),
   { path: '/404.html', html: notFoundPage() },
   { path: '/design/', html: designPage() },
 ];
@@ -603,29 +605,18 @@ Sitemap: ${ORIGIN}/sitemap.xml
   'utf8',
 );
 
-/*
-  `/play/`는 prism 저장소 `npm run demo`의 결과를 복사한 폴더라 이 스크립트가 그리지 않는다.
-  방문 분석 스크립트만 여기서 끼워 넣는다(site.mjs ANALYTICS). 체험판을 다시 복사해도
-  빌드가 다시 넣고, 토큰을 비우면 빼낸다.
-*/
-{
-  const f = resolve(HERE, 'play/index.html');
-  const before = readFileSync(f, 'utf8');
-  let html = before.replace(/\n[ \t]*<script [^>]*src="https:\/\/static\.cloudflareinsights\.com\/[^\n]*<\/script>/, '');
-  if (ANALYTICS) html = html.replace('</body>', `    ${cfBeacon()}\n  </body>`);
-  if (html !== before) writeFileSync(f, html);
-}
+/* `/play/`(언어별 체험판)는 이제 play-page.mjs가 만든다. 방문 분석 스크립트도 page()가 넣는다. */
 
 /*
   sitemap. `/sitemap.xml`은 이미 Search Console·Bing에 제출된 이름이라 그대로 두고 index로
   바꾼다. 아래에 묶음별 파일. hreflang은 HTML <link>에만 둔다(Google: sitemap과 같은 효과,
   두 곳에 두면 두 곳을 맞춰야 한다). lastmod는 페이지마다 자기 수정일이다.
 
-  `/play/`는 이 스크립트가 만들지 않는다(prism 저장소 `npm run demo`의 결과를 복사한 폴더).
-  그래도 반드시 넣는다: 13일 동안 빠져 있었고 그동안 구글 색인에도 없었다.
+  `/play/`(언어별)는 play-page.mjs가 만들어 PAGES의 core 묶음에 들어간다. 예전에는 복사한 폴더라
+  손으로 넣었고, 13일 동안 빠져 있던 적이 있다.
 */
 const SITEMAPS = {
-  core: [...PAGES.filter((p) => p.sitemap === 'core').map((p) => [p.path, p.updated]), ['/play/', SITE_UPDATED]],
+  core: [...PAGES.filter((p) => p.sitemap === 'core').map((p) => [p.path, p.updated]), ],
   learn: PAGES.filter((p) => p.sitemap === 'learn').map((p) => [p.path, p.updated]),
   worksheets: PAGES.filter((p) => p.sitemap === 'worksheets').map((p) => [p.path, p.updated]),
   daily: PAGES.filter((p) => p.sitemap === 'daily').map((p) => [p.path, p.updated]),
@@ -694,7 +685,7 @@ ${articleLlmsSection()}
 ## Optional
 
 - [오늘의 빛 퍼즐 / Daily light puzzle](${ORIGIN}/daily/): 매일 새 세 판, 다음 날 정답 / three new boards a day, answers the next day
-- [체험판 / Playable demo](${ORIGIN}/play/): 1챕터 14판을 설치 없이 브라우저에서 / chapter 1, 14 levels, playable in the browser
+- [체험판 / Playable demo](${ORIGIN}/play/): 1챕터 14판을 설치 없이 브라우저에서 / chapter 1, 14 levels, playable in the browser (English: ${ORIGIN}/en/play/)
 - [에이드리븐 / About A Driven](${ORIGIN}${aboutPath('ko')})
 - [개인정보 처리방침 / Privacy](${ORIGIN}/privacy.html), [지원 / Support](${ORIGIN}/support.html)
 `,

@@ -10,7 +10,7 @@
 
 import {
   ORIGIN, EMAIL, ORG, ORG_NODE, LANGS, LANG_NAME, UI, esc, homeOf, ogLocale,
-  appStoreHref, playHref, cfBeacon, navItems, docPath, aboutPath, FAMILY, familyName, familyNameLang, familyHref, COMPANY, COMPANY_UI,
+  appStoreHref, playHref, cfBeacon, navItems, playPath, docPath, aboutPath, FAMILY, familyName, familyNameLang, familyHref, COMPANY, COMPANY_UI,
 } from '../site.mjs';
 import { articlesIn, articlePathOf } from '../articles/index.mjs';
 import { breadcrumbs } from './nav.mjs';
@@ -27,7 +27,11 @@ const BODY_FONT = { ko: '/fonts/sans-kr-400.woff2' };
  *   crumbs      [[이름, 경로]…]      브레드크럼(현재 페이지는 넣지 않는다. 바로 아래 H1이다)
  *   ld          JSON-LD 객체 배열    BreadcrumbList는 crumbs에서 여기서 만든다
  *   h1          BreadcrumbList 마지막 항목 이름(없으면 title)
- *   ogType, image, noindex, extraCss (['sheet']), headExtra, main(HTML), mainClass, chrome(false면 머리말·바닥글 생략)
+ *   ogType, image, noindex, extraCss (['sheet']), headExtra, main(HTML), mainClass, chrome(false면 머리말·바닥글 생략),
+ *   footer(false면 바닥글만 생략, 체험판)
+ *
+ * 본문의 `href="/play/"`는 그 언어의 체험판 주소로 바꿔 낸다(2026-12-03 언어별 체험판). 글·개념 원고가
+ * 언어와 상관없이 `/play/`라고 적어 왔고, 원고마다 고치면 빠뜨린다.
  */
 export function page(o) {
   const { lang, title, desc, path, section, crumbs = [], main } = o;
@@ -36,6 +40,8 @@ export function page(o) {
   const ld = [...(o.ld ?? [])];
   if (crumbs.length) ld.push(breadcrumbLd(crumbs, o.h1 ?? title));
   const chrome = o.chrome !== false;
+  const footer = chrome && o.footer !== false;
+  const body = lang === 'ko' ? main : main.replaceAll('href="/play/"', `href="${playPath(lang)}"`);
 
   return `<!doctype html>
 <html lang="${lang}">
@@ -68,9 +74,9 @@ ${JSON.stringify(graphOf(ld), null, 2)}
 ${chrome ? `    <a class="skip-link" href="#main">${esc(UI[lang].skip)}</a>
 ${siteHeader(lang, section, alternates, path)}
 ` : ''}${crumbs.length ? breadcrumbs(lang, crumbs) : ''}    <main id="main" class="${o.mainClass ?? 'page'}" tabindex="-1">
-${main}
+${body}
     </main>
-${chrome ? siteFooter(lang) : ''}${cfBeacon() ? `    ${cfBeacon()}
+${footer ? siteFooter(lang) : ''}${cfBeacon() ? `    ${cfBeacon()}
 ` : ''}  </body>
 </html>
 `;
