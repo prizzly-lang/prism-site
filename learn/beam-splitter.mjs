@@ -30,18 +30,21 @@
  * - 앞면·뒷면 반사가 둘로 겹쳐 보인다는 관찰. 손전등 빛 점에서는 어긋남이 1mm 안쪽이라 보이지 않는다
  *   (2026-11-19 검수). 2챕터의 벽은 세 판(25·41·46)뿐이고 결정을 가려 주는 벽은 없다(같은 검수).
  * - 편광에 따라 반사율이 달라지는 이야기(7챕터 개념 페이지에서 다룬다).
+ * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
+ *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
  */
 export default {
   slug: 'beam-splitter',
   order: 2,
   chapter: 2,
   date: '2026-11-19',
-  updated: '2026-11-19',
+  updated: '2026-12-03',
   langs: ['ko', 'en'],
   worksheet: 'path-of-light',
   text: {
     ko: {
       title: '반투명 거울(빔 스플리터)',
+      seoTitle: '반투명 거울(빔 스플리터) 원리: 빛을 둘로 나누는 거울 | PRISM',
       subtitle: 'PRISM 2챕터 「분열」',
       desc: '반투명 거울(빔 스플리터)이 빛 한 줄기를 둘로 나누는 원리를 투명 판과 손전등 실험, 밤의 유리창, 프롬프터와 LIGO, 빛 퍼즐 PRISM 2챕터로 알아봅니다.',
       definition: '반투명 거울(빔 스플리터)은 들어온 빛의 일부는 통과시키고 일부는 반사해서, 빛 한 줄기를 두 줄기로 나누는 광학 부품입니다.',
@@ -62,6 +65,12 @@ export default {
 
         ['h2', '무슨 일이 일어났나'],
         ['p', '빛 한 줄기가 판에서 둘로 나뉘었습니다. 대부분은 판을 <strong>통과</strong>해 벽까지 곧게 갔고, 일부는 판의 표면에서 <strong>반사</strong>되어 옆의 종이로 갔습니다. 투명해 보이는 물체도 빛을 전부 통과시키지는 않습니다.'],
+        ['img', {
+          src: '/img/learn/beam-splitter-ko.svg',
+          alt: '그림: 왼쪽에서 들어온 빛줄기가 45도로 놓인 반투명 거울에 닿아 두 줄기로 나뉩니다. 일부는 거울을 통과해 그대로 오른쪽으로 나아가고, 일부는 반사되어 위로 꺾입니다. 나뉜 두 빛줄기는 들어온 빛보다 가늘게 그렸습니다.',
+          w: 640,
+          h: 300,
+        }],
         ['p', '판을 돌리면 종이 위의 빛 점만 움직이고 벽의 빛 점은 거의 제자리에 있습니다. 반사된 빛은 판이 놓인 방향을 따라가지만, 통과한 빛은 오던 방향 그대로 나아가기 때문입니다.'],
         ['p', '유리나 투명 플라스틱은 정면에 가깝게 들어온 빛을 면 하나에서 약 4% 반사합니다. 판에는 앞면과 뒷면이 있으니 합쳐서 8%쯤이고, 비스듬히 비추면 조금 더 늘어납니다. 종이 위의 빛 점이 희미한 까닭입니다. 반사는 앞면과 뒷면에서 한 번씩 일어나지만, 손전등 빛 점에서는 둘이 거의 겹쳐서 하나로 보입니다.'],
         ['p', '<strong>밤의 유리창.</strong> 같은 일을 매일 밤 볼 수 있습니다. 불을 켠 방에서 밤에 창문을 보면 내 모습이 비칩니다. 낮에도 유리는 똑같이 반사하지만, 바깥에서 들어오는 빛이 훨씬 밝아서 희미한 반사가 묻혀 버립니다.'],
@@ -115,6 +124,7 @@ export default {
 
     en: {
       title: 'Beam splitters (half-silvered mirrors)',
+      seoTitle: 'Beam Splitter (Half-Silvered Mirror): How It Works | PRISM',
       subtitle: 'PRISM chapter 2 “Split”',
       desc: 'How a beam splitter, or half-silvered mirror, turns one beam of light into two: a clear plastic and flashlight experiment, windows at night, teleprompters, LIGO and chapter 2 of the PRISM light puzzle.',
       definition: 'A beam splitter, also called a half-silvered mirror, is an optical part that lets part of the light that hits it pass through and reflects part of it, turning one beam into two.',
@@ -135,6 +145,12 @@ export default {
 
         ['h2', 'What happened?'],
         ['p', 'One beam became two at the sheet. Most of the light <strong>passed through</strong> and carried straight on to the wall. A small part was <strong>reflected</strong> off the surface and landed on the paper. Even something that looks perfectly clear does not let all the light through.'],
+        ['img', {
+          src: '/img/learn/beam-splitter-en.svg',
+          alt: 'Diagram: A beam of light comes in from the left and hits a beam splitter set at 45 degrees. Part of the light passes straight through and carries on to the right; part is reflected and turns upward. The two outgoing beams are drawn thinner than the incoming beam.',
+          w: 640,
+          h: 300,
+        }],
         ['p', 'When you turned the sheet, only the spot on the paper moved; the spot on the wall hardly shifted. Reflected light follows the way the sheet is facing. Light that passes through keeps the direction it already had.'],
         ['p', 'Glass and clear plastic reflect about 4% of the light that meets one surface nearly head-on. A sheet has a front surface and a back surface, so that makes roughly 8%, and a little more when the light arrives at a slant. That is why the second spot is faint. There is one reflection from each surface, but with a flashlight the two land almost on top of each other and look like one spot.'],
         ['p', '<strong>A window at night.</strong> You see the same thing every evening. Stand in a lit room after dark and the window shows your reflection. The glass reflects just as much in the daytime, but the daylight coming in from outside is far brighter and drowns the faint reflection out.'],

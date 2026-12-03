@@ -23,18 +23,21 @@
  *
  * ## 쓰지 않은 것
  * - 가격, 스토어 배지, 「계정」. 게임에 없는 노랑·시안 필터를 게임이 다룬다는 말.
+ * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
+ *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
  */
 export default {
   slug: 'color-filters',
   order: 5,
   chapter: 5,
   date: '2026-11-28',
-  updated: '2026-11-28',
+  updated: '2026-12-03',
   langs: ['ko', 'en'],
   worksheet: null,
   text: {
     ko: {
       title: '색 필터',
+      seoTitle: '색 필터의 원리: 셀로판지로 보면 왜 그 색만 보일까 | PRISM',
       subtitle: 'PRISM 5챕터 「정제」',
       desc: '빨간 셀로판지를 통해 보면 왜 세상이 빨갛게 보일까요? 색 필터가 빛을 걸러 내는 원리를 손전등과 셀로판지 실험, 겹칠수록 어두워지는 이유, 빛 퍼즐 PRISM 5챕터로 알아봅니다.',
       definition: '색 필터는 빛 가운데 자기 색의 성분만 통과시키고 나머지는 대부분 흡수하는 투명한 재료로, 흰빛이 빨간 필터를 지나면 빨강만 남고 파란 빛은 빨간 필터를 지나지 못합니다.',
@@ -55,6 +58,12 @@ export default {
 
         ['h2', '무슨 일이 일어났나'],
         ['p', '흰빛에는 여러 색의 빛이 섞여 있습니다(<a href="/learn/dispersion/">빛의 분산</a>에서 본 것처럼 프리즘이 이 색들을 갈라 줍니다). 빨간 셀로판지는 이 가운데 <strong>빨강은 통과시키고 나머지 색은 흡수</strong>합니다. 그래서 벽에는 빨강만 닿습니다. 셀로판지가 빨강을 새로 만든 것이 아니라, 다른 색을 걸러 낸 것입니다.'],
+        ['img', {
+          src: '/img/learn/color-filter-ko.svg',
+          alt: '그림: 위: 흰빛이 빨간 필터를 지나면 빨간 빛만 남아 나옵니다. 아래: 파란 빛은 빨간 필터에 흡수되어 지나가지 못합니다.',
+          w: 640,
+          h: 310,
+        }],
         ['p', '두 번째 실험에서 초록 셀로판지를 겹치면 어두워지는 이유도 같습니다. 빨간 셀로판지를 지나온 빛은 거의 빨강만 남았는데, 초록 셀로판지는 빨강을 흡수합니다. 겹칠 때마다 통과하는 빛이 줄어들 뿐 늘어나지는 않으므로 필터를 겹칠수록 어두워집니다. 노랑 셀로판지는 빨강과 초록을, 시안 셀로판지는 초록과 파랑을 통과시키므로, 둘을 겹치면 둘 다 통과시키는 초록만 남습니다.'],
         ['p', '이것은 <a href="/learn/light-mixing/">빛의 합성</a>과 반대 방향입니다. 합성은 색을 더해서 밝아지고, 필터는 색을 빼서 어두워집니다. 이렇게 빛을 빼는 섞임을 「감산」이라고 합니다. 물감과 프린터 잉크가 섞을수록 어두워지는 것도 같은 종류의 일입니다.'],
         ['h3', '물체의 색도 비슷한 발상일까'],
@@ -102,6 +111,7 @@ export default {
 
     en: {
       title: 'Color filters',
+      seoTitle: 'How Color Filters Work: A Red Cellophane Experiment | PRISM',
       subtitle: 'PRISM chapter 5 “Filtering”',
       desc: 'Why does the world look red through red cellophane? A flashlight and cellophane experiment shows how a color filter removes light, why stacking filters makes things darker, and how chapter 5 of the PRISM light puzzle uses them.',
       definition: 'A color filter is a transparent material that lets through only light of its own color and mostly absorbs the rest, so white light that passes a red filter comes out red, while blue light cannot pass a red filter.',
@@ -122,6 +132,12 @@ export default {
 
         ['h2', 'What happened'],
         ['p', 'White light is a mixture of many colors (the page on <a href="/learn/dispersion/">dispersion of light</a> showed a prism pulling them apart). Red cellophane <strong>lets red through and absorbs the other colors</strong>, so only red reaches the wall. The cellophane did not make red. It removed the rest.'],
+        ['img', {
+          src: '/img/learn/color-filter-en.svg',
+          alt: 'Diagram: Top: white light passes through a red filter and only red light comes out. Bottom: blue light is absorbed by the red filter and does not get through.',
+          w: 640,
+          h: 310,
+        }],
         ['p', 'Stacking green cellophane on top makes the spot darker for the same reason. Light that passed the red cellophane is nearly all red, and green cellophane absorbs red. Each extra layer can only take light away, never add it, so more filters means a darker result. Yellow cellophane passes red and green, and cyan cellophane passes green and blue, so stacking them leaves only green, the one color both let through.'],
         ['p', 'This is the opposite direction from <a href="/learn/light-mixing/">mixing colored light</a>. Mixing adds colors and gets brighter, while filtering removes colors and gets darker. Mixing by taking light away is called subtractive mixing. Paint and printer ink get darker as you mix them for the same kind of reason.'],
         ['h3', 'Is the color of an object a similar idea?'],

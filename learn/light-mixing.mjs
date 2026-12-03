@@ -24,18 +24,21 @@
  *
  * ## 쓰지 않은 것
  * - 가격, 스토어 배지, 물감(감산혼합)의 자세한 설명(다음 개념 「색 필터」에서). 「계정」.
+ * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
+ *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
  */
 export default {
   slug: 'light-mixing',
   order: 4,
   chapter: 4,
   date: '2026-11-26',
-  updated: '2026-11-26',
+  updated: '2026-12-03',
   langs: ['ko', 'en'],
   worksheet: null,
   text: {
     ko: {
       title: '빛의 합성',
+      seoTitle: '빛의 합성과 빛의 삼원색: 빨강·초록·파랑을 겹치면 | PRISM',
       subtitle: 'PRISM 4챕터 「혼합」',
       desc: '빨강, 초록, 파랑 빛을 겹치면 왜 노랑, 마젠타, 시안, 흰색이 될까요? 손전등 실험, 눈의 세 가지 원뿔세포, 화면의 색, 빛 퍼즐 PRISM 4챕터로 빛의 합성을 알아봅니다.',
       definition: '빛의 합성은 서로 다른 색의 빛을 겹쳐 새로운 색으로 보이게 하는 것으로, 빨강·초록·파랑 빛 가운데 두 가지를 겹치면 노랑·마젠타·시안이 되고 셋을 모두 겹치면 흰빛에 가깝게 보입니다.',
@@ -55,6 +58,12 @@ export default {
 
         ['h2', '무슨 일이 일어났나'],
         ['p', '빨강과 초록이 겹친 곳은 <strong>노랑</strong>, 빨강과 파랑이 겹친 곳은 <strong>마젠타</strong>(자홍색), 초록과 파랑이 겹친 곳은 <strong>시안</strong>(청록색)으로 보입니다. 세 빛을 모두 겹치면 <strong>흰색</strong>에 가깝게 보입니다. 빨강·초록·파랑을 <strong>빛의 삼원색</strong>이라고 부릅니다.'],
+        ['img', {
+          src: '/img/learn/light-mixing-ko.svg',
+          alt: '그림: 어두운 바탕에 빨강, 초록, 파랑 빛의 동그라미 셋이 겹쳐 있습니다. 빨강과 초록이 겹친 곳은 노랑, 초록과 파랑은 시안, 빨강과 파랑은 마젠타, 셋이 모두 겹친 가운데는 흰색입니다.',
+          w: 640,
+          h: 380,
+        }],
         ['p', '이 섞임은 물감과 반대입니다. 물감은 섞을수록 어두워지지만, 빛은 겹칠수록 밝아집니다. 이렇게 빛을 더하는 섞임을 「합성」(가산혼합)이라고 합니다. 앞에서 본 <a href="/learn/dispersion/">빛의 분산</a>이 흰 빛을 색으로 나누는 일이라면, 합성은 그 색들을 다시 모아 흰빛으로 되돌리는 일입니다.'],
         ['h3', '노란 빛은 정말 노란 빛일까'],
         ['p', '벽에 생긴 노랑은 노란색 파장의 빛이 새로 생겨서가 아닙니다. 사람 눈의 망막에는 색을 구별하는 <strong>원뿔세포</strong>가 세 종류 있고, 각각 빨강, 초록, 파랑 계열 빛에 가장 잘 반응하고 그 범위는 서로 겹칩니다. 빨강 빛과 초록 빛이 함께 들어와 두 세포가 같이 자극되면, 뇌가 그 신호를 노랑으로 해석합니다. 그러니 같은 노랑으로 보여도 노란 파장 하나일 수도, 빨강과 초록의 합일 수도 있습니다.'],
@@ -101,6 +110,7 @@ export default {
 
     en: {
       title: 'Mixing colored light',
+      seoTitle: 'Mixing Colored Light: How Red, Green and Blue Make White | PRISM',
       subtitle: 'PRISM chapter 4 “Mixing”',
       desc: 'Why red, green and blue light make yellow, magenta, cyan and white when they overlap: a flashlight experiment, the three cone cells in the eye, screen colors and chapter 4 of the PRISM light puzzle.',
       definition: 'Mixing colored light means overlapping lights of different colors so the eye sees a new color: overlapping two of red, green and blue light makes yellow, magenta or cyan, and all three together look white.',
@@ -120,6 +130,12 @@ export default {
 
         ['h2', 'What happened'],
         ['p', 'Where red and green overlap, you see <strong>yellow</strong>. Red and blue make <strong>magenta</strong> (a purplish pink), and green and blue make <strong>cyan</strong> (blue-green). All three together look close to <strong>white</strong>. Red, green and blue are called the <strong>primary colors of light</strong>.'],
+        ['img', {
+          src: '/img/learn/light-mixing-en.svg',
+          alt: 'Diagram: Three circles of red, green and blue light overlap on a dark background. Where red and green overlap the light is yellow, green and blue make cyan, red and blue make magenta, and the center where all three overlap is white.',
+          w: 640,
+          h: 380,
+        }],
         ['p', 'This is the opposite of mixing paint. Paint gets darker the more you mix it, but light gets brighter the more you overlap it. Mixing by adding light together is called additive mixing. The page on <a href="/learn/dispersion/">dispersion of light</a> showed white light splitting into colors; mixing gathers those colors back into white.'],
         ['h3', 'Is yellow light really yellow?'],
         ['p', 'The yellow on the wall is not a new yellow wavelength of light. The retina of the human eye has three kinds of <strong>cone cells</strong> for color, and they respond most to red, green and blue light. When red and green light arrive together and stimulate two kinds of cone, the brain reads the signal as yellow. So the same yellow can come from one yellow wavelength, or from red and green added together.'],

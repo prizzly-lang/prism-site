@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-labelledby="t d" xml:lang="en">
+  <title id="t">Mixing colored light: overlapping red, green and blue</title>
+  <desc id="d">Three circles of red, green and blue light overlap on a dark background. Where red and green overlap the light is yellow, green and blue make cyan, red and blue make magenta, and the center where all three overlap is white.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+    <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+  </defs>
+  <rect width="640" height="380" fill="#f4f0e8"/>
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif">
+<clipPath id="cR"><circle cx="266" cy="146" r="108"/></clipPath><clipPath id="cG"><circle cx="374" cy="146" r="108"/></clipPath>
+    <rect x="120" y="14" width="400" height="352" rx="18" fill="#111"/>
+    <circle cx="266" cy="146" r="108" fill="#ff2a2a"/>
+    <circle cx="374" cy="146" r="108" fill="#2aff4a"/>
+    <circle cx="320" cy="240" r="108" fill="#2a5bff"/>
+    <circle cx="374" cy="146" r="108" fill="#ffff3a" clip-path="url(#cR)"/>
+    <circle cx="320" cy="240" r="108" fill="#3affff" clip-path="url(#cG)"/>
+    <circle cx="320" cy="240" r="108" fill="#ff3aff" clip-path="url(#cR)"/>
+    <g clip-path="url(#cR)"><circle cx="320" cy="240" r="108" fill="#ffffff" clip-path="url(#cG)"/></g>
+    <text x="222" y="112" font-size="18" text-anchor="middle" fill="#1d1d1b">red</text>
+    <text x="418" y="112" font-size="18" text-anchor="middle" fill="#1d1d1b">green</text>
+    <text x="320" y="318" font-size="18" text-anchor="middle" fill="#fff">blue</text>
+    <text x="320" y="92" font-size="18" text-anchor="middle" fill="#1d1d1b">yellow</text>
+    <text x="384" y="226" font-size="18" text-anchor="middle" fill="#1d1d1b">cyan</text>
+    <text x="256" y="226" font-size="18" text-anchor="middle" fill="#1d1d1b">magenta</text>
+    <text x="320" y="185" font-size="18" text-anchor="middle" fill="#1d1d1b" font-weight="bold">white</text>
+  </g>
+</svg>

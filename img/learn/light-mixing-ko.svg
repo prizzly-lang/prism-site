@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-labelledby="t d" xml:lang="ko">
+  <title id="t">빛의 합성: 빨강·초록·파랑 빛을 겹치면</title>
+  <desc id="d">어두운 바탕에 빨강, 초록, 파랑 빛의 동그라미 셋이 겹쳐 있습니다. 빨강과 초록이 겹친 곳은 노랑, 초록과 파랑은 시안, 빨강과 파랑은 마젠타, 셋이 모두 겹친 가운데는 흰색입니다.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+    <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+  </defs>
+  <rect width="640" height="380" fill="#f4f0e8"/>
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif">
+<clipPath id="cR"><circle cx="266" cy="146" r="108"/></clipPath><clipPath id="cG"><circle cx="374" cy="146" r="108"/></clipPath>
+    <rect x="120" y="14" width="400" height="352" rx="18" fill="#111"/>
+    <circle cx="266" cy="146" r="108" fill="#ff2a2a"/>
+    <circle cx="374" cy="146" r="108" fill="#2aff4a"/>
+    <circle cx="320" cy="240" r="108" fill="#2a5bff"/>
+    <circle cx="374" cy="146" r="108" fill="#ffff3a" clip-path="url(#cR)"/>
+    <circle cx="320" cy="240" r="108" fill="#3affff" clip-path="url(#cG)"/>
+    <circle cx="320" cy="240" r="108" fill="#ff3aff" clip-path="url(#cR)"/>
+    <g clip-path="url(#cR)"><circle cx="320" cy="240" r="108" fill="#ffffff" clip-path="url(#cG)"/></g>
+    <text x="222" y="112" font-size="18" text-anchor="middle" fill="#1d1d1b">빨강</text>
+    <text x="418" y="112" font-size="18" text-anchor="middle" fill="#1d1d1b">초록</text>
+    <text x="320" y="318" font-size="18" text-anchor="middle" fill="#fff">파랑</text>
+    <text x="320" y="92" font-size="18" text-anchor="middle" fill="#1d1d1b">노랑</text>
+    <text x="384" y="226" font-size="18" text-anchor="middle" fill="#1d1d1b">시안</text>
+    <text x="256" y="226" font-size="18" text-anchor="middle" fill="#1d1d1b">마젠타</text>
+    <text x="320" y="185" font-size="18" text-anchor="middle" fill="#1d1d1b" font-weight="bold">흰색</text>
+  </g>
+</svg>

@@ -25,18 +25,21 @@
  *
  * ## 쓰지 않은 것
  * - 가격, 스토어 배지, 「계정」. 게임이 비스듬한 각도나 밝기 변화를 다룬다는 말.
+ * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
+ *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
  */
 export default {
   slug: 'polarization',
   order: 7,
   chapter: 7,
   date: '2026-12-02',
-  updated: '2026-12-02',
+  updated: '2026-12-03',
   langs: ['ko', 'en'],
   worksheet: null,
   text: {
     ko: {
       title: '편광',
+      seoTitle: '빛의 편광: 편광 선글라스가 눈부심을 줄이는 원리 | PRISM',
       subtitle: 'PRISM 7챕터 「편광」',
       desc: '편광 선글라스는 어떻게 물에 반사된 눈부심을 줄일까요? 빛이 한쪽 방향으로만 떨리게 걸러 주는 편광을 선글라스 겹쳐 돌리기 실험, 휴대폰 화면, 빛 퍼즐 PRISM 7챕터로 알아봅니다.',
       definition: '편광은 빛이 한쪽 방향으로만 떨리는 상태입니다. 햇빛은 온갖 방향으로 떨리지만, 편광판은 한 방향으로 떨리는 빛만 통과시켜 빛을 편광시킵니다.',
@@ -58,6 +61,12 @@ export default {
         ['h2', '무슨 일이 일어났나'],
         ['p', '빛은 나아가는 방향에 수직으로 떨리면서 나아갑니다. 햇빛이나 전구의 빛은 온갖 방향으로 떨리는 빛이 섞여 있습니다. <strong>편광판</strong>은 통과시키는 방향이 정해져 있어서, 그 방향으로 떨리는 빛만 통과시킵니다. 이렇게 한 방향으로만 떨리게 걸러 낸 빛을 <strong>편광된 빛</strong>이라고 합니다. 편광되지 않은 빛이 편광판을 지나면 밝기는 대략 절반이 됩니다.'],
         ['p', '두 번째 렌즈를 돌리면 두 렌즈의 방향이 같을 때는 빛이 그대로 지나가고, 90도 어긋나면 첫 렌즈를 지난 빛이 둘째 렌즈에서 거의 다 막힙니다. 방향이 엇갈린 두 편광판이 빛을 막는다는 것이 편광의 가장 기본적인 모습입니다. 재미있게도, 엇갈린 두 장 사이에 45도쯤 기울인 한 장을 더 끼우면 막혔던 빛이 다시 조금 지나갑니다(렌즈 세 장이 있으면 해 볼 수 있습니다).'],
+        ['img', {
+          src: '/img/learn/polarization-ko.svg',
+          alt: '그림: 왼쪽의 빛은 온갖 방향으로 떨립니다. 세로 편광판을 지나면 세로로만 떨리는 빛이 남습니다. 그 빛은 가로 편광판을 거의 지나가지 못해서, 두 장을 엇갈려 겹치면 어둡게 보입니다.',
+          w: 640,
+          h: 310,
+        }],
         ['h3', '편광 선글라스는 어떻게 눈부심을 줄일까'],
         ['p', '물이나 젖은 도로처럼 매끈한 면에서 반사된 빛은, 그 면과 나란한 방향으로 떨리는 빛이 많습니다. 편광 선글라스는 그 방향의 빛을 막도록 만들어져 있어서, 반사된 눈부심은 줄이고 다른 빛은 많이 남깁니다. 그래서 낚시, 운전, 스키에서 많이 씁니다. 이것도 거울에서 일어나는 것과 같은 <a href="/learn/reflection/">반사</a> 현상입니다.'],
 
@@ -102,6 +111,7 @@ export default {
 
     en: {
       title: 'Polarization',
+      seoTitle: 'Polarization of Light: How Polarized Sunglasses Work | PRISM',
       subtitle: 'PRISM chapter 7 “Polarization”',
       desc: 'How can polarized sunglasses cut the glare reflected from water? A sunglasses experiment, phone screens, and chapter 7 of the PRISM light puzzle show how polarization lets light shake in only one direction.',
       definition: 'Polarization is light that shakes in only one direction. Sunlight shakes in every direction, but a polarizer lets through only light shaking one way, which polarizes the light.',
@@ -123,6 +133,12 @@ export default {
         ['h2', 'What happened'],
         ['p', 'Light shakes at right angles to the direction it travels. Sunlight and bulb light are a mix of light shaking in every direction. A <strong>polarizer</strong> has a built-in direction and lets through only light that shakes along it. Light filtered to shake in one direction is called <strong>polarized</strong>. Unpolarized light that goes through a polarizer comes out about half as bright.'],
         ['p', 'When you turn the second lens, light passes straight through when the two lenses point the same way. When they are 90 degrees apart, the light that left the first lens is almost all blocked by the second. Crossed polarizers blocking light is the most basic picture of polarization. Oddly, if you slip a third one in between the crossed pair at about 45 degrees (you can try it if you have three lenses), some of the blocked light gets through again.'],
+        ['img', {
+          src: '/img/learn/polarization-en.svg',
+          alt: 'Diagram: On the left, light shakes in every direction. After a vertical polarizer, only light shaking up and down is left. Almost none of that light can pass a horizontal polarizer, so two crossed polarizers look dark.',
+          w: 640,
+          h: 310,
+        }],
         ['h3', 'How do polarized sunglasses cut glare?'],
         ['p', 'Light reflected from a smooth surface such as water or a wet road contains a lot of light shaking parallel to that surface. Polarized sunglasses are made to block that direction, so they cut the reflected glare and leave most other light. That is why they are popular for fishing, driving and skiing. This is the same kind of <a href="/learn/reflection/">reflection</a> that happens at a mirror.'],
 

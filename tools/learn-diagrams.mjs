@@ -1,0 +1,296 @@
+/**
+ * 개념 페이지 그림(`img/learn/<개념>-<언어>.svg`)을 만든다. `node tools/learn-diagrams.mjs`
+ *
+ * 2026-12-03: 검색에서 「law of reflection diagram」「반사각」「beam splitter」처럼 그림을 찾는 질문이
+ * 들어오는데 개념 페이지에 원리 그림이 없었다(분산 페이지는 손으로 그린 `dispersion-prism-en.svg`가
+ * 먼저 있다). 그림마다 글자만 언어별로 다르고 모양은 같으므로 여기서 한꺼번에 그린다.
+ * 그림을 고치면 이 파일을 고치고 다시 돌린다. 만든 SVG는 저장소에 커밋한다(빌드가 이 스크립트를 부르지 않는다).
+ *
+ * 그림 속 사실은 각 `learn/<개념>.mjs` 본문과 맞춘다. 수소 선 스펙트럼의 파장(410·434·486·656nm)은
+ * 발머 계열의 보이는 네 선이다.
+ */
+import { writeFile, mkdir } from 'node:fs/promises';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const OUT = join(ROOT, 'img/learn');
+
+const INK = '#1d1d1b';
+const BG = '#f4f0e8';
+const FONT = "Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif";
+const LANG_ATTR = { ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-Hans' };
+
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+/** 여러 줄 글자. lines가 글자 하나면 한 줄. */
+function label(x, y, lines, { size = 18, anchor = 'middle', weight, fill = INK, lh = 1.25 } = {}) {
+  const ls = Array.isArray(lines) ? lines : [lines];
+  const w = weight ? ` font-weight="${weight}"` : '';
+  if (ls.length === 1) return `<text x="${x}" y="${y}" font-size="${size}" text-anchor="${anchor}" fill="${fill}"${w}>${esc(ls[0])}</text>`;
+  return `<text x="${x}" y="${y}" font-size="${size}" text-anchor="${anchor}" fill="${fill}"${w}>${ls
+    .map((l, i) => `<tspan x="${x}" dy="${i ? size * lh : 0}">${esc(l)}</tspan>`)
+    .join('')}</text>`;
+}
+
+function svg(lang, w, h, title, desc, body) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-labelledby="t d" xml:lang="${LANG_ATTR[lang]}">
+  <title id="t">${esc(title)}</title>
+  <desc id="d">${esc(desc)}</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="${INK}"/></marker>
+    <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="${INK}"/></marker>
+  </defs>
+  <rect width="${w}" height="${h}" fill="${BG}"/>
+  <g font-family="${FONT}">
+${body}
+  </g>
+</svg>
+`;
+}
+
+/** 굵은 빛줄기. 가운데에 방향 화살촉 하나. */
+function ray(x1, y1, x2, y2, color, width = 5, { arrow = true, outline } = {}) {
+  [x1, y1, x2, y2] = [x1, y1, x2, y2].map(Number);
+  const mx = x1 + (x2 - x1) * 0.55, my = y1 + (y2 - y1) * 0.55;
+  const o = outline ? `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${outline}" stroke-width="${width + 3}" stroke-linecap="round"/>` : '';
+  const a = arrow ? `<line x1="${x1}" y1="${y1}" x2="${mx}" y2="${my}" stroke="none" marker-end="url(#mid)"/>` : '';
+  return `${o}<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="${width}" stroke-linecap="round"/>${a}`;
+}
+
+// ---------------------------------------------------------------- 1. 반사 법칙
+
+const REFLECTION = {
+  ko: { title: '빛의 반사 법칙: 입사각과 반사각', mirror: '거울', normal: '법선', inRay: '입사 광선', outRay: '반사 광선', i: ['입사각'], r: ['반사각'], law: '입사각 = 반사각',
+    desc: '평평한 거울에 빛이 비스듬히 들어와 반사되는 그림. 빛이 닿은 점에서 거울면에 수직인 점선이 법선입니다. 입사 광선과 법선 사이의 각이 입사각, 반사 광선과 법선 사이의 각이 반사각이며 두 각은 같습니다.' },
+  en: { title: 'The law of reflection: angle of incidence and angle of reflection', mirror: 'mirror', normal: 'normal', inRay: 'incident ray', outRay: 'reflected ray', i: ['angle of', 'incidence'], r: ['angle of', 'reflection'], law: 'angle of incidence = angle of reflection',
+    desc: 'A ray of light hits a flat mirror at a slant and reflects. The dashed line at right angles to the mirror, where the ray hits, is the normal. The angle between the incident ray and the normal is the angle of incidence; the angle between the reflected ray and the normal is the angle of reflection. The two angles are equal.' },
+  ja: { title: '光の反射の法則：入射角と反射角', mirror: '鏡', normal: '法線', inRay: '入射光', outRay: '反射光', i: ['入射角'], r: ['反射角'], law: '入射角 = 反射角',
+    desc: '平らな鏡に光がななめに入って反射する図。光が当たった点で鏡の面に垂直な点線が法線です。入射光と法線の間の角が入射角、反射光と法線の間の角が反射角で、2つの角は等しくなります。' },
+  'zh-Hans': { title: '光的反射定律：入射角与反射角', mirror: '镜面', normal: '法线', inRay: '入射光线', outRay: '反射光线', i: ['入射角'], r: ['反射角'], law: '反射角 = 入射角',
+    desc: '一束光斜着照到平面镜上并被反射。在入射点垂直于镜面的虚线是法线。入射光线与法线的夹角是入射角，反射光线与法线的夹角是反射角，两个角相等。' },
+};
+
+function reflection(lang) {
+  const t = REFLECTION[lang];
+  const W = 640, H = 340, cx = 320, my = 270;
+  const th = (40 * Math.PI) / 180, L = 220;
+  const sx = cx - L * Math.sin(th), sy = my - L * Math.cos(th);
+  const ex = cx + L * Math.sin(th);
+  const R = 62, ax = R * Math.sin(th), ay = R * Math.cos(th);
+  const hatch = Array.from({ length: 24 }, (_, k) => {
+    const x = 90 + k * 20;
+    return `<line x1="${x}" y1="${my + 2}" x2="${x - 10}" y2="${my + 14}" stroke="${INK}" stroke-width="1.5"/>`;
+  }).join('');
+  const f = (n) => n.toFixed(1);
+  const body = [
+    `<line x1="80" y1="${my}" x2="560" y2="${my}" stroke="${INK}" stroke-width="4"/>${hatch}`,
+    `<line x1="${cx}" y1="${my}" x2="${cx}" y2="52" stroke="${INK}" stroke-width="1.8" stroke-dasharray="7 6"/>`,
+    `<path d="M${cx} ${my - R} A${R} ${R} 0 0 0 ${f(cx - ax)} ${f(my - ay)}" fill="none" stroke="#2a64d6" stroke-width="2.5"/>`,
+    `<path d="M${cx} ${my - R} A${R} ${R} 0 0 1 ${f(cx + ax)} ${f(my - ay)}" fill="none" stroke="#2e9a43" stroke-width="2.5"/>`,
+    ray(f(sx), f(sy), cx, my, '#d7262b', 5),
+    ray(cx, my, f(ex), f(sy), '#d7262b', 5),
+    label(cx, 42, t.normal),
+    label(f(sx), f(sy - 14), t.inRay),
+    label(f(ex), f(sy - 14), t.outRay),
+    label(cx - 46, 146, t.i, { size: 16, fill: '#1f4fae' }),
+    label(cx + 46, 146, t.r, { size: 16, fill: '#22783a' }),
+    label(548, my - 12, t.mirror, { anchor: 'end' }),
+    label(cx, 324, t.law, { size: 20, weight: 'bold' }),
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
+// ---------------------------------------------------------------- 2. 반투명 거울
+
+const SPLIT = {
+  ko: { title: '반투명 거울(빔 스플리터)이 빛을 둘로 나누는 모습', inc: '들어온 빛', thru: ['통과한 빛', '(일부)'], refl: '반사된 빛 (일부)', part: '반투명 거울',
+    desc: '왼쪽에서 들어온 빛줄기가 45도로 놓인 반투명 거울에 닿아 두 줄기로 나뉩니다. 일부는 거울을 통과해 그대로 오른쪽으로 나아가고, 일부는 반사되어 위로 꺾입니다. 나뉜 두 빛줄기는 들어온 빛보다 가늘게 그렸습니다.' },
+  en: { title: 'A beam splitter (half-silvered mirror) turning one beam into two', inc: 'incoming light', thru: ['transmitted', '(part)'], refl: 'reflected (part)', part: 'beam splitter',
+    desc: 'A beam of light comes in from the left and hits a beam splitter set at 45 degrees. Part of the light passes straight through and carries on to the right; part is reflected and turns upward. The two outgoing beams are drawn thinner than the incoming beam.' },
+};
+
+function beamSplitter(lang) {
+  const t = SPLIT[lang];
+  const W = 640, H = 300, cx = 320, cy = 170;
+  const body = [
+    ray(30, cy, cx, cy, '#e0a800', 9),
+    ray(cx, cy, 610, cy, '#e0a800', 5),
+    ray(cx, cy, cx, 24, '#e0a800', 5),
+    `<line x1="${cx - 48}" y1="${cy + 48}" x2="${cx + 48}" y2="${cy - 48}" stroke="#7fa6b5" stroke-width="10" stroke-opacity="0.75" stroke-linecap="round"/>`,
+    `<line x1="${cx - 48}" y1="${cy + 48}" x2="${cx + 48}" y2="${cy - 48}" stroke="${INK}" stroke-width="1.5"/>`,
+    label(40, cy - 18, t.inc, { anchor: 'start' }),
+    label(604, cy - 34, t.thru, { anchor: 'end' }),
+    label(cx + 14, 44, t.refl, { anchor: 'start' }),
+    label(cx + 34, cy + 72, t.part, { anchor: 'start' }),
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
+// ---------------------------------------------------------------- 3. 빛의 합성
+
+const MIX = {
+  ko: { title: '빛의 합성: 빨강·초록·파랑 빛을 겹치면', names: ['빨강', '초록', '파랑', '노랑', '시안', '마젠타', '흰색'],
+    desc: '어두운 바탕에 빨강, 초록, 파랑 빛의 동그라미 셋이 겹쳐 있습니다. 빨강과 초록이 겹친 곳은 노랑, 초록과 파랑은 시안, 빨강과 파랑은 마젠타, 셋이 모두 겹친 가운데는 흰색입니다.' },
+  en: { title: 'Mixing colored light: overlapping red, green and blue', names: ['red', 'green', 'blue', 'yellow', 'cyan', 'magenta', 'white'],
+    desc: 'Three circles of red, green and blue light overlap on a dark background. Where red and green overlap the light is yellow, green and blue make cyan, red and blue make magenta, and the center where all three overlap is white.' },
+};
+
+function lightMixing(lang) {
+  const t = MIX[lang];
+  const W = 640, H = 380, r = 108;
+  const R = [266, 146], G = [374, 146], B = [320, 240];
+  const c = ([x, y], fill, extra = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}"${extra}/>`;
+  const [red, green, blue, yellow, cyan, magenta, white] = t.names;
+  const body = [
+    `<clipPath id="cR"><circle cx="${R[0]}" cy="${R[1]}" r="${r}"/></clipPath><clipPath id="cG"><circle cx="${G[0]}" cy="${G[1]}" r="${r}"/></clipPath>`,
+    `<rect x="120" y="14" width="400" height="352" rx="18" fill="#111"/>`,
+    c(R, '#ff2a2a'), c(G, '#2aff4a'), c(B, '#2a5bff'),
+    c(G, '#ffff3a', ' clip-path="url(#cR)"'),
+    c(B, '#3affff', ' clip-path="url(#cG)"'),
+    c(B, '#ff3aff', ' clip-path="url(#cR)"'),
+    `<g clip-path="url(#cR)">${c(B, '#ffffff', ' clip-path="url(#cG)"')}</g>`,
+    label(222, 112, red), label(418, 112, green), label(320, 318, blue, { fill: '#fff' }),
+    label(320, 92, yellow), label(384, 226, cyan), label(256, 226, magenta), label(320, 185, white, { weight: 'bold' }),
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
+// ---------------------------------------------------------------- 4. 색 필터
+
+const FILTER = {
+  ko: { title: '빨간 색 필터가 빛을 거르는 모습', white: '흰빛', blue: '파란 빛', filter: '빨간 필터', pass: ['빨간 빛만', '지나감'], stop: ['지나가지 못함', '(흡수됨)'],
+    desc: '위: 흰빛이 빨간 필터를 지나면 빨간 빛만 남아 나옵니다. 아래: 파란 빛은 빨간 필터에 흡수되어 지나가지 못합니다.' },
+  en: { title: 'How a red color filter removes light', white: 'white light', blue: 'blue light', filter: 'red filter', pass: ['only red', 'gets through'], stop: ['blocked', '(absorbed)'],
+    desc: 'Top: white light passes through a red filter and only red light comes out. Bottom: blue light is absorbed by the red filter and does not get through.' },
+};
+
+function colorFilter(lang) {
+  const t = FILTER[lang];
+  const W = 640, H = 310, fx = 300, y1 = 95, y2 = 210;
+  const body = [
+    ray(30, y1, fx, y1, '#ffffff', 7, { outline: '#8a8780' }),
+    ray(fx + 30, y1, 600, y1, '#d7262b', 7),
+    ray(30, y2, fx, y2, '#2a64d6', 7),
+    `<rect x="${fx}" y="40" width="30" height="220" rx="3" fill="#d7262b" fill-opacity="0.55" stroke="${INK}" stroke-width="2"/>`,
+    `<g stroke="${INK}" stroke-width="3" stroke-linecap="round"><line x1="${fx + 48}" y1="${y2 - 12}" x2="${fx + 72}" y2="${y2 + 12}"/><line x1="${fx + 72}" y1="${y2 - 12}" x2="${fx + 48}" y2="${y2 + 12}"/></g>`,
+    label(40, y1 - 20, t.white, { anchor: 'start' }),
+    label(40, y2 - 20, t.blue, { anchor: 'start' }),
+    label(fx + 15, 286, t.filter),
+    label(600, y1 - 36, t.pass, { anchor: 'end' }),
+    label(fx + 90, y2 - 6, t.stop, { anchor: 'start' }),
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
+// ---------------------------------------------------------------- 5. 편광
+
+const POL = {
+  ko: { title: '편광판 두 장을 엇갈려 겹치면 빛이 막히는 까닭', un: ['온갖 방향으로', '떨리는 빛'], pol: ['한 방향으로만', '떨리는 빛'], p1: ['편광판', '(세로)'], p2: ['편광판', '(가로)'], dark: ['빛이 거의', '지나가지 못함'],
+    desc: '왼쪽의 빛은 온갖 방향으로 떨립니다. 세로 편광판을 지나면 세로로만 떨리는 빛이 남습니다. 그 빛은 가로 편광판을 거의 지나가지 못해서, 두 장을 엇갈려 겹치면 어둡게 보입니다.' },
+  en: { title: 'Why two crossed polarizers block light', un: ['light shaking in', 'every direction'], pol: ['light shaking in', 'one direction only'], p1: ['vertical', 'polarizer'], p2: ['horizontal', 'polarizer'], dark: ['almost no light', 'gets through'],
+    desc: 'On the left, light shakes in every direction. After a vertical polarizer, only light shaking up and down is left. Almost none of that light can pass a horizontal polarizer, so two crossed polarizers look dark.' },
+};
+
+function polarization(lang) {
+  const t = POL[lang];
+  const W = 640, H = 310, y = 150;
+  const dbl = (x, yy, ang, len = 30) => {
+    const a = (ang * Math.PI) / 180, dx = (Math.cos(a) * len) / 2, dy = (Math.sin(a) * len) / 2;
+    return `<line x1="${(x - dx).toFixed(1)}" y1="${(yy - dy).toFixed(1)}" x2="${(x + dx).toFixed(1)}" y2="${(yy + dy).toFixed(1)}" stroke="${INK}" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>`;
+  };
+  const sheet = (x, vertical) => {
+    const lines = Array.from({ length: 7 }, (_, k) => vertical
+      ? `<line x1="${x - 18 + k * 6}" y1="${y - 62}" x2="${x - 18 + k * 6}" y2="${y + 62}"/>`
+      : `<line x1="${x - 20}" y1="${y - 54 + k * 18}" x2="${x + 20}" y2="${y - 54 + k * 18}"/>`).join('');
+    return `<rect x="${x - 22}" y="${y - 66}" width="44" height="132" rx="4" fill="#cfd8dc" fill-opacity="0.8" stroke="${INK}" stroke-width="2"/><g stroke="#55656b" stroke-width="1.5">${lines}</g>`;
+  };
+  const body = [
+    `<line x1="30" y1="${y}" x2="230" y2="${y}" stroke="#e0a800" stroke-width="10" stroke-opacity="0.55"/>`,
+    `<line x1="230" y1="${y}" x2="440" y2="${y}" stroke="#e0a800" stroke-width="6" stroke-opacity="0.55"/>`,
+    [0, 45, 90, 135].map((a) => dbl(110, y, a)).join(''),
+    sheet(230, true),
+    dbl(335, y, 90, 40),
+    sheet(440, false),
+    label(110, 54, t.un),
+    label(335, 54, t.pol),
+    label(230, 248, t.p1),
+    label(440, 248, t.p2),
+    label(540, y - 8, t.dark, { anchor: 'middle' }),
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
+// ---------------------------------------------------------------- 6. 분광
+
+const SPEC = {
+  ko: { title: '연속 스펙트럼과 수소의 선 스펙트럼', cont: '흰빛(햇빛·전구)을 갈라 보면: 모든 색이 이어진 띠', lines: '수소 기체가 내는 빛을 갈라 보면: 정해진 색의 선 네 개', nm: '파장(nm)',
+    desc: '위 띠는 흰빛을 갈라 본 연속 스펙트럼으로, 보라(400nm 근처)부터 빨강(700nm 근처)까지 색이 끊기지 않고 이어집니다. 아래 띠는 수소 기체가 내는 빛을 갈라 본 것으로, 검은 바탕에 410, 434, 486, 656nm 네 곳에만 밝은 선이 있습니다. 원소마다 선의 위치가 달라 지문처럼 쓰입니다.' },
+  en: { title: 'A continuous spectrum and the line spectrum of hydrogen', cont: 'White light (sunlight, a bulb) split up: every color in one unbroken band', lines: 'Light from hydrogen gas split up: just four lines of set colors', nm: 'wavelength (nm)',
+    desc: 'The top band is the continuous spectrum of white light, running without a break from violet near 400 nm to red near 700 nm. The bottom band is light from hydrogen gas: on a black background there are bright lines only at 410, 434, 486 and 656 nm. Each element has lines in its own places, like a fingerprint.' },
+};
+
+function spectroscopy(lang) {
+  const t = SPEC[lang];
+  const W = 640, H = 320, x0 = 50, x1 = 590, n0 = 380, n1 = 720;
+  const X = (nm) => (x0 + ((nm - n0) / (n1 - n0)) * (x1 - x0)).toFixed(1);
+  const stops = [[380, '#4b1d8f'], [410, '#6a2fb8'], [440, '#3a3fd6'], [470, '#2a64d6'], [490, '#19a7c9'], [520, '#2e9a43'], [560, '#9ac21a'], [580, '#e8c21a'], [600, '#ef7d1a'], [640, '#d7262b'], [700, '#a3161c'], [720, '#6e0f12']];
+  const grad = `<linearGradient id="sp" x1="${x0}" x2="${x1}" y1="0" y2="0" gradientUnits="userSpaceOnUse">${stops
+    .map(([nm, col]) => `<stop offset="${((nm - n0) / (n1 - n0)).toFixed(3)}" stop-color="${col}"/>`).join('')}</linearGradient>`;
+  const H_LINES = [[410, '#7a3fd0'], [434, '#4f5bff'], [486, '#22c3e6'], [656, '#ff3030']];
+  const body = [
+    `<defs>${grad}</defs>`,
+    label(x0, 40, t.cont, { anchor: 'start', size: 16 }),
+    `<rect x="${x0}" y="52" width="${x1 - x0}" height="64" fill="url(#sp)" stroke="${INK}" stroke-width="1.5"/>`,
+    label(x0, 160, t.lines, { anchor: 'start', size: 16 }),
+    `<rect x="${x0}" y="172" width="${x1 - x0}" height="64" fill="#0d0d0d" stroke="${INK}" stroke-width="1.5"/>`,
+    H_LINES.map(([nm, col]) => `<rect x="${(+X(nm) - 2.5).toFixed(1)}" y="172" width="5" height="64" fill="${col}"/>`).join(''),
+    H_LINES.map(([nm]) => label(X(nm), 256, String(nm), { size: 14 })).join(''),
+    [400, 500, 600, 700].map((nm) => `<line x1="${X(nm)}" y1="268" x2="${X(nm)}" y2="276" stroke="${INK}" stroke-width="1.5"/>${label(X(nm), 294, String(nm), { size: 15 })}`).join(''),
+    `<line x1="${x0}" y1="268" x2="${x1}" y2="268" stroke="${INK}" stroke-width="1.5"/>`,
+    label(x1, 314, t.nm, { anchor: 'end', size: 15 }),
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
+// ---------------------------------------------------------------- 7. 분산 (한국어판. 영어판은 손으로 그린 dispersion-prism-en.svg)
+
+const DISP = {
+  ko: { title: '유리 프리즘이 흰빛을 여러 색으로 나누는 모습', white: '흰빛', prism: '유리 프리즘', red: '빨강: 가장 덜 꺾임', violet: '보라: 가장 많이 꺾임',
+    desc: '흰빛 한 줄기가 삼각기둥 유리 프리즘의 왼쪽 면으로 들어가 유리 안에서 꺾이고, 오른쪽 면으로 나오면서 여러 색의 띠로 퍼집니다. 빨강은 가장 덜 꺾여 가장 위로, 보라는 가장 많이 꺾여 프리즘 밑면 쪽 가장 아래로 나옵니다.' },
+};
+
+function dispersion(lang) {
+  const t = DISP[lang];
+  const cols = ['#d7262b', '#ef7d1a', '#e8c21a', '#2e9a43', '#2a64d6', '#7b3fc4'];
+  const body = [
+    `<polygon points="270,40 150,248 390,248" fill="#dfe7ea" fill-opacity="0.7" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"/>`,
+    `<line x1="20" y1="228" x2="204" y2="154" stroke="#8a8780" stroke-width="7" stroke-linecap="round"/><line x1="20" y1="228" x2="204" y2="154" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>`,
+    `<polygon points="204,154 338,156 340,166" fill="#ffffff" fill-opacity="0.9" stroke="#8a8780" stroke-width="1"/>`,
+    `<g stroke-width="4" stroke-linecap="round">${cols.map((c, k) => `<line x1="${338 + Math.round(k / 2)}" y1="${[156, 157.5, 159, 161, 163, 166][k]}" x2="600" y2="${214 + k * 18}" stroke="${c}"/>`).join('')}</g>`,
+    label(28, 262, t.white, { anchor: 'start', size: 20 }),
+    label(210, 280, t.prism, { anchor: 'start', size: 20 }),
+    label(606, 178, t.red, { anchor: 'end' }),
+    label(606, 328, t.violet, { anchor: 'end' }),
+  ].join('\n    ');
+  return svg(lang, 640, 340, t.title, t.desc, body);
+}
+
+const JOBS = [
+  ['reflection-law', reflection, Object.keys(REFLECTION)],
+  ['beam-splitter', beamSplitter, Object.keys(SPLIT)],
+  ['light-mixing', lightMixing, Object.keys(MIX)],
+  ['color-filter', colorFilter, Object.keys(FILTER)],
+  ['polarization', polarization, Object.keys(POL)],
+  ['spectrum', spectroscopy, Object.keys(SPEC)],
+  ['dispersion-prism', dispersion, Object.keys(DISP)],
+];
+
+await mkdir(OUT, { recursive: true });
+for (const [name, fn, langs] of JOBS) {
+  for (const lang of langs) {
+    const file = join(OUT, `${name}-${lang}.svg`);
+    await writeFile(file, fn(lang));
+    console.log('wrote', file.slice(ROOT.length + 1));
+  }
+}

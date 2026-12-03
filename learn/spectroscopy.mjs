@@ -28,18 +28,21 @@
  *
  * ## 쓰지 않은 것
  * - 가격, 스토어 배지, 「계정」. 게임이 분광이나 원소 찾기를 다룬다는 말. 적색편이.
+ * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
+ *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
  */
 export default {
   slug: 'spectroscopy',
   order: 6,
   chapter: 6,
   date: '2026-11-30',
-  updated: '2026-11-30',
+  updated: '2026-12-03',
   langs: ['ko', 'en'],
   worksheet: null,
   text: {
     ko: {
       title: '분광',
+      seoTitle: '분광이란: 빛을 갈라 별의 성분을 알아내는 방법 | PRISM',
       subtitle: 'PRISM 6챕터 「수렴」',
       desc: '별은 너무 멀어서 가 볼 수 없는데 무엇으로 만들어졌는지 어떻게 알까요? 빛을 색별로 갈라 보는 분광을 CD 조각 실험, 원소의 지문, 태양에서 먼저 발견된 헬륨, 빛 퍼즐 PRISM 6챕터로 알아봅니다.',
       definition: '분광은 빛을 파장(색)별로 갈라 어떤 색이 얼마나 들어 있는지 살펴보는 방법입니다. 원소마다 내거나 삼키는 색이 달라서, 별빛을 갈라 보면 별의 겉층에 어떤 원소가 있는지 알 수 있습니다.',
@@ -60,6 +63,12 @@ export default {
         ['h2', '무슨 일이 일어났나'],
         ['p', '흰 빛은 여러 색이 섞인 것이고, 프리즘이나 CD 같은 장치가 이 색들을 갈라 줍니다(<a href="/learn/dispersion/">빛의 분산</a>에서 본 것처럼요). 이렇게 갈라 놓은 색의 줄을 <strong>스펙트럼</strong>이라고 하고, 스펙트럼을 살펴보는 일이 분광입니다.'],
         ['p', '백열전구의 필라멘트처럼 뜨겁게 달궈진 고체의 빛은 모든 색이 끊김 없이 이어진 띠로 나옵니다. 하지만 전기로 들뜬 기체가 내는 빛은 다릅니다. 기체의 원소는 <strong>자기만의 정해진 색</strong>만 내놓기 때문에, 스펙트럼에 밝은 줄이 나타납니다. 원소마다 줄이 나타나는 자리가 달라서 마치 지문과 같습니다. 형광등은 안쪽의 형광 물질이 내는 빛이 넓게 깔려 있어서, 이어진 띠 위에 수은 기체의 줄이 얹혀 보입니다. 그래서 어떤 빛의 줄 자리를 보면 그 빛을 내는 원소를 알아낼 수 있습니다.'],
+        ['img', {
+          src: '/img/learn/spectrum-ko.svg',
+          alt: '그림: 위 띠는 흰빛을 갈라 본 연속 스펙트럼으로, 보라(400nm 근처)부터 빨강(700nm 근처)까지 색이 끊기지 않고 이어집니다. 아래 띠는 수소 기체가 내는 빛을 갈라 본 것으로, 검은 바탕에 410, 434, 486, 656nm 네 곳에만 밝은 선이 있습니다. 원소마다 선의 위치가 달라 지문처럼 쓰입니다.',
+          w: 640,
+          h: 320,
+        }],
         ['h3', '별 안에 무엇이 있는지 어떻게 알까'],
         ['p', '반대로 원소는 자기가 내놓는 색과 같은 색의 빛을 <strong>삼키기도</strong> 합니다. 이어진 빛이 차가운 기체를 지나가면, 그 기체의 원소가 삼킨 자리만 어두운 선으로 빠져 있습니다. 태양빛을 갈라 보면 어두운 선이 여러 개 나타나는데, 태양의 겉층 대기에 있는 원소들이 그 색을 삼킨 자국입니다.'],
         ['p', '이 방법으로 별에 가지 않고도 별이 무엇으로 만들어졌는지 알 수 있습니다. 헬륨은 1868년 일식 때 태양 스펙트럼의 낯선 노란 선으로 지구보다 먼저 알려져, 그리스어로 태양을 뜻하는 「helios」에서 이름을 얻었습니다. 지구에서 헬륨을 찾은 것은 그 뒤인 1895년입니다.'],
@@ -106,6 +115,7 @@ export default {
 
     en: {
       title: 'Spectroscopy',
+      seoTitle: 'Spectroscopy: How Light Reveals What Stars Are Made Of | PRISM',
       subtitle: 'PRISM chapter 6 “Convergence”',
       desc: 'Stars are too far to visit, so how do we know what they are made of? A CD experiment shows how splitting light by color reveals the elements inside, why helium was found in the Sun first, and how chapter 6 of the PRISM light puzzle ties it together.',
       definition: 'Spectroscopy is a way of splitting light into its colors (wavelengths) to see which colors are present and how strong they are. Each element gives off or absorbs its own colors, so splitting starlight shows which elements are in the outer layers of a star.',
@@ -126,6 +136,12 @@ export default {
         ['h2', 'What happened'],
         ['p', 'White light is a mixture of colors, and a device like a prism or a CD pulls them apart (as the page on <a href="/learn/dispersion/">dispersion of light</a> showed). The strip of colors that comes out is called a <strong>spectrum</strong>, and studying spectra is spectroscopy.'],
         ['p', 'Light from a hot solid, such as the filament of an incandescent bulb, comes out as a smooth band with every color in it. Light from a gas excited by electricity is different. The atoms of each element give off <strong>only their own particular colors</strong>, so the spectrum shows bright lines. The lines fall in different places for each element, like a fingerprint. A fluorescent tube also has a coating that glows over a wide range of colors, so the lines of its mercury gas sit on top of a smooth band. So the positions of the lines tell you which element is giving off the light.'],
+        ['img', {
+          src: '/img/learn/spectrum-en.svg',
+          alt: 'Diagram: The top band is the continuous spectrum of white light, running without a break from violet near 400 nm to red near 700 nm. The bottom band is light from hydrogen gas: on a black background there are bright lines only at 410, 434, 486 and 656 nm. Each element has lines in its own places, like a fingerprint.',
+          w: 640,
+          h: 320,
+        }],
         ['h3', 'How do we know what is inside a star?'],
         ['p', 'The reverse also happens: an element can <strong>swallow</strong> light of the same colors it gives off. When a smooth band of light passes through a cooler gas, dark lines are missing at the colors that gas swallowed. Split sunlight and you see many dark lines, left by elements in the Sun’s outer atmosphere that took those colors.'],
         ['p', 'This is how we can tell what a star is made of without going there. Helium first showed up as an unfamiliar yellow line in the Sun’s spectrum during an eclipse in 1868, before anyone had found it on Earth, and its name comes from “helios,” the Greek word for the Sun. It was found on Earth in 1895.'],

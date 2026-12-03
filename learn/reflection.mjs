@@ -31,18 +31,21 @@
  *   새로 썼다. 카드 문구는 그림(img)으로만 보여 준다.
  * - 난반사·정반사라는 용어. 종이로 비춰 보는 관찰 한 문단만 두고, 게임이 이를 다룬다고
  *   쓰지 않는다.
+ * - 2026-12-03: 검색 질문에 맞춰 제목(`seoTitle`)을 달고, 원리 그림(`/img/learn/*.svg`, `tools/learn-diagrams.mjs`가 만든다)을
+ *   설명 문단 바로 뒤에 넣었다. alt는 SVG의 desc와 같은 문장이다.
  */
 export default {
   slug: 'reflection',
   order: 1,
   chapter: 1,
   date: '2026-11-17',
-  updated: '2026-11-25',
+  updated: '2026-12-03',
   langs: ['ko', 'en', 'ja', 'zh-Hans'],
   worksheet: 'path-of-light',
   text: {
     ko: {
       title: '빛의 반사',
+      seoTitle: '빛의 반사와 반사 법칙: 입사각·반사각 그림으로 쉽게 | PRISM',
       subtitle: '손거울 실험으로 쉽게 이해하기 · PRISM 1챕터 「반사」',
       desc: '빛의 반사가 무엇인지 손거울과 손전등 실험으로 초등학생도 쉽게 이해하도록 설명하고, 중학교 반사 법칙(입사각 = 반사각)과 빛 퍼즐 PRISM 1챕터의 거울까지 이어 봅니다.',
       definition: '빛의 반사는 나아가던 빛이 거울 같은 물체의 표면에 부딪혀 방향을 바꾸어 되돌아 나오는 현상으로, 매끄러운 면에서는 입사각과 반사각이 같습니다.',
@@ -69,6 +72,12 @@ export default {
         ['h2', '중학교: 반사 법칙'],
         ['p', '빛이 거울에 닿은 점에서 거울면에 수직으로 그은 선을 <strong>법선</strong>이라고 합니다. 거울로 들어오는 빛(입사 광선)과 법선이 이루는 각을 <strong>입사각</strong>, 거울에서 나가는 빛(반사 광선)과 법선이 이루는 각을 <strong>반사각</strong>이라고 합니다.'],
         ['p', '<strong>반사 법칙</strong>: 입사각과 반사각은 언제나 같습니다. 그리고 입사 광선, 반사 광선, 법선은 한 평면 위에 있습니다. 종이처럼 거친 표면에서도 울퉁불퉁한 작은 면 하나하나에서는 이 법칙이 지켜집니다.'],
+        ['img', {
+          src: '/img/learn/reflection-law-ko.svg',
+          alt: '그림: 평평한 거울에 빛이 비스듬히 들어와 반사되는 그림. 빛이 닿은 점에서 거울면에 수직인 점선이 법선입니다. 입사 광선과 법선 사이의 각이 입사각, 반사 광선과 법선 사이의 각이 반사각이며 두 각은 같습니다.',
+          w: 640,
+          h: 340,
+        }],
         ['ul', [
           '두 각은 거울면이 아니라 <strong>법선</strong>에서 잽니다. 거울면에서 재는 실수가 많습니다.',
           '빛을 거울에 수직으로 비추면 입사각이 0도입니다. 반사각도 0도이므로 빛은 온 길로 그대로 되돌아갑니다.',
@@ -112,8 +121,9 @@ export default {
 
     en: {
       title: 'Reflection of light',
+      seoTitle: 'Reflection of Light: The Law of Reflection with a Diagram | PRISM',
       subtitle: 'PRISM chapter 1 “Reflect”',
-      desc: 'Reflection of light explained with a hand mirror and flashlight experiment, the law of reflection, and the mirrors in chapter 1 of the PRISM light puzzle.',
+      desc: 'Reflection of light explained: the law of reflection with a diagram (the angle of incidence equals the angle of reflection), a hand mirror and flashlight experiment, and the mirrors in chapter 1 of the PRISM light puzzle.',
       definition: 'Reflection of light happens when light hits a surface, such as a mirror, and bounces back off it in a new direction; on a smooth surface the angle of reflection equals the angle of incidence.',
       level: 'Ages 10 to 14',
       minutes: '10 minutes',
@@ -138,6 +148,12 @@ export default {
         ['h2', 'Going further (ages 11 to 14): the law of reflection'],
         ['p', 'At the point where the light hits the mirror, draw a line at right angles to the mirror surface. This line is called the <strong>normal</strong>. The angle between the incoming ray and the normal is the <strong>angle of incidence</strong>. The angle between the reflected ray and the normal is the <strong>angle of reflection</strong>.'],
         ['p', '<strong>The law of reflection:</strong> the angle of incidence always equals the angle of reflection. The incoming ray, the reflected ray and the normal also all lie in the same flat plane. Even on rough paper, each tiny bump still obeys this law; the bumps just face every which way.'],
+        ['img', {
+          src: '/img/learn/reflection-law-en.svg',
+          alt: 'Diagram: A ray of light hits a flat mirror at a slant and reflects. The dashed line at right angles to the mirror, where the ray hits, is the normal. The angle between the incident ray and the normal is the angle of incidence; the angle between the reflected ray and the normal is the angle of reflection. The two angles are equal.',
+          w: 640,
+          h: 340,
+        }],
         ['ul', [
           'Measure both angles from the <strong>normal</strong>, not from the mirror surface. Mixing these up is a very common mistake.',
           'Shine light straight at a mirror, along the normal, and the angle of incidence is 0 degrees. The angle of reflection is 0 degrees too, so the light goes straight back the way it came.',
@@ -181,6 +197,7 @@ export default {
 
     ja: {
       title: '光の反射',
+      seoTitle: '光の反射とは？反射の法則と入射角・反射角を図でわかりやすく | PRISM',
       subtitle: '手鏡の実験でわかりやすく · PRISM 第1章「反射」',
       desc: '光の反射とは何かを、手鏡と懐中電灯の実験で小学生にもわかりやすく説明します。中学校で習う反射の法則（入射角＝反射角）と、光のパズルPRISM第1章の鏡までつなげます。',
       definition: '光の反射とは、まっすぐ進んできた光が鏡などの物の表面に当たって、向きを変えてはね返る現象で、なめらかな面では入射角と反射角が等しくなります。',
@@ -207,6 +224,12 @@ export default {
         ['h2', '中学校：反射の法則'],
         ['p', '光が鏡に当たった点で、鏡の面に垂直に引いた線を<strong>法線</strong>といいます。鏡に入る光（入射光）と法線がつくる角を<strong>入射角</strong>、鏡から出る光（反射光）と法線がつくる角を<strong>反射角</strong>といいます。'],
         ['p', '<strong>反射の法則</strong>：入射角と反射角はいつも等しくなります。2つの角は鏡の面ではなく<strong>法線</strong>からはかります。光を鏡に垂直に当てると入射角は0度で、光は来た道をそのままもどります。'],
+        ['img', {
+          src: '/img/learn/reflection-law-ja.svg',
+          alt: '図：平らな鏡に光がななめに入って反射する図。光が当たった点で鏡の面に垂直な点線が法線です。入射光と法線の間の角が入射角、反射光と法線の間の角が反射角で、2つの角は等しくなります。',
+          w: 640,
+          h: 340,
+        }],
         ['p', '<strong>紙の上ではかってみる</strong>：懐中電灯の前を厚紙でおおい、細いすきまだけ残すと細い光の筋ができます。紙の上に鏡を垂直に立て、光の筋が紙の上をすべるように鏡に当てます。入る光と出る光を鉛筆でなぞり、法線を引いて分度器で2つの角をはかると、ほぼ同じになります。'],
 
         ['h2', 'ゲームの中では'],
@@ -243,6 +266,7 @@ export default {
 
     'zh-Hans': {
       title: '光的反射',
+      seoTitle: '光的反射：反射定律与入射角、反射角图解 | PRISM',
       subtitle: '用小镜子做实验，简单易懂 · PRISM 第 1 章“反射”',
       desc: '用小镜子和手电筒的实验，把光的反射讲得小学生也能看懂；再连到初中的光的反射定律（反射角等于入射角）和光线解谜游戏 PRISM 第 1 章里的镜子。',
       definition: '光的反射是指沿直线传播的光照到镜子等物体表面时改变方向、返回原来介质的现象；在光滑的表面上，反射角等于入射角。',
@@ -269,6 +293,12 @@ export default {
         ['h2', '初中：光的反射定律'],
         ['p', '在光照到镜面的那一点，作一条垂直于镜面的直线，叫作<strong>法线</strong>。射向镜面的光（入射光线）与法线的夹角叫<strong>入射角</strong>，从镜面射出的光（反射光线）与法线的夹角叫<strong>反射角</strong>。'],
         ['p', '<strong>光的反射定律</strong>：反射角等于入射角。两个角都从<strong>法线</strong>量起，而不是从镜面量起。光垂直照到镜面时，入射角是 0 度，光沿原路返回。'],
+        ['img', {
+          src: '/img/learn/reflection-law-zh-Hans.svg',
+          alt: '图：一束光斜着照到平面镜上并被反射。在入射点垂直于镜面的虚线是法线。入射光线与法线的夹角是入射角，反射光线与法线的夹角是反射角，两个角相等。',
+          w: 640,
+          h: 340,
+        }],
         ['p', '<strong>在纸上量一量</strong>：用硬纸板挡住手电筒，只留一条细缝，就得到一束细光。把镜子垂直立在纸上，让细光贴着纸面射向镜子。用铅笔描出入射光和反射光，画出法线，用量角器量两个角，会发现它们几乎相等。'],
 
         ['h2', '游戏里的样子'],
