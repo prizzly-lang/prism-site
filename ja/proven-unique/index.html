@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>パズルの盤面を手で作りませんでした | PRISM</title>
+    <meta name="description" content="PRISMのレベルは、正解の状態から逆向きに生成しています。どの盤面も答えがちょうどひとつであることを全探索で証明してから出荷し、表示する最少タップ数も幅優先探索で求めた本当の最小値です。" />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/ja/proven-unique/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/proven-unique/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/proven-unique/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/proven-unique/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/proven-unique/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/proven-unique/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/proven-unique/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/proven-unique/" />
+    <meta property="og:title" content="パズルの盤面を手で作りませんでした | PRISM" />
+    <meta property="og:description" content="PRISMのレベルは、正解の状態から逆向きに生成しています。どの盤面も答えがちょうどひとつであることを全探索で証明してから出荷し、表示する最少タップ数も幅優先探索で求めた本当の最小値です。" />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:url" content="https://prism.adriven.co/ja/proven-unique/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/board-prism.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "パズルの盤面を手で作りませんでした",
+      "description": "PRISMのレベルは、正解の状態から逆向きに生成しています。どの盤面も答えがちょうどひとつであることを全探索で証明してから出荷し、表示する最少タップ数も幅優先探索で求めた本当の最小値です。",
+      "inLanguage": "ja",
+      "url": "https://prism.adriven.co/ja/proven-unique/",
+      "datePublished": "2026-09-22",
+      "dateModified": "2026-11-12",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "about": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM",
+        "url": "https://prism.adriven.co/ja/"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "パズルの盤面を手で作りませんでした"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">本文へ移動</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/ja/">PRISM</a>
+        <nav class="site-nav" aria-label="メインメニュー">
+          <ul>
+          <li><a href="/ja/learn/">学ぶ</a></li>
+          <li><a href="/ja/worksheets/">学習プリント</a></li>
+          <li><a href="/ja/daily/">今日のパズル</a></li>
+          <li><a href="/ja/play/">遊んでみる</a></li>
+          <li><a href="/ja/">アプリ</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="言語"><ul><li><a href="/proven-unique/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/proven-unique/" hreflang="en" lang="en">English</a></li><li><a href="/ja/proven-unique/" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="/zh-Hans/proven-unique/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/proven-unique/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/proven-unique/" hreflang="fr" lang="fr">Français</a></li></ul></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="現在の場所"><ol><li><a href="/ja/">PRISM</a></li></ol></nav>
+    <main id="main" class="page" tabindex="-1">
+      <article>
+        <header class="page-head">
+          <h1>パズルの盤面を手で作りませんでした</h1>
+          <p class="page-head__date"><time datetime="2026-09-22">2026年9月22日</time> · A Driven Inc.</p>
+          <p class="page-head__update">追記（2026年11月12日）：1.5で7つ目の章「偏光」の60面が加わり、いまは300面です。新しい面も同じ生成器、同じ検査を通っています。以下は最初の240面を作ったときの記録です。</p>
+          <p class="lead">パズルゲーム作りでいちばん高くつくのは、盤面を組むことではなく<strong>その盤面が本当に解けるかを確かめること</strong>です。240面となると、人の手で確かめられる量ではありません。そこで順番を逆にしました。</p>
+        </header>
+        <div class="prose">
+        <h2>問題：手で作ると検証できない</h2>
+        <p>PRISMのルールはひとつです。ピースをタップすると90度回り、光がすぐに新しい道を探します。すべての結晶に求められた色をぴったり同時に当てれば、その盤面はクリアです。</p>
+        <p>ルールが単純でも、盤面を作るのが簡単になるわけではありません。ピースを並べて「これは解けるのか」を人が確かめるには、結局自分で解いてみるしかなく、解けなかったときにそれが<em>難しい盤面</em>なのか<em>解けない盤面</em>なのかを見分ける方法がありません。240面をそのやり方で作ることはできません。</p>
+        <h2>逆転：正解から出発する</h2>
+        <p>回転パズル生成器の定番の方法を使いました。盤面を作ってから正解を探すのではなく、<strong>先に正解を作り、それを崩します。</strong></p>
+        <ol><li>光源とピースを配置し、光を流してみます。</li><li>光が<strong>実際に届いた場所</strong>に、その色の結晶を置きます。この時点で、正解の状態が構成的に完成します。</li><li>目標のタップ数だけ逆向きに回転させて崩します。</li></ol>
+        <p>こうすると<strong>解けないレベルは存在しえません。</strong>正解から出発しているからです。崩した回転を元に戻すことが、そのまま正解です。</p>
+        <h2>「解ける」だけでは足りない</h2>
+        <p>ここで止めると、出来の悪いパズルがたくさん出てきます。解けはするものの<strong>正解が複数ある</strong>盤面が混ざるからです。正解が2つあると論理で絞り込めず、適当に回していたら当たった、ということが起きます。</p>
+        <p>そこで候補ごとに全数調査をします。回転できるピースの<strong>すべての組み合わせ</strong>を作り、クリア状態がいくつあるかを数えます。ちょうど1でなければ、その候補は捨てます。</p>
+        <pre><code>let total = 1;
+for (let i = 0; i &lt; n; i++) {
+  total *= radix[i];          // ピースごとの回転状態数を掛ける
+  if (total &gt; maxStates) return null;
+}
+for (let state = 0; state &lt; total; state++) {
+  // state を各ピースの回転値に展開して入れ
+  if (tracer.isSolved(scratch)) count++;
+}</code></pre>
+        <p>状態空間が20万を超えたら数えるのをあきらめ、<strong>その候補も捨てます。</strong>「たぶん一意だろう」で通すことはしません。証明できなかった盤面は出荷しません。</p>
+        <p>この検査には、思ってもみなかった副作用がひとつありました。<strong>遊んでいるピースが自動的にふるい落とされる</strong>のです。光が届かないピースは、どう回しても結果が変わりません。するとクリア状態がそのピースの回転数の倍だけ数えられ、解が2つ以上になって落ちます。画面にある回転ピースは、どれも必ず使われます。</p>
+        <h2>最少タップ数は推定ではない</h2>
+        <p>各レベルには最少タップ数が表示されます。その数以内で解けば「パーフェクト」です。この値はおおよその目標値ではなく、<strong>本当の最小値</strong>です。</p>
+        <p>ここでも正解がひとつだけであることが効いてきます。正解がひとつなら、「各ピースを正解まであと何回回せばよいか」の合計がそのまま最少タップ数です。だから生成器は最少タップ数を<em>推定</em>するのではなく、<strong>指定</strong>できます。目標値を決めて、その分だけ逆向きに回せばよいのです。</p>
+        <p>そして、その指定が正しかったかを<strong>独立にもう一度確かめます。</strong>崩した盤面を幅優先探索で最初から解き直し、得られた最短の長さが指定した値と違えば、その候補を捨てます。生成器にバグがあれば、ここで捕まります。</p>
+        <h2>ほとんどは捨てられる</h2>
+        <p>証明を通っても、面白くなければ意味がありません。そこで品質のゲートをさらに重ねます。簡単すぎる盤面、最初から解けている盤面、結晶が足りない盤面、光が一度も曲がらない盤面、その章で教えたい現象（分散、混色）が実際には起きない盤面を、すべて落とします。</p>
+        <p>通過率は低いです。ピースが増える後半の章では、光が通る空きマスが貴重になり、結晶の配置が試行のほとんどを食いつぶします。<strong>第6章の45面を埋めるのに、百万回規模の試行がかかります。</strong>リリース準備のときに一度だけ回すスクリプトなので、時間より結果が大事です。</p>
+        <p>どのゲートが候補をどれだけ落としたかは集計して出力します。章の設定を調整する根拠が、それしかないからです。</p>
+        <h2>出荷物でもう一度証明する</h2>
+        <p>生成器が正しく動いたことと、<strong>実際に出ていったファイルが正しいこと</strong>は別の事実です。そこで同じ検査を最終的なレベルデータに対してもう一度行います。コミットのたびに、240面すべてについて3つを確かめます。解けるか、ソルバーが出した手順どおりにタップすると本当にクリアになるか、そして解がちょうどひとつか。</p>
+        <p>このテストがなかったせいで、一度事故が起きました。光線を吸収ピースの手前で少し早めに切る<em>描画</em>の改善が、光のセグメントの端点を整数でない値にしたのですが、生成器のゲートは端点が整数かどうかで「光がここに届いたか」を判定していました。その瞬間から、壁のあるレベルはすべて落とされるようになりました。それでもテストは全部グリーンでした。<strong>コミット済みの成果物だけを検証し、生成ルールは検証していなかったからです。</strong></p>
+        <p>いまは到達の判定を端点の座標ではなく<strong>位置と進行方向</strong>で行っています。描画が光線をどれだけ短く切っても、結果は変わりません。</p>
+        <h2>結果</h2>
+        <p>6つの章で240面です。平均の最少タップ数は、章ごとに単調に増えています。</p>
+        <div class="table-wrap" tabindex="0"><table>
+          <thead><tr><th scope="col">章</th><th scope="col">面数</th><th scope="col">最少タップ数</th><th scope="col">平均</th></tr></thead>
+          <tbody><tr><td>I 反射</td><td>14</td><td>1–4</td><td>2.6</td></tr><tr><td>II 分割</td><td>32</td><td>1–6</td><td>3.7</td></tr><tr><td>III 分散</td><td>44</td><td>1–8</td><td>5.1</td></tr><tr><td>IV 混色</td><td>52</td><td>1–8</td><td>5.7</td></tr><tr><td>V フィルター</td><td>53</td><td>1–11</td><td>7.2</td></tr><tr><td>VI 収束</td><td>45</td><td>2–11</td><td>8.3</td></tr></tbody>
+        </table></div>
+        <p>プレイヤーにとって、この話が意味することはひとつです。<strong>つまずいたら、必ず理由があります。</strong>運で解ける盤面はなく、表示されたタップ数は実際に到達できる値です。解けない盤面があるなら、それはバグではなく、まだ見えていない論理です。</p>
+        </div>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/ja/learn/">学ぶ</a></li><li><a href="/ja/worksheets/">学習プリント</a></li><li><a href="/ja/daily/">今日のパズル</a></li><li><a href="/ja/play/">遊んでみる</a></li><li><a href="https://apps.apple.com/kr/app/id6803019903?pt=125735609&ct=site-ja-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-ja-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="読みもの">
+            <h2>読みもの</h2>
+            <ul><li><a href="/ja/optics/">パズルで学ぶ光のしくみ：PRISMの7つの章と本物の光学</a></li><li><a href="/ja/teach-reflection/">光の反射 20分の授業案</a></li><li><a href="/ja/proven-unique/">パズルの盤面を手で作りませんでした</a></li><li><a href="/ja/light-beam-games/">Lazorsに似たゲーム</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/ja/about/">A Driven について</a></li><li><a href="/ja/support.html">サポート・お問い合わせ</a></li><li><a href="/ja/privacy.html">プライバシーポリシー</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="A Driven のファミリーサイト">
+          <h2>A Driven のファミリーサイト</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(韓国語のみ)</span><span class="family__desc">子どもに合わせた計算プリントを毎回新しく作る無料サービス（小1〜6）</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(韓国語のみ)</span><span class="family__desc">会員登録なしですぐ使える、かんたんな習慣スタンプアプリ</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/ja?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">韓国の寺院マップ・チェックイン・巡礼</span><span class="family__host">templo.kr</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">会社サイト：利用者が自ら提供するデータでマーケティングを支援</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="会社情報">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>代表者</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>事業者登録番号</dt><dd>150-87-01606</dd></div><div><dt>通信販売業申告番号</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>所在地</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>電話</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>お問い合わせ</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="認証"><li>メインビズ認証（経営革新型中小企業、韓国）</li><li>イノビズ認証（技術革新型中小企業、韓国）</li><li>ISO 9001:2015認証（品質マネジメントシステム）</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 認証番号 QSC6320・韓国国際規格認証院（KIC）・有効期間 2026年11月2日〜2029年11月1日・範囲：AIソリューションおよびマーケティングアプリケーションの開発とサービス</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

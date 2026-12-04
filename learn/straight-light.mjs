@@ -1,0 +1,452 @@
+/**
+ * 개념 페이지 8 「빛의 직진과 그림자」(`/learn/straight-light/`)의 한·영 문구. 게임에 챕터가 없는
+ * 교과 개념(OPTICS-SITE.md 3절 「게임에 없지만 교과에 있는 개념」)의 첫 페이지다. 틀은 다른 개념
+ * 페이지와 같고, 게임 챕터 이름은 없어서 `chapter: null`이다.
+ *
+ * ## 게임과 닿는 곳 (prism 저장소, v1.6 브랜치)
+ * - `src/engine/beam.ts`: 빛은 칸을 따라 한 방향으로 곧게 나아가고, 조각(거울·반투명 거울·프리즘 등)을
+ *   만나기 전까지 방향이 바뀌지 않는다. 벽·결정·광원에 닿으면 흡수되어 끝난다.
+ * - 게임에는 그림자가 없다. 벽 뒤가 어두워지는 것이 아니라, 빛이 거기서 끝날 뿐이다.
+ *   게임이 그림자를 다룬다고 쓰지 않는다.
+ *
+ * ## 물리 (교과서 수준에서 확인한 것만)
+ * - 균일한 매질(공기)에서 빛은 직진한다. 불투명한 물체가 가로막으면 그 뒤에 빛이 닿지 않는 어두운 영역이
+ *   생긴다(그림자). 점광원에 가까운 작은 광원은 경계가 또렷한 그림자를, 큰 광원은 가장자리가 흐린 그림자
+ *   (본그림자와 반그림자)를 만든다.
+ * - 광원과 물체 사이가 가까울수록 같은 물체의 그림자는 커진다(광원-물체 거리 d, 광원-벽 거리 D이면 점광원에서
+ *   그림자 크기 = 물체 크기 × D / d).
+ * - 일식은 달의 그림자가 지구에 드리우는 것, 월식은 지구의 그림자 속으로 달이 들어가는 것.
+ *
+ * ## 교육과정 (prism `docs/WORKSHEETS.md` 4절 표)
+ * - 한국 2022 개정 초5~6 [6과02-02]. NGSS 1-PS4-3, 4-PS4-2. 영국 Y3, Y6 Light. 표에 있는 것만 썼고,
+ *   성취기준 문장은 인용하지 않았다.
+ *
+ * ## 쓰지 않은 것
+ * - 가격, 스토어 배지, 「계정」, 게임이 그림자·굴절을 다룬다는 말. 굴절은 이 페이지에서 다루지 않는다.
+ * - 2026-12-04: 일본어·중국어(간체)를 더했다. 한국어와 같은 절·실험 단계·문단·안전·확인 문제 3개·「게임과 다른 점」 4개로
+ *   줄이지 않았다. 교육과정만 일본 学習指導要領(小3「光と音の性質」 日光の直進, 小3「太陽と地面の様子」 かげ, 中1「光と音」)과
+ *   중국 课程标准(小学科学 「光」 光沿直线传播·影子, 初中物理 八年级「光现象」 光的直线传播)에 「つながります」「对应」 수준으로 이었다.
+ * - 2026-12-04: 스페인어·프랑스어를 더했다. 한국어와 같은 절·실험 단계·안전·확인 문제 3개·「게임과 다른 점」 4개로
+ *   줄이지 않았고, 게임에 그림자가 없다는 말도 그대로 옮겼다. 교육과정은 스페인 LOMLOE(초등 Conocimiento del Medio의
+ *   빛의 직진·그림자, ESO Física y Química)와 프랑스(cycle 2 « Questionner le monde », cycle 3 « Sciences et technologie »의
+ *   propagation rectiligne·ombres, cycle 4 « Des signaux pour observer et communiquer »)에 「se relaciona con」「en lien avec」
+ *   수준으로 이었다. 그림 블록은 한국어에 없어서 넣지 않았다.
+ */
+export default {
+  slug: 'straight-light',
+  order: 8,
+  chapter: null,
+  date: '2026-12-04',
+  updated: '2026-12-04',
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
+  worksheet: null,
+  text: {
+    ko: {
+      title: '빛의 직진과 그림자',
+      seoTitle: '빛의 직진과 그림자: 그림자는 왜 생기고 어떻게 커질까 | PRISM',
+      subtitle: '손전등과 손 그림자 실험 · 교과 개념',
+      desc: '빛은 왜 곧게 나아갈까요? 구멍 뚫린 카드 세 장과 손전등 실험으로 빛의 직진을 확인하고, 그림자가 생기는 까닭과 그림자 크기가 달라지는 이유를 초등학생도 이해하도록 설명합니다.',
+      definition: '빛의 직진은 빛이 공기처럼 한결같은 물질 속에서 꺾이지 않고 곧은 선으로 나아가는 성질이고, 빛이 불투명한 물체에 가로막히면 그 뒤에 그 광원의 빛이 닿지 않는 어두운 부분인 그림자가 생깁니다.',
+      level: '초등 5~6학년',
+      minutes: '15분',
+      materials: '손전등 1개, 같은 크기의 골판지나 검은 종이 3장(세 장을 겹쳐 연필 끝으로 한 번에 같은 높이에 작은 구멍을 뚫습니다), 점토 또는 클립, 실 한 가닥, 흰 벽이나 흰 종이, 손이나 장난감 같은 물체, 자, 어두운 방.',
+      curriculum: '2022 개정 과학과 교육과정. 초등 5~6학년 「빛의 성질」에서 빛이 직진하는 현상을 관찰합니다([6과02-02]). 미국 NGSS 1-PS4-3(물체가 빛을 막는 일)과 4-PS4-2(빛과 보는 것), 영국(잉글랜드) 초등 3학년과 6학년 Light 단원에서도 빛과 그림자를 다룹니다.',
+      body: [
+        ['h2', '작은 실험'],
+        ['p', '두 가지를 해 봅니다. 먼저 빛이 곧게 가는지 확인하고, 다음에 그림자가 어떻게 달라지는지 봅니다.'],
+        ['h3', '1. 구멍이 한 줄로 서야 빛이 지나간다'],
+        ['ol', [
+          '골판지나 검은 종이 세 장을 겹쳐 연필 끝으로 가운데에 구멍을 뚫으면 같은 높이에 뚫립니다. 점토로 책상 위에 세우고 구멍이 한 줄이 되도록 맞춥니다. 구멍에 실을 꿰어 팽팽하게 당기면 한 줄이 되었는지 알 수 있고, 확인한 뒤에는 실을 뺍니다. 세 번째 종이 뒤에는 흰 종이(스크린)를 세웁니다.',
+          '방을 어둡게 하고, 손전등을 구멍들이 이루는 한 줄 위에서 첫 번째 종이 구멍 가까이에 대고 비춥니다. 스크린에 작고 흐린 빛점이 생기는지 봅니다.',
+          '가운데 종이를 구멍 하나의 너비보다 더 크게 옆으로 옮겨 구멍이 한 줄에서 벗어나게 한 뒤 다시 비춥니다. 스크린에 빛점이 남아 있는지 봅니다.',
+        ]],
+        ['h3', '2. 그림자의 크기와 모양'],
+        ['ol', [
+          '어두운 방에서 손전등을 흰 벽 쪽으로 비춥니다. 손전등과 벽 사이에 한 손을 펴서 들고 벽에 생긴 그림자를 봅니다.',
+          '손을 손전등 쪽으로 가까이 가져갔다가 벽 쪽으로 멀리 가져갑니다. 그림자의 크기와 가장자리가 어떻게 달라지는지 봅니다.',
+          '손으로 새나 토끼 모양을 만들어 그림자로 맞혀 봅니다.',
+        ]],
+        ['note', '<strong>안전</strong>: 손전등 빛을 사람의 눈에 직접 비추지 않습니다. 구멍을 뚫을 때는 구멍은 어른이 뾰족한 연필 끝이나 구멍 펀치로 뚫고, 레이저 포인터는 쓰지 않습니다. 일식 때도 태양을 맨눈이나 보호 장치 없이 보지 않습니다.'],
+
+        ['h2', '무슨 일이 일어났나'],
+        ['p', '첫 번째 실험에서 구멍이 한 줄로 서 있을 때만 스크린에 빛이 닿았습니다. 가운데 구멍을 옆으로 크게 옮기자 빛이 막혔습니다. 빛이 구멍을 따라 휘어서 가지 않고 <strong>곧은 선</strong>으로 나아갔기 때문입니다. 이것이 <strong>빛의 직진</strong>입니다. 공기처럼 어디나 같은 물질 속에서 빛은 곧게 나아갑니다.'],
+        ['p', '두 번째 실험의 그림자도 같은 까닭으로 생깁니다. 손전등에서 나온 빛은 곧게 나아가다가 손에 가로막힙니다. 손을 뚫고 지나가는 빛은 없으므로, 손 뒤쪽 벽에는 빛이 닿지 않는 어두운 부분이 생깁니다. 이것이 <strong>그림자</strong>입니다. 그림자는 새로 생긴 무언가가 아니라 빛이 닿지 않은 자리입니다.'],
+        ['p', '손을 손전등에 가까이 가져가면 그림자가 커집니다. 손전등을 점으로 본다면, 그 한 점에서 퍼져 나온 빛이 손의 가장자리를 스치고 계속 곧게 가기 때문에, 손이 광원에 가까울수록 그 가장자리를 지난 빛이 더 넓게 벌어져 벽에 닿기 때문입니다. 손을 벽에 붙이면 그림자는 손과 거의 같은 크기가 되고 가장자리도 더 또렷해집니다.'],
+        ['p', '그림자의 가장자리는 광원이 클수록 흐려집니다. 작은 LED 한 개처럼 점에 가까운 광원은 또렷한 그림자를, 넓은 형광등이나 구름 낀 하늘은 가장자리가 흐린 그림자를 만듭니다. 큰 광원은 물체의 가장자리를 여러 방향에서 비추므로, 완전히 어두운 부분 둘레에 빛이 일부만 가려진 어슴푸레한 부분이 생깁니다.'],
+        ['h3', '그림자와 일식, 월식'],
+        ['p', '달이 태양과 지구 사이에 들어와 달의 그림자가 지구의 일부에 닿는 것이 일식입니다. 지구의 그림자 속으로 달이 들어가는 것이 월식입니다. 우주의 그림자도 손 그림자와 같은 원리입니다.'],
+
+        ['h2', '빛의 직진은 어디에 쓰일까'],
+        ['ul', [
+          '<strong>구름 사이로 내리는 빛줄기</strong>: 햇빛이 공기 중의 먼지와 물방울에 흩어져 곧은 줄로 보이고, 줄 사이의 어두운 부분은 구름의 그림자입니다.',
+          '<strong>해시계</strong>: 지구가 자전해서 해가 움직이는 것처럼 보이면 막대의 그림자 방향과 길이가 달라지는 것을 이용합니다.',
+          '<strong>일직선 맞추기</strong>: 목수가 나무판이 휘었는지 한쪽 눈으로 끝에서 끝까지 들여다보며 살피는 것도 빛이 곧게 온다는 성질을 이용한 것입니다.',
+        ]],
+
+        ['h2', '게임 속 장면'],
+        ['p', 'A Driven의 빛 퍼즐 PRISM에서 빛줄기는 칸을 따라 한 방향으로 곧게 나아갑니다. 거울이나 프리즘 같은 조각을 만나기 전까지는 스스로 꺾이지 않고, 거울처럼 돌릴 수 있는 조각을 탭해야 빛이 가는 길이 바뀝니다. 빛이 벽이나 결정, 광원에 닿으면 거기서 끝납니다.'],
+        ['p', '게임에는 그림자가 없습니다. 벽 뒤쪽이 어두워지는 것이 아니라 빛이 벽에서 그치는 것뿐입니다. 하지만 「빛은 곧게 가고, 막히면 거기서 끝난다」는 생각이 있으면 퍼즐 판을 읽기 쉬워집니다. 광원에서 시작해 빛이 어디까지 곧게 가는지 눈으로 따라가 보세요. <a href="/learn/reflection/">반사</a> 페이지에서 이어서 거울로 빛의 길을 꺾어 보고, <a href="/daily/">오늘의 빛 퍼즐</a>도 풀어 보세요.'],
+      ],
+      check: [
+        {
+          q: '구멍 뚫린 카드 세 장에서 가운데 카드를 옆으로 크게 옮기면 왜 스크린에 빛이 닿지 않을까요?',
+          a: '빛은 곧은 선으로 나아가서 구멍을 따라 휘어 가지 못합니다. 구멍이 한 줄에서 벗어나면 빛이 가운데 카드에 가로막힙니다.',
+        },
+        {
+          q: '그림자는 왜 생길까요?',
+          a: '빛이 곧게 나아가다가 불투명한 물체에 가로막히면 그 뒤쪽에는 빛이 닿지 않습니다. 빛이 닿지 않는 그 부분이 그림자입니다.',
+        },
+        {
+          q: '손을 손전등 쪽으로 가까이 가져가면 벽의 그림자는 어떻게 될까요?',
+          a: '그림자가 커집니다. 손이 광원에 가까울수록 손의 가장자리를 지나 곧게 가는 빛이 더 넓게 퍼져서 벽에 닿기 때문입니다.',
+        },
+      ],
+      differs: [
+        '게임에서 빛은 칸을 따라 위, 아래, 왼쪽, 오른쪽으로만 나아갑니다. 실제 전구나 손전등의 빛은 모든 방향으로 퍼져 나갑니다.',
+        '게임의 빛줄기 하나는 한 방향의 선이고 물리적인 폭이나 세기는 계산하지 않습니다. 실제 빛은 퍼지면서 점점 약해집니다.',
+        '게임에는 그림자가 없습니다. 벽이나 결정에 닿은 빛이 그 자리에서 끝날 뿐, 그 뒤쪽이 어두워지는 장면은 그리지 않습니다.',
+        '실제 빛도 늘 곧게만 가지는 않습니다. 공기에서 물로 들어갈 때처럼 지나가는 물질이 바뀌는 곳에서는 꺾이는데(굴절), 게임은 이렇게 꺾이는 것을 계산하지는 않습니다.',
+      ],
+    },
+
+    en: {
+      title: 'Light travels in straight lines',
+      seoTitle: 'Why Light Travels in Straight Lines and How Shadows Form | PRISM',
+      subtitle: 'A flashlight and hand-shadow experiment · science concept',
+      desc: 'Why does light travel in a straight line? A three-card flashlight experiment shows straight-line travel, and a hand shadow shows why shadows form and why they grow or blur. Explained for ages 10 to 12.',
+      definition: 'Light travels in straight lines through a uniform material such as air, and when an opaque object blocks the light, the dark area behind it that light from that source cannot reach is called a shadow.',
+      level: 'Ages 10 to 12',
+      minutes: '15 minutes',
+      materials: 'One flashlight (torch), three same-size pieces of corrugated card or black paper (stack them and poke one small hole through all three with a pencil tip so the holes sit at the same height), modeling clay or clips to stand them up, a piece of thread, a white wall or sheet of white paper, a hand or a toy as the object, a ruler, and a dark room.',
+      curriculum: 'This matches the Korean 2022 science curriculum for grades 5 to 6 ([6과02-02]), US NGSS 1-PS4-3 (objects blocking light) and 4-PS4-2 (light and seeing), and the England National Curriculum Year 3 and Year 6 Light units, which all cover light and shadows.',
+      body: [
+        ['h2', 'A small experiment'],
+        ['p', 'There are two parts. First check that light goes in a straight line, then see how a shadow changes.'],
+        ['h3', '1. Light only gets through when the holes line up'],
+        ['ol', [
+          'Stack the three cards and poke a hole through the middle of all of them with a pencil tip, so the holes are at the same height. Stand them on a desk with clay and line the holes up. Threading a piece of thread through them and pulling it tight shows whether they are in one line; take the thread out afterward. Stand a sheet of white paper (the screen) behind the third card.',
+          'Darken the room. Hold the flashlight on the line the holes make, close to the hole in the first card, and switch it on. See whether a small, dim spot of light appears on the screen.',
+          'Slide the middle card sideways by more than the width of one hole so its hole is out of line, and shine the light again. See whether the spot on the screen is still there.',
+        ]],
+        ['h3', '2. The size and look of a shadow'],
+        ['ol', [
+          'In a dark room, shine the flashlight at a white wall. Hold up one open hand between the flashlight and the wall and look at the shadow on the wall.',
+          'Move your hand close to the flashlight, then far away toward the wall. See how the size and edge of the shadow change.',
+          'Make a bird or a rabbit with your hand and let a friend guess it from the shadow.',
+        ]],
+        ['note', '<strong>Safety</strong>: do not shine a flashlight into anyone’s eyes. An adult should make the holes with a sharp pencil tip or a hole punch, and do not use a laser pointer. Never look at the Sun during an eclipse without proper eye protection.'],
+
+        ['h2', 'What happened'],
+        ['p', 'In the first experiment, light reached the screen only when all three holes were in a line. When the middle hole moved well aside, the light was blocked. Light did not bend to follow the holes. It went along a <strong>straight line</strong>. This is the <strong>straight-line travel of light</strong>. In a material that is the same all the way through, such as air, light goes straight.'],
+        ['p', 'The hand shadow in the second experiment forms for the same reason. Light from the flashlight goes straight until your hand blocks it. No light passes through the hand, so the wall behind it has a dark area that light does not reach. That dark area is the <strong>shadow</strong>. A shadow is not something new that appears. It is the place the light never gets to.'],
+        ['p', 'The shadow grows when your hand moves toward the flashlight. If you treat the flashlight as a single point, light spreads out from it and keeps going straight past the edge of your hand, so the closer your hand is to the source, the wider that light has spread by the time it reaches the wall. With your hand almost touching the wall, the shadow is about the same size as your hand, and its edge is sharper.'],
+        ['p', 'The edge of a shadow gets blurrier the bigger the light source is. A near-point source such as one small LED makes a sharp shadow, while a wide fluorescent tube or a cloudy sky makes a soft-edged one. A large source lights the edge of an object from many directions, so around the fully dark part there is a dim ring where only part of the light is blocked.'],
+        ['h3', 'Shadows in space: eclipses'],
+        ['p', 'A solar eclipse happens when the Moon moves between the Sun and Earth and its shadow falls on part of Earth. A lunar eclipse happens when the Moon moves into Earth’s shadow. Shadows in space work the same way as the shadow of your hand.'],
+
+        ['h2', 'Where straight-line travel shows up'],
+        ['ul', [
+          '<strong>Sunbeams through clouds</strong>: sunlight scatters off dust and water droplets, so the straight paths of the light show up as lines, with the darker gaps between them being the shadows of clouds.',
+          '<strong>Sundials</strong>: as Earth turns and the Sun seems to move, the shadow of the pointer changes direction and length.',
+          '<strong>Sighting along an edge</strong>: a carpenter checks whether a board is straight by looking along it with one eye, trusting that light comes in straight.',
+        ]],
+
+        ['h2', 'A scene in the game'],
+        ['p', 'In the light puzzle PRISM by A Driven, a beam moves along the cells in one direction and goes straight until it meets a piece such as a mirror or a prism. A beam never turns by itself. You tap a turnable piece such as a mirror to change where the light goes, and a beam that hits a wall, a crystal or a light source ends there.'],
+        ['p', 'The game has no shadows. The area behind a wall does not get darker. The light just stops at the wall. Still, the idea that light goes straight and ends where it is blocked makes the boards easier to read. Start at a light source and follow with your eyes how far the beam goes in a straight line. Then continue to the <a href="/learn/reflection/">reflection</a> page to bend a beam with a mirror, and try <a href="/daily/">today’s light puzzles</a>.'],
+      ],
+      check: [
+        {
+          q: 'In the three-card experiment, why does light stop reaching the screen when you slide the middle card well aside?',
+          a: 'Light travels in a straight line, so it cannot bend to follow the holes. When the holes are no longer in a line, the middle card blocks the light.',
+        },
+        {
+          q: 'Why does a shadow form?',
+          a: 'Light goes straight until an opaque object blocks it, and no light reaches the area behind the object. That area the light does not reach is the shadow.',
+        },
+        {
+          q: 'What happens to the shadow on the wall when you bring your hand closer to the flashlight?',
+          a: 'The shadow gets bigger. The closer your hand is to the light source, the wider the light passing the edge of your hand has spread by the time it reaches the wall.',
+        },
+      ],
+      differs: [
+        'In the game, light moves along the cells only up, down, left or right. Real light from a bulb or flashlight spreads out in every direction.',
+        'One beam in the game is a line in a single direction, with no physical width or strength calculated. Real light spreads out and gets weaker as it goes.',
+        'The game has no shadows. Light that hits a wall or a crystal simply ends there, and the area behind it is not drawn as darker.',
+        'Real light does not always go straight. It bends where it passes from one material into another, as from air into water (refraction), and the game does not calculate that kind of bending.',
+      ],
+    },
+
+    ja: {
+      title: '光の直進とかげ',
+      seoTitle: '光の直進とかげ：かげはなぜできて、どうして大きさが変わるの？ | PRISM',
+      subtitle: '懐中電灯と手かげの実験 · 理科の考え方',
+      desc: '光はなぜまっすぐ進むのでしょう？穴をあけたカード3枚と懐中電灯の実験で光の直進を確かめ、かげができるわけと、かげの大きさが変わるわけを小学生にもわかるように説明します。',
+      definition: '光の直進とは、光が空気のように一様な物質の中を、曲がらずにまっすぐな線で進む性質で、光が不透明な物にさえぎられると、その後ろにその光源の光が届かない暗い部分、つまりかげができます。',
+      level: '小学校3年〜中学生',
+      minutes: '15分',
+      materials: '懐中電灯1個、同じ大きさの段ボールか黒い紙3枚（3枚を重ねて、えんぴつの先で一度に同じ高さに小さな穴をあけます）、ねんどかクリップ、糸1本、白いかべか白い紙、手やおもちゃなどの物、定規、暗い部屋。',
+      curriculum: '小学校学習指導要領の第3学年「光と音の性質」では、日光は直進することを調べます。かげのでき方や、かげが太陽の反対がわにできることは、同じ第3学年の「太陽と地面の様子」でも扱います。中学校第1学年「光と音」では、光の進み方を光の道すじ（光線）で表し、物体が見えるしくみや光の反射・屈折を学びます。このページの実験とかげの説明は、これらの内容につながります。',
+      body: [
+        ['h2', '小さな実験'],
+        ['p', '2つのことをやってみます。まず光がまっすぐ進むかを確かめ、次にかげがどのように変わるかを見ます。'],
+        ['h3', '1. 穴が一列にならんだときだけ光が通る'],
+        ['ol', [
+          '段ボールか黒い紙3枚を重ねて、えんぴつの先でまん中に穴をあけると、同じ高さに穴があきます。ねんどで机の上に立て、穴が一列になるようにそろえます。穴に糸を通してぴんと引くと一列になったかがわかります。確かめたら糸はぬきます。3枚目の紙の後ろには白い紙（スクリーン）を立てます。',
+          '部屋を暗くし、懐中電灯を穴がつくる一列の線の上で、1枚目の紙の穴の近くに当てて照らします。スクリーンに小さくてうすい光の点ができるか見ます。',
+          'まん中の紙を、穴1つの幅より大きく横へずらして、穴が一列からはずれるようにしてから、もう一度照らします。スクリーンに光の点が残っているか見ます。',
+        ]],
+        ['h3', '2. かげの大きさと形'],
+        ['ol', [
+          '暗い部屋で、懐中電灯を白いかべのほうへ向けて照らします。懐中電灯とかべのあいだで片手を広げてかざし、かべにできたかげを見ます。',
+          '手を懐中電灯のほうへ近づけたり、かべのほうへ遠ざけたりします。かげの大きさとふちがどう変わるか見ます。',
+          '手で鳥やウサギの形をつくって、かげを見て当てっこをします。',
+        ]],
+        ['note', '<strong>安全</strong>：懐中電灯の光を人の目に直接向けません。穴は大人がとがったえんぴつの先か穴あけパンチであけ、レーザーポインターは使いません。日食のときも、太陽を目で直接見たり、専用の道具なしで見たりしません。'],
+
+        ['h2', '何が起きたのか'],
+        ['p', '1つ目の実験では、穴が一列にならんでいるときだけスクリーンに光が届きました。まん中の穴を横へ大きくずらすと光はさえぎられました。光が穴にそって曲がって進むのではなく、<strong>まっすぐな線</strong>で進んだからです。これが<strong>光の直進</strong>です。空気のようにどこも同じ物質の中では、光はまっすぐ進みます。'],
+        ['p', '2つ目の実験のかげも、同じわけでできます。懐中電灯から出た光はまっすぐ進み、手にさえぎられます。手を通りぬける光はないので、手の後ろのかべには光が届かない暗い部分ができます。これが<strong>かげ</strong>です。かげは新しく生まれた何かではなく、光が届かなかった場所です。'],
+        ['p', '手を懐中電灯に近づけると、かげは大きくなります。懐中電灯を1つの点と考えると、その点から広がって出た光は手のふちをかすめてそのまままっすぐ進みます。そのため、手が光源に近いほど、ふちを通った光が大きく広がってかべに届くのです。手をかべにつけると、かげは手とほとんど同じ大きさになり、ふちもはっきりします。'],
+        ['p', 'かげのふちは、光源が大きいほどぼやけます。小さなLED1個のように点に近い光源ははっきりしたかげを、広い蛍光灯やくもり空はふちのぼやけたかげをつくります。大きな光源は物のふちをいろいろな方向から照らすので、まっ暗な部分のまわりに、光の一部だけがさえぎられたうす暗い部分ができます。'],
+        ['h3', 'かげと日食、月食'],
+        ['p', '月が太陽と地球のあいだに入り、月のかげが地球の一部に落ちるのが日食です。地球のかげの中に月が入るのが月食です。宇宙のかげも、手のかげと同じしくみです。'],
+
+        ['h2', '光の直進はどこで役に立つ？'],
+        ['ul', [
+          '<strong>雲のすきまからさす光の筋</strong>：日光が空気中のちりや水のつぶで散らばって、まっすぐな筋に見えます。筋と筋のあいだの暗い部分は雲のかげです。',
+          '<strong>日時計</strong>：地球が自転して太陽が動いて見えると、棒のかげの向きと長さが変わることを利用します。',
+          '<strong>まっすぐかを見る</strong>：大工さんが板が曲がっていないかを、片目で端から端までのぞいて確かめるのも、光がまっすぐ届く性質を利用しています。',
+        ]],
+
+        ['h2', 'ゲームの中では'],
+        ['p', 'A Driven（エイドリブン）の光のパズルPRISMでは、光の筋はマスにそって一方向にまっすぐ進みます。鏡やプリズムなどのピースに出会うまでは自分から曲がることはなく、鏡のように回せるピースをタップすると光の進む道が変わります。光がかべや結晶、光源に当たると、そこで終わります。'],
+        ['p', 'ゲームにはかげがありません。かべの後ろが暗くなるのではなく、光がかべで止まるだけです。それでも「光はまっすぐ進み、さえぎられるとそこで終わる」と考えると、盤面が読みやすくなります。光源から始めて、光がどこまでまっすぐ進むかを目で追ってみましょう。続けて<a href="/ja/learn/reflection/">光の反射</a>のページで鏡を使って光の道を曲げてみたり、<a href="/ja/daily/">今日の光のパズル</a>を解いてみたりしてください。'],
+      ],
+      check: [
+        {
+          q: '穴をあけたカード3枚で、まん中のカードを横へ大きくずらすと、なぜスクリーンに光が届かなくなるのでしょう？',
+          a: '光はまっすぐな線で進むので、穴にそって曲がって進むことはできません。穴が一列からはずれると、光はまん中のカードにさえぎられます。',
+        },
+        {
+          q: 'かげはなぜできるのでしょう？',
+          a: '光はまっすぐ進み、不透明な物にさえぎられると、その後ろには光が届きません。光が届かないその部分がかげです。',
+        },
+        {
+          q: '手を懐中電灯のほうへ近づけると、かべのかげはどうなるでしょう？',
+          a: 'かげは大きくなります。手が光源に近いほど、手のふちを通ってまっすぐ進む光が大きく広がってかべに届くからです。',
+        },
+      ],
+      differs: [
+        'ゲームでは、光はマスにそって上・下・左・右にしか進みません。本物の電球や懐中電灯の光は、あらゆる方向へ広がっていきます。',
+        'ゲームの光の筋1本は一方向の線で、物理的な太さや強さは計算しません。本物の光は広がりながらだんだん弱くなります。',
+        'ゲームにはかげがありません。かべや結晶に当たった光がそこで終わるだけで、その後ろが暗くなる様子はえがきません。',
+        '本物の光もいつもまっすぐ進むとはかぎりません。空気から水に入るときのように、通る物質が変わるところでは曲がります（屈折）が、ゲームはこのように曲がることは計算しません。',
+      ],
+    },
+
+    'zh-Hans': {
+      title: '光的直线传播与影子',
+      seoTitle: '光沿直线传播与影子：影子是怎样形成的，为什么会变大变小 | PRISM',
+      subtitle: '手电筒和手影实验 · 科学概念',
+      desc: '光为什么沿直线传播？用三张打孔卡片和手电筒做实验，验证光沿直线传播，再讲清影子是怎样形成的、影子的大小为什么会变化，小学生也能看懂。',
+      definition: '光的直线传播是指光在空气这样均匀的物质中不拐弯、沿直线前进的性质；光被不透明的物体挡住时，物体后面这个光源的光照不到的暗区就是影子。',
+      level: '小学中高年级 · 初中',
+      minutes: '15 分钟',
+      materials: '手电筒 1 个，大小相同的瓦楞纸板或黑纸 3 张（三张叠在一起，用铅笔尖一次在同样的高度扎一个小孔），橡皮泥或夹子，线 1 根，白墙或白纸，手或玩具等物体，尺子，一个暗的房间。',
+      curriculum: '对应义务教育科学课程标准中小学阶段“光”的内容：观察光沿直线传播的现象，知道光被物体挡住会形成影子，影子的大小和方向会随光源位置变化。初中物理八年级“光现象”中的“光的直线传播”一节学习光在同种均匀介质中沿直线传播，用光线表示光的传播路径，并用它解释影子、日食和月食等现象。本页的实验和关于影子的说明对应这些内容。',
+      body: [
+        ['h2', '一个小实验'],
+        ['p', '做两件事。先确认光是不是沿直线传播，再看影子会怎样变化。'],
+        ['h3', '1. 小孔排成一条直线，光才能通过'],
+        ['ol', [
+          '把三张瓦楞纸板或黑纸叠在一起，用铅笔尖在中间扎一个孔，三个孔就在同样的高度。用橡皮泥把它们立在桌上，让三个孔排成一条直线。把线穿过小孔再拉紧，就能知道是否排成了一条直线，确认后把线抽出来。在第三张纸后面立一张白纸当光屏。',
+          '把房间调暗，把手电筒放在小孔连成的那条直线上，贴近第一张纸的小孔照过去。看光屏上有没有出现一个又小又暗的光点。',
+          '把中间那张纸向旁边移动，移动的距离比一个孔的宽度大，让小孔离开那条直线，然后再照一次。看光屏上的光点还在不在。',
+        ]],
+        ['h3', '2. 影子的大小和样子'],
+        ['ol', [
+          '在暗的房间里，用手电筒照向白墙。在手电筒和墙之间张开一只手，看墙上出现的影子。',
+          '把手移近手电筒，再移远靠近墙。看影子的大小和边缘怎样变化。',
+          '用手摆出小鸟或兔子的样子，让同伴看影子猜一猜。',
+        ]],
+        ['note', '<strong>安全</strong>：不要把手电筒的光直接照向别人的眼睛。小孔由大人用尖铅笔或打孔器来扎，不要使用激光笔。发生日食时也不要用眼睛直接看太阳，没有专用的护目工具时不要观看。'],
+
+        ['h2', '发生了什么'],
+        ['p', '第一个实验中，只有三个小孔排成一条直线时，光才照到光屏上。把中间的小孔向旁边移开一大段，光就被挡住了。这是因为光不会顺着小孔拐弯，而是沿着<strong>直线</strong>前进。这就是<strong>光的直线传播</strong>。在空气这样处处相同的物质中，光沿直线传播。'],
+        ['p', '第二个实验中的影子也是同样的道理。手电筒发出的光沿直线前进，被手挡住了。没有光能穿过手，所以手后面的墙上出现了光照不到的暗区。这就是<strong>影子</strong>。影子不是新出现的什么东西，而是光没有照到的地方。'],
+        ['p', '手移近手电筒时，影子会变大。如果把手电筒看成一个点，从这一点向外散开的光擦过手的边缘后继续沿直线前进，所以手离光源越近，经过手边缘的光到达墙面时张开得越大。手贴近墙时，影子和手差不多大，边缘也更清楚。'],
+        ['p', '光源越大，影子的边缘越模糊。像一颗小 LED 这样接近一个点的光源，会形成边缘清楚的影子；宽大的日光灯或阴天的天空，会形成边缘模糊的影子。大光源从许多方向照到物体的边缘，所以在全黑的部分周围，会出现一圈只有一部分光被挡住的、半明半暗的区域。'],
+        ['h3', '影子与日食、月食'],
+        ['p', '月球运行到太阳和地球之间，月球的影子落到地球的一部分上，就是日食。月球进入地球的影子里，就是月食。宇宙中的影子和手影的道理是一样的。'],
+
+        ['h2', '光的直线传播用在哪里'],
+        ['ul', [
+          '<strong>从云缝里照下来的光束</strong>：阳光被空气中的灰尘和小水滴散射，看起来是一条条直线，光束之间较暗的部分是云的影子。',
+          '<strong>日晷</strong>：地球自转，太阳看起来在移动，日晷上指针影子的方向和长短也随之变化，人们利用这一点来计时。',
+          '<strong>检查是否笔直</strong>：木匠闭上一只眼，从木板的一头看到另一头，检查木板有没有弯，也是利用了光沿直线传来的性质。',
+        ]],
+
+        ['h2', '游戏里的场景'],
+        ['p', '在 A Driven 的光线解谜游戏 PRISM 里，光束沿着格子朝一个方向笔直前进。在遇到镜子、棱镜等零件之前，光不会自己拐弯；点击镜子这类可以转动的零件，光的路线才会改变。光照到墙、结晶或光源，就在那里结束。'],
+        ['p', '游戏里没有影子。墙后面并不会变暗，只是光在墙那里停下了。不过，记住“光沿直线前进，被挡住就在那里结束”，关卡就更容易看懂。从光源出发，用眼睛跟着光看它能笔直走到哪里。接着可以到<a href="/zh-Hans/learn/reflection/">光的反射</a>页面用镜子让光拐弯，也可以试试<a href="/zh-Hans/daily/">今日光线谜题</a>。'],
+      ],
+      check: [
+        {
+          q: '用三张打孔卡片做实验时，把中间的卡片向旁边移开一大段，为什么光就照不到光屏上了？',
+          a: '光沿直线传播，不能顺着小孔拐弯。小孔不在一条直线上时，光就被中间的卡片挡住了。',
+        },
+        {
+          q: '影子是怎样形成的？',
+          a: '光沿直线前进，被不透明的物体挡住后，物体后面就照不到光。光照不到的那部分就是影子。',
+        },
+        {
+          q: '把手移近手电筒，墙上的影子会怎样？',
+          a: '影子会变大。手离光源越近，经过手边缘沿直线前进的光到达墙面时散开得越大。',
+        },
+      ],
+      differs: [
+        '游戏里的光只沿格子向上、下、左、右传播。真实的灯泡或手电筒发出的光会向四面八方散开。',
+        '游戏里的一条光束是一个方向上的线，不计算它的实际宽度和强弱。真实的光在散开的过程中会逐渐变弱。',
+        '游戏里没有影子。照到墙或结晶上的光只是在那里结束，不会画出后面变暗的样子。',
+        '真实的光也不总是沿直线传播。光从空气进入水中时，在物质改变的地方会发生偏折（折射），游戏不计算这种偏折。',
+      ],
+    },
+
+    es: {
+      title: 'La propagación de la luz en línea recta y las sombras',
+      seoTitle: 'La luz viaja en línea recta: por qué se forman las sombras y cómo cambian de tamaño | PRISM',
+      subtitle: 'Experimento con una linterna y sombras con las manos · concepto de ciencias',
+      desc: '¿Por qué la luz avanza en línea recta? Con tres cartulinas agujereadas y una linterna compruebas que la luz se propaga en línea recta, y descubres por qué se forman las sombras y por qué cambia su tamaño, explicado para que lo entienda cualquier estudiante de primaria.',
+      definition: 'La propagación rectilínea de la luz es la propiedad por la que la luz avanza en línea recta, sin desviarse, dentro de un material uniforme como el aire; cuando un objeto opaco le corta el paso, detrás de él se forma una zona oscura a la que no llega la luz de esa fuente: la sombra.',
+      level: '5.º y 6.º de primaria',
+      minutes: '15 minutos',
+      materials: 'Una linterna, tres trozos iguales de cartón o de papel negro (ponlos uno encima de otro y haz con la punta de un lápiz un agujerito que los atraviese a los tres, así quedan a la misma altura), plastilina o pinzas, un trozo de hilo, una pared blanca o una hoja de papel blanco, un objeto como tu mano o un juguete, una regla y una habitación a oscuras.',
+      curriculum: 'Se relaciona con el currículo de la LOMLOE. En Educación Primaria, el área de Conocimiento del Medio Natural, Social y Cultural trata la luz y sus propiedades, entre ellas la propagación en línea recta y la formación de sombras; en el tercer ciclo (5.º y 6.º) se observan estos fenómenos con experimentos sencillos como los de esta página. En la ESO, la materia de Física y Química estudia la luz con más detalle, y el modelo del rayo de luz que avanza en línea recta sirve para explicar las sombras y los eclipses.',
+      body: [
+        ['h2', 'Un pequeño experimento'],
+        ['p', 'Vas a hacer dos cosas. Primero compruebas si la luz va en línea recta y después miras cómo cambia una sombra.'],
+        ['h3', '1. La luz solo pasa si los agujeros están en fila'],
+        ['ol', [
+          'Pon los tres trozos de cartón o papel negro uno encima de otro y haz un agujero en el centro con la punta de un lápiz: así los agujeros quedan a la misma altura. Ponlos de pie sobre la mesa con plastilina y colócalos de modo que los agujeros queden en fila. Si pasas un hilo por los agujeros y lo tensas, sabrás si están en línea recta; cuando lo compruebes, saca el hilo. Detrás del tercer cartón pon de pie una hoja de papel blanco (la pantalla).',
+          'Oscurece la habitación y coloca la linterna en la línea que forman los agujeros, pegada al agujero del primer cartón, y enciéndela. Mira si en la pantalla aparece un punto de luz pequeño y tenue.',
+          'Desplaza el cartón del medio hacia un lado, más de lo que mide un agujero, para que su agujero se salga de la fila, y vuelve a iluminar. Mira si el punto de luz sigue en la pantalla.',
+        ]],
+        ['h3', '2. El tamaño y la forma de la sombra'],
+        ['ol', [
+          'En una habitación a oscuras, apunta con la linterna a una pared blanca. Pon una mano abierta entre la linterna y la pared y mira la sombra que aparece en la pared.',
+          'Acerca la mano a la linterna y luego aléjala hacia la pared. Fíjate en cómo cambian el tamaño y el borde de la sombra.',
+          'Haz con las manos la forma de un pájaro o de un conejo y pide a alguien que adivine qué es mirando la sombra.',
+        ]],
+        ['note', '<strong>Seguridad</strong>: no apuntes nunca a los ojos de nadie con la linterna. Los agujeros debe hacerlos una persona adulta, con la punta afilada de un lápiz o con una perforadora, y no uses un puntero láser. Durante un eclipse, no mires nunca al Sol a simple vista ni sin una protección adecuada.'],
+
+        ['h2', '¿Qué ha pasado?'],
+        ['p', 'En el primer experimento, la luz solo llegó a la pantalla cuando los tres agujeros estaban en fila. Al mover mucho hacia un lado el agujero del medio, la luz quedó bloqueada. La luz no se curvó para seguir los agujeros: avanzó en <strong>línea recta</strong>. Esto es la <strong>propagación rectilínea de la luz</strong>. En un material que es igual en todas partes, como el aire, la luz va en línea recta.'],
+        ['p', 'La sombra del segundo experimento se forma por la misma razón. La luz de la linterna avanza en línea recta hasta que tu mano le corta el paso. Ninguna luz atraviesa la mano, así que en la pared, detrás de ella, queda una zona oscura a la que no llega la luz. Eso es la <strong>sombra</strong>. Una sombra no es algo nuevo que aparece: es el lugar al que no llega la luz.'],
+        ['p', 'Si acercas la mano a la linterna, la sombra se hace más grande. Si imaginas la linterna como un punto, la luz que sale de ese punto pasa rozando el borde de tu mano y sigue en línea recta; cuanto más cerca está la mano de la fuente de luz, más se ha abierto esa luz cuando llega a la pared. Si pones la mano pegada a la pared, la sombra tiene casi el mismo tamaño que la mano y su borde se ve más nítido.'],
+        ['p', 'El borde de la sombra es más borroso cuanto más grande es la fuente de luz. Una fuente casi puntual, como un solo LED pequeño, da una sombra nítida; un tubo fluorescente ancho o un cielo nublado dan sombras de borde difuso. Una fuente grande ilumina el borde del objeto desde muchas direcciones, así que alrededor de la parte totalmente oscura aparece una zona en penumbra donde solo se tapa una parte de la luz.'],
+        ['h3', 'Las sombras y los eclipses'],
+        ['p', 'Un eclipse de Sol ocurre cuando la Luna se pone entre el Sol y la Tierra y su sombra cae sobre una parte de la Tierra. Un eclipse de Luna ocurre cuando la Luna entra en la sombra de la Tierra. Las sombras del espacio funcionan igual que la sombra de tu mano.'],
+
+        ['h2', '¿Dónde se aprovecha la propagación en línea recta?'],
+        ['ul', [
+          '<strong>Los rayos de sol entre las nubes</strong>: la luz del sol se esparce en el polvo y las gotitas de agua del aire, así que su camino recto se ve como líneas, y las franjas oscuras entre ellas son las sombras de las nubes.',
+          '<strong>El reloj de sol</strong>: como la Tierra gira, el Sol parece moverse por el cielo, y la sombra del palo cambia de dirección y de longitud.',
+          '<strong>Comprobar si algo está recto</strong>: cuando un carpintero mira una tabla de punta a punta con un ojo para ver si está torcida, aprovecha que la luz le llega en línea recta.',
+        ]],
+
+        ['h2', 'En el juego'],
+        ['p', 'En PRISM, el puzle de luz de A Driven, el rayo avanza por las casillas en una sola dirección y en línea recta. No gira por sí solo hasta que se encuentra con una pieza como un espejo o un prisma; tienes que tocar una pieza que se pueda girar, como un espejo, para cambiar el camino de la luz. Cuando el rayo llega a una pared, a un cristal o a una fuente de luz, termina ahí.'],
+        ['p', 'En el juego no hay sombras. La zona detrás de una pared no se oscurece: la luz simplemente se detiene en la pared. Aun así, la idea de que «la luz va en línea recta y, si algo la bloquea, termina ahí» hace que los tableros sean más fáciles de leer. Empieza en una fuente de luz y sigue con la vista hasta dónde llega el rayo en línea recta. Después, en la página de la <a href="/es/learn/reflection/">reflexión</a>, desvía el camino de la luz con un espejo, y prueba también <a href="/es/daily/">los puzles de luz del día</a>.'],
+      ],
+      check: [
+        {
+          q: 'En el experimento de las tres cartulinas agujereadas, si desplazas mucho hacia un lado la del medio, ¿por qué deja de llegar luz a la pantalla?',
+          a: 'La luz avanza en línea recta y no puede curvarse para seguir los agujeros. Cuando los agujeros dejan de estar en fila, la cartulina del medio bloquea la luz.',
+        },
+        {
+          q: '¿Por qué se forma una sombra?',
+          a: 'La luz avanza en línea recta y, si un objeto opaco le corta el paso, no llega a la zona que queda detrás de él. Esa zona a la que no llega la luz es la sombra.',
+        },
+        {
+          q: 'Si acercas la mano a la linterna, ¿qué le pasa a la sombra de la pared?',
+          a: 'La sombra se hace más grande. Cuanto más cerca está la mano de la fuente de luz, más se abre la luz que pasa en línea recta por el borde de la mano antes de llegar a la pared.',
+        },
+      ],
+      differs: [
+        'En el juego, la luz avanza por las casillas solo hacia arriba, abajo, izquierda o derecha. La luz de una bombilla o de una linterna de verdad se extiende en todas direcciones.',
+        'Un rayo del juego es una línea con una sola dirección, y no se calcula su anchura física ni su intensidad. La luz de verdad se va debilitando a medida que se extiende.',
+        'En el juego no hay sombras. La luz que llega a una pared o a un cristal simplemente termina ahí, y la zona de detrás no se dibuja más oscura.',
+        'La luz de verdad tampoco va siempre en línea recta. Donde cambia el material por el que pasa, como al entrar del aire al agua, se desvía (refracción), y el juego no calcula ese cambio de dirección.',
+      ],
+    },
+
+    fr: {
+      title: 'La propagation rectiligne de la lumière et les ombres',
+      seoTitle: 'La lumière se propage en ligne droite : pourquoi les ombres se forment et changent de taille | PRISM',
+      subtitle: 'Expérience avec une lampe de poche et des ombres de mains · notion de sciences',
+      desc: 'Pourquoi la lumière va-t-elle en ligne droite ? Avec trois cartons percés et une lampe de poche, vérifiez que la lumière se propage en ligne droite, puis découvrez pourquoi les ombres se forment et pourquoi leur taille change, expliqué pour les élèves de primaire.',
+      definition: 'La propagation rectiligne de la lumière est la propriété de la lumière d’avancer en ligne droite, sans dévier, dans un milieu homogène comme l’air ; quand un objet opaque l’arrête, il se forme derrière lui une zone sombre que la lumière de cette source n’atteint pas : l’ombre.',
+      level: 'CM2 et 6e',
+      minutes: '15 minutes',
+      materials: 'Une lampe de poche, trois morceaux identiques de carton ondulé ou de papier noir (empilez-les et percez-les ensemble d’un petit trou avec la pointe d’un crayon : les trous sont ainsi à la même hauteur), de la pâte à modeler ou des pinces, un morceau de fil, un mur blanc ou une feuille de papier blanc, un objet comme votre main ou un jouet, une règle et une pièce sombre.',
+      curriculum: 'En lien avec les programmes de l’Éducation nationale. Dès le cycle 2, en « Questionner le monde », puis au cycle 3 (CM1, CM2, 6e), en « Sciences et technologie », les élèves étudient la lumière : sources de lumière, propagation rectiligne, ombres. Les deux expériences de cette page correspondent à ce niveau. Au cycle 4 (de la 5e à la 3e), en physique-chimie, le thème « Des signaux pour observer et communiquer » reprend la propagation rectiligne de la lumière et le modèle du rayon lumineux, qui permet d’expliquer les ombres et les éclipses.',
+      body: [
+        ['h2', 'Une petite expérience'],
+        ['p', 'Elle se fait en deux temps. D’abord, on vérifie que la lumière va en ligne droite ; ensuite, on regarde comment une ombre change.'],
+        ['h3', '1. La lumière ne passe que si les trous sont alignés'],
+        ['ol', [
+          'Empilez les trois morceaux de carton ou de papier noir et percez un trou au milieu avec la pointe d’un crayon : les trous sont ainsi à la même hauteur. Faites-les tenir debout sur la table avec de la pâte à modeler et placez-les de façon que les trous soient alignés. En passant un fil dans les trous et en le tendant, vous verrez s’ils sont bien en ligne droite ; une fois la vérification faite, retirez le fil. Derrière le troisième carton, placez debout une feuille de papier blanc (l’écran).',
+          'Faites l’obscurité dans la pièce, placez la lampe de poche sur la ligne formée par les trous, tout près du trou du premier carton, et allumez-la. Regardez si une petite tache de lumière pâle apparaît sur l’écran.',
+          'Déplacez le carton du milieu sur le côté, de plus que la largeur d’un trou, pour que son trou ne soit plus aligné, puis éclairez de nouveau. Regardez si la tache de lumière est toujours sur l’écran.',
+        ]],
+        ['h3', '2. La taille et la forme de l’ombre'],
+        ['ol', [
+          'Dans une pièce sombre, dirigez la lampe de poche vers un mur blanc. Placez une main ouverte entre la lampe et le mur, et regardez l’ombre qui se forme sur le mur.',
+          'Approchez la main de la lampe, puis éloignez-la vers le mur. Observez comment la taille et le bord de l’ombre changent.',
+          'Formez un oiseau ou un lapin avec vos mains et faites deviner la forme à partir de l’ombre.',
+        ]],
+        ['note', '<strong>Sécurité</strong> : ne dirigez jamais la lumière de la lampe vers les yeux de quelqu’un. C’est un adulte qui perce les trous, avec la pointe bien taillée d’un crayon ou une perforatrice, et n’utilisez pas de pointeur laser. Pendant une éclipse, ne regardez jamais le Soleil à l’œil nu ni sans protection adaptée.'],
+
+        ['h2', 'Que s’est-il passé ?'],
+        ['p', 'Dans la première expérience, la lumière n’atteignait l’écran que lorsque les trois trous étaient alignés. Quand le trou du milieu a été nettement décalé, la lumière a été arrêtée. La lumière ne s’est pas courbée pour suivre les trous : elle a avancé en <strong>ligne droite</strong>. C’est la <strong>propagation rectiligne de la lumière</strong>. Dans un milieu identique partout, comme l’air, la lumière va tout droit.'],
+        ['p', 'L’ombre de la deuxième expérience se forme pour la même raison. La lumière de la lampe avance en ligne droite jusqu’à ce que votre main l’arrête. Aucune lumière ne traverse la main : sur le mur, derrière elle, il reste donc une zone sombre que la lumière n’atteint pas. C’est l’<strong>ombre</strong>. Une ombre n’est pas quelque chose de nouveau qui apparaît : c’est l’endroit où la lumière n’arrive pas.'],
+        ['p', 'Quand on approche la main de la lampe, l’ombre grandit. Si l’on considère la lampe comme un point, la lumière qui part de ce point frôle le bord de la main et continue tout droit ; plus la main est proche de la source, plus cette lumière s’est écartée quand elle arrive sur le mur. Quand la main touche presque le mur, l’ombre a à peu près la taille de la main et son bord est plus net.'],
+        ['p', 'Le bord de l’ombre est d’autant plus flou que la source de lumière est grande. Une source presque ponctuelle, comme une seule petite LED, donne une ombre nette ; un large tube fluorescent ou un ciel nuageux donnent des ombres aux bords flous. Une grande source éclaire le bord de l’objet depuis de nombreuses directions : autour de la partie complètement sombre apparaît une zone de pénombre, où seule une partie de la lumière est cachée.'],
+        ['h3', 'Les ombres et les éclipses'],
+        ['p', 'Une éclipse de Soleil se produit quand la Lune passe entre le Soleil et la Terre et que son ombre tombe sur une partie de la Terre. Une éclipse de Lune se produit quand la Lune entre dans l’ombre de la Terre. Les ombres dans l’espace fonctionnent comme l’ombre de votre main.'],
+
+        ['h2', 'Où sert la propagation rectiligne ?'],
+        ['ul', [
+          '<strong>Les rayons de soleil entre les nuages</strong> : la lumière du soleil est diffusée par les poussières et les gouttelettes d’eau de l’air, si bien que son trajet rectiligne apparaît sous forme de lignes ; les bandes sombres entre elles sont les ombres des nuages.',
+          '<strong>Le cadran solaire</strong> : comme la Terre tourne sur elle-même, le Soleil semble se déplacer, et l’ombre du bâton change de direction et de longueur.',
+          '<strong>Vérifier qu’une chose est droite</strong> : quand un menuisier regarde une planche d’un bout à l’autre avec un seul œil pour voir si elle est tordue, il se sert du fait que la lumière lui arrive en ligne droite.',
+        ]],
+
+        ['h2', 'Dans le jeu'],
+        ['p', 'Dans PRISM, le jeu de casse-tête lumineux d’A Driven, le faisceau avance de case en case dans une seule direction, en ligne droite. Il ne tourne jamais de lui-même avant de rencontrer une pièce comme un miroir ou un prisme ; il faut toucher une pièce orientable, comme un miroir, pour changer le chemin de la lumière. Quand le faisceau atteint un mur, un cristal ou une source de lumière, il s’arrête là.'],
+        ['p', 'Il n’y a pas d’ombres dans le jeu. La zone derrière un mur ne devient pas plus sombre : la lumière s’arrête simplement au mur. Pourtant, l’idée que « la lumière va tout droit et s’arrête là où elle est bloquée » rend les niveaux plus faciles à lire. Partez d’une source de lumière et suivez des yeux jusqu’où le faisceau va en ligne droite. Ensuite, sur la page de la <a href="/fr/learn/reflection/">réflexion</a>, déviez le chemin de la lumière avec un miroir, et essayez aussi <a href="/fr/daily/">les énigmes de lumière du jour</a>.'],
+      ],
+      check: [
+        {
+          q: 'Dans l’expérience des trois cartons percés, pourquoi la lumière n’atteint-elle plus l’écran quand on décale nettement le carton du milieu ?',
+          a: 'La lumière se propage en ligne droite et ne peut pas se courber pour suivre les trous. Quand les trous ne sont plus alignés, le carton du milieu arrête la lumière.',
+        },
+        {
+          q: 'Pourquoi une ombre se forme-t-elle ?',
+          a: 'La lumière avance en ligne droite et, quand un objet opaque l’arrête, elle n’atteint pas la zone située derrière lui. Cette zone que la lumière n’atteint pas, c’est l’ombre.',
+        },
+        {
+          q: 'Quand on approche la main de la lampe de poche, que devient l’ombre sur le mur ?',
+          a: 'L’ombre grandit. Plus la main est proche de la source de lumière, plus la lumière qui passe en ligne droite au bord de la main s’écarte avant d’atteindre le mur.',
+        },
+      ],
+      differs: [
+        'Dans le jeu, la lumière avance de case en case seulement vers le haut, le bas, la gauche ou la droite. La lumière d’une vraie ampoule ou d’une vraie lampe de poche part dans toutes les directions.',
+        'Un faisceau du jeu est une ligne orientée dans une seule direction, sans largeur physique ni intensité calculées. La vraie lumière s’affaiblit à mesure qu’elle s’étale.',
+        'Il n’y a pas d’ombres dans le jeu. La lumière qui atteint un mur ou un cristal s’arrête simplement là, et la zone située derrière n’est pas dessinée plus sombre.',
+        'La vraie lumière ne va pas toujours tout droit non plus. Là où le milieu qu’elle traverse change, par exemple quand elle passe de l’air à l’eau, elle est déviée (réfraction), et le jeu ne calcule pas ce changement de direction.',
+      ],
+    },
+  },
+};

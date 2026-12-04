@@ -10,7 +10,7 @@ import { ORIGIN, ORG, updatedLine, APP_ID, UI, CONCEPTS, CONCEPT_LANGS, esc, hom
 import { page } from './ui/page.mjs';
 import { blocks, disclosure } from './ui/content.mjs';
 import { sideNav, pager } from './ui/nav.mjs';
-import { wsPathOf, worksheetOf, WS_LANGS } from './worksheet-page.mjs';
+import { wsPathOf, worksheetOf } from './worksheet-page.mjs';
 import reflection from './learn/reflection.mjs';
 import beamSplitter from './learn/beam-splitter.mjs';
 import dispersion from './learn/dispersion.mjs';
@@ -18,9 +18,10 @@ import lightMixing from './learn/light-mixing.mjs';
 import colorFilters from './learn/color-filters.mjs';
 import spectroscopy from './learn/spectroscopy.mjs';
 import polarization from './learn/polarization.mjs';
+import straightLight from './learn/straight-light.mjs';
 
 /** 개념 페이지. 하나 더할 때 여기에 import 한 줄과 항목 하나. 순서는 site.mjs의 CONCEPTS가 정한다. */
-export const LEARN = [reflection, beamSplitter, dispersion, lightMixing, colorFilters, spectroscopy, polarization];
+export const LEARN = [reflection, beamSplitter, dispersion, lightMixing, colorFilters, spectroscopy, polarization, straightLight];
 /** 그 언어로 쓴 개념만. 일본어·중국어는 개념마다 따로 연다(site.mjs CONCEPT_LANGS). */
 const learnIn = (lang) => LEARN.filter((c) => c.langs.includes(lang));
 const availableIn = (lang) => learnIn(lang).map((c) => c.slug);
@@ -31,7 +32,7 @@ const T = {
   ko: {
     indexTitle: '빛을 배우는 곳',
     indexDesc: '빛의 반사부터 편광까지, 빛의 성질을 실험과 빛 퍼즐 게임 PRISM으로 배웁니다. 초등 5~6학년과 중학생, 교사를 위한 광학 개념 페이지입니다.',
-    indexLead: '빛의 성질을 하나씩, 집이나 교실에서 해 볼 수 있는 작은 실험과 함께 설명합니다. 순서는 게임 PRISM의 일곱 챕터와 같습니다.',
+    indexLead: '빛의 성질을 하나씩, 집이나 교실에서 해 볼 수 있는 작은 실험과 함께 설명합니다. 앞의 일곱 개는 게임 PRISM의 일곱 챕터 순서이고, 그 뒤는 게임에 챕터가 없는 교과 개념입니다.',
     soon: '준비 중',
     guide: '일곱 개념을 한 번에 훑어보려면: 교사용 안내 글',
     level: '대상',
@@ -47,7 +48,7 @@ const T = {
   en: {
     indexTitle: 'Learn about light',
     indexDesc: 'Learn how light behaves, from reflection to polarization, with small experiments and the light puzzle game PRISM. For ages 10 to 14 and their teachers.',
-    indexLead: 'One property of light at a time, each with a small experiment you can try at home or in class. The order follows the seven chapters of the game PRISM.',
+    indexLead: 'One property of light at a time, each with a small experiment you can try at home or in class. The first seven follow the seven chapters of the game PRISM, and the ones after them are school science concepts with no game chapter.',
     soon: 'Coming soon',
     guide: 'All seven concepts at a glance: the teacher\'s guide',
     level: 'For',
@@ -183,7 +184,7 @@ function conceptPage(lang, c) {
   const t = T[lang];
   const x = c.text[lang];
   const path = learnPath(lang, c.slug);
-  const ws = c.worksheet && WS_LANGS.includes(lang) ? worksheetOf(c.worksheet).text[lang] : null;
+  const ws = c.worksheet ? worksheetOf(c.worksheet).text[lang] ?? null : null;
 
   const ld = {
     '@context': 'https://schema.org',

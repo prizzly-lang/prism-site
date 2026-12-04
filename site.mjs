@@ -282,13 +282,17 @@ export const CONCEPTS = [
   { slug: 'color-filters', ko: '색 필터', en: 'Color filters', ja: '色フィルター', 'zh-Hans': '滤色片', es: 'Filtros de color', fr: 'Filtres colorés' },
   { slug: 'spectroscopy', ko: '분광', en: 'Spectroscopy', ja: '分光', 'zh-Hans': '分光', es: 'Espectroscopia', fr: 'Spectroscopie' },
   { slug: 'polarization', ko: '편광', en: 'Polarization', ja: '偏光', 'zh-Hans': '偏振', es: 'Polarización', fr: 'Polarisation' },
+  { slug: 'straight-light', ko: '빛의 직진과 그림자', en: 'Straight-line light and shadows', ja: '光の直進と影', 'zh-Hans': '光的直线传播与影子', es: 'Propagación rectilínea de la luz y sombras', fr: 'Propagation rectiligne de la lumière et ombres' },
 ];
 
-/** 학습지·오늘의 퍼즐 섹션이 있는 언어. es·fr은 2026-12-03에 한국어와 같은 범위로 더했다. */
-export const LEARN_LANGS = ['ko', 'en', 'es', 'fr'];
+/**
+ * 학습지·오늘의 퍼즐 섹션이 있는 언어. 2026-12-03 사용자 요청(「일본어 중국어는 없는 것들도 있네. 채워」)으로
+ * 일본어·중국어를, 같은 날 「스페인어, 프랑스어」 요청으로 es·fr을 더했다. 학습지는 `text`에 그 언어가 있는 것만 만든다(worksheet-page.mjs `wsLangsOf`).
+ */
+export const LEARN_LANGS = ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'];
 
 /**
- * 개념 페이지(`/learn/`)가 있는 언어. 학습지·오늘의 퍼즐은 LEARN_LANGS.
+ * 개념 페이지(`/learn/`)가 있는 언어.
  * 일본어·중국어는 2026-11-24 AI 답변 기록에서 「光の反射 わかりやすく」「光的反射 简单解释」에 우리 페이지가
  * 없어서 개념 페이지부터 연다. 개념마다 `learn/<slug>.mjs`의 `langs`에 있는 언어만 만든다.
  */
@@ -298,12 +302,14 @@ export const learnPath = (l, slug) => `${prefix(l)}/learn/${slug ? `${slug}/` : 
 export const worksheetsPath = (l, slug) => `${prefix(l)}/worksheets/${slug ? `${slug}/` : ''}`;
 export const docPath = (l, slug) => `${prefix(l)}/${slug}.html`;
 export const aboutPath = (l) => `${prefix(l)}/about/`;
+/** 체험판 페이지(play-page.mjs). 언어마다 하나, 한국어는 /play/. */
+export const playPath = (l) => `${prefix(l)}/play/`;
 export const dailyPath = (l, date) => `${prefix(l)}/daily/${date ? `${date}/` : ''}`;
 
 /**
  * 주 메뉴. 모든 페이지에서 같은 순서다(WCAG 3.2.3). `key`는 페이지가 넘기는 `section`과
  * 맞춰 현재 섹션을 표시한다. 개념·학습지가 없는 언어의 「배우기」는 그 언어의 교사용 안내
- * 글(일곱 챕터 원리)로 보낸다. 「오늘의 퍼즐」(/daily/)도 한국어·영어에만 있다.
+ * 글(일곱 챕터 원리)로 보낸다. 2026-12-03부터 네 언어 모두 개념·학습지·오늘의 퍼즐이 있어 메뉴가 같다.
  */
 export function navItems(lang) {
   const u = UI[lang];
@@ -312,7 +318,7 @@ export function navItems(lang) {
     { key: 'learn', name: u.learn, href: CONCEPT_LANGS.includes(lang) ? learnPath(lang) : `${prefix(lang)}/optics/` },
     ...(hasLearn ? [{ key: 'worksheets', name: u.worksheets, href: worksheetsPath(lang) }] : []),
     ...(hasLearn ? [{ key: 'daily', name: u.daily, href: dailyPath(lang) }] : []),
-    { key: 'play', name: u.play, href: '/play/' },
+    { key: 'play', name: u.play, href: playPath(lang) },
     { key: 'app', name: u.app, href: homeOf(lang) },
   ];
 }

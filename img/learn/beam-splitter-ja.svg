@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-labelledby="t d" xml:lang="ja">
+  <title id="t">ハーフミラー（ビームスプリッター）が光を2つに分けるようす</title>
+  <desc id="d">左から入ってきた光が45度に置かれたハーフミラーに当たり、2つに分かれます。一部は鏡を通りぬけてそのまま右へ進み、一部は反射して上へ曲がります。分かれた2本の光は、入ってきた光より細くかいてあります。</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+    <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#f4f0e8"/>
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif">
+<line x1="30" y1="170" x2="320" y2="170" stroke="#e0a800" stroke-width="9" stroke-linecap="round"/><line x1="30" y1="170" x2="189.5" y2="170" stroke="none" marker-end="url(#mid)"/>
+    <line x1="320" y1="170" x2="610" y2="170" stroke="#e0a800" stroke-width="5" stroke-linecap="round"/><line x1="320" y1="170" x2="479.5" y2="170" stroke="none" marker-end="url(#mid)"/>
+    <line x1="320" y1="170" x2="320" y2="24" stroke="#e0a800" stroke-width="5" stroke-linecap="round"/><line x1="320" y1="170" x2="320" y2="89.69999999999999" stroke="none" marker-end="url(#mid)"/>
+    <line x1="272" y1="218" x2="368" y2="122" stroke="#7fa6b5" stroke-width="10" stroke-opacity="0.75" stroke-linecap="round"/>
+    <line x1="272" y1="218" x2="368" y2="122" stroke="#1d1d1b" stroke-width="1.5"/>
+    <text x="40" y="152" font-size="18" text-anchor="start" fill="#1d1d1b">入ってきた光</text>
+    <text x="604" y="136" font-size="18" text-anchor="end" fill="#1d1d1b"><tspan x="604" dy="0">通りぬけた光</tspan><tspan x="604" dy="22.5">（一部）</tspan></text>
+    <text x="334" y="44" font-size="18" text-anchor="start" fill="#1d1d1b">反射した光（一部）</text>
+    <text x="354" y="242" font-size="18" text-anchor="start" fill="#1d1d1b">ハーフミラー</text>
+  </g>
+</svg>

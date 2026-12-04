@@ -12,13 +12,13 @@
  * sitemap에서 뺀다(SITE-UX-PLAN 6절). 연속 기록과 푼 판은 그 기기의 브라우저에만 저장한다.
  *
  * 2026-12-03: 스페인어·프랑스어를 더했다. 게임이 두 언어를 지원하지 않아 챕터 이름은 영어 화면 이름에
- * 뜻을 붙이고(CHAPTER_GLOSS), 구조화 데이터의 학년·주제 문구도 언어별 표(t.ld)로 옮겼다. 하루연산 안내는 한국어만.
+ * 뜻을 붙이고(CHAPTER_GLOSS), 구조화 데이터의 학년·주제 문구에 es·fr을 더했다. 하루연산 안내는 한국어만.
  */
 
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 
-import { ORIGIN, ORG, UI, LEARN_LANGS, esc, homeOf, learnPath, dailyPath } from './site.mjs';
+import { ORIGIN, ORG, UI, LEARN_LANGS, CONCEPTS, esc, homeOf, learnPath, dailyPath } from './site.mjs';
 import { page } from './ui/page.mjs';
 import { harumathHref } from './crosslinks.mjs';
 
@@ -78,7 +78,6 @@ const T = {
     play: '앱의 1챕터를 브라우저에서 해 보기',
     harumath: (href) => `매일 하는 연산 연습은 같은 회사(에이드리븐)의 <a href="${href}">하루연산</a>에서 할 수 있습니다.`,
     printFoot: '정답은 다음 날 prism.adriven.co/daily/ 에 나옵니다.',
-    ld: { level: '초등 5학년 이상', teaches: ['빛의 반사', '빛의 분산', '빛의 합성'], about: '광학' },
   },
   en: {
     title: 'Daily light puzzle',
@@ -127,7 +126,102 @@ const T = {
     play: 'Play chapter 1 of the app in your browser',
     harumath: () => '',
     printFoot: 'Answers appear the next day at prism.adriven.co/en/daily/',
-    ld: { level: 'Ages 10 and up', teaches: ['Reflection of light', 'Dispersion of light', 'Mixing colored light'], about: 'Optics' },
+  },
+  ja: {
+    title: '今日の光パズル',
+    desc: '毎日新しく出る光のパズル3問（やさしい・ふつう・むずかしい）。鏡やプリズムを回して光を結晶まで届けます。ブラウザでそのまま解くか、A4に印刷して解き、次の日に答えを確かめます。会員登録はいりません。',
+    lead: '毎日新しい盤面が3つ出ます。鏡やプリズムなどのピースを押すと90°ずつ回ります。すべての結晶が灯れば解けたことになります。どの盤面も答えはひとつだけで、答えは次の日にこのページに出ます。',
+    legend: [
+      '小さな図形が光の色を表します。三角（▲）は赤、四角（■）は緑、丸（●）は青で、図形が2つあれば2つの光が混ざった色です。',
+      '箱は光源です。白い箱は中の図形の色の光を、黒くぬりつぶした箱は白い光を出します。箱のとがったほうから光が出ます。',
+      '結晶（六角形）は、届いた光をすべて合わせた色が中の図形とぴったり同じときだけ灯ります。ほかの色が1つでも多く届くと灯りません。',
+    ],
+    legendBeams: '線は光の通り道です。白い光は実線、赤は長い破線、緑は一点鎖線、青は点線です。',
+    legendSplitter: '2本の線のあいだが灰色の板はハーフミラーです。光がそのまま通りぬけると同時に鏡のように曲がり、2つに分かれます。',
+    legendPrism: '灰色の三角形はプリズムです。太い底辺から白い光が入ると、赤はまっすぐ進み、緑と青は左右に分かれます。それ以外の光はそのまま通りぬけます。',
+    legendFilter: '灰色の円は色フィルターです。中の図形が示す色だけが通りぬけ、ほかの色はこしとられます。',
+    legendPolarizer: 'しま模様の円は偏光板です。偏光していない光は通りぬけるとしまと同じ向きに偏光し、すでに偏光している光はしまの向きが同じときだけ通りぬけます。箱に灰色のしまがある光源は、すでに偏光した光を出します。',
+    diff: { easy: 'やさしい', normal: 'ふつう', hard: 'むずかしい' },
+    chapter: (n, name) => `ゲーム第${n}章「${name}」のピース`,
+    par: (n) => `最少${n}タップ`,
+    taps: 'タップ',
+    lit: '結晶 {n}/{total}',
+    reset: 'はじめから',
+    solved: '解けました！{n}タップ（最少{par}タップ）',
+    writeTaps: '何回押しましたか？ ______ タップ',
+    streak: '{n}日連続',
+    streakNote: '3問すべてを解いた日が何日続いているかを表示します。記録はこの端末のブラウザにだけ保存され、どこにも送られません。',
+    share: '結果をシェア',
+    print: 'A4で印刷',
+    shareTitle: 'PRISM 今日の光パズル {date}',
+    shareLine: '{name} {n}タップ（最少{par}）',
+    shareUnsolved: '{name} まだ解けていない',
+    copied: '結果をコピーしました。貼りつけて送ってください。',
+    copyFailed: 'このブラウザでは結果をシェアもコピーもできませんでした。',
+    noscript: 'JavaScriptがオフになっているため、画面では解けません。印刷して紙で解いてみてください。',
+    pieces: { mirror: '鏡', splitter: 'ハーフミラー', prism: 'プリズム', polarizer: '偏光板' },
+    yesterday: (d) => `きのう（${d}）の答え`,
+    answersFor: (d) => `${d}の答え`,
+    answerNote: '数字が入った黒い丸は、そのピースを押す回数です。線は答えのときに光が通る道です。盤面が大きくて数字が重なって見えるときは、図の下の文字のリストを見てください。',
+    tapList: '押すピース',
+    times: (n) => `${n}回`,
+    archive: '過去のパズル',
+    archiveTitle: (d) => `${d}の光パズル`,
+    archiveDesc: (d) => `${d}に出た光のパズル3問と答えです。`,
+    toToday: '今日のパズルへ',
+    more: 'もっと遊ぶ',
+    learn: '光の性質を学ぶ',
+    play: 'アプリの第1章をブラウザで遊ぶ',
+    harumath: () => '',
+    printFoot: '答えは次の日に prism.adriven.co/ja/daily/ に出ます。',
+  },
+  'zh-Hans': {
+    title: '每日光线谜题',
+    desc: '每天三道新的光线谜题（简单、普通、困难）。转动镜子和三棱镜，把光送到结晶上。可以直接在浏览器里解，也可以打印在 A4 纸上做，第二天来看答案。无需注册。',
+    lead: '每天出三个新关卡。点一下镜子、三棱镜等零件，它就转 90°。所有结晶都点亮就过关。每一关只有一个答案，答案第二天会出现在这个页面上。',
+    legend: [
+      '小图形代表光的颜色：三角形（▲）是红，正方形（■）是绿，圆形（●）是蓝；有两个图形就是两种光混合的颜色。',
+      '方框是光源。白色方框发出框内图形颜色的光，涂黑的方框发出白光。光从方框尖的一侧射出。',
+      '照到结晶（六边形）上的光合起来的颜色，必须和结晶里的图形完全一样，结晶才会点亮。多照到任何一种颜色都不会亮。',
+    ],
+    legendBeams: '线条是光经过的路径：白光是实线，红光是长虚线，绿光是点划线，蓝光是点线。',
+    legendSplitter: '两条线之间是灰色的板是半透镜。光一边直接穿过，一边像镜子一样转弯，分成两束。',
+    legendPrism: '灰色三角形是三棱镜。白光从粗的底边射入后，红光直行，绿光和蓝光分别向两侧分开。其他光直接穿过。',
+    legendFilter: '灰色圆形是滤色片。只有框内图形所示的颜色能透过，其他颜色被滤掉。',
+    legendPolarizer: '带条纹的圆形是偏振片。没有偏振的光穿过后会变成沿条纹方向的偏振光；已经偏振的光只有在方向与条纹一致时才能穿过。方框上有灰色条纹的光源发出的是已经偏振的光。',
+    diff: { easy: '简单', normal: '普通', hard: '困难' },
+    chapter: (n, name) => `游戏第 ${n} 章“${name}”的零件`,
+    par: (n) => `最少 ${n} 次点击`,
+    taps: '点击',
+    lit: '结晶 {n}/{total}',
+    reset: '重新开始',
+    solved: '解开了！{n} 次点击（最少 {par} 次）',
+    writeTaps: '点了几次？______ 次',
+    streak: '连续 {n} 天',
+    streakNote: '显示连续几天解开了全部三关。记录只保存在这台设备的浏览器里，不会发送到任何地方。',
+    share: '分享结果',
+    print: '用 A4 打印',
+    shareTitle: 'PRISM 每日光线谜题 {date}',
+    shareLine: '{name} {n} 次（最少 {par}）',
+    shareUnsolved: '{name} 还没解开',
+    copied: '已复制结果，粘贴后发送即可。',
+    copyFailed: '这个浏览器无法分享或复制结果。',
+    noscript: 'JavaScript 已关闭，无法在屏幕上解题。请打印出来在纸上做。',
+    pieces: { mirror: '镜子', splitter: '半透镜', prism: '三棱镜', polarizer: '偏振片' },
+    yesterday: (d) => `昨天（${d}）的答案`,
+    answersFor: (d) => `${d}的答案`,
+    answerNote: '带数字的黑色圆圈表示这个零件要点几次。线条是答案状态下光经过的路径。关卡较大、数字挤在一起时，请看图下方的文字列表。',
+    tapList: '要点的零件',
+    times: (n) => `${n} 次`,
+    archive: '往期谜题',
+    archiveTitle: (d) => `${d}的光线谜题`,
+    archiveDesc: (d) => `${d}的三道光线谜题和答案。`,
+    toToday: '去今天的谜题',
+    more: '继续玩',
+    learn: '了解光的性质',
+    play: '在浏览器里玩应用的第 1 章',
+    harumath: () => '',
+    printFoot: '答案第二天会出现在 prism.adriven.co/zh-Hans/daily/ 。',
   },
   es: {
     title: 'Puzle de luz del día',
@@ -176,7 +270,6 @@ const T = {
     play: 'Juega en el navegador al capítulo 1 de la app (el juego está en inglés)',
     harumath: () => '',
     printFoot: 'Las soluciones aparecen al día siguiente en prism.adriven.co/es/daily/',
-    ld: { level: 'A partir de 5.º de primaria', teaches: ['Reflexión de la luz', 'Dispersión de la luz', 'Mezcla de luces de colores'], about: 'Óptica' },
   },
   fr: {
     title: 'Énigme lumineuse du jour',
@@ -225,11 +318,20 @@ const T = {
     play: 'Jouer au chapitre 1 de l’application dans le navigateur (le jeu est en anglais)',
     harumath: () => '',
     printFoot: 'Les solutions paraissent le lendemain sur prism.adriven.co/fr/daily/',
-    ld: { level: 'À partir du CM2', teaches: ['Réflexion de la lumière', 'Dispersion de la lumière', 'Synthèse additive des couleurs'], about: 'Optique' },
   },
 };
 
-const LOCALE = { ko: 'ko-KR', en: 'en-US', es: 'es-ES', fr: 'fr-FR' };
+/**
+ * 챕터 이름. 2026-12-03 전에 넘어온 boards.json의 chapterName에는 ko·en만 있어서 일본어·중국어는 여기서 채운다.
+ * 값은 prism 저장소 `src/game/i18n.ts`의 chapterNames와 같다.
+ */
+const CHAPTER_NAMES = {
+  ja: ['反射', '分割', '分散', '混色', 'フィルター', '収束', '偏光'],
+  'zh-Hans': ['反射', '分束', '色散', '混色', '滤光', '汇聚', '偏振'],
+};
+const chapterNameOf = (b, lang) => b.chapterName[lang] ?? CHAPTER_NAMES[lang]?.[b.chapter - 1] ?? b.chapterName.en;
+
+const LOCALE = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP', 'zh-Hans': 'zh-CN', es: 'es-ES', fr: 'fr-FR' };
 const longDate = (lang, d) =>
   new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' }).format(new Date(`${d}T00:00:00Z`));
 const shortDate = (lang, d) =>
@@ -265,7 +367,7 @@ function boardCard(lang, day, b, i) {
   const alt = `${t.diff[b.difficulty]} ${b.grid.cols}×${b.grid.rows}`;
   return `        <section class="daily-board" data-board="${i}" aria-labelledby="daily-${b.difficulty}">
           <h2 id="daily-${b.difficulty}">${esc(t.diff[b.difficulty])}</h2>
-          <p class="daily-board__meta">${esc(t.chapter(b.chapter, b.chapterName[lang] ?? b.chapterName.en))} · ${esc(t.par(b.par))}</p>
+          <p class="daily-board__meta">${esc(t.chapter(b.chapter, chapterNameOf(b, lang)))} · ${esc(t.par(b.par))}</p>
           <div class="daily-board__stage screen-only" data-stage><img src="${asset(day.date, `${b.difficulty}-puzzle.svg`)}" alt="${esc(alt)}" width="300" height="300" /></div>
           <img class="daily-board__paper print-only" src="${asset(day.date, `${b.difficulty}-puzzle.svg`)}" alt="${esc(alt)}" />
           <p class="daily-board__stats screen-only">${esc(t.taps)} <strong data-taps>0</strong> · <span data-lit></span></p>
@@ -339,12 +441,12 @@ function todayPage(lang, days) {
       inLanguage: lang,
       url: ORIGIN + path,
       learningResourceType: 'Puzzle',
-      educationalLevel: t.ld.level,
+      educationalLevel: { ko: '초등 5학년 이상', ja: '小学校高学年から', 'zh-Hans': '小学高年级及以上', es: 'A partir de 5.º de primaria', fr: 'À partir du CM2' }[lang] ?? 'Ages 10 and up',
       isAccessibleForFree: true,
       dateModified: day.date,
       publisher: ORG,
-      teaches: t.ld.teaches,
-      about: { '@type': 'Thing', name: t.ld.about },
+      teaches: ['reflection', 'dispersion', 'light-mixing'].map((s) => CONCEPTS.find((c) => c.slug === s)[lang]),
+      about: { '@type': 'Thing', name: { ko: '광학', en: 'Optics', ja: '光学', 'zh-Hans': '光学', es: 'Óptica', fr: 'Optique' }[lang] },
     }],
     main: `      <header class="page-head">
         <h1>${esc(t.title)}</h1>
@@ -409,7 +511,7 @@ ${legendHtml(t, day.boards)}
       <div class="daily-boards">
 ${day.boards.map((b) => `        <figure class="daily-answer">
           <img src="${asset(day.date, `${b.difficulty}-puzzle.svg`)}" alt="${esc(`${t.diff[b.difficulty]} ${b.grid.cols}×${b.grid.rows}`)}" />
-          <figcaption><strong>${esc(t.diff[b.difficulty])}</strong> · ${esc(t.chapter(b.chapter, b.chapterName[lang] ?? b.chapterName.en))} · ${esc(t.par(b.par))}</figcaption>
+          <figcaption><strong>${esc(t.diff[b.difficulty])}</strong> · ${esc(t.chapter(b.chapter, chapterNameOf(b, lang)))} · ${esc(t.par(b.par))}</figcaption>
         </figure>`).join('\n')}
       </div>
 ${answersHtml(lang, day, t.answersFor(d))}

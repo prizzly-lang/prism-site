@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Démo de PRISM : 14 puzzles gratuits dans le navigateur</title>
+    <meta name="description" content="Sans installation, directement dans votre navigateur. Jouez gratuitement aux 14 niveaux du chapitre 1 de PRISM, un puzzle à une seule règle où chaque toucher fait dévier la lumière. Le jeu est en anglais." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/fr/play/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/play/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/play/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/play/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/play/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/play/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/play/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/play/" />
+    <meta property="og:title" content="Démo de PRISM : 14 puzzles sans installation" />
+    <meta property="og:description" content="Sans installation, directement dans votre navigateur. Jouez gratuitement aux 14 niveaux du chapitre 1 de PRISM, un puzzle à une seule règle où chaque toucher fait dévier la lumière. Le jeu est en anglais." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://prism.adriven.co/fr/play/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/board-prism.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="color-scheme" content="light" />
+    <meta name="prism-lang" content="en" />
+    <script type="module" crossorigin src="/play/assets/index-CjFRMERX.js"></script>
+    <link rel="stylesheet" crossorigin href="/play/assets/index-De0RrwSA.css" />
+    <style>
+      /* 게임 CSS(층 없음) 뒤에 둔다. 머리말 아래를 게임이 채운다. 이유는 play-page.mjs 머리 주석. */
+      html, body { height: 100%; }
+      body { display: flex; flex-direction: column; overflow: hidden; }
+      .play-main { flex: 1 1 auto; min-height: 0; position: relative; }
+      .play-main #app { position: absolute; inset: 0; }
+      /* 게임 CSS의 `* { margin: 0; padding: 0 }`(층 없음)이 사이트 머리말(@layer)의 여백을 이긴다. 되살린다. */
+      .site-header__inner { margin-inline: auto; padding: var(--s-1) var(--s-3); }
+      .skip-link { padding: var(--s-1) var(--s-2); }
+      @media (max-width: 40rem) { .lang-switch { margin-left: auto; } }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "WebPage",
+      "name": "Démo de PRISM : 14 puzzles gratuits dans le navigateur",
+      "description": "Sans installation, directement dans votre navigateur. Jouez gratuitement aux 14 niveaux du chapitre 1 de PRISM, un puzzle à une seule règle où chaque toucher fait dévier la lumière. Le jeu est en anglais.",
+      "inLanguage": "fr"
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu principal</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/fr/">PRISM</a>
+        <nav class="site-nav" aria-label="Menu principal">
+          <ul>
+          <li><a href="/fr/learn/">Apprendre</a></li>
+          <li><a href="/fr/worksheets/">Fiches</a></li>
+          <li><a href="/fr/daily/">Énigme du jour</a></li>
+          <li><a href="/fr/play/" aria-current="page">Jouer</a></li>
+          <li><a href="/fr/">Appli</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Langue"><ul><li><a href="/play/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/play/" hreflang="en" lang="en">English</a></li><li><a href="/ja/play/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/play/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/play/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/play/" hreflang="fr" lang="fr" aria-current="true">Français</a></li></ul></nav>
+      </div>
+    </header>
+    <main id="main" class="play-main" tabindex="-1">
+      <h1 class="visually-hidden">Démo de PRISM : 14 puzzles gratuits dans le navigateur</h1>
+      <p class="visually-hidden">Sans installation, directement dans votre navigateur. Jouez gratuitement aux 14 niveaux du chapitre 1 de PRISM, un puzzle à une seule règle où chaque toucher fait dévier la lumière. Le jeu est en anglais.</p>
+      <div id="app">
+        <canvas id="stage"></canvas>
+        <div id="ui"></div>
+      </div>
+    </main>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

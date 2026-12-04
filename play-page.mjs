@@ -1,0 +1,124 @@
+/**
+ * 체험판 페이지: `/play/`, `/en/play/`, `/ja/play/`, `/zh-Hans/play/` … (사이트 언어마다 하나).
+ *
+ * 2026-12-03 전에는 prism 저장소 `npm run demo`가 만든 `index.html`을 그대로 복사해 올렸다.
+ * 그래서 한국어 한 장뿐이었고(제목·설명·공유 카드·`<html lang>`이 한국어 고정), 사이트 머리말이
+ * 없어 「해 보기」를 누르면 주 메뉴가 사라졌다. 이제 HTML은 여기서 만들고, prism 저장소는
+ * 게임 번들(`play/assets/`)만 넣는다(`npm run demo -- --site ../prism-site`).
+ *
+ * 게임의 언어: 페이지가 `<meta name="prism-lang">`으로 알려 주면 게임 설정이 「기기 설정」일 때
+ * 그 언어로 뜬다(prism `src/game/i18n.ts`의 `pageLang`). 한국어 `/play/`에는 적지 않는다.
+ * 예전 링크(스토어 설명, 글, 다른 언어 페이지)가 전부 `/play/`를 가리키므로 거기서는 예전처럼
+ * 브라우저 언어를 따른다. 게임이 모르는 사이트 언어(스페인어·프랑스어)는 영어로 띄운다.
+ *
+ * 배치: 머리말 아래를 게임이 꽉 채운다. 게임은 캔버스 크기를 부모 크기(clientWidth/Height)로
+ * 재므로 `#app`을 화면 전체(fixed) 대신 머리말 아래 영역(absolute)에 둔다. 바닥글은 두지 않는다
+ * (게임 화면 아래로 스크롤이 생긴다). 검색과 화면 읽기 프로그램을 위해 제목과 한 줄 설명을
+ * 화면 밖에 둔다.
+ */
+
+import { readdirSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+import { LANGS, esc, playPath } from './site.mjs';
+import { page } from './ui/page.mjs';
+
+/** 게임(앱)이 지원하는 언어. prism `src/game/i18n.ts`의 LANGS와 같아야 한다. */
+const GAME_LANGS = ['ko', 'en', 'ja', 'zh-Hans'];
+
+/** 이 페이지들을 마지막으로 고친 날(sitemap lastmod). */
+export const PLAY_UPDATED = '2026-12-03';
+
+const PLAY_TEXT = {
+  ko: {
+    title: 'PRISM 체험판: 14판 무료로 해보기',
+    ogTitle: 'PRISM 체험판: 14판을 설치 없이',
+    desc: '설치 없이 브라우저에서 바로. PRISM 1챕터 14판을 무료로 해볼 수 있습니다. 탭하면 빛이 꺾이는, 규칙이 하나뿐인 퍼즐.',
+  },
+  en: {
+    title: 'PRISM demo: play 14 puzzles free in your browser',
+    ogTitle: 'PRISM demo: 14 puzzles, no install',
+    desc: 'No install, right in your browser. Play all 14 levels of PRISM chapter 1 for free: a one-rule puzzle where a tap bends the light.',
+  },
+  ja: {
+    title: 'PRISM 体験版：14面を無料でプレイ',
+    ogTitle: 'PRISM 体験版：インストール不要で14面',
+    desc: 'インストール不要、ブラウザですぐ遊べます。PRISM第1章の14面を無料でプレイできます。タップすると光が曲がる、ルールがひとつだけのパズルです。',
+  },
+  'zh-Hans': {
+    title: 'PRISM 试玩版：免费玩 14 关',
+    ogTitle: 'PRISM 试玩版：无需安装，14 关',
+    desc: '无需安装，在浏览器里直接玩。PRISM 第 1 章的 14 关全部免费。点一下，光就会转弯，规则只有一条的解谜游戏。',
+  },
+  es: {
+    title: 'Demo de PRISM: juega 14 puzles gratis en el navegador',
+    ogTitle: 'Demo de PRISM: 14 puzles sin instalar nada',
+    desc: 'Sin instalar nada, directamente en tu navegador. Juega gratis los 14 niveles del capítulo 1 de PRISM, un puzle de una sola regla en el que cada toque desvía la luz. El juego está en inglés.',
+  },
+  fr: {
+    title: 'Démo de PRISM : 14 puzzles gratuits dans le navigateur',
+    ogTitle: 'Démo de PRISM : 14 puzzles sans installation',
+    desc: 'Sans installation, directement dans votre navigateur. Jouez gratuitement aux 14 niveaux du chapitre 1 de PRISM, un puzzle à une seule règle où chaque toucher fait dévier la lumière. Le jeu est en anglais.',
+  },
+};
+
+/** 게임 번들의 진입 파일 둘(해시 이름). 하나씩만 있어야 한다. */
+function bundle(root) {
+  const files = readdirSync(resolve(root, 'play/assets'));
+  const one = (re) => {
+    const hit = files.filter((f) => re.test(f));
+    if (hit.length !== 1) throw new Error(`play/assets에 ${re}가 ${hit.length}개다. prism에서 npm run demo -- --site 로 다시 넣는다.`);
+    return `/play/assets/${hit[0]}`;
+  };
+  return { js: one(/^index-.*\.js$/), css: one(/^index-.*\.css$/) };
+}
+
+export function playPages(root) {
+  const { js, css } = bundle(root);
+  const alternates = Object.fromEntries(LANGS.map((l) => [l, playPath(l)]));
+  return LANGS.map((lang) => {
+    const t = PLAY_TEXT[lang];
+    if (!t) throw new Error(`PLAY_TEXT에 ${lang}이 없다(play-page.mjs).`);
+    const gameLang = lang === 'ko' ? null : GAME_LANGS.includes(lang) ? lang : 'en';
+    const headExtra = `
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="color-scheme" content="light" />${gameLang ? `\n    <meta name="prism-lang" content="${gameLang}" />` : ''}
+    <script type="module" crossorigin src="${js}"></script>
+    <link rel="stylesheet" crossorigin href="${css}" />
+    <style>
+      /* 게임 CSS(층 없음) 뒤에 둔다. 머리말 아래를 게임이 채운다. 이유는 play-page.mjs 머리 주석. */
+      html, body { height: 100%; }
+      body { display: flex; flex-direction: column; overflow: hidden; }
+      .play-main { flex: 1 1 auto; min-height: 0; position: relative; }
+      .play-main #app { position: absolute; inset: 0; }
+      /* 게임 CSS의 \`* { margin: 0; padding: 0 }\`(층 없음)이 사이트 머리말(@layer)의 여백을 이긴다. 되살린다. */
+      .site-header__inner { margin-inline: auto; padding: var(--s-1) var(--s-3); }
+      .skip-link { padding: var(--s-1) var(--s-2); }
+      @media (max-width: 40rem) { .lang-switch { margin-left: auto; } }
+    </style>`;
+    return {
+      path: playPath(lang),
+      updated: PLAY_UPDATED,
+      sitemap: 'core',
+      html: page({
+        lang,
+        title: t.title,
+        ogTitle: t.ogTitle,
+        desc: t.desc,
+        path: playPath(lang),
+        alternates,
+        section: 'play',
+        footer: false,
+        mainClass: 'play-main',
+        headExtra,
+        ld: [{ '@context': 'https://schema.org', '@type': 'WebPage', name: t.title, description: t.desc, inLanguage: lang }],
+        main: `      <h1 class="visually-hidden">${esc(t.title)}</h1>
+      <p class="visually-hidden">${esc(t.desc)}</p>
+      <div id="app">
+        <canvas id="stage"></canvas>
+        <div id="ui"></div>
+      </div>`,
+      }),
+    };
+  });
+}

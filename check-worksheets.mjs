@@ -34,7 +34,7 @@ import { spawnSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { dirname, extname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { WORKSHEETS, WS_LANGS, worksheetPages, wsPathOf, wsPdf } from './worksheet-page.mjs';
+import { WORKSHEETS, WS_LANGS, wsLangsOf, worksheetsIn, worksheetPages, wsPathOf, wsPdf } from './worksheet-page.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
@@ -130,7 +130,7 @@ const previews = [];
 const toMeasure = []; // [slug, path]
 
 /* 목록 페이지(/worksheets/, /en/worksheets/)에는 학습지마다 카드 문구가 실린다. */
-for (const lang of WS_LANGS) {
+for (const lang of WS_LANGS.filter((l) => worksheetsIn(l).length)) {
   const p = pages.find((x) => x.path === wsPathOf(lang, ''));
   if (!p) {
     errors.push(`목록: ${lang} 목록 페이지를 찾지 못했다`);
@@ -162,7 +162,7 @@ for (const w of sheets) {
   ];
   const inputsAt = newest(inputs);
 
-  for (const lang of WS_LANGS) {
+  for (const lang of wsLangsOf(w)) {
     for (const answers of [false, true]) {
       const path = wsPathOf(lang, slug, answers);
       const p = pages.find((x) => x.path === path);
