@@ -69,6 +69,8 @@
 
 ## 학습지 / Printable worksheets
 
+- [프리즘 중급: 갈라진 빛을 다시 모으는 학습지 (인쇄용)](https://prism.adriven.co/worksheets/prism-practice/): 프리즘 앞뒤에 거울과 반투명 거울이 놓인 3챕터 판 네 개에서, 갈라진 빛이 다시 만나 색이 섞이는 길을 연필로 따라가 보는 무료 인쇄용 학습지입니다. 에이드리븐의 광학 퍼즐 게임 PRISM의 판들입니다. 흑백 인쇄용, 정답지 포함.
+- [Prism Practice: a printable worksheet on bringing split light back together](https://prism.adriven.co/en/worksheets/prism-practice/): A free printable worksheet where students trace split light as it meets again and mixes on four chapter 3 boards of PRISM, a light puzzle by A Driven, with mirrors and beam splitters before and after the prism. Black and white, with an answer key.
 - [프리즘 기초: 흰 빛을 세 색으로 가르는 학습지 (인쇄용)](https://prism.adriven.co/worksheets/prism-basics/): 흰 빛이 프리즘의 밑면으로 들어올 때 빨강·초록·파랑으로 갈라지는 것을, 3챕터 판 네 개에서 연필로 따라가 보는 무료 인쇄용 학습지입니다. 에이드리븐의 광학 퍼즐 게임 PRISM의 판들입니다. 흑백 인쇄용, 정답지 포함.
 - [Prism Basics: a printable worksheet on splitting white light into three colors](https://prism.adriven.co/en/worksheets/prism-basics/): A free printable worksheet where students trace white light splitting into red, green and blue at a prism on four chapter 3 boards of PRISM, a light puzzle by A Driven. Black and white, with an answer key.
 - [プリズム基礎：白い光を3色に分ける学習プリント（印刷用）](https://prism.adriven.co/ja/worksheets/prism-basics/): 白い光がプリズムの底面から入ると赤・緑・青に分かれるようすを、第3章の4つの盤面で鉛筆でたどる無料の印刷用学習プリントです。A Drivenの光のパズルゲームPRISMの盤面を使っています。白黒印刷対応、解答つき。

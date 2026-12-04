@@ -231,6 +231,11 @@
     width: auto;
     max-width: 100%;
   }
+  .sheet .back-note {
+    margin: 0 0 2mm;
+    font-size: 8.4pt;
+    color: var(--sheet-ink-dim);
+  }
   .sheet .hint {
     margin: 0.6mm 0 0;
     font-size: 8pt;

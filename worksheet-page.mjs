@@ -32,12 +32,13 @@ import beamSplitterBasics from './worksheets/beam-splitter-basics.mjs';
 import beamSplitterPractice from './worksheets/beam-splitter-practice.mjs';
 import beamSplitterChallenge from './worksheets/beam-splitter-challenge.mjs';
 import prismBasics from './worksheets/prism-basics.mjs';
+import prismPractice from './worksheets/prism-practice.mjs';
 import { harumathHref } from './crosslinks.mjs';
 import { ORIGIN, ORG, APP_ID, UI, LEARN_LANGS, esc, plain, homeOf, worksheetsPath, learnPath, prefix } from './site.mjs';
 import { page } from './ui/page.mjs';
 
 /** 학습지. 목록 페이지가 이 순서로 카드를 늘어놓는다(새 것이 앞). */
-export const WORKSHEETS = [prismBasics, beamSplitterChallenge, beamSplitterPractice, beamSplitterBasics, reflectionChallenge, reflectionTwoMirrors, reflectionBasics, pathOfLight];
+export const WORKSHEETS = [prismPractice, prismBasics, beamSplitterChallenge, beamSplitterPractice, beamSplitterBasics, reflectionChallenge, reflectionTwoMirrors, reflectionBasics, pathOfLight];
 export const worksheetOf = (slug) => WORKSHEETS.find((w) => w.slug === slug);
 export const WS_LANGS = LEARN_LANGS;
 /** 이 학습지를 쓴 언어(`text`에 있는 언어). 일본어·중국어는 학습지마다 원고가 생기는 대로 연다. */
@@ -356,7 +357,8 @@ ${sheetHead(w, w.kicker, w.title, w.subtitle, true)}
     }).join('');
     return `
       <section class="sheet sheet-back" aria-label="2">
-        <h2 class="back-title">${esc(w.page2H)}</h2>
+        <h2 class="back-title">${esc(w.page2H)}</h2>${w.page2Note ? `
+        <p class="back-note">${esc(w.page2Note)}</p>` : ''}
         <section class="concepts">${blocks}
         </section>
         <footer class="back-foot">
