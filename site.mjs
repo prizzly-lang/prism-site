@@ -237,6 +237,8 @@ export const learnPath = (l, slug) => `${prefix(l)}/learn/${slug ? `${slug}/` : 
 export const worksheetsPath = (l, slug) => `${prefix(l)}/worksheets/${slug ? `${slug}/` : ''}`;
 export const docPath = (l, slug) => `${prefix(l)}/${slug}.html`;
 export const aboutPath = (l) => `${prefix(l)}/about/`;
+/** 체험판 페이지(play-page.mjs). 언어마다 하나, 한국어는 /play/. */
+export const playPath = (l) => `${prefix(l)}/play/`;
 export const dailyPath = (l, date) => `${prefix(l)}/daily/${date ? `${date}/` : ''}`;
 
 /**
@@ -251,7 +253,7 @@ export function navItems(lang) {
     { key: 'learn', name: u.learn, href: CONCEPT_LANGS.includes(lang) ? learnPath(lang) : `${prefix(lang)}/optics/` },
     ...(hasLearn ? [{ key: 'worksheets', name: u.worksheets, href: worksheetsPath(lang) }] : []),
     ...(hasLearn ? [{ key: 'daily', name: u.daily, href: dailyPath(lang) }] : []),
-    { key: 'play', name: u.play, href: '/play/' },
+    { key: 'play', name: u.play, href: playPath(lang) },
     { key: 'app', name: u.app, href: homeOf(lang) },
   ];
 }
