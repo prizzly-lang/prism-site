@@ -2,20 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://prism.adriven.co/worksheets/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/en/worksheets/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/ja/worksheets/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hans/worksheets/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/worksheets/prism-basics/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/en/worksheets/prism-basics/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://prism.adriven.co/worksheets/beam-splitter-challenge/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://prism.adriven.co/en/worksheets/beam-splitter-challenge/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://prism.adriven.co/worksheets/beam-splitter-practice/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://prism.adriven.co/en/worksheets/beam-splitter-practice/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://prism.adriven.co/worksheets/beam-splitter-basics/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://prism.adriven.co/en/worksheets/beam-splitter-basics/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://prism.adriven.co/worksheets/reflection-challenge/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://prism.adriven.co/en/worksheets/reflection-challenge/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://prism.adriven.co/worksheets/reflection-two-mirrors/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://prism.adriven.co/en/worksheets/reflection-two-mirrors/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://prism.adriven.co/worksheets/reflection-basics/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://prism.adriven.co/en/worksheets/reflection-basics/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://prism.adriven.co/worksheets/path-of-light/</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://prism.adriven.co/en/worksheets/path-of-light/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://prism.adriven.co/ja/worksheets/prism-basics/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hans/worksheets/prism-basics/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/worksheets/beam-splitter-challenge/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/en/worksheets/beam-splitter-challenge/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/ja/worksheets/beam-splitter-challenge/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hans/worksheets/beam-splitter-challenge/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/worksheets/beam-splitter-practice/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/en/worksheets/beam-splitter-practice/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/ja/worksheets/beam-splitter-practice/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hans/worksheets/beam-splitter-practice/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/worksheets/beam-splitter-basics/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/en/worksheets/beam-splitter-basics/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/ja/worksheets/beam-splitter-basics/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hans/worksheets/beam-splitter-basics/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/worksheets/reflection-challenge/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/en/worksheets/reflection-challenge/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/ja/worksheets/reflection-challenge/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hans/worksheets/reflection-challenge/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/worksheets/reflection-two-mirrors/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/en/worksheets/reflection-two-mirrors/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/ja/worksheets/reflection-two-mirrors/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hans/worksheets/reflection-two-mirrors/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/worksheets/reflection-basics/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/en/worksheets/reflection-basics/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/ja/worksheets/reflection-basics/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hans/worksheets/reflection-basics/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/worksheets/path-of-light/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/en/worksheets/path-of-light/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/ja/worksheets/path-of-light/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hans/worksheets/path-of-light/</loc><lastmod>2026-12-03</lastmod></url>
 </urlset>

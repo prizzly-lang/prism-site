@@ -40,6 +40,10 @@ import { page } from './ui/page.mjs';
 export const WORKSHEETS = [prismBasics, beamSplitterChallenge, beamSplitterPractice, beamSplitterBasics, reflectionChallenge, reflectionTwoMirrors, reflectionBasics, pathOfLight];
 export const worksheetOf = (slug) => WORKSHEETS.find((w) => w.slug === slug);
 export const WS_LANGS = LEARN_LANGS;
+/** 이 학습지를 쓴 언어(`text`에 있는 언어). 일본어·중국어는 학습지마다 원고가 생기는 대로 연다. */
+export const wsLangsOf = (sheet) => WS_LANGS.filter((l) => sheet.text[l]);
+/** 그 언어로 쓴 학습지. */
+export const worksheetsIn = (lang) => WORKSHEETS.filter((w) => w.text[lang]);
 export const wsPathOf = (l, slug, answers = false) => `${worksheetsPath(l, slug)}${answers ? 'answers/' : ''}`;
 /** PDF 파일 이름. 내려받은 교사의 폴더에서도 무슨 학습지인지 보이게 slug를 넣는다. */
 export const wsPdf = (slug, l, answers = false) => `prism-${slug}${answers ? '-answers' : ''}-${l}.pdf`;
@@ -56,18 +60,27 @@ const LIST = {
     desc: 'Free printable worksheets built from PRISM puzzle boards: reflection, half-silvered mirrors, prisms and color mixing. Made for black-and-white printing.',
     lead: 'A4 worksheets to print for the classroom or at home. They work in black and white, and each has a separate answer key for teachers.',
   },
+  ja: {
+    title: '印刷用 光の学習プリント',
+    desc: '光のパズルゲームPRISMの盤面でつくった、無料で印刷できる学習プリント集です。光の反射、ハーフミラー、プリズム、光の混色を鉛筆で解きます。白黒印刷に対応し、解答は別紙です。',
+    lead: '教室や家庭でそのまま印刷して使えるA4の学習プリントです。白黒で印刷しても解けます。先生用の解答は別紙になっています。',
+  },
+  'zh-Hans': {
+    title: '可打印的光学学习单',
+    desc: '用光线解谜游戏 PRISM 的关卡做成的免费可打印学习单：光的反射、半透镜、三棱镜和色光的混合，用铅笔就能做。适合黑白打印，另附答案页。',
+    lead: '可以直接打印在课堂或家里使用的 A4 学习单。黑白打印也能做，另有一页给老师用的答案。',
+  },
 };
 /*
   이용 허락: CC BY-NC 4.0(사용자 결정 2026-11-10). 교사가 커뮤니티·클래스룸에 올려 나누는 것이
   학습지가 퍼지는 길이라(인디스쿨은 업체 홍보 금지), 표준 라이선스로 공유·수정을 분명히 허락한다.
 */
 const LICENSE = 'https://creativecommons.org/licenses/by-nc/4.0/';
-const licenseDeed = (l) => `${LICENSE}deed.${l === 'ko' ? 'ko' : 'en'}`;
+const licenseDeed = (l) => `${LICENSE}deed.${{ ko: 'ko', ja: 'ja', 'zh-Hans': 'zh-hans' }[l] ?? 'en'}`;
 
 export function worksheetPages(HERE) {
   const out = [];
-  const listUpdated = WORKSHEETS.map((w) => w.updated).sort().at(-1);
-  for (const lang of WS_LANGS) out.push({ path: worksheetsPath(lang), html: listPage(lang), updated: listUpdated });
+  for (const lang of WS_LANGS) if (worksheetsIn(lang).length) out.push({ path: worksheetsPath(lang), html: listPage(lang), updated: worksheetsIn(lang).map((w) => w.updated).sort().at(-1) });
   for (const sheet of WORKSHEETS) out.push(...sheetPages(HERE, sheet));
   return out;
 }
@@ -81,7 +94,7 @@ function listPage(lang) {
     h1: L.title,
     desc: L.desc,
     path: worksheetsPath(lang),
-    alternates: Object.fromEntries(WS_LANGS.map((l) => [l, worksheetsPath(l)])),
+    alternates: Object.fromEntries(WS_LANGS.filter((l) => worksheetsIn(l).length).map((l) => [l, worksheetsPath(l)])),
     section: 'worksheets',
     crumbs: [[UI[lang].home, homeOf(lang)]],
     ld: [{
@@ -92,13 +105,13 @@ function listPage(lang) {
       inLanguage: lang,
       url: ORIGIN + worksheetsPath(lang),
       publisher: ORG,
-      hasPart: WORKSHEETS.map((s) => ({ '@type': 'LearningResource', name: s.text[lang].title, url: ORIGIN + wsPathOf(lang, s.slug) })),
+      hasPart: worksheetsIn(lang).map((s) => ({ '@type': 'LearningResource', name: s.text[lang].title, url: ORIGIN + wsPathOf(lang, s.slug) })),
     }],
     main: `      <header class="page-head">
         <h1>${esc(L.title)}</h1>
         <p class="lead">${esc(L.lead)}</p>
       </header>
-      <ul class="card-list stack">${WORKSHEETS.map((s) => {
+      <ul class="card-list stack">${worksheetsIn(lang).map((s) => {
         const w = s.text[lang];
         return `
         <li class="card">
@@ -170,7 +183,7 @@ function sheetPages(HERE, sheet) {
   const COLORS = sheet.colors ?? ['white', 'r', 'g', 'b'];
 
   const out = [];
-  for (const lang of WS_LANGS) {
+  for (const lang of wsLangsOf(sheet)) {
     const w = sheet.text[lang];
     out.push({ path: wsPathOf(lang, slug), html: sheetPage(lang, w, false), updated });
     // 정답지는 검색에서 뺀다(사용자 결정 2026-11-10: 학생이 검색으로 답을 찾지 않게). 교사는 학습지의 링크로 들어간다.
@@ -193,7 +206,7 @@ function sheetPages(HERE, sheet) {
       url: ORIGIN + path,
       dateModified: updated,
       learningResourceType: answers ? 'answer key' : 'worksheet',
-      educationalLevel: w.level ?? (lang === 'ko' ? '초등 5~6학년, 중학교' : 'Ages 10 to 14'),
+      educationalLevel: w.level ?? { ko: '초등 5~6학년, 중학교', ja: '小学校高学年・中学生', 'zh-Hans': '小学高年级 · 初中' }[lang] ?? 'Ages 10 to 14',
       teaches: w.concepts.map((c) => c.h),
       isAccessibleForFree: true,
       license: LICENSE,
@@ -233,7 +246,7 @@ ${lang === 'ko' ? `        <p class="callout callout--note">매일 연산 연습
       h1,
       desc: w.desc,
       path,
-      alternates: Object.fromEntries(WS_LANGS.map((l) => [l, wsPathOf(l, slug, answers)])),
+      alternates: Object.fromEntries(wsLangsOf(sheet).map((l) => [l, wsPathOf(l, slug, answers)])),
       section: 'worksheets',
       crumbs,
       ld: [ld],

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-labelledby="t d" xml:lang="zh-Hans">
+  <title id="t">玻璃三棱镜把白光分成多种颜色</title>
+  <desc id="d">一束白光从玻璃三棱镜左边的面射入，在玻璃里发生偏折，从右边的面射出时散开成一条彩色的光带。红光偏折最小，在最上面；紫光偏折最大，在最下面，靠近棱镜底面一侧。</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+    <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+  </defs>
+  <rect width="640" height="340" fill="#f4f0e8"/>
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif">
+<polygon points="270,40 150,248 390,248" fill="#dfe7ea" fill-opacity="0.7" stroke="#1d1d1b" stroke-width="2.5" stroke-linejoin="round"/>
+    <line x1="20" y1="228" x2="204" y2="154" stroke="#8a8780" stroke-width="7" stroke-linecap="round"/><line x1="20" y1="228" x2="204" y2="154" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="204,154 338,156 340,166" fill="#ffffff" fill-opacity="0.9" stroke="#8a8780" stroke-width="1"/>
+    <g stroke-width="4" stroke-linecap="round"><line x1="338" y1="156" x2="600" y2="214" stroke="#d7262b"/><line x1="339" y1="157.5" x2="600" y2="232" stroke="#ef7d1a"/><line x1="339" y1="159" x2="600" y2="250" stroke="#e8c21a"/><line x1="340" y1="161" x2="600" y2="268" stroke="#2e9a43"/><line x1="340" y1="163" x2="600" y2="286" stroke="#2a64d6"/><line x1="341" y1="166" x2="600" y2="304" stroke="#7b3fc4"/></g>
+    <text x="28" y="262" font-size="20" text-anchor="start" fill="#1d1d1b">白光</text>
+    <text x="210" y="280" font-size="20" text-anchor="start" fill="#1d1d1b">玻璃三棱镜</text>
+    <text x="606" y="178" font-size="18" text-anchor="end" fill="#1d1d1b">红光：偏折最小</text>
+    <text x="606" y="328" font-size="18" text-anchor="end" fill="#1d1d1b">紫光：偏折最大</text>
+  </g>
+</svg>

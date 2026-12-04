@@ -219,11 +219,14 @@ export const CONCEPTS = [
   { slug: 'polarization', ko: '편광', en: 'Polarization', ja: '偏光', 'zh-Hans': '偏振' },
 ];
 
-/** 개념·학습지 섹션이 있는 언어. 일본어·중국어는 교사 수요를 본 뒤 더한다(WORKSHEETS.md). */
-export const LEARN_LANGS = ['ko', 'en'];
+/**
+ * 학습지·오늘의 퍼즐 섹션이 있는 언어. 2026-12-03 사용자 요청(「일본어 중국어는 없는 것들도 있네. 채워」)으로
+ * 일본어·중국어를 더했다. 학습지는 `text`에 그 언어가 있는 것만 만든다(worksheet-page.mjs `wsLangsOf`).
+ */
+export const LEARN_LANGS = ['ko', 'en', 'ja', 'zh-Hans'];
 
 /**
- * 개념 페이지(`/learn/`)가 있는 언어. 학습지·오늘의 퍼즐은 아직 LEARN_LANGS(한·영)뿐이다.
+ * 개념 페이지(`/learn/`)가 있는 언어.
  * 일본어·중국어는 2026-11-24 AI 답변 기록에서 「光の反射 わかりやすく」「光的反射 简单解释」에 우리 페이지가
  * 없어서 개념 페이지부터 연다. 개념마다 `learn/<slug>.mjs`의 `langs`에 있는 언어만 만든다.
  */
@@ -238,7 +241,7 @@ export const dailyPath = (l, date) => `${prefix(l)}/daily/${date ? `${date}/` : 
 /**
  * 주 메뉴. 모든 페이지에서 같은 순서다(WCAG 3.2.3). `key`는 페이지가 넘기는 `section`과
  * 맞춰 현재 섹션을 표시한다. 개념·학습지가 없는 언어의 「배우기」는 그 언어의 교사용 안내
- * 글(일곱 챕터 원리)로 보낸다. 「오늘의 퍼즐」(/daily/)도 한국어·영어에만 있다.
+ * 글(일곱 챕터 원리)로 보낸다. 2026-12-03부터 네 언어 모두 개념·학습지·오늘의 퍼즐이 있어 메뉴가 같다.
  */
 export function navItems(lang) {
   const u = UI[lang];

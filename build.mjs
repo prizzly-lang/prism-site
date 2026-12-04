@@ -31,7 +31,7 @@ import { fileURLToPath } from 'node:url';
 import { ORIGIN, APPSTORE, PLAYSTORE, APP_ID, ORG, updatedLine, LANGS, LANG_NAME, esc, plain, homeOf, learnPath, worksheetsPath, aboutPath, ANALYTICS, cfBeacon } from './site.mjs';
 import { ARTICLES, articlesIn, articlePathOf } from './articles/index.mjs';
 import { articlePage, articleSitemap, articleLlmsSection } from './article-page.mjs';
-import { WS_LANGS, WORKSHEETS, wsPathOf, worksheetPages } from './worksheet-page.mjs';
+import { wsLangsOf, WORKSHEETS, wsPathOf, worksheetPages } from './worksheet-page.mjs';
 import { learnPages, LEARN } from './learn-page.mjs';
 import { dailyPages } from './daily-page.mjs';
 import { docPages } from './pages/doc-page.mjs';
@@ -681,7 +681,7 @@ ${LEARN.flatMap((c) => c.langs.map((l) => `- [${c.text[l].title}](${ORIGIN}${lea
 
 ## 학습지 / Printable worksheets
 
-${WORKSHEETS.flatMap((s) => WS_LANGS.map((l) => `- [${s.text[l].pageTitle}](${ORIGIN}${wsPathOf(l, s.slug)}): ${s.text[l].desc}`)).join('\n')}
+${WORKSHEETS.flatMap((s) => wsLangsOf(s).map((l) => `- [${s.text[l].pageTitle}](${ORIGIN}${wsPathOf(l, s.slug)}): ${s.text[l].desc}`)).join('\n')}
 
 ## 앱 소개 / The app
 

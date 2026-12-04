@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>我没有手工设计谜题关卡 | PRISM</title>
+    <meta name="description" content="PRISM 的关卡是从正确答案倒推生成的。每一关都先用穷举搜索证明答案恰好只有一个才会发布，显示的最少点击数也是用广度优先搜索求出的真实最小值。" />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/zh-Hans/proven-unique/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/proven-unique/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/proven-unique/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/proven-unique/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/proven-unique/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/proven-unique/" />
+    <meta property="og:title" content="我没有手工设计谜题关卡 | PRISM" />
+    <meta property="og:description" content="PRISM 的关卡是从正确答案倒推生成的。每一关都先用穷举搜索证明答案恰好只有一个才会发布，显示的最少点击数也是用广度优先搜索求出的真实最小值。" />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://prism.adriven.co/zh-Hans/proven-unique/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/board-prism.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "我没有手工设计谜题关卡",
+      "description": "PRISM 的关卡是从正确答案倒推生成的。每一关都先用穷举搜索证明答案恰好只有一个才会发布，显示的最少点击数也是用广度优先搜索求出的真实最小值。",
+      "inLanguage": "zh-Hans",
+      "url": "https://prism.adriven.co/zh-Hans/proven-unique/",
+      "datePublished": "2026-09-22",
+      "dateModified": "2026-11-12",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "about": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM",
+        "url": "https://prism.adriven.co/zh-Hans/"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/zh-Hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "我没有手工设计谜题关卡"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/zh-Hans/">PRISM</a>
+        <nav class="site-nav" aria-label="主菜单">
+          <ul>
+          <li><a href="/zh-Hans/learn/">学习</a></li>
+          <li><a href="/zh-Hans/worksheets/">学习单</a></li>
+          <li><a href="/zh-Hans/daily/">每日谜题</a></li>
+          <li><a href="/play/">试玩</a></li>
+          <li><a href="/zh-Hans/">应用</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="语言"><ul><li><a href="/proven-unique/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/proven-unique/" hreflang="en" lang="en">English</a></li><li><a href="/ja/proven-unique/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/proven-unique/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li></ul></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="当前位置"><ol><li><a href="/zh-Hans/">PRISM</a></li></ol></nav>
+    <main id="main" class="page" tabindex="-1">
+      <article>
+        <header class="page-head">
+          <h1>我没有手工设计谜题关卡</h1>
+          <p class="page-head__date"><time datetime="2026-09-22">2026年9月22日</time> · A Driven Inc.</p>
+          <p class="page-head__update">补记（2026年11月12日）：1.5 版新增第七章“偏振”60 关，现在共有 300 关。新关卡也经过同一个生成器和同样的检查。下文是最初制作 240 关时的记录。</p>
+          <p class="lead">做解谜游戏，最费功夫的不是摆关卡，而是<strong>确认这一关真的能解</strong>。240 关，已经不是靠人工能核对的规模。所以我把顺序倒了过来。</p>
+        </header>
+        <div class="prose">
+        <h2>问题：手工设计的关卡无法验证</h2>
+        <p>PRISM 只有一条规则。点击零件，它旋转 90 度，光线立即寻找新的路径。让所有结晶同时照到恰好要求的颜色，这一关就过了。</p>
+        <p>规则简单，并不代表关卡好设计。把零件摆好后，要人工确认“这关到底能不能解”，最终只能自己去解；解不出来时，也没办法分辨它是<em>很难的关卡</em>还是<em>根本无解的关卡</em>。240 关不可能这样做出来。</p>
+        <h2>倒过来：从答案出发</h2>
+        <p>我用的是旋转类谜题生成器的标准做法。不是先摆关卡再找答案，而是<strong>先造出答案，再把它打乱。</strong></p>
+        <ol><li>放置光源和零件，让光跑一遍。</li><li>在光<strong>实际到达的位置</strong>放上同色的结晶。此刻，正确状态在构造上就已经成立。</li><li>按目标点击数反向旋转，把它打乱。</li></ol>
+        <p>这样一来，<strong>不可能存在无解的关卡</strong>，因为它是从答案出发的。把打乱的旋转还原回去，就是答案。</p>
+        <h2>“能解”还不够</h2>
+        <p>到这里就停手，会产出一大堆糟糕的谜题。因为其中会混进能解、但<strong>答案不止一个</strong>的关卡。有两个答案时，就无法靠逻辑排除，随手乱转也可能碰巧解开。</p>
+        <p>所以对每个候选都做穷举。把可旋转零件的<strong>所有组合</strong>都生成出来，数一数其中有几个是过关状态。不是恰好 1 个，就丢掉这个候选。</p>
+        <pre><code>let total = 1;
+for (let i = 0; i &lt; n; i++) {
+  total *= radix[i];          // 乘上每个零件的旋转状态数
+  if (total &gt; maxStates) return null;
+}
+for (let state = 0; state &lt; total; state++) {
+  // 把 state 展开成各零件的旋转值并填入
+  if (tracer.isSolved(scratch)) count++;
+}</code></pre>
+        <p>状态空间超过 20 万就放弃计数，<strong>这个候选也丢掉。</strong>不会以“大概是唯一的”为理由放行。没能证明的关卡不发布。</p>
+        <p>这项检查还有一个意料之外的副作用：<strong>闲置的零件会被自动筛掉。</strong>光照不到的零件，怎么转结果都一样。于是过关状态会按这个零件的旋转数成倍计入，解的个数变成 2 个以上，关卡被淘汰。屏幕上的每个旋转零件都一定会用到。</p>
+        <h2>最少点击数不是估算</h2>
+        <p>每一关都会显示最少点击数，在这个次数以内解开就是“完美”。这个值不是大致定下的目标，而是<strong>真实的最小值</strong>。</p>
+        <p>答案唯一这一点在这里又起了作用。答案只有一个时，“每个零件还要转几次才能到达答案”的总和就是最少点击数。所以生成器不需要<em>估算</em>最少点击数，而是可以<strong>指定</strong>它：定好目标值，反向转那么多次就行。</p>
+        <p>然后<strong>再独立确认一遍</strong>这个指定是否正确。用广度优先搜索把打乱后的关卡从头解一遍，如果得到的最短长度和指定值不同，就丢掉这个候选。生成器有 bug 的话，会在这里被抓到。</p>
+        <h2>大部分都被丢掉了</h2>
+        <p>就算通过了证明，不好玩也没有用。所以后面还有质量关卡：太简单的、一开始就已经解开的、结晶太少的、光一次都没拐弯的、这一章想教的现象（色散、混色）实际上没有发生的，全部淘汰。</p>
+        <p>通过率很低。零件变多的后几章里，供光通过的空格变得稀缺，结晶的摆放吃掉了大部分尝试。<strong>填满第六章的 45 关，需要百万次量级的尝试。</strong>这是准备发布时只跑一次的脚本，结果比耗时更重要。</p>
+        <p>每道质量关卡淘汰了多少候选，都会汇总输出。因为调整章节参数的依据只有这个。</p>
+        <h2>在发布物上再证明一次</h2>
+        <p>生成器运行正确，和<strong>实际发出去的文件是正确的</strong>，是两回事。所以同样的检查会对最终的关卡数据再跑一遍。每次提交，都对全部 240 关确认三件事：能不能解；按求解器给出的路径点击，是否真的过关；以及解是否恰好只有一个。</p>
+        <p>曾经因为没有这项测试出过一次事故。一次<em>渲染</em>上的改进让光束在吸收零件前稍早截断，结果光线段的端点变成了非整数；而生成器的质量关卡正是用端点是否为整数来判断“光有没有到达这里”。从那一刻起，所有带墙的关卡都会被淘汰。可测试依然全绿。<strong>因为测试只验证了已提交的产物，没有验证生成规则。</strong></p>
+        <p>现在判断是否到达，不再看端点坐标，而是看<strong>位置和前进方向</strong>。渲染把光束截得多短，结果都不会变。</p>
+        <h2>结果</h2>
+        <p>6 个章节，共 240 关。平均最少点击数逐章单调递增。</p>
+        <div class="table-wrap" tabindex="0"><table>
+          <thead><tr><th scope="col">章节</th><th scope="col">关卡数</th><th scope="col">最少点击数</th><th scope="col">平均</th></tr></thead>
+          <tbody><tr><td>I 反射</td><td>14</td><td>1–4</td><td>2.6</td></tr><tr><td>II 分束</td><td>32</td><td>1–6</td><td>3.7</td></tr><tr><td>III 色散</td><td>44</td><td>1–8</td><td>5.1</td></tr><tr><td>IV 混色</td><td>52</td><td>1–8</td><td>5.7</td></tr><tr><td>V 滤光</td><td>53</td><td>1–11</td><td>7.2</td></tr><tr><td>VI 汇聚</td><td>45</td><td>2–11</td><td>8.3</td></tr></tbody>
+        </table></div>
+        <p>对玩家来说，这些归结为一句话：<strong>卡住了，就一定有原因。</strong>没有靠运气解开的关卡，显示的点击数也是真正能达到的值。如果有解不开的关卡，那不是 bug，而是还没看出来的逻辑。</p>
+        </div>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/zh-Hans/learn/">学习</a></li><li><a href="/zh-Hans/worksheets/">学习单</a></li><li><a href="/zh-Hans/daily/">每日谜题</a></li><li><a href="/play/">试玩</a></li><li><a href="https://apps.apple.com/kr/app/id6803019903?pt=125735609&ct=site-zh-hans-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-zh-hans-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="文章">
+            <h2>文章</h2>
+            <ul><li><a href="/zh-Hans/optics/">用解谜游戏学光学：PRISM 的七个章节与真实的光</a></li><li><a href="/zh-Hans/teach-reflection/">光的反射 20 分钟教案</a></li><li><a href="/zh-Hans/proven-unique/">我没有手工设计谜题关卡</a></li><li><a href="/zh-Hans/light-beam-games/">类似 Lazors 的游戏</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/zh-Hans/about/">关于 A Driven</a></li><li><a href="/zh-Hans/support.html">支持与联系</a></li><li><a href="/zh-Hans/privacy.html">隐私政策</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="A Driven 旗下网站">
+          <h2>A Driven 旗下网站</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(仅韩语)</span><span class="family__desc">每次为孩子新出一份计算练习的免费服务（小学 1 至 6 年级）</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(仅韩语)</span><span class="family__desc">无需注册即可使用的简单习惯打卡应用</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/zh-CN?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">韩国寺院地图、打卡与巡礼</span><span class="family__host">templo.kr</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">公司网站：用用户主动提供的数据做营销</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="公司信息">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>代表</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>企业登记号</dt><dd>150-87-01606</dd></div><div><dt>通信销售业申报号</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>地址</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>电话</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>咨询</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="认证"><li>Main-Biz 认证（韩国经营创新型中小企业）</li><li>Inno-Biz 认证（韩国技术创新型中小企业）</li><li>ISO 9001:2015 认证（质量管理体系）</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 证书编号 QSC6320 · 韩国国际规格认证院（KIC） · 有效期 2026年11月2日至2029年11月1日 · 范围：AI 解决方案及营销应用的开发与服务</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

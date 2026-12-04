@@ -10,7 +10,7 @@ import { ORIGIN, ORG, updatedLine, APP_ID, UI, CONCEPTS, CONCEPT_LANGS, esc, hom
 import { page } from './ui/page.mjs';
 import { blocks, disclosure } from './ui/content.mjs';
 import { sideNav, pager } from './ui/nav.mjs';
-import { wsPathOf, worksheetOf, WS_LANGS } from './worksheet-page.mjs';
+import { wsPathOf, worksheetOf } from './worksheet-page.mjs';
 import reflection from './learn/reflection.mjs';
 import beamSplitter from './learn/beam-splitter.mjs';
 import dispersion from './learn/dispersion.mjs';
@@ -151,7 +151,7 @@ function conceptPage(lang, c) {
   const t = T[lang];
   const x = c.text[lang];
   const path = learnPath(lang, c.slug);
-  const ws = c.worksheet && WS_LANGS.includes(lang) ? worksheetOf(c.worksheet).text[lang] : null;
+  const ws = c.worksheet ? worksheetOf(c.worksheet).text[lang] ?? null : null;
 
   const ld = {
     '@context': 'https://schema.org',

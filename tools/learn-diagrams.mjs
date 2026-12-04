@@ -108,6 +108,10 @@ const SPLIT = {
     desc: '왼쪽에서 들어온 빛줄기가 45도로 놓인 반투명 거울에 닿아 두 줄기로 나뉩니다. 일부는 거울을 통과해 그대로 오른쪽으로 나아가고, 일부는 반사되어 위로 꺾입니다. 나뉜 두 빛줄기는 들어온 빛보다 가늘게 그렸습니다.' },
   en: { title: 'A beam splitter (half-silvered mirror) turning one beam into two', inc: 'incoming light', thru: ['transmitted', '(part)'], refl: 'reflected (part)', part: 'beam splitter',
     desc: 'A beam of light comes in from the left and hits a beam splitter set at 45 degrees. Part of the light passes straight through and carries on to the right; part is reflected and turns upward. The two outgoing beams are drawn thinner than the incoming beam.' },
+  ja: { title: 'ハーフミラー（ビームスプリッター）が光を2つに分けるようす', inc: '入ってきた光', thru: ['通りぬけた光', '（一部）'], refl: '反射した光（一部）', part: 'ハーフミラー',
+    desc: '左から入ってきた光が45度に置かれたハーフミラーに当たり、2つに分かれます。一部は鏡を通りぬけてそのまま右へ進み、一部は反射して上へ曲がります。分かれた2本の光は、入ってきた光より細くかいてあります。' },
+  'zh-Hans': { title: '半透镜（分束镜）把一束光分成两束', inc: '入射的光', thru: ['透过的光', '（一部分）'], refl: '反射的光（一部分）', part: '半透镜',
+    desc: '从左边射来的一束光照到斜放 45 度的半透镜上，分成两束：一部分穿过镜子继续向右传播，一部分被反射向上转。分出的两束光画得比入射光细。' },
 };
 
 function beamSplitter(lang) {
@@ -134,6 +138,10 @@ const MIX = {
     desc: '어두운 바탕에 빨강, 초록, 파랑 빛의 동그라미 셋이 겹쳐 있습니다. 빨강과 초록이 겹친 곳은 노랑, 초록과 파랑은 시안, 빨강과 파랑은 마젠타, 셋이 모두 겹친 가운데는 흰색입니다.' },
   en: { title: 'Mixing colored light: overlapping red, green and blue', names: ['red', 'green', 'blue', 'yellow', 'cyan', 'magenta', 'white'],
     desc: 'Three circles of red, green and blue light overlap on a dark background. Where red and green overlap the light is yellow, green and blue make cyan, red and blue make magenta, and the center where all three overlap is white.' },
+  ja: { title: '光の混色：赤・緑・青の光を重ねると', names: ['赤', '緑', '青', '黄', 'シアン', 'マゼンタ', '白'],
+    desc: '暗い背景に赤、緑、青の光の円が3つ重なっています。赤と緑が重なったところは黄、緑と青はシアン、赤と青はマゼンタ、3つすべてが重なったまん中は白です。' },
+  'zh-Hans': { title: '色光的混合：红、绿、蓝光叠在一起', names: ['红', '绿', '蓝', '黄', '青', '品红', '白'],
+    desc: '深色背景上有红、绿、蓝三个光圈互相重叠。红和绿重叠处是黄色，绿和蓝是青色，红和蓝是品红色，三色都重叠的中间是白色。' },
 };
 
 function lightMixing(lang) {
@@ -163,6 +171,10 @@ const FILTER = {
     desc: '위: 흰빛이 빨간 필터를 지나면 빨간 빛만 남아 나옵니다. 아래: 파란 빛은 빨간 필터에 흡수되어 지나가지 못합니다.' },
   en: { title: 'How a red color filter removes light', white: 'white light', blue: 'blue light', filter: 'red filter', pass: ['only red', 'gets through'], stop: ['blocked', '(absorbed)'],
     desc: 'Top: white light passes through a red filter and only red light comes out. Bottom: blue light is absorbed by the red filter and does not get through.' },
+  ja: { title: '赤い色フィルターが光をこしとるようす', white: '白い光', blue: '青い光', filter: '赤いフィルター', pass: ['赤い光だけ', '通りぬける'], stop: ['通りぬけない', '（吸収される）'],
+    desc: '上：白い光が赤いフィルターを通ると、赤い光だけが出てきます。下：青い光は赤いフィルターに吸収されて通りぬけられません。' },
+  'zh-Hans': { title: '红色滤色片怎样滤掉光', white: '白光', blue: '蓝光', filter: '红色滤色片', pass: ['只有红光', '能透过'], stop: ['透不过去', '（被吸收）'],
+    desc: '上：白光穿过红色滤色片后，只剩红光射出。下：蓝光被红色滤色片吸收，透不过去。' },
 };
 
 function colorFilter(lang) {
@@ -190,6 +202,10 @@ const POL = {
     desc: '왼쪽의 빛은 온갖 방향으로 떨립니다. 세로 편광판을 지나면 세로로만 떨리는 빛이 남습니다. 그 빛은 가로 편광판을 거의 지나가지 못해서, 두 장을 엇갈려 겹치면 어둡게 보입니다.' },
   en: { title: 'Why two crossed polarizers block light', un: ['light shaking in', 'every direction'], pol: ['light shaking in', 'one direction only'], p1: ['vertical', 'polarizer'], p2: ['horizontal', 'polarizer'], dark: ['almost no light', 'gets through'],
     desc: 'On the left, light shakes in every direction. After a vertical polarizer, only light shaking up and down is left. Almost none of that light can pass a horizontal polarizer, so two crossed polarizers look dark.' },
+  ja: { title: '偏光板2枚を直交させて重ねると光がさえぎられるわけ', un: ['いろいろな向きに', 'ふるえる光'], pol: ['一つの向きにだけ', 'ふるえる光'], p1: ['偏光板', '（たて）'], p2: ['偏光板', '（よこ）'], dark: ['光がほとんど', '通りぬけない'],
+    desc: '左の光はいろいろな向きにふるえています。たての偏光板を通ると、たてにだけふるえる光が残ります。その光はよこの偏光板をほとんど通りぬけられないので、2枚を直交させて重ねると暗く見えます。' },
+  'zh-Hans': { title: '两片偏振片正交叠放时为什么挡住了光', un: ['向各个方向', '振动的光'], pol: ['只沿一个方向', '振动的光'], p1: ['偏振片', '（竖）'], p2: ['偏振片', '（横）'], dark: ['光几乎', '透不过去'],
+    desc: '左边的光向各个方向振动。穿过竖直的偏振片后，只剩下上下振动的光。这种光几乎透不过水平的偏振片，所以两片偏振片正交叠放时看起来是暗的。' },
 };
 
 function polarization(lang) {
@@ -228,6 +244,10 @@ const SPEC = {
     desc: '위 띠는 흰빛을 갈라 본 연속 스펙트럼으로, 보라(400nm 근처)부터 빨강(700nm 근처)까지 색이 끊기지 않고 이어집니다. 아래 띠는 수소 기체가 내는 빛을 갈라 본 것으로, 검은 바탕에 410, 434, 486, 656nm 네 곳에만 밝은 선이 있습니다. 원소마다 선의 위치가 달라 지문처럼 쓰입니다.' },
   en: { title: 'A continuous spectrum and the line spectrum of hydrogen', cont: 'White light (sunlight, a bulb) split up: every color in one unbroken band', lines: 'Light from hydrogen gas split up: just four lines of set colors', nm: 'wavelength (nm)',
     desc: 'The top band is the continuous spectrum of white light, running without a break from violet near 400 nm to red near 700 nm. The bottom band is light from hydrogen gas: on a black background there are bright lines only at 410, 434, 486 and 656 nm. Each element has lines in its own places, like a fingerprint.' },
+  ja: { title: '連続スペクトルと水素の線スペクトル', cont: '白い光（日光・電球）を分けると：すべての色がつながった帯', lines: '水素ガスが出す光を分けると：決まった色の線が4本だけ', nm: '波長（nm）',
+    desc: '上の帯は白い光を分けた連続スペクトルで、紫（400nm付近）から赤（700nm付近）まで色がとぎれずにつながっています。下の帯は水素ガスが出す光を分けたもので、黒い背景に410、434、486、656nmの4か所だけ明るい線があります。元素ごとに線の位置がちがうので、指紋のように使えます。' },
+  'zh-Hans': { title: '连续光谱和氢的线状光谱', cont: '把白光（阳光、灯泡）分开：各种颜色连成一条带', lines: '把氢气发出的光分开：只有四条固定颜色的亮线', nm: '波长（nm）',
+    desc: '上面的带是白光分开后的连续光谱，从紫色（400nm 附近）到红色（700nm 附近）颜色连续不断。下面的带是氢气发出的光分开后的样子：黑色背景上只有 410、434、486、656nm 四处亮线。每种元素的谱线位置不同，可以像指纹一样用来辨认。' },
 };
 
 function spectroscopy(lang) {
@@ -253,11 +273,15 @@ function spectroscopy(lang) {
   return svg(lang, W, H, t.title, t.desc, body);
 }
 
-// ---------------------------------------------------------------- 7. 분산 (한국어판. 영어판은 손으로 그린 dispersion-prism-en.svg)
+// ---------------------------------------------------------------- 7. 분산 (한·일·중. 영어판은 손으로 그린 dispersion-prism-en.svg)
 
 const DISP = {
   ko: { title: '유리 프리즘이 흰빛을 여러 색으로 나누는 모습', white: '흰빛', prism: '유리 프리즘', red: '빨강: 가장 덜 꺾임', violet: '보라: 가장 많이 꺾임',
     desc: '흰빛 한 줄기가 삼각기둥 유리 프리즘의 왼쪽 면으로 들어가 유리 안에서 꺾이고, 오른쪽 면으로 나오면서 여러 색의 띠로 퍼집니다. 빨강은 가장 덜 꺾여 가장 위로, 보라는 가장 많이 꺾여 프리즘 밑면 쪽 가장 아래로 나옵니다.' },
+  ja: { title: 'ガラスのプリズムが白い光をいろいろな色に分けるようす', white: '白い光', prism: 'ガラスのプリズム', red: '赤：いちばん曲がりにくい', redY: 146, violet: '紫：いちばん大きく曲がる',
+    desc: '白い光が三角柱のガラスのプリズムの左の面から入ってガラスの中で曲がり、右の面から出るときにいろいろな色の帯に広がります。赤はいちばん曲がりにくくいちばん上に、紫はいちばん大きく曲がってプリズムの底がわのいちばん下に出ます。' },
+  'zh-Hans': { title: '玻璃三棱镜把白光分成多种颜色', white: '白光', prism: '玻璃三棱镜', red: '红光：偏折最小', violet: '紫光：偏折最大',
+    desc: '一束白光从玻璃三棱镜左边的面射入，在玻璃里发生偏折，从右边的面射出时散开成一条彩色的光带。红光偏折最小，在最上面；紫光偏折最大，在最下面，靠近棱镜底面一侧。' },
 };
 
 function dispersion(lang) {
@@ -270,7 +294,8 @@ function dispersion(lang) {
     `<g stroke-width="4" stroke-linecap="round">${cols.map((c, k) => `<line x1="${338 + Math.round(k / 2)}" y1="${[156, 157.5, 159, 161, 163, 166][k]}" x2="600" y2="${214 + k * 18}" stroke="${c}"/>`).join('')}</g>`,
     label(28, 262, t.white, { anchor: 'start', size: 20 }),
     label(210, 280, t.prism, { anchor: 'start', size: 20 }),
-    label(606, 178, t.red, { anchor: 'end' }),
+    // 글자가 길면 빨간 줄과 겹치므로 빛줄기 위로 올린다(일본어).
+    label(606, t.redY ?? 178, t.red, { anchor: 'end' }),
     label(606, 328, t.violet, { anchor: 'end' }),
   ].join('\n    ');
   return svg(lang, 640, 340, t.title, t.desc, body);

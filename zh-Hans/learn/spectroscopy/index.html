@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>分光与光谱：把光分开，就能知道恒星由什么组成 | PRISM</title>
+    <meta name="description" content="恒星远得去不了，我们怎么知道它们由什么组成？用 CD 碎片的实验、元素的“指纹”、先在太阳上发现的氦，以及光线解谜游戏 PRISM 第 6 章，讲清把光按颜色分开来看的分光。" />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/zh-Hans/learn/spectroscopy/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/spectroscopy/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/spectroscopy/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/spectroscopy/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/spectroscopy/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/spectroscopy/" />
+    <meta property="og:title" content="分光与光谱：把光分开，就能知道恒星由什么组成 | PRISM" />
+    <meta property="og:description" content="恒星远得去不了，我们怎么知道它们由什么组成？用 CD 碎片的实验、元素的“指纹”、先在太阳上发现的氦，以及光线解谜游戏 PRISM 第 6 章，讲清把光按颜色分开来看的分光。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://prism.adriven.co/zh-Hans/learn/spectroscopy/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/board-prism.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "分光",
+      "description": "恒星远得去不了，我们怎么知道它们由什么组成？用 CD 碎片的实验、元素的“指纹”、先在太阳上发现的氦，以及光线解谜游戏 PRISM 第 6 章，讲清把光按颜色分开来看的分光。",
+      "inLanguage": "zh-Hans",
+      "url": "https://prism.adriven.co/zh-Hans/learn/spectroscopy/",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-12-03",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "分光",
+        "description": "分光是把光按波长（颜色）分开，看看里面有哪些颜色、各有多强的方法。每种元素发出或吸收的颜色都不一样，所以把星光分开，就能知道恒星外层有哪些元素。"
+      },
+      "teaches": "分光",
+      "educationalLevel": "小学高年级 · 初中",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/spectrum-zh-Hans.svg",
+        "https://prism.adriven.co/img/optics/zh-Hans-ch6.webp"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/zh-Hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "学习",
+          "item": "https://prism.adriven.co/zh-Hans/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "分光"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/zh-Hans/">PRISM</a>
+        <nav class="site-nav" aria-label="主菜单">
+          <ul>
+          <li><a href="/zh-Hans/learn/" aria-current="true">学习</a></li>
+          <li><a href="/zh-Hans/worksheets/">学习单</a></li>
+          <li><a href="/zh-Hans/daily/">每日谜题</a></li>
+          <li><a href="/play/">试玩</a></li>
+          <li><a href="/zh-Hans/">应用</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="语言"><ul><li><a href="/learn/spectroscopy/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/spectroscopy/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/spectroscopy/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/spectroscopy/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li></ul></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="当前位置"><ol><li><a href="/zh-Hans/">PRISM</a></li><li><a href="/zh-Hans/learn/">学习</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>概念列表 · 6 / 7 分光</summary>
+          <nav aria-label="概念列表"><ol><li><a href="/zh-Hans/learn/reflection/">光的反射</a></li><li><a href="/zh-Hans/learn/beam-splitter/">半透镜</a></li><li><a href="/zh-Hans/learn/dispersion/">光的色散</a></li><li><a href="/zh-Hans/learn/light-mixing/">色光的混合</a></li><li><a href="/zh-Hans/learn/color-filters/">滤色片</a></li><li><a href="/zh-Hans/learn/spectroscopy/" aria-current="page">分光</a></li><li><a href="/zh-Hans/learn/polarization/">偏振</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">6 / 7</p>
+          <h1>分光</h1>
+          <p class="page-head__sub">PRISM 第 6 章“汇聚”</p>
+          <p class="page-head__date">最后更新 <time datetime="2026-12-03">2026年12月3日</time> · A Driven Inc.</p>
+          <p class="definition">分光是把光按波长（颜色）分开，看看里面有哪些颜色、各有多强的方法。每种元素发出或吸收的颜色都不一样，所以把星光分开，就能知道恒星外层有哪些元素。</p>
+          <dl class="meta"><dt>适合</dt><dd>小学高年级 · 初中</dd><dt>时间</dt><dd>15 分钟</dd><dt>准备</dt><dd>一张不用的 CD 或 DVD（由大人事先剪好的碎片），黑纸，剪刀，胶带，几盏不同的灯（白炽灯或 LED 灯、荧光灯），一个暗的房间。</dd><dt>课程标准</dt><dd>我们没有在义务教育课程标准里找到直接讲分光的内容，可作为拓展活动来读。初中物理八年级“光现象”中的光的色散（白光经三棱镜分成多种色光）是它的基础，先看光的色散和滤色片两页会更容易理解。</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>一个小实验</h2>
+        <p>CD 亮闪闪的记录面上刻着非常细密的纹路，能把不同颜色的光送往不同的方向。我们可以用它代替三棱镜，把光按颜色分开来看。只要一块 CD 碎片和几盏灯就够了。</p>
+        <ol><li>把 CD 碎片的记录面（亮闪闪的一面）朝向灯，放在眼前慢慢倾斜。在某个角度可能会看到一条彩虹色的光带。看不到的话，转动碎片换个角度试试。</li><li>把两张黑纸的直边对齐，中间留出约 1 毫米的细缝，挡在灯前，让光只从细缝里出来。把细缝的方向和 CD 纹路（一圈圈的线）的方向对齐，彩色光带就不会模糊，而是变得清楚。</li><li>依次比较白炽灯或 LED 灯和荧光灯。白炽灯和白光 LED 看起来是几乎连续的彩色光带；仔细看荧光灯的光带上有没有一条条分开的亮线。把每盏灯的光带有什么不同画下来。</li></ol>
+        <div class="callout callout--note"><p><strong>安全</strong>：不要用 CD 看太阳，会伤害眼睛。明亮的灯也不要长时间盯着看，只看一下就好。不要使用激光笔。CD 由大人来剪，剪的时候用布盖住，以免碎片飞出。碎片边缘很锋利，拿的时候要小心。用剪刀剪纸时也要小心。房间里灯的形状不同，可能不太容易看到，看不到时可以改变角度和距离。</p></div>
+        <h2>发生了什么</h2>
+        <p>白光是多种颜色混在一起的光，三棱镜或 CD 这样的工具能把这些颜色分开（就像在<a href="/zh-Hans/learn/dispersion/">光的色散</a>里看到的）。这样分开排列的颜色叫作<strong>光谱</strong>，研究光谱就是分光。</p>
+        <p>像白炽灯灯丝这样被烧得很热的固体，发出的光是所有颜色连续不断的光带。可是通电后被激发的气体发出的光就不一样了。气体中的元素只发出<strong>自己特定的几种颜色</strong>，所以光谱上会出现亮线。每种元素亮线出现的位置都不同，就像指纹一样。荧光灯里的荧光物质发出的光铺得很宽，所以在连续的光带上还叠着汞蒸气的亮线。因此，看一束光的谱线位置，就能知道是哪种元素发出了这束光。</p>
+        <figure class="figure"><img src="/img/learn/spectrum-zh-Hans.svg" alt="图：上面的带是白光分开后的连续光谱，从紫色（400nm 附近）到红色（700nm 附近）颜色连续不断。下面的带是氢气发出的光分开后的样子：黑色背景上只有 410、434、486、656nm 四处亮线。每种元素的谱线位置不同，可以像指纹一样用来辨认。" width="640" height="320" loading="lazy" decoding="async" /></figure>
+        <h3>怎么知道恒星里有什么</h3>
+        <p>反过来，元素也会<strong>吸收</strong>和自己发出的颜色相同的光。连续的光穿过较冷的气体时，被这种气体的元素吸收的位置就会缺掉，变成暗线。把太阳光分开，会看到许多暗线，那是太阳外层大气里的元素吸收了这些颜色留下的痕迹。</p>
+        <p>用这个方法，不用去恒星上也能知道恒星由什么组成。氦是在 1868 年日食时，作为太阳光谱里一条陌生的黄线，比在地球上更早被人知道的，它的名字来自希腊语中表示太阳的“helios”。在地球上找到氦，是之后的 1895 年。</p>
+        <h2>分光用在哪里</h2>
+        <ul><li><strong>天文学</strong>：把恒星和遥远星系的光分开，测出它们的成分和温度。</li><li><strong>刑侦和材料检测</strong>：哪怕只有一点点物质，也能根据它发出或吸收的颜色确认是什么。</li><li><strong>烟花</strong>：烟花的颜色来自里面加入的元素发出的颜色。</li></ul>
+        <h2>游戏里的样子</h2>
+        <p>A Driven 开发的光线解谜游戏 PRISM 第 6 章“汇聚”<strong>没有新零件</strong>，要把前面学过的零件串起来用。原理卡片上的场景是：白光穿过三棱镜分成红、绿、蓝三束，转动镜子，只把绿光送到绿色结晶。</p>
+        <figure class="figure"><img src="/img/optics/zh-Hans-ch6.webp" alt="PRISM 第 6 章“汇聚”原理卡片。点击前的盘面里，光源的白光穿过三棱镜分成红、绿、蓝三束，绿光照到镜子后向上转，离开了绿色结晶；点击后镜子转过来，绿光向下转，绿色结晶点亮。下方是真实光学仪器的说明和游戏规则。" width="680" height="1052" loading="lazy" decoding="async" /></figure>
+        <p>真正的分光仪器先把光收窄，再用三棱镜把颜色分开，然后测出每种颜色有多强。游戏里与它相似的只有用三棱镜分开颜色这一步。第 6 章的关卡要用<a href="/zh-Hans/learn/dispersion/">三棱镜</a>分开颜色，用<a href="/zh-Hans/learn/beam-splitter/">半透镜</a>把光分成几束，用<a href="/zh-Hans/learn/color-filters/">滤色片</a>滤掉不需要的颜色，只把需要的颜色送到各个结晶。<a href="/zh-Hans/daily/">每日谜题</a>的“困难”题轮流出自第 5、6、7 章，所以第 6 章的关卡每隔几天出现一次。上课时，可以让学生在点击之前先说“这一关要把什么颜色送到哪里？”</p>
+        <div class="callout callout--note"><p>游戏并不做光谱分析，里面没有暗线，也没有辨认元素。游戏是用三棱镜、镜子和滤色片为光束找路线的解谜。</p></div>
+          <h2>检查一下</h2>
+          <div><details class="disclosure"><summary>把白炽灯的光和荧光灯的光分开来看，光谱有什么不同？</summary><div class="disclosure__body"><p>白炽灯的光是所有颜色连续不断的光带。荧光灯是在连续的光带上，叠着几条分开的、特定颜色的亮线。亮线是灯里汞蒸气发出的光。</p></div></details><details class="disclosure"><summary>为什么看光谱里谱线的位置就能知道是哪种元素？</summary><div class="disclosure__body"><p>因为每种元素发出或吸收的颜色是固定的，而且各不相同，所以谱线出现的位置像指纹一样因元素而异。</p></div></details><details class="disclosure"><summary>在 PRISM 第 6 章的原理卡片里，要点亮绿色结晶需要做什么？</summary><div class="disclosure__body"><p>先用三棱镜把白光分开，再转动镜子，让绿光照到绿色结晶上。</p></div></details></div>
+          <h2>游戏和真实的光在这些地方不同</h2>
+          <ul><li>游戏里没有通过看光谱来辨认元素的装置，也不会出现暗线或亮线。</li><li>游戏里的三棱镜只把光分成红、绿、蓝三束。真实的光谱是无数颜色连在一起的光带。</li><li>游戏里颜色只有“有”和“没有”，不测量颜色有多强。真实的分光仪器会测量每种颜色的强度并画成图表。</li><li>真实的分光仪器先要用细缝把光收窄。游戏里的光源一开始就是一束细光。</li></ul>
+          <h2>接着试试</h2>
+          <ul>
+            
+            <li><a href="/play/">在浏览器里玩 PRISM 第 1 章</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="上一个和下一个概念"><a class="pager__prev" href="/zh-Hans/learn/color-filters/"><span>上一个</span>滤色片</a><a class="pager__next" href="/zh-Hans/learn/polarization/"><span>下一个</span>偏振</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/zh-Hans/learn/">学习</a></li><li><a href="/zh-Hans/worksheets/">学习单</a></li><li><a href="/zh-Hans/daily/">每日谜题</a></li><li><a href="/play/">试玩</a></li><li><a href="https://apps.apple.com/kr/app/id6803019903?pt=125735609&ct=site-zh-hans-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-zh-hans-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="文章">
+            <h2>文章</h2>
+            <ul><li><a href="/zh-Hans/optics/">用解谜游戏学光学：PRISM 的七个章节与真实的光</a></li><li><a href="/zh-Hans/teach-reflection/">光的反射 20 分钟教案</a></li><li><a href="/zh-Hans/proven-unique/">我没有手工设计谜题关卡</a></li><li><a href="/zh-Hans/light-beam-games/">类似 Lazors 的游戏</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/zh-Hans/about/">关于 A Driven</a></li><li><a href="/zh-Hans/support.html">支持与联系</a></li><li><a href="/zh-Hans/privacy.html">隐私政策</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="A Driven 旗下网站">
+          <h2>A Driven 旗下网站</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(仅韩语)</span><span class="family__desc">每次为孩子新出一份计算练习的免费服务（小学 1 至 6 年级）</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(仅韩语)</span><span class="family__desc">无需注册即可使用的简单习惯打卡应用</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/zh-CN?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">韩国寺院地图、打卡与巡礼</span><span class="family__host">templo.kr</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">公司网站：用用户主动提供的数据做营销</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="公司信息">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>代表</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>企业登记号</dt><dd>150-87-01606</dd></div><div><dt>通信销售业申报号</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>地址</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>电话</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>咨询</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="认证"><li>Main-Biz 认证（韩国经营创新型中小企业）</li><li>Inno-Biz 认证（韩国技术创新型中小企业）</li><li>ISO 9001:2015 认证（质量管理体系）</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 证书编号 QSC6320 · 韩国国际规格认证院（KIC） · 有效期 2026年11月2日至2029年11月1日 · 范围：AI 解决方案及营销应用的开发与服务</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

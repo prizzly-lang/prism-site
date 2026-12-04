@@ -28,7 +28,6 @@
     overflow: hidden;
     font-size: 9.6pt;
     line-height: 1.5;
-    word-break: keep-all;
     position: relative;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
@@ -37,6 +36,10 @@
   .sheet li,
   .sheet dd {
     color: inherit;
+  }
+  /* 어절 단위 줄바꿈은 한국어만. 일본어·중국어에 keep-all을 주면 문장부호에서만 줄이 바뀌어 짧은 줄이 생긴다. */
+  :lang(ko) .sheet {
+    word-break: keep-all;
   }
   .sheet h2,
   .sheet h3 {

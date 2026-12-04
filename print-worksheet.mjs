@@ -1,7 +1,7 @@
 /**
  * 학습지 PDF를 만든다. `node build.mjs` 다음에 돌린다.
  *
- *   node print-worksheet.mjs
+ *   node print-worksheet.mjs [slug…] [--lang ja,zh-Hans]
  *
  * 화면 페이지와 같은 HTML을 Chrome으로 인쇄한다(인쇄용 CSS가 화면 머리말을 빼고 장마다
  * A4 한 쪽으로 나눈다). PDF를 따로 조판하지 않는 이유: 두 벌을 관리하면 한쪽만 고치는 날이
@@ -16,7 +16,7 @@ import { existsSync } from 'node:fs';
 import { spawn } from 'node:child_process';
 import { dirname, extname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { WORKSHEETS, WS_LANGS, wsPathOf, wsPdf } from './worksheet-page.mjs';
+import { WORKSHEETS, wsLangsOf, wsPathOf, wsPdf } from './worksheet-page.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const TYPES = {
@@ -64,10 +64,15 @@ const print = (url, out) =>
   `node print-worksheet.mjs <slug>…`이면 그 학습지만, 없으면 전부. 날마다 하나씩 늘리므로
   새 학습지만 찍을 수 있어야 한다.
 */
-const only = process.argv.slice(2);
+const args = process.argv.slice(2);
+/* `--lang ja,zh-Hans`이면 그 언어만 찍는다(새 언어를 더한 날 다른 언어 PDF를 건드리지 않게). */
+const li = args.indexOf('--lang');
+const onlyLangs = li >= 0 ? args.splice(li, 2)[1].split(',') : null;
+const only = args;
 for (const s of only) if (!WORKSHEETS.some((w) => w.slug === s)) throw new Error(`그런 학습지가 없다: ${s}`);
-for (const { slug } of WORKSHEETS.filter((w) => !only.length || only.includes(w.slug))) {
-  for (const lang of WS_LANGS) {
+for (const sheet of WORKSHEETS.filter((w) => !only.length || only.includes(w.slug))) {
+  const { slug } = sheet;
+  for (const lang of wsLangsOf(sheet).filter((l) => !onlyLangs || onlyLangs.includes(l))) {
     for (const answers of [false, true]) {
       const out = resolve(HERE, 'worksheets', slug, wsPdf(slug, lang, answers));
       await print(base + wsPathOf(lang, slug, answers), out);
