@@ -66,6 +66,8 @@
 - [光的直线传播与影子](https://prism.adriven.co/zh-Hans/learn/straight-light/): 光的直线传播是指光在空气这样均匀的物质中不拐弯、沿直线前进的性质；光被不透明的物体挡住时，物体后面这个光源的光照不到的暗区就是影子。
 - [La propagación de la luz en línea recta y las sombras](https://prism.adriven.co/es/learn/straight-light/): La propagación rectilínea de la luz es la propiedad por la que la luz avanza en línea recta, sin desviarse, dentro de un material uniforme como el aire; cuando un objeto opaco le corta el paso, detrás de él se forma una zona oscura a la que no llega la luz de esa fuente: la sombra.
 - [La propagation rectiligne de la lumière et les ombres](https://prism.adriven.co/fr/learn/straight-light/): La propagation rectiligne de la lumière est la propriété de la lumière d’avancer en ligne droite, sans dévier, dans un milieu homogène comme l’air ; quand un objet opaque l’arrête, il se forme derrière lui une zone sombre que la lumière de cette source n’atteint pas : l’ombre.
+- [빛의 굴절](https://prism.adriven.co/learn/refraction/): 빛의 굴절은 빛이 공기에서 물로 들어갈 때처럼 한 물질에서 다른 물질로 비스듬히 들어가면, 물질마다 빛의 속력이 달라서 두 물질의 경계에서 나아가는 방향이 꺾이는 현상입니다.
+- [Refraction of light](https://prism.adriven.co/en/learn/refraction/): Refraction is the bending of light at the boundary between two materials: when light passes at an angle from one material into another, as from air into water, its speed changes and its direction of travel bends.
 
 ## 학습지 / Printable worksheets
 
