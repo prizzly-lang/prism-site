@@ -1,0 +1,523 @@
+{
+  "coordinates": "Columns A, B, C... left to right; rows 1, 2, 3... top to bottom. Letters and numbers are printed on the board edges.",
+  "glyphs": {
+    "R": "triangle",
+    "G": "square",
+    "B": "circle"
+  },
+  "sourceMarker": "Colored source: white box with its glyphs. White source: solid black box with all three glyphs knocked out in white.",
+  "beamStyles": {
+    "white": "solid line",
+    "R": "long dashes (triangle tag)",
+    "G": "dash-dot line (square tag)",
+    "B": "dots (circle tag)",
+    "overlap": "two components on the same cell edge are drawn as parallel lines"
+  },
+  "tapBadge": "Answer key: a black circle with a number next to a piece = how many times to tap it.",
+  "levels": [
+    {
+      "id": 85,
+      "chapter": 3,
+      "chapterName": {
+        "en": "Disperse",
+        "ko": "분산"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 6,
+      "why": {
+        "en": "Par 6, the only chapter 3 board with a wall and a splitter: the prism is turned twice, blue runs into the wall, and a splitter keeps one white beam for the white crystal.",
+        "ko": "3챕터에서 벽과 반투명 거울이 함께 있는 유일한 판. 프리즘을 두 번 돌리고, 파랑은 벽에 막히며, 반투명 거울이 흰 빛 한 줄기를 흰 결정에 남긴다."
+      },
+      "rotate": [
+        {
+          "cell": "A4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "C4",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "A5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "B5",
+          "piece": "prism",
+          "taps": 2,
+          "from": "apex left",
+          "to": "apex right"
+        },
+        {
+          "cell": "D5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [],
+      "sources": [
+        {
+          "cell": "F4",
+          "facing": "left",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "B1",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "C6",
+          "needs": {
+            "name": {
+              "en": "white",
+              "ko": "흰빛"
+            },
+            "components": [
+              "R",
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "D6",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "85-puzzle.svg",
+        "answer": "85-answer.svg"
+      }
+    },
+    {
+      "id": 88,
+      "chapter": 3,
+      "chapterName": {
+        "en": "Disperse",
+        "ko": "분산"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 7,
+      "why": {
+        "en": "Par 7: two splitters; red and blue take separate routes and arrive together on one magenta crystal, and the blue is also sent on to a second crystal.",
+        "ko": "반투명 거울 둘. 빨강과 파랑이 서로 다른 길로 가서 자홍 결정 하나에 함께 닿고, 파랑은 다른 결정에도 간다."
+      },
+      "rotate": [
+        {
+          "cell": "C1",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "A2",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "C2",
+          "piece": "prism",
+          "taps": 3,
+          "from": "apex right",
+          "to": "apex up"
+        },
+        {
+          "cell": "E2",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "F2",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [],
+      "sources": [
+        {
+          "cell": "C6",
+          "facing": "up",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "F1",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "A6",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "E1",
+          "needs": {
+            "name": {
+              "en": "magenta",
+              "ko": "마젠타"
+            },
+            "components": [
+              "R",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "88-puzzle.svg",
+        "answer": "88-answer.svg"
+      }
+    },
+    {
+      "id": 89,
+      "chapter": 3,
+      "chapterName": {
+        "en": "Disperse",
+        "ko": "분산"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 8,
+      "why": {
+        "en": "Par 8: a splitter sends one white beam around three mirrors to a white crystal, while the other goes into the prism, where red and green meet on a yellow crystal by different routes.",
+        "ko": "반투명 거울이 흰 빛을 둘로 나눠 한 줄기는 거울 셋을 돌아 흰 결정으로, 다른 줄기는 프리즘으로 보낸다. 프리즘의 빨강과 초록이 다른 길로 노란 결정에서 만난다."
+      },
+      "rotate": [
+        {
+          "cell": "E1",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "A2",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "C2",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E2",
+          "piece": "prism",
+          "taps": 3,
+          "from": "apex right",
+          "to": "apex up"
+        },
+        {
+          "cell": "C3",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E3",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [],
+      "sources": [
+        {
+          "cell": "E6",
+          "facing": "up",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "C1",
+          "needs": {
+            "name": {
+              "en": "yellow",
+              "ko": "노랑"
+            },
+            "components": [
+              "R",
+              "G"
+            ],
+            "glyphs": [
+              "triangle",
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "A1",
+          "needs": {
+            "name": {
+              "en": "white",
+              "ko": "흰빛"
+            },
+            "components": [
+              "R",
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "square",
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "89-puzzle.svg",
+        "answer": "89-answer.svg"
+      }
+    },
+    {
+      "id": 90,
+      "chapter": 3,
+      "chapterName": {
+        "en": "Disperse",
+        "ko": "분산"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 8,
+      "why": {
+        "en": "Par 8: two splitters and a prism turned three times; one splitter meets two different beams (white and blue) and sends each its own way, and the blue is bent back to a blue crystal.",
+        "ko": "반투명 거울 둘과 세 번 돌리는 프리즘. 한 반투명 거울이 흰 빛과 파랑을 한 번씩 만나 각각 갈라 보내고, 파랑은 되돌아와 파란 결정에 닿는다."
+      },
+      "rotate": [
+        {
+          "cell": "B4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "D4",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E4",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "F4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E6",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "F6",
+          "piece": "prism",
+          "taps": 3,
+          "from": "apex left",
+          "to": "apex down"
+        }
+      ],
+      "leaveAlone": [],
+      "sources": [
+        {
+          "cell": "B1",
+          "facing": "down",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "D1",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "D6",
+          "needs": {
+            "name": {
+              "en": "white",
+              "ko": "흰빛"
+            },
+            "components": [
+              "R",
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "square",
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "90-puzzle.svg",
+        "answer": "90-answer.svg"
+      }
+    }
+  ]
+}
