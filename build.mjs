@@ -64,7 +64,7 @@ const SITE_UPDATED = '2026-12-07';
   채로 찍히기 때문이다(자세한 경위는 prism 저장소 `docs/SITE-TODO.md` 참고).
 */
 // 영상 길이(초, 반올림). 영상을 바꾸면 ffprobe로 다시 재서 고친다. 게임이 지원하지 않는 사이트 언어(es·fr)는 영어 영상을 쓴다(site.mjs appLang).
-const VIDEO_SEC = { ko: 27, en: 25, ja: 27, 'zh-Hans': 27 };
+const VIDEO_SEC = { ko: 28, en: 26, ja: 27, 'zh-Hans': 27 };
 
 const L = {
   ko: {
@@ -571,7 +571,7 @@ function homePage(lang) {
       description: t.videoCap,
       thumbnailUrl: `${ORIGIN}/media/preview-${appLang(lang)}.jpg`,
       contentUrl: `${ORIGIN}/media/preview-${appLang(lang)}.mp4`,
-      uploadDate: '2026-10-27',
+      uploadDate: '2026-12-07',
       duration: `PT${VIDEO_SEC[appLang(lang)]}S`,
       inLanguage: appLang(lang),
     },
@@ -612,7 +612,7 @@ ${t.stats.map(([v, k]) => `          <li><b>${esc(v)}</b><span>${esc(k)}</span><
           방문자에게는 저절로 틀지 않는다. 스크립트가 없으면 기본 컨트롤을 그대로 보인다.
         -->
         <figure class="video-preview">
-          <video src="/media/preview-${appLang(lang)}.mp4" poster="/media/preview-${appLang(lang)}.jpg" width="540" height="818" muted loop playsinline preload="metadata" controls></video>
+          <video src="/media/preview-${appLang(lang)}.mp4" poster="/media/preview-${appLang(lang)}.jpg" width="540" height="856" muted loop playsinline preload="metadata" controls></video>
           <button class="video-preview__toggle" type="button" hidden data-play="${esc(t.videoPlay)}" data-pause="${esc(t.videoPause)}"></button>
           <figcaption>${esc(t.videoCap)}</figcaption>
         </figure>
