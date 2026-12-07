@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://prism.adriven.co/learn/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://prism.adriven.co/learn/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://prism.adriven.co/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -10,7 +10,8 @@
   <url><loc>https://prism.adriven.co/learn/polarization/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/learn/straight-light/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://prism.adriven.co/learn/refraction/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://prism.adriven.co/en/learn/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://prism.adriven.co/learn/lenses/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://prism.adriven.co/en/learn/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://prism.adriven.co/en/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/en/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/en/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -20,6 +21,7 @@
   <url><loc>https://prism.adriven.co/en/learn/polarization/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/en/learn/straight-light/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://prism.adriven.co/en/learn/refraction/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://prism.adriven.co/en/learn/lenses/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://prism.adriven.co/ja/learn/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://prism.adriven.co/ja/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/ja/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
