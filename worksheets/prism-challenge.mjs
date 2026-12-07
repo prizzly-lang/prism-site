@@ -88,7 +88,7 @@ const TEXT = {
     intro: [
       '프리즘이 나오는 3챕터 판 중에서 돌려야 할 조각이 여섯 개에서 여덟 개로 늘어난 판 네 개로 만든 학습지입니다. A4 한 장(앞뒤 2쪽)과 교사용 정답지 한 장입니다. 앞면에서는 벽이 프리즘 곁에 있는 판, 자홍 결정에 빨강과 파랑이 다른 길로 오는 판, 흰 결정과 노란 결정을 함께 밝히는 판, 한 반투명 거울이 서로 다른 두 빛을 다뤄야 하는 판을 풉니다. 뒷면에서는 결정에 다른 색이 더 닿을 때, 한 색을 둘로 나눠 쓸 때, 두 빛줄기가 한 거울을 함께 쓸 때, 한 반투명 거울이 두 줄기를 한 번씩 만날 때를 생각해 봅니다.',
       '흑백으로 인쇄해도 풀 수 있습니다. 빛의 색은 도형으로도 표시되어 있습니다(빨강 △, 초록 □, 파랑 ○, 흰 빛은 세 도형 모두). 노란 결정은 △□, 자홍 결정은 △○로 그려져 있습니다.',
-      '실제 프리즘은 빛을 연속된 색띠로 펼치고, 빨강은 가장 조금, 파랑과 보라는 가장 많이 꺾입니다. 게임은 이를 빨강·초록·파랑 세 줄기가 곧게, 왼쪽, 오른쪽으로 나뉘는 규칙으로 단순하게 바꾼 것입니다. 프리즘과 흰 빛은 초중등 교육과정에 없는(고1 탐구 활동 정도) 교과 밖 심화 주제입니다. 바탕이 되는 빛의 반사는 초등 5~6학년 「빛의 성질」 단원([6과02-02] 관련)에서, 색을 더해 섞는 빛의 합성은 중학교([9과10-03] 관련)에서 배웁니다. 「프리즘 중급」을 먼저 풀었다면 더 쉽습니다.',
+      '실제 프리즘은 빛을 연속된 색띠로 펼치고, 빨강은 가장 조금, 파랑과 보라는 가장 많이 꺾입니다. 게임은 이를 빨강·초록·파랑 세 줄기가 곧게, 왼쪽, 오른쪽으로 나뉘는 규칙으로 단순하게 바꾼 것입니다. 프리즘과 흰 빛은 교육과정에 따로 없는(고1 탐구 활동 정도) 교과 밖 심화 주제입니다. 바탕이 되는 빛의 반사는 초등 5~6학년([6과02-02] 관련)에서, 색을 더해 섞는 빛의 합성은 중학교([9과10-03] 관련)에서 배웁니다. 「프리즘 중급」을 먼저 풀었다면 더 쉽습니다.',
       'CC BY-NC 4.0으로 공개합니다. 출처(PRISM, 에이드리븐)를 밝히면 돈을 받지 않는 범위에서 자유롭게 인쇄·복사·공유하고 고쳐 쓸 수 있습니다.',
     ],
     pdf: '학습지 PDF (A4 2쪽)',
@@ -157,7 +157,7 @@ const TEXT = {
     qrH: '앱 없이 해 보기',
     qrBody: '휴대폰 카메라로 찍으면 매일 새로 나오는 세 판의 오늘의 빛 퍼즐을 브라우저에서 바로 풀어 볼 수 있습니다. 프리즘이 나오는 판도 있습니다.',
     qrUrl: 'prism.adriven.co/daily',
-    curriculum: '프리즘과 흰 빛은 초중등 교육과정에 없는 교과 밖 심화 주제입니다. 바탕이 되는 반사는 초등 5~6학년 「빛의 성질」 단원에서 배웁니다.',
+    curriculum: '프리즘과 흰 빛은 초중등 교육과정에 없는 교과 밖 심화 주제입니다. 바탕이 되는 반사는 초등 5~6학년([6과02-02] 관련)에서 배웁니다.',
     license: 'CC BY-NC 4.0: 출처(PRISM, 에이드리븐)를 밝히면 비영리로 자유롭게 공유하고 고쳐 쓸 수 있습니다.',
     copyright: '© 2026 A Driven Inc. · PRISM',
 
@@ -189,7 +189,7 @@ const TEXT = {
     intro: [
       'A worksheet built from four chapter 3 boards where six to eight pieces have to be turned. It has two A4 pages (front and back) for students and a one-page answer key for teachers. On the front, students solve a board where a wall sits next to the prism, one where red and blue reach a magenta crystal by different routes, one that lights a white crystal and a yellow crystal together, and one where a single beam splitter has to deal with two different beams. On the back, they think about a crystal that gets an extra color, one color split in two, two beams sharing one mirror, and a beam splitter that meets two beams one after the other.',
       'It works on a black and white printer: every color of light is also marked with a shape (red △, green □, blue ○, and white light with all three). A yellow crystal is drawn △□ and a magenta crystal △○.',
-      'In a real prism the light spreads into a continuous band, and every color bends the same way, red the least and blue and violet the most. The game replaces this with a simple rule: red, green and blue go straight, left and right. Prisms are an extension topic here (the UK KS3 Light waves topic, for ages 11 to 14, mentions white light and prisms), and the reflection behind them is taught in upper elementary science. It is easier after the “Prism Practice” worksheet.',
+      'In a real prism the light spreads into a continuous band, and every color bends the same way, red the least and blue and violet the most. The game replaces this with a simple rule: red, green and blue go straight, left and right. Prisms are an extension topic here (the UK KS3 curriculum mentions white light and prisms), and the reflection behind them is taught in upper elementary science. It is easier after the “Prism Practice” worksheet.',
       'Licensed CC BY-NC 4.0: you may print, copy, share and adapt it for any non-commercial use, with credit to PRISM by A Driven.',
     ],
     pdf: 'Worksheet PDF (2 A4 pages)',

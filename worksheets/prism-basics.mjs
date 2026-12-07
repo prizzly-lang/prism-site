@@ -63,7 +63,7 @@ const TEXT = {
     intro: [
       '프리즘이 흰 빛을 세 색으로 가르는 판 네 개로 만든 학습지입니다. A4 한 장(앞뒤 2쪽)과 교사용 정답지 한 장입니다. 앞면에서는 프리즘의 밑면으로 흰 빛이 들어오게 조각을 돌려 빨강·초록·파랑이 각자의 길로 가게 하고, 뒷면에서는 프리즘이 갈라지는 조건, 세 색이 가는 방향, 쓰지 않는 색, 흰 결정을 켜는 방법을 생각해 봅니다.',
       '흑백으로 인쇄해도 풀 수 있습니다. 빛의 색은 도형으로도 표시되어 있습니다(빨강 △, 초록 □, 파랑 ○, 흰 빛은 세 도형 모두).',
-      '실제 프리즘은 빛이 연속된 색띠로 퍼지고, 모든 색이 같은 쪽으로 꺾이되 빨강이 가장 적게, 파랑과 보라가 가장 많이 꺾입니다. 게임은 이것을 빨강·초록·파랑 세 줄기로, 왼쪽·오른쪽 갈래로 단순하게 나눈 것입니다. 프리즘은 초중등 교육과정에 나오지 않는(고1 탐구 활동 정도) 교과 밖 심화 주제이고, 바탕이 되는 빛의 반사는 초등 5~6학년 「빛의 성질」 단원에서 배웁니다([6과02-02] 관련). 반투명 거울이 나오는 판이 있으니 「빛을 둘로 나누기」 학습지를 먼저 풀었다면 더 쉽습니다.',
+      '실제 프리즘은 빛이 연속된 색띠로 퍼지고, 모든 색이 같은 쪽으로 꺾이되 빨강이 가장 적게, 파랑과 보라가 가장 많이 꺾입니다. 게임은 이것을 빨강·초록·파랑 세 줄기로, 왼쪽·오른쪽 갈래로 단순하게 나눈 것입니다. 프리즘은 초중등 교육과정에 나오지 않는(고1 탐구 활동 정도) 교과 밖 심화 주제이고, 바탕이 되는 빛의 반사는 초등 5~6학년([6과02-02] 관련)에서 배웁니다([6과02-02] 관련). 반투명 거울이 나오는 판이 있으니 「빛을 둘로 나누기」 학습지를 먼저 풀었다면 더 쉽습니다.',
       'CC BY-NC 4.0으로 공개합니다. 출처(PRISM, 에이드리븐)를 밝히면 돈을 받지 않는 범위에서 자유롭게 인쇄·복사·공유하고 고쳐 쓸 수 있습니다.',
     ],
     pdf: '학습지 PDF (A4 2쪽)',
@@ -131,7 +131,7 @@ const TEXT = {
     qrH: '앱 없이 해 보기',
     qrBody: '휴대폰 카메라로 찍으면 매일 새로 나오는 오늘의 빛 퍼즐을 브라우저에서 바로 풀어 볼 수 있습니다. 프리즘이 나오는 판도 있습니다.',
     qrUrl: 'prism.adriven.co/daily',
-    curriculum: '프리즘은 초중등 교육과정에 없는 교과 밖 심화 주제입니다. 바탕이 되는 반사는 초등 5~6학년 「빛의 성질」 단원에서 배웁니다.',
+    curriculum: '프리즘은 초중등 교육과정에 없는 교과 밖 심화 주제입니다. 바탕이 되는 반사는 초등 5~6학년([6과02-02] 관련)에서 배웁니다.',
     license: 'CC BY-NC 4.0: 출처(PRISM, 에이드리븐)를 밝히면 비영리로 자유롭게 공유하고 고쳐 쓸 수 있습니다.',
     copyright: '© 2026 A Driven Inc. · PRISM',
 
@@ -163,7 +163,7 @@ const TEXT = {
     intro: [
       'A worksheet built from four boards where a prism splits white light into three colors. It has two A4 pages (front and back) for students and a one-page answer key for teachers. On the front, students turn pieces so white light enters the prism through its base and red, green and blue each go their own way. On the back, they think about when a prism splits light, which way each color goes, colors you do not need, and how to light a white crystal.',
       'It works on a black and white printer: every color of light is also marked with a shape (red △, green □, blue ○, and white light with all three).',
-      'In a real prism the light spreads into a continuous band, and every color bends the same way, red the least and blue and violet the most. The game simplifies this into three beams, red, green and blue, that go straight, left and right. Prisms are an extension topic here (the UK KS3 Light waves topic, for ages 11 to 14, mentions white light and prisms), and the reflection behind them is taught in upper elementary science. Some boards use a beam splitter, so it is easier after the “Splitting Light in Two” worksheet.',
+      'In a real prism the light spreads into a continuous band, and every color bends the same way, red the least and blue and violet the most. The game simplifies this into three beams, red, green and blue, that go straight, left and right. Prisms are an extension topic here (the UK KS3 curriculum mentions white light and prisms), and the reflection behind them is taught in upper elementary science. Some boards use a beam splitter, so it is easier after the “Splitting Light in Two” worksheet.',
       'Licensed CC BY-NC 4.0: you may print, copy, share and adapt it for any non-commercial use, with credit to PRISM by A Driven.',
     ],
     pdf: 'Worksheet PDF (2 A4 pages)',
