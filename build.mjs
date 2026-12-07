@@ -46,6 +46,12 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 
 /** 스토어에 실제로 올라간 버전. JSON-LD가 이 값을 그대로 쓴다. 버전을 올릴 때 잊지 않도록 한 곳에 둔다. */
 const VERSION = '1.6';
+/*
+  Android는 iOS보다 먼저 1.7이 나갔다(2026-12-07, iOS 1.7은 심사 중). JSON-LD의 softwareVersion은
+  값이 하나라 iOS(VERSION)를 따르고, llms.txt에는 둘을 따로 적는다. iOS 1.7이 출시되는 날 VERSION을
+  1.7로 올린다.
+*/
+const ANDROID_VERSION = '1.7';
 
 /**
  * 앱 소개 첫 화면 내용을 마지막으로 고친 날. sitemap의 lastmod가 이 값을 쓴다.
@@ -90,6 +96,12 @@ const L = {
     lead: '탭하면 조각이 90° 돌고, 빛은 그 즉시 새로운 길을 찾습니다. 모든 결정에 정확히 요구된 색을 동시에 비추면 그 판은 풀립니다. 그것뿐이고, 설명서는 없습니다. 레벨이 규칙을 가르칩니다.',
     videoH: '30초면 무슨 게임인지 압니다',
     videoCap: '실제 플레이 화면입니다. 소리는 없습니다.',
+    h1Sub: "빛 퍼즐 게임",
+    maker: "서울의 에이드리븐(A Driven Inc.)이 만듭니다.",
+    videoDesc: "실제 PRISM 플레이 30초. 거울과 프리즘을 탭해 돌려 빛을 결정까지 보냅니다. 소리는 없습니다.",
+    offerDesc: "무료로 받아 1챕터(14판)를 해 보고, 앱 안에서 한 번 결제하면 300판이 모두 열립니다.",
+    faqGuide: "교사용 안내 글",
+    opticsMore: "챕터마다 나오는 빛의 원리를 그림으로 더 보기",
     ruleCap: '첫 번째 레벨. 거울을 한 번 탭하면 풀립니다.',
     facts: [
       '<strong>300개</strong> 퍼즐, 일곱 개의 챕터',
@@ -112,7 +124,7 @@ const L = {
       ['분산', '프리즘이 흰 빛을 빨강·초록·파랑으로 가릅니다'],
       ['혼합', '두 빛이 한 결정에서 겹치면 새로운 색이 됩니다'],
       ['정제', '필터는 원하는 성분만 남깁니다'],
-      ['수렴', '배운 모든 것이 한 판에서 만납니다'],
+      ['수렴', '배운 조각을 한 판에서 이어 붙입니다. 진짜 분광기도 이렇게 만듭니다'],
       ['편광', '무늬가 엇갈린 편광판은 빛을 지웁니다'],
     ],
     opticsH: '진짜 광학입니다',
@@ -156,6 +168,12 @@ const L = {
     lead: 'Tap a piece and it turns 90°; the light finds a new path instantly. Light every crystal with exactly the color it asks for, all at once, and the board is solved. That is the only rule, and there is no manual. The levels teach it.',
     videoH: 'Thirty seconds and you know the game',
     videoCap: 'Real gameplay. No sound.',
+    h1Sub: "Light puzzle game",
+    maker: "Made by A Driven Inc. in Seoul.",
+    videoDesc: "30 seconds of real PRISM gameplay: tapping mirrors and prisms to bend light onto the crystals. No sound.",
+    offerDesc: "Free to download with chapter 1 (14 levels); one in-app purchase unlocks all 300 levels.",
+    faqGuide: "teacher's guide",
+    opticsMore: "See each principle of light explained with diagrams",
     ruleCap: 'The first level. One tap on a mirror solves it.',
     facts: [
       '<strong>300</strong> puzzles across seven chapters',
@@ -178,7 +196,7 @@ const L = {
       ['Disperse', 'a prism splits white light into red, green and blue'],
       ['Mix', 'two beams meeting at one crystal make a new color'],
       ['Refine', 'a filter keeps only the component you want'],
-      ['Converge', 'everything you have learned meets on one board'],
+      ['Converge', 'everything you have learned meets on one board, the way a real spectroscope chains its parts'],
       ['Polarize', 'crossed polarizers make light disappear'],
     ],
     opticsH: 'Real optics',
@@ -222,6 +240,12 @@ const L = {
     lead: 'ピースをタップすると90°回り、光はその場で新しい道を見つけます。すべての結晶に求められた色をちょうど同時に当てると、その盤面はクリアです。ルールはそれだけで、説明書はありません。レベルが教えてくれます。',
     videoH: '30秒でどんなゲームかわかります',
     videoCap: '実際のプレイ画面です。音はありません。',
+    h1Sub: "光のパズルゲーム",
+    maker: "ソウルのA Driven Inc.が作っています。",
+    videoDesc: "実際のPRISMのプレイ30秒。鏡とプリズムをタップして回し、光を結晶まで届けます。音はありません。",
+    offerDesc: "無料でダウンロードしてチャプター1（14面）を遊べ、アプリ内で一度購入すると300面すべて開きます。",
+    faqGuide: "先生向けのガイド",
+    opticsMore: "光の原理を図でもっと見る",
     ruleCap: '最初のレベル。鏡を一度タップすると解けます。',
     facts: [
       '<strong>300</strong>のパズル、7つのチャプター',
@@ -244,7 +268,7 @@ const L = {
       ['分散', 'プリズムが白い光を赤・緑・青に分けます'],
       ['混色', '2本の光が1つの結晶で重なると新しい色になります'],
       ['フィルター', 'フィルターは必要な成分だけを残します'],
-      ['収束', '学んだすべてが1つの盤面で出会います'],
+      ['収束', '学んだすべてが1つの盤面で出会います。本物の分光器もこうしてできています'],
       ['偏光', 'しまが交差した偏光板は光を消します'],
     ],
     opticsH: '本物の光学です',
@@ -288,6 +312,12 @@ const L = {
     lead: '点击元件，它会转 90 度，光立刻找到新的路径。让每个结晶都恰好收到它要求的颜色，同时点亮，这一关就解开了。规则只有这一条，也没有说明书，关卡自己会教你。',
     videoH: '三十秒就知道这是什么游戏',
     videoCap: '真实的游戏画面。没有声音。',
+    h1Sub: "光线解谜游戏",
+    maker: "由首尔的 A Driven Inc. 开发。",
+    videoDesc: "30 秒真实的 PRISM 游戏画面：点击转动镜子和棱镜，把光送到晶体。没有声音。",
+    offerDesc: "免费下载并试玩第 1 章（14 关），在应用内购买一次即可解锁全部 300 关。",
+    faqGuide: "面向老师的指南",
+    opticsMore: "用图解看更多光的原理",
     ruleCap: '第一关。点一次镜子就能解开。',
     facts: [
       '<strong>300</strong> 个谜题，七个章节',
@@ -310,7 +340,7 @@ const L = {
       ['色散', '棱镜把白光分成红、绿、蓝'],
       ['混色', '两束光在同一个结晶上相遇会变成新的颜色'],
       ['滤光', '滤光片只留下你需要的成分'],
-      ['汇聚', '学过的一切在一个盘面上相遇'],
+      ['汇聚', '学过的一切在一个盘面上相遇，真正的光谱仪就是这样组成的'],
       ['偏振', '条纹交叉的偏振片会让光消失'],
     ],
     opticsH: '这是真实的光学',
@@ -359,6 +389,12 @@ const L = {
     lead: 'Toca una pieza y gira 90°; la luz encuentra al instante un camino nuevo. Cuando todos los cristales reciben a la vez exactamente el color que piden, el tablero queda resuelto. Esa es toda la regla, y no hay manual: los niveles te la enseñan.',
     videoH: 'En 30 segundos sabes de qué va el juego',
     videoCap: 'Partida real (el juego aparece en inglés). Sin sonido.',
+    h1Sub: "Juego de puzles de luz",
+    maker: "Creado por A Driven Inc., en Seúl.",
+    videoDesc: "30 segundos de partida real de PRISM (en inglés): se tocan espejos y prismas para llevar la luz a los cristales. Sin sonido.",
+    offerDesc: "Descarga gratuita con el capítulo 1 (14 niveles); un solo pago dentro de la app abre los 300 niveles.",
+    faqGuide: "guía para docentes",
+    opticsMore: "Ver cada principio de la luz explicado con dibujos",
     ruleCap: 'El primer nivel. Se resuelve tocando una vez el espejo.',
     facts: [
       '<strong>300</strong> puzles en siete capítulos',
@@ -381,7 +417,7 @@ const L = {
       ['Disperse', 'Dispersar: un prisma separa la luz blanca en rojo, verde y azul'],
       ['Mix', 'Mezclar: dos haces que coinciden en un cristal forman un color nuevo'],
       ['Refine', 'Refinar: un filtro deja solo el componente que quieres'],
-      ['Converge', 'Converger: todo lo aprendido se reúne en un mismo tablero'],
+      ['Converge', 'Converger: todo lo aprendido se reúne en un mismo tablero, como las piezas de un espectroscopio real'],
       ['Polarize', 'Polarizar: dos polarizadores con las rayas cruzadas borran la luz'],
     ],
     opticsH: 'Óptica de verdad',
@@ -425,6 +461,12 @@ const L = {
     lead: 'Touchez une pièce : elle tourne de 90°, et la lumière trouve aussitôt un nouveau chemin. Quand chaque cristal reçoit en même temps exactement la couleur demandée, le plateau est résolu. C’est la seule règle, et il n’y a pas de mode d’emploi : ce sont les niveaux qui l’enseignent.',
     videoH: 'Trente secondes pour comprendre le jeu',
     videoCap: 'Partie réelle (le jeu s’affiche en anglais). Sans son.',
+    h1Sub: "Jeu de puzzle de lumière",
+    maker: "Créé par A Driven Inc., à Séoul.",
+    videoDesc: "30 secondes de vraie partie de PRISM (en anglais) : on touche miroirs et prismes pour amener la lumière jusqu’aux cristaux. Sans son.",
+    offerDesc: "Téléchargement gratuit avec le chapitre 1 (14 niveaux) ; un seul achat intégré ouvre les 300 niveaux.",
+    faqGuide: "guide pour les enseignants",
+    opticsMore: "Voir chaque principe de la lumière expliqué en schémas",
     ruleCap: 'Le premier niveau. Un seul toucher sur le miroir suffit.',
     facts: [
       '<strong>300</strong> puzzles répartis en sept chapitres',
@@ -447,7 +489,7 @@ const L = {
       ['Disperse', 'Disperser : un prisme sépare la lumière blanche en rouge, vert et bleu'],
       ['Mix', 'Mélanger : deux faisceaux qui se rejoignent sur un cristal donnent une nouvelle couleur'],
       ['Refine', 'Affiner : un filtre ne garde que la composante voulue'],
-      ['Converge', 'Converger : tout ce que vous avez appris se retrouve sur un même plateau'],
+      ['Converge', 'Converger : tout ce que vous avez appris se retrouve sur un même plateau, comme les pièces d’un vrai spectroscope'],
       ['Polarize', 'Polariser : deux polariseurs aux rayures croisées font disparaître la lumière'],
     ],
     opticsH: 'De la vraie optique',
@@ -501,16 +543,32 @@ const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
 */
 const DESC_LEAD = {
   ko: '빛 퍼즐 게임 PRISM: 거울과 프리즘으로 빛을 꺾어 모든 목표를 밝힙니다.',
-  en: 'PRISM, a light puzzle game.',
   ja: '光のパズルゲームPRISM：鏡とプリズムで光を曲げ、すべての目標を照らします。',
   'zh-Hans': '光线解谜游戏 PRISM：用镜子和棱镜让光拐弯，点亮所有目标。',
-  es: 'PRISM, un juego de puzles de luz: desvía la luz con espejos y prismas para iluminar todos los objetivos.',
-  fr: 'PRISM, un jeu de puzzle de lumière : déviez la lumière avec des miroirs et des prismes pour éclairer toutes les cibles.',
 };
+/*
+  라틴 문자 세 언어는 앞머리 + L[lang].desc를 붙이면 170~300자가 되어 검색 결과에서 잘린다
+  (2026-12-07 점검). 그래서 meta description을 통째로 따로 쓴다. 160자 안. en은 x-default라
+  해외 검색·답변 엔진이 기본으로 읽는 문장이다. 가격 문구를 바꿀 때 여기도 같이 본다.
+*/
+const META_DESC = {
+  en: 'PRISM is a light puzzle game: turn mirrors and prisms to bend light onto crystals. 300 levels, one solution each. No ads, no subscription, one purchase.',
+  es: 'PRISM es un juego de puzles de luz: gira espejos y prismas para llevar la luz a los cristales. 300 niveles, una solución cada uno. Sin anuncios, un solo pago.',
+  fr: 'PRISM est un jeu de puzzle de lumière : tournez miroirs et prismes vers les cristaux. 300 niveaux, une solution chacun. Sans pub ni abonnement, un seul achat.',
+};
+/** ja·zh-Hans는 문장 사이를 띄우지 않는다(「照らします。 タップ」처럼 공백이 끼던 것). */
+const metaDescOf = (lang) => META_DESC[lang] ?? `${DESC_LEAD[lang]}${lang === 'ja' || lang === 'zh-Hans' ? '' : ' '}${L[lang].desc}`;
+
+/** FAQ 답의 화면용 HTML. 교사용 안내 글을 말하는 문장에 그 글로 가는 링크를 단다(JSON-LD의 답은 글자 그대로). */
+const faqHtml = (lang, a) => esc(a).replace(esc(L[lang].faqGuide), `<a href="${homeOf(lang)}optics/">${esc(L[lang].faqGuide)}</a>`);
+
+/** 회사 노드는 @graph 맨 앞에 한 번만 전체로 둔다(ui/page.mjs ORG_NODE). 나머지는 @id로 가리킨다. */
+const ORG_REF = { '@id': ORG['@id'] };
 
 function homePage(lang) {
   const t = L[lang];
   const path = homeOf(lang);
+  const videoId = `${ORIGIN}${path}#video`;
   const ld = [
     {
       '@context': 'https://schema.org',
@@ -520,7 +578,7 @@ function homePage(lang) {
       alternateName: 'PRISM by A Driven',
       url: `${ORIGIN}/`,
       inLanguage: LANGS,
-      publisher: ORG,
+      publisher: ORG_REF,
     },
     {
       '@context': 'https://schema.org',
@@ -541,18 +599,24 @@ function homePage(lang) {
       fileSize: '5MB',
       softwareVersion: VERSION,
       availableOnDevice: ['iPhone', 'iPad', 'Android'],
-      countriesSupported: 'Worldwide',
+      // 첫 출시일(iOS 1.0). prism 저장소 docs/MARKETING.md.
+      datePublished: '2026-08-27',
       /*
         1.6부터 두 스토어의 값이 다르다. iOS는 무료로 받고 앱 안에서 한 번 결제하고,
         Android는 받을 때 한 번 결제한다(Android가 유료에 머무는 이유는 prism 저장소
         docs/ROADMAP-1.6.md). 하나로 뭉치면 어느 쪽에는 거짓이 된다.
+
+        2026-12-07 사용자 결정: 화면에 금액을 적지 않으므로 구조화 데이터에도 금액을 두지
+        않는다(Google: 구조화 데이터는 보이는 내용과 같아야 한다). 그래서 Android Offer(3900)를
+        빼고, iOS Offer에는 「무료로 받고 앱 안에서 한 번 결제」를 설명으로 붙인다.
+        countriesSupported('Worldwide')도 뺐다. schema.org는 ISO 3166 코드를 기대한다.
       */
       offers: [
-        { '@type': 'Offer', price: '0', priceCurrency: 'KRW', availability: 'https://schema.org/InStock', url: APPSTORE },
-        { '@type': 'Offer', price: '3900', priceCurrency: 'KRW', availability: 'https://schema.org/InStock', url: PLAYSTORE },
+        { '@type': 'Offer', price: '0', priceCurrency: 'KRW', availability: 'https://schema.org/InStock', url: APPSTORE, description: t.offerDesc },
       ],
-      author: ORG,
-      publisher: ORG,
+      author: ORG_REF,
+      publisher: ORG_REF,
+      video: { '@id': videoId },
       screenshot: [`${ORIGIN}/img/board-prism.png`, `${ORIGIN}/img/board-rule.png`, `${ORIGIN}/img/board-mixing.png`],
       featureList: t.facts.map(plain),
       accessibilityFeature: ['highContrastDisplay', 'largePrint', 'reducedMotion'],
@@ -567,11 +631,14 @@ function homePage(lang) {
     {
       '@context': 'https://schema.org',
       '@type': 'VideoObject',
+      '@id': videoId,
       name: t.videoH,
-      description: t.videoCap,
+      description: t.videoDesc,
       thumbnailUrl: `${ORIGIN}/media/preview-${appLang(lang)}.jpg`,
       contentUrl: `${ORIGIN}/media/preview-${appLang(lang)}.mp4`,
-      uploadDate: '2026-12-07',
+      // 시간대까지 적는다(Google 권장). 한국 시간 정오로 둔다.
+      uploadDate: '2026-12-07T12:00:00+09:00',
+      publisher: ORG_REF,
       duration: `PT${VIDEO_SEC[appLang(lang)]}S`,
       inLanguage: appLang(lang),
     },
@@ -580,17 +647,18 @@ function homePage(lang) {
   return page({
     lang,
     title: t.title,
-    desc: `${DESC_LEAD[lang]} ${t.desc}`,
+    desc: metaDescOf(lang),
     path,
     alternates: Object.fromEntries(LANGS.map((l) => [l, homeOf(l)])),
     section: 'app',
     ld,
     headExtra: lang === 'ko' ? '\n    <meta name="naver-site-verification" content="f0f2912db3453f625329e38789dbbe62ee563db2" />' : '',
     main: `      <header class="hero">
-        <img class="hero__board" src="/img/board-prism.png" alt="${esc(t.heroAlt)}" width="720" height="720" />
-        <h1>PRISM</h1>
+        <img class="hero__board" src="/img/board-prism.png" alt="${esc(t.heroAlt)}" width="720" height="720" fetchpriority="high" />
+        <!-- h1에 장르를 넣는다. 브랜드명 하나뿐이면 검색·답변 엔진이 무엇에 관한 페이지인지 h1에서 못 읽는다(2026-12-07 점검). -->
+        <h1>PRISM <span class="hero__genre">${esc(t.h1Sub)}</span></h1>
         <p class="tagline">${esc(t.tagline)}</p>
-        <p class="hero__what">${esc(t.what)}</p>
+        <p class="hero__what">${esc(t.what)}${lang === 'ja' || lang === 'zh-Hans' ? '' : ' '}${esc(t.maker)}</p>
         ${storeLinks(lang, '', 'home-top')}
         <!--
           체험판 링크. 설치도 결제도 없이 브라우저에서 바로 돌아간다. 스토어 버튼 아래에
@@ -627,7 +695,15 @@ ${t.stats.map(([v, k]) => `          <li><b>${esc(v)}</b><span>${esc(k)}</span><
             b.onclick = function () { v.paused ? v.play() : v.pause(); };
             v.onplay = v.onpause = label;
             label();
-            if (!matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(label);
+            if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            // 화면에 들어올 때 튼다. 첫 화면 아래에 있어 로드 직후 영상 전체를 받을 까닭이 없다.
+            if (!('IntersectionObserver' in window)) { v.play().catch(label); return; }
+            var seen = false;
+            new IntersectionObserver(function (es) {
+              if (seen || !es[0].isIntersecting) return;
+              seen = true;
+              v.play().catch(label);
+            }, { rootMargin: '200px' }).observe(v);
           })();
         </script>
       </section>
@@ -659,6 +735,7 @@ ${t.chapters.map(([n, d], i) => `          <li class="chapter chapter--${i + 1}"
       <section class="section">
         <h2>${esc(t.opticsH)}</h2>
         <p>${esc(t.opticsP)}</p>
+        <p><a href="${learnPath(lang)}">${esc(t.opticsMore)}</a></p>
       </section>
 
       <section class="section">
@@ -686,7 +763,7 @@ ${t.a11yMore.map((f) => `          <li>${esc(f)}</li>`).join('\n')}
       <section class="section">
         <h2>${esc(t.faqH)}</h2>
         <!-- 접어 둔다. 첫 문답만 열어 무엇이 접혀 있는지 보이게 한다. 답은 DOM에 그대로 있다. -->
-        <div>${t.faq.map(([q, a], i) => disclosure(q, esc(a), i === 0)).join('')}</div>
+        <div>${t.faq.map(([q, a], i) => disclosure(q, faqHtml(lang, a), i === 0)).join('')}</div>
       </section>
 
       <section class="closer">
@@ -783,7 +860,8 @@ ${Object.entries(SITEMAPS).map(([name, urls]) => `  <sitemap><loc>${ORIGIN}/site
 
 /*
   llms.txt: 접근 제어가 아니라 **길 안내**다. 표준으로 확정되지 않았지만 파일 하나에 몇
-  줄이라 비용이 거의 없다.
+  줄이라 비용이 거의 없다. 학습지 목록은 길어서(파일의 대부분) 「Optional」 아래에 둔다.
+  짧게 읽는 도구가 사실·배우기·앱 소개를 먼저 읽게 하려는 것이다(2026-12-07).
 */
 writeFileSync(
   resolve(HERE, 'llms.txt'),
@@ -801,6 +879,7 @@ writeFileSync(
 
 - 개발사 / Publisher: A Driven Inc. (에이드리븐, https://adriven.co/). 이름이 같은 다른 「Prism」 퍼즐 앱과 다른 앱이다 / not the same as other puzzle apps named Prism (Prism Riddle, Prism - Daily Light Puzzle, Prism Out, Prismlight). Store names: 「PRISM: 빛의 퍼즐」, 「PRISM: Light Puzzle」
 - 플랫폼 / Platform: iOS 16.0+ (iPhone, iPad), Android 7.0+
+- 버전 / Version: iOS ${VERSION}, Android ${ANDROID_VERSION}. 첫 출시 / First released: 2026-08-27. 이 파일 갱신 / Updated: ${SITE_UPDATED}
 - 스토어 / Stores: [App Store](${APPSTORE}), [Google Play](${PLAYSTORE})
 - 가격 / Price: iOS 무료 다운로드 + 잠금해제 ₩3,900, Android ₩3,900(대한민국 기준, 지역별 파생) / iOS free download with a KRW 3,900 unlock, Android KRW 3,900
 - 용량 / Size: 5MB 미만. 이미지 파일이 없고 전부 코드로 그린다 / under 5MB, no image files, everything drawn in code
@@ -810,10 +889,6 @@ writeFileSync(
 ## 배우기 / Learn
 
 ${LEARN.flatMap((c) => c.langs.map((l) => `- [${c.text[l].title}](${ORIGIN}${learnPath(l, c.slug)}): ${c.text[l].definition}`)).join('\n')}
-
-## 학습지 / Printable worksheets
-
-${WORKSHEETS.flatMap((s) => wsLangsOf(s).map((l) => `- [${s.text[l].pageTitle}](${ORIGIN}${wsPathOf(l, s.slug)}): ${s.text[l].desc}`)).join('\n')}
 
 ## 앱 소개 / The app
 
@@ -829,6 +904,10 @@ ${articleLlmsSection()}
 - [체험판 / Playable demo](${ORIGIN}/play/): 1챕터 14판을 설치 없이 브라우저에서 / chapter 1, 14 levels, playable in the browser (English: ${ORIGIN}/en/play/)
 - [에이드리븐 / About A Driven](${ORIGIN}${aboutPath('ko')})
 - [개인정보 처리방침 / Privacy](${ORIGIN}/privacy.html), [지원 / Support](${ORIGIN}/support.html)
+
+### 학습지 / Printable worksheets
+
+${WORKSHEETS.flatMap((s) => wsLangsOf(s).map((l) => `- [${s.text[l].pageTitle}](${ORIGIN}${wsPathOf(l, s.slug)}): ${s.text[l].desc}`)).join('\n')}
 `,
   'utf8',
 );

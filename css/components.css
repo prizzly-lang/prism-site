@@ -627,6 +627,16 @@
     font-size: var(--t-hero);
     line-height: 1;
   }
+  /* h1 안의 장르 이름. 브랜드명 아래 작은 줄로 보인다(글자는 h1에 들어 있어 검색·답변 엔진이 읽는다). */
+  .hero__genre {
+    display: block;
+    margin-top: var(--s-1);
+    color: var(--ink-dim);
+    font-family: var(--sans);
+    font-size: var(--t-lead);
+    font-weight: 400;
+    line-height: var(--leading-tight);
+  }
   .hero__board {
     display: block;
     width: 100%;

@@ -6,7 +6,11 @@
  */
 
 export const ORIGIN = 'https://prism.adriven.co';
-export const APPSTORE = 'https://apps.apple.com/kr/app/id6803019903';
+/*
+  App Store 주소에 지역(/kr/)을 넣지 않는다. 넣으면 해외 방문자도 웹에서 한국 스토어 페이지를 본다
+  (2026-12-07 점검). 지역 없는 주소는 기기의 스토어로 연다.
+*/
+export const APPSTORE = 'https://apps.apple.com/app/id6803019903';
 export const PLAYSTORE = 'https://play.google.com/store/apps/details?id=co.adriven.prism';
 export const EMAIL = 'prism@adriven.co';
 

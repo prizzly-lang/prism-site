@@ -15,6 +15,21 @@ import {
 import { articlesIn, articlePathOf } from '../articles/index.mjs';
 import { breadcrumbs } from './nav.mjs';
 
+/*
+  공유 카드 그림. 1200×630(가로형 큰 카드). 판 그림(img/board-prism.png)을 종이색 위에 놓은 것으로,
+  글자가 없어 언어마다 따로 만들 필요가 없다. 다시 만들 때:
+  ffmpeg -i img/board-prism.png -vf "scale=630:630:flags=lanczos,pad=1200:630:285:0:color=0xF3EFE6" -frames:v 1 img/og-prism.png
+*/
+const OG_IMAGE = { src: '/img/og-prism.png', width: 1200, height: 630 };
+const OG_ALT = {
+  ko: '흰 빛이 프리즘을 지나 빨강과 초록으로 갈라져 결정 두 개를 켠 PRISM 퍼즐 판',
+  en: 'A PRISM puzzle board: white light splits in a prism into red and green and lights two crystals',
+  ja: '白い光がプリズムで赤と緑に分かれ、二つの結晶を灯したPRISMの盤面',
+  'zh-Hans': '白光经过棱镜分成红色和绿色、点亮两颗晶体的 PRISM 棋盘',
+  es: 'Tablero de PRISM: la luz blanca se separa en rojo y verde en un prisma y enciende dos cristales',
+  fr: 'Plateau de PRISM : la lumière blanche se sépare en rouge et en vert dans un prisme et allume deux cristaux',
+};
+
 /** 언어별 본문 글꼴. 첫 화면 글자가 이것으로 그려지므로 미리 받는다. */
 const BODY_FONT = { ko: '/fonts/sans-kr-400.woff2' };
 
@@ -27,7 +42,7 @@ const BODY_FONT = { ko: '/fonts/sans-kr-400.woff2' };
  *   crumbs      [[이름, 경로]…]      브레드크럼(현재 페이지는 넣지 않는다. 바로 아래 H1이다)
  *   ld          JSON-LD 객체 배열    BreadcrumbList는 crumbs에서 여기서 만든다
  *   h1          BreadcrumbList 마지막 항목 이름(없으면 title)
- *   ogType, image, noindex, extraCss (['sheet']), headExtra, main(HTML), mainClass, chrome(false면 머리말·바닥글 생략),
+ *   ogType, noindex, extraCss (['sheet']), headExtra, main(HTML), mainClass, chrome(false면 머리말·바닥글 생략),
  *   footer(false면 바닥글만 생략, 체험판)
  *
  * 본문의 `href="/play/"`는 그 언어의 체험판 주소로 바꿔 낸다(2026-12-03 언어별 체험판). 글·개념 원고가
@@ -58,10 +73,14 @@ ${o.noindex ? '' : Object.entries(alternates)
   .join('')}${!o.noindex && xDefault && Object.keys(alternates).length > 1 ? `    <link rel="alternate" hreflang="x-default" href="${ORIGIN}${xDefault}" />\n` : ''}    <meta property="og:title" content="${esc(o.ogTitle ?? title)}" />
     <meta property="og:description" content="${esc(desc)}" />
     <meta property="og:type" content="${o.ogType ?? 'website'}" />
+    <meta property="og:site_name" content="PRISM" />
     <meta property="og:locale" content="${ogLocale(lang)}" />
-    <meta property="og:url" content="${ORIGIN}${path}" />
-    <meta property="og:image" content="${ORIGIN}${o.image ?? '/img/board-prism.png'}" />
-    <meta name="twitter:card" content="summary" />
+${Object.keys(alternates).filter((l) => l !== lang).map((l) => `    <meta property="og:locale:alternate" content="${ogLocale(l)}" />\n`).join('')}    <meta property="og:url" content="${ORIGIN}${path}" />
+    <meta property="og:image" content="${ORIGIN}${OG_IMAGE.src}" />
+    <meta property="og:image:width" content="${OG_IMAGE.width}" />
+    <meta property="og:image:height" content="${OG_IMAGE.height}" />
+    <meta property="og:image:alt" content="${esc(OG_ALT[lang])}" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preload" href="${BODY_FONT[lang] ?? '/fonts/sans-400.woff2'}" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/fonts/fonts.css" />
     <link rel="stylesheet" href="/site.css" />
