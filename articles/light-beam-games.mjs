@@ -21,10 +21,29 @@
 
 const SLUG = 'light-beam-games';
 const DATE = '2026-11-24';
-const UPDATED = '2026-11-24';
+/*
+  2026-12-07: PRISM 항목을 다른 게임과 같은 모양으로 바꿨다(제목에서 「우리 게임」을 빼고, 첫 문단에 만든 곳·기기·스토어 링크).
+  3차 손 측정(prism 저장소 docs/SITE-TODO.md 7절)에서 Google AI 개요가 이 글을 출처로 인용하면서도 PRISM은 앱 목록에서
+  뺐다. 글이 우리 것이라는 밝힘은 첫머리 lead와 첫 문단에 그대로 둔다. 같은 날 표의 여덟 게임을 ItemList로도 낸다.
+*/
+const UPDATED = '2026-12-07';
+
+import { ORIGIN, APPSTORE, PLAYSTORE, APP_ID } from '../site.mjs';
 
 const LAZORS = 'https://apps.apple.com/app/lazors/id386458926';
 const GOL = 'https://apps.apple.com/app/god-of-light/id735128536';
+
+/** 표와 같은 순서. [이름, 주소]. PRISM은 앱 @id로 묶는다. */
+const GAMES = [
+  ['Lazors', LAZORS],
+  ['God of Light', GOL],
+  ['Chromatron', null],
+  ['Laser Puzzle: Mirror & Light', 'https://play.google.com/store/apps/details?id=net.bohush.lasers.logic.puzzle'],
+  ['Prism Out', 'https://play.google.com/store/apps/details?id=com.vibeinc.prismout'],
+  ['Prism Riddle', 'https://prismriddle.com/'],
+  ['Lumear', 'https://lumear.app/'],
+  ['PRISM: Light Puzzle', 'PRISM'],
+];
 
 const TEXT = {
   ko: {
@@ -61,8 +80,8 @@ const TEXT = {
       ['p', '「Prism」이라는 이름의 빛 퍼즐이 여럿 있습니다. Prism Out은 흰 빛을 거울·프리즘·렌즈로 갈라 색별로 목표를 맞히는 Android 게임이고, Prism Riddle은 렌즈와 굴절까지 다루는 브라우저 게임입니다. 둘 다 에이드리븐의 PRISM과는 다른 게임입니다.'],
       ['h2', 'Lumear'],
       ['p', '브라우저에서 하루 한 판씩 푸는 레이저 퍼즐입니다. 거울, 프리즘, 색 필터를 씁니다. 앱을 깔지 않고 짧게 하고 싶을 때 맞습니다.'],
-      ['h2', 'PRISM: 빛의 퍼즐 (우리 게임)'],
-      ['p', '조각을 탭하면 90도 돌고, 빛이 바로 새 길을 찾습니다. 모든 결정에 요구된 색을 비추면 풀립니다. 다른 게임과 다른 점은 세 가지입니다.'],
+      ['h2', 'PRISM: 빛의 퍼즐'],
+      ['p', `에이드리븐이 만든 iPhone·iPad·Android용 빛 퍼즐입니다(이 글을 쓴 곳입니다). 조각을 탭하면 90도 돌고 빛이 바로 새 길을 찾습니다. 모든 결정에 요구된 색을 비추면 풀립니다. 300판, 7챕터이고 다른 게임과 다른 점은 아래 세 가지입니다. <a href="${APPSTORE}">App Store</a>와 <a href="${PLAYSTORE}">Google Play</a>에 있고, 1챕터 14판은 <a href="/play/">브라우저에서</a> 바로 해 볼 수 있습니다.`],
       [
         'ul',
         [
@@ -120,8 +139,8 @@ const TEXT = {
       ['p', 'Several light puzzles are called Prism. Prism Out is an Android game where you split white light with mirrors, prisms and lenses and hit targets by color. Prism Riddle is a browser game that goes as far as lenses and refraction. Neither is A Driven\'s PRISM.'],
       ['h2', 'Lumear'],
       ['p', 'A daily laser puzzle in the browser, with mirrors, prisms and color filters. Good for a short session without installing anything.'],
-      ['h2', 'PRISM: Light Puzzle (our game)'],
-      ['p', 'Tap a piece and it turns 90 degrees, and the light finds its new path at once. Light every crystal with exactly the color it asks for and the board is solved. Three things set it apart.'],
+      ['h2', 'PRISM: Light Puzzle'],
+      ['p', `A light puzzle for iPhone, iPad and Android, made by A Driven (the author of this page). Tap a piece and it turns 90 degrees, and the light finds its new path at once; light every crystal with exactly the color it asks for and the board is solved. 300 boards in seven chapters, and three things set it apart, listed below. On the <a href="${APPSTORE}">App Store</a> and <a href="${PLAYSTORE}">Google Play</a>, and the 14 boards of chapter 1 are <a href="/play/">playable in the browser</a>.`],
       [
         'ul',
         [
@@ -179,8 +198,8 @@ const TEXT = {
       ['p', '「Prism」という名前の光のパズルはいくつもあります。Prism Outは白い光を鏡・プリズム・レンズで分けて色ごとに目標を当てるAndroidのゲーム、Prism Riddleはレンズや屈折まで扱うブラウザゲームです。どちらもA DrivenのPRISMとは別のゲームです。'],
       ['h2', 'Lumear'],
       ['p', 'ブラウザで毎日1問解くレーザーパズルです。鏡、プリズム、色フィルターを使います。アプリを入れずに短く遊びたいときに。'],
-      ['h2', 'PRISM：光のパズル（自社のゲーム）'],
-      ['p', 'ピースをタップすると90度回り、光がすぐに新しい道を探します。すべての結晶に求められた色を当てればクリア。ほかのゲームとの違いは三つです。'],
+      ['h2', 'PRISM：光のパズル'],
+      ['p', `A Driven（この記事を書いた会社）が作った、iPhone・iPad・Android向けの光のパズルです。ピースをタップすると90度回り、光がすぐに新しい道を探します。すべての結晶に求められた色を当てればクリア。全300面・7章で、ほかのゲームとの違いは下の三つです。<a href="${APPSTORE}">App Store</a>と<a href="${PLAYSTORE}">Google Play</a>にあり、第1章の14面は<a href="/play/">ブラウザで</a>すぐ試せます。`],
       [
         'ul',
         [
@@ -238,8 +257,8 @@ const TEXT = {
       ['p', '名叫 Prism 的光线解谜有好几款。Prism Out 是用镜子、棱镜、透镜分开白光并按颜色命中目标的 Android 游戏；Prism Riddle 是涉及透镜和折射的浏览器游戏。两者都不是 A Driven 的 PRISM。'],
       ['h2', 'Lumear'],
       ['p', '在浏览器里每天解一题的激光解谜，使用镜子、棱镜和颜色滤镜。适合不想安装应用、只想玩一会儿的时候。'],
-      ['h2', 'PRISM：光线解谜（我们的游戏）'],
-      ['p', '点击零件会旋转 90 度，光线立即寻找新的路径。让每个结晶都照到要求的颜色即过关。与其他游戏的不同有三点。'],
+      ['h2', 'PRISM：光线解谜'],
+      ['p', `由 A Driven（本文作者）开发的 iPhone、iPad 和 Android 光线解谜游戏。点击零件会旋转 90 度，光线立即寻找新的路径；让每个结晶都照到要求的颜色即过关。共 300 关、7 章，与其他游戏的不同有下面三点。可在 <a href="${APPSTORE}">App Store</a> 和 <a href="${PLAYSTORE}">Google Play</a> 获取，第 1 章的 14 关可以<a href="/play/">在浏览器中</a>直接试玩。`],
       [
         'ul',
         [
@@ -297,8 +316,8 @@ const TEXT = {
       ['p', 'Hay varios puzles de luz que se llaman «Prism». Prism Out es un juego para Android en el que separas la luz blanca con espejos, prismas y lentes para acertar los objetivos por colores, y Prism Riddle es un juego de navegador que llega a tratar lentes y refracción. Ninguno de los dos es el PRISM de A Driven.'],
       ['h2', 'Lumear'],
       ['p', 'Un puzle de láser en el navegador, uno al día. Usa espejos, prismas y filtros de color. Va bien para una partida corta sin instalar nada.'],
-      ['h2', 'PRISM: Light Puzzle (nuestro juego)'],
-      ['p', 'Al tocar una pieza, gira 90 grados y la luz encuentra enseguida su nuevo camino. El tablero se resuelve cuando cada cristal recibe exactamente el color que pide. Se diferencia de los demás en tres cosas.'],
+      ['h2', 'PRISM: Light Puzzle'],
+      ['p', `Un puzle de luz para iPhone, iPad y Android hecho por A Driven (la empresa que escribe esta página). Al tocar una pieza, gira 90 grados y la luz encuentra enseguida su nuevo camino; el tablero se resuelve cuando cada cristal recibe exactamente el color que pide. Son 300 tableros en siete capítulos, y se diferencia de los demás en las tres cosas de abajo. Está en la <a href="${APPSTORE}">App Store</a> y en <a href="${PLAYSTORE}">Google Play</a>, y los 14 tableros del capítulo 1 se pueden <a href="/play/">probar en el navegador</a> (en inglés).`],
       [
         'ul',
         [
@@ -356,8 +375,8 @@ const TEXT = {
       ['p', 'Plusieurs jeux de lumière s’appellent « Prism ». Prism Out est un jeu Android où l’on décompose la lumière blanche avec des miroirs, des prismes et des lentilles pour atteindre les cibles par couleur ; Prism Riddle est un jeu sur navigateur qui va jusqu’aux lentilles et à la réfraction. Ni l’un ni l’autre n’est le PRISM d’A Driven.'],
       ['h2', 'Lumear'],
       ['p', 'Une énigme laser par jour, dans le navigateur. On y utilise des miroirs, des prismes et des filtres colorés. Idéal pour une courte partie sans rien installer.'],
-      ['h2', 'PRISM: Light Puzzle (notre jeu)'],
-      ['p', 'Touchez une pièce : elle tourne de 90 degrés et la lumière trouve aussitôt son nouveau chemin. Le plateau est résolu quand chaque cristal reçoit exactement la couleur demandée. Trois choses le distinguent des autres.'],
+      ['h2', 'PRISM: Light Puzzle'],
+      ['p', `Un puzzle de lumière pour iPhone, iPad et Android, créé par A Driven (l’auteur de cette page). Touchez une pièce : elle tourne de 90 degrés et la lumière trouve aussitôt son nouveau chemin ; le plateau est résolu quand chaque cristal reçoit exactement la couleur demandée. 300 plateaux en sept chapitres, et trois choses le distinguent des autres, détaillées ci-dessous. Disponible sur l’<a href="${APPSTORE}">App Store</a> et <a href="${PLAYSTORE}">Google Play</a>, et les 14 plateaux du chapitre 1 se jouent <a href="/play/">dans le navigateur</a> (en anglais).`],
       [
         'ul',
         [
@@ -389,4 +408,19 @@ export default {
   langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
   type: 'Article',
   text: TEXT,
+  // 표의 여덟 게임을 같은 순서로 기계가 읽는 목록으로도 낸다. 주소는 위 「확인한 곳」의 것만 쓴다(Chromatron은 공식 주소를 확인하지 않아 이름만).
+  ld: (lang) => ({
+    mainEntity: {
+      '@type': 'ItemList',
+      name: TEXT[lang].title,
+      itemListOrder: 'https://schema.org/ItemListUnordered',
+      numberOfItems: GAMES.length,
+      itemListElement: GAMES.map(([name, url], i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name,
+        ...(url === 'PRISM' ? { item: { '@id': APP_ID, url: ORIGIN + (lang === 'ko' ? '/' : `/${lang}/`) } } : url ? { url } : {}),
+      })),
+    },
+  }),
 };
