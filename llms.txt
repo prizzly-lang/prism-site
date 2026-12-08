@@ -119,6 +119,8 @@
 
 ### 학습지 / Printable worksheets
 
+- [빛의 합성 기초: 색이 다른 빛을 한 결정에서 만나게 하는 학습지 (인쇄용)](https://prism.adriven.co/worksheets/light-mixing-basics/): 빨강·초록·파랑 빛이 한 결정에 함께 닿으면 노랑·자홍·청록이 되는 것을, 4챕터 판 네 개에서 연필로 따라가 보는 무료 인쇄용 학습지입니다. 에이드리븐의 광학 퍼즐 게임 PRISM의 판들입니다. 흑백 인쇄용, 정답지 포함.
+- [Light Mixing Basics: bringing different colors of light together on one crystal (printable worksheet)](https://prism.adriven.co/en/worksheets/light-mixing-basics/): A free printable worksheet with four chapter 4 boards of PRISM, a light puzzle by A Driven, where students trace red, green and blue light to the same crystal to make yellow, magenta and cyan. Black and white, with an answer key.
 - [프리즘 도전: 벽과 반투명 거울 사이로 색 보내기 학습지 (인쇄용)](https://prism.adriven.co/worksheets/prism-challenge/): 돌려야 할 조각이 여섯 개에서 여덟 개까지 늘어난 3챕터 판 네 개에서, 프리즘이 만든 색을 반투명 거울과 벽 사이로 끝까지 따라가 결정에 보내는 무료 인쇄용 학습지입니다. 에이드리븐의 광학 퍼즐 게임 PRISM의 판들입니다. 흑백 인쇄용, 정답지 포함.
 - [Prism Challenge: sending each color through splitters and walls to its own crystal (printable worksheet)](https://prism.adriven.co/en/worksheets/prism-challenge/): A free printable worksheet with four chapter 3 boards of PRISM, a light puzzle by A Driven, where students trace the colors a prism makes through beam splitters and past a wall until each reaches its crystal. Six to eight pieces to turn on each board. Black and white, with an answer key.
 - [프리즘 중급: 갈라진 빛을 다시 모으는 학습지 (인쇄용)](https://prism.adriven.co/worksheets/prism-practice/): 프리즘 앞뒤에 거울과 반투명 거울이 놓인 3챕터 판 네 개에서, 갈라진 빛이 다시 만나 색이 섞이는 길을 연필로 따라가 보는 무료 인쇄용 학습지입니다. 에이드리븐의 광학 퍼즐 게임 PRISM의 판들입니다. 흑백 인쇄용, 정답지 포함.

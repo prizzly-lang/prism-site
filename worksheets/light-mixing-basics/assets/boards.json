@@ -1,0 +1,496 @@
+{
+  "coordinates": "Columns A, B, C... left to right; rows 1, 2, 3... top to bottom. Letters and numbers are printed on the board edges.",
+  "glyphs": {
+    "R": "triangle",
+    "G": "square",
+    "B": "circle"
+  },
+  "sourceMarker": "Colored source: white box with its glyphs. White source: solid black box with all three glyphs knocked out in white.",
+  "beamStyles": {
+    "white": "solid line",
+    "R": "long dashes (triangle tag)",
+    "G": "dash-dot line (square tag)",
+    "B": "dots (circle tag)",
+    "overlap": "two components on the same cell edge are drawn as parallel lines"
+  },
+  "tapBadge": "Answer key: a black circle with a number next to a piece = how many times to tap it.",
+  "levels": [
+    {
+      "id": 91,
+      "chapter": 4,
+      "chapterName": {
+        "en": "Mix",
+        "ko": "혼합"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 1,
+      "why": {
+        "en": "Par 1: a red and a blue source; the magenta crystal is already lit, and one tap sends blue on to a second, blue crystal through a splitter, a bend and two mirrors.",
+        "ko": "빨강 광원과 파랑 광원. 자홍 결정은 처음부터 켜져 있고, 거울 하나를 돌리면 반투명 거울에서 갈라진 파랑이 다른 파란 결정에도 닿는다."
+      },
+      "rotate": [
+        {
+          "cell": "C4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "C5",
+          "piece": "splitter"
+        },
+        {
+          "cell": "D4",
+          "piece": "mirror"
+        },
+        {
+          "cell": "D2",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "F5",
+          "facing": "left",
+          "name": {
+            "en": "red",
+            "ko": "빨강"
+          },
+          "components": [
+            "R"
+          ],
+          "glyphs": [
+            "triangle"
+          ]
+        },
+        {
+          "cell": "A5",
+          "facing": "right",
+          "name": {
+            "en": "blue",
+            "ko": "파랑"
+          },
+          "components": [
+            "B"
+          ],
+          "glyphs": [
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "D5",
+          "needs": {
+            "name": {
+              "en": "magenta",
+              "ko": "마젠타"
+            },
+            "components": [
+              "R",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "F2",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "91-puzzle.svg",
+        "answer": "91-answer.svg"
+      }
+    },
+    {
+      "id": 93,
+      "chapter": 4,
+      "chapterName": {
+        "en": "Mix",
+        "ko": "혼합"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 2,
+      "why": {
+        "en": "Par 2: a red and a green source meet on a yellow crystal by different routes (red along a row, green up a column), while another red beam keeps a red crystal lit; one mirror serves both colors.",
+        "ko": "빨강과 초록이 서로 다른 길(줄과 열)로 와서 노란 결정에서 만나고, 다른 빨강이 빨간 결정을 켠다. 거울 하나가 두 색을 함께 맡는다."
+      },
+      "rotate": [
+        {
+          "cell": "A3",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E3",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "C3",
+          "piece": "mirror"
+        },
+        {
+          "cell": "E2",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "C1",
+          "facing": "down",
+          "name": {
+            "en": "red",
+            "ko": "빨강"
+          },
+          "components": [
+            "R"
+          ],
+          "glyphs": [
+            "triangle"
+          ]
+        },
+        {
+          "cell": "C6",
+          "facing": "up",
+          "name": {
+            "en": "green",
+            "ko": "초록"
+          },
+          "components": [
+            "G"
+          ],
+          "glyphs": [
+            "square"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "A2",
+          "needs": {
+            "name": {
+              "en": "yellow",
+              "ko": "노랑"
+            },
+            "components": [
+              "R",
+              "G"
+            ],
+            "glyphs": [
+              "triangle",
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "F3",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "93-puzzle.svg",
+        "answer": "93-answer.svg"
+      }
+    },
+    {
+      "id": 94,
+      "chapter": 4,
+      "chapterName": {
+        "en": "Mix",
+        "ko": "혼합"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 5,
+      "why": {
+        "en": "Par 5: green and blue must arrive together on two cyan crystals; two splitters feed each color to both crystals, and one blue beam is bent left off the board.",
+        "ko": "초록과 파랑이 청록 결정 둘에 함께 닿아야 한다. 반투명 거울 둘이 두 색을 두 결정에 모두 보내고, 쓰지 않는 초록은 판 밖으로 나간다."
+      },
+      "rotate": [
+        {
+          "cell": "D3",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "C4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D4",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "C3",
+          "piece": "splitter"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "C1",
+          "facing": "down",
+          "name": {
+            "en": "green",
+            "ko": "초록"
+          },
+          "components": [
+            "G"
+          ],
+          "glyphs": [
+            "square"
+          ]
+        },
+        {
+          "cell": "C6",
+          "facing": "up",
+          "name": {
+            "en": "blue",
+            "ko": "파랑"
+          },
+          "components": [
+            "B"
+          ],
+          "glyphs": [
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "D5",
+          "needs": {
+            "name": {
+              "en": "cyan",
+              "ko": "시안"
+            },
+            "components": [
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "F5",
+          "needs": {
+            "name": {
+              "en": "cyan",
+              "ko": "시안"
+            },
+            "components": [
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "square",
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "94-puzzle.svg",
+        "answer": "94-answer.svg"
+      }
+    },
+    {
+      "id": 95,
+      "chapter": 4,
+      "chapterName": {
+        "en": "Mix",
+        "ko": "혼합"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 5,
+      "why": {
+        "en": "Par 5: green already lights a yellow crystal with only half its colors; red must come through three splitters and a mirror used twice, and also reach a separate red crystal.",
+        "ko": "초록이 노란 결정에 닿아 있지만 빨강이 모자란다. 빨강이 반투명 거울 셋과 거울 하나(두 번 씀)를 거쳐 노란 결정과 빨간 결정에 모두 가야 한다."
+      },
+      "rotate": [
+        {
+          "cell": "E4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "F4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "C5",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "D5",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E5",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "D4",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "E1",
+          "facing": "down",
+          "name": {
+            "en": "green",
+            "ko": "초록"
+          },
+          "components": [
+            "G"
+          ],
+          "glyphs": [
+            "square"
+          ]
+        },
+        {
+          "cell": "F6",
+          "facing": "up",
+          "name": {
+            "en": "red",
+            "ko": "빨강"
+          },
+          "components": [
+            "R"
+          ],
+          "glyphs": [
+            "triangle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "E3",
+          "needs": {
+            "name": {
+              "en": "yellow",
+              "ko": "노랑"
+            },
+            "components": [
+              "R",
+              "G"
+            ],
+            "glyphs": [
+              "triangle",
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "C1",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "95-puzzle.svg",
+        "answer": "95-answer.svg"
+      }
+    }
+  ]
+}
