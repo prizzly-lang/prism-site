@@ -336,7 +336,9 @@ export function navItems(lang) {
   위반 소지가 있고 선택지를 숨긴다. 펼친 링크 목록으로 둔다. 이름과 설명은 각 서비스가 자기
   페이지에 쓴 말에서 가져왔다(2026-11-10 확인). 하루연산·해빗리는 한국어 서비스라 다른 언어
   페이지에서는 이름을 한국어 그대로(lang="ko") 두고 「한국어」라고 밝힌다. 템플로는 언어별
-  경로가 있다.
+  경로가 있다. 2026-12-08 사용자 요청으로 브랜드메리디언(한국어 서비스)과 Valence(웹은 영어만)를,
+  같은 날 세계 역사 지도(한국어, 영어 페이지는 아직 미리보기)를 더했다.
+  Valence는 아직 자체 도메인이 없어 Firebase 주소를 그대로 쓴다.
 
   유입은 받는 쪽 분석에서 센다(이 사이트에는 분석이 없다). 주소에 개인정보는 넣지 않는다.
     utm_source=prism · utm_medium=referral · utm_campaign=family · utm_content=footer|about
@@ -385,6 +387,51 @@ export const FAMILY = [
       'zh-Hans': '韩国寺院地图、打卡与巡礼',
       es: 'Mapa de templos de Corea, registros de visita y peregrinaciones (en inglés)',
       fr: 'Carte des temples de Corée, check-ins et pèlerinages (en anglais)',
+    },
+  },
+  {
+    key: 'brandmeridian',
+    name: { ko: '브랜드메리디언' },
+    host: 'brandmeridian.kr',
+    url: () => 'https://brandmeridian.kr/',
+    koOnly: true,
+    desc: {
+      ko: 'ChatGPT·Gemini·네이버 AI 브리핑 등 AI 답변에서 브랜드가 어떻게 언급되는지 측정하고 진단하는 플랫폼',
+      en: 'Measures how brands show up in AI answers, from ChatGPT and Gemini to Naver AI Briefing',
+      ja: 'ChatGPT・Gemini・NAVER AIブリーフィングなど、AIの回答でブランドがどう語られるかを測定・診断',
+      'zh-Hans': '衡量品牌在 ChatGPT、Gemini、Naver AI 简报等 AI 回答中如何被提及，并给出诊断',
+      es: 'Mide cómo aparecen las marcas en las respuestas de IA, de ChatGPT y Gemini a Naver AI Briefing',
+      fr: 'Mesure la place des marques dans les réponses des IA, de ChatGPT et Gemini à Naver AI Briefing',
+    },
+  },
+  {
+    key: 'valence',
+    name: { ko: 'Valence', en: 'Valence', ja: 'Valence', 'zh-Hans': 'Valence', es: 'Valence', fr: 'Valence' },
+    host: 'valence-2b95b.web.app',
+    url: () => 'https://valence-2b95b.web.app/',
+    koOnly: false,
+    desc: {
+      ko: '카드 한 장 한 장이 원소인 화학 카드 게임과 매일 화학 문제·학습지(영어)',
+      en: 'A chemistry card game where every card is an element, plus daily questions and worksheets',
+      ja: 'カード1枚1枚が元素の化学カードゲームと、毎日の化学問題・プリント（英語）',
+      'zh-Hans': '每张卡都是一种元素的化学卡牌游戏，另有每日化学题和学习单（英文）',
+      es: 'Juego de cartas de química en el que cada carta es un elemento, con preguntas diarias y fichas (en inglés)',
+      fr: 'Jeu de cartes de chimie où chaque carte est un élément, avec questions du jour et fiches (en anglais)',
+    },
+  },
+  {
+    key: 'worldhistorymap',
+    name: { ko: '세계 역사 지도' },
+    host: 'worldhistorymap.app',
+    url: () => 'https://worldhistorymap.app/',
+    koOnly: true,
+    desc: {
+      ko: '기원전 5000년부터 지금까지 나라들의 영역 변천을 연도 슬라이더와 지구본으로 보는 무료 역사 지도',
+      en: 'A free history map: watch borders change from 5000 BCE to today with a year slider and globe',
+      ja: '紀元前5000年から現在までの国々の領域の移り変わりを、年スライダーと地球儀で見る無料の歴史地図',
+      'zh-Hans': '免费历史地图：用年份滑块和地球仪查看公元前 5000 年至今各国疆域的变迁',
+      es: 'Mapa histórico gratuito: los cambios de fronteras desde el 5000 a. C. hasta hoy, con control de año y globo',
+      fr: 'Carte historique gratuite : l’évolution des frontières de 5000 av. J.-C. à nos jours, avec curseur d’année et globe',
     },
   },
   {
