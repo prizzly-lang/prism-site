@@ -111,6 +111,8 @@
 - [Lensa cembung dan cekung](https://prism.adriven.co/id/learn/lenses/): Lensa cembung bagian tengahnya lebih tebal daripada tepinya dan mengumpulkan cahaya sejajar yang datang ke satu titik (titik fokus); lensa cekung bagian tengahnya lebih tipis daripada tepinya dan menyebarkan cahaya. Keduanya bekerja begitu karena cahaya dibiaskan di permukaan lengkung lensa.
 - [Sammellinsen und Zerstreuungslinsen](https://prism.adriven.co/de/learn/lenses/): Eine Sammellinse (konvexe Linse) ist in der Mitte dicker als am Rand und vereinigt parallel einfallendes Licht in einem Punkt, dem Brennpunkt; eine Zerstreuungslinse (konkave Linse) ist in der Mitte dünner als am Rand und streut das Licht auseinander. Beides liegt daran, dass Licht an den gewölbten Flächen der Linse gebrochen wird.
 - [Lentes convergentes e divergentes](https://prism.adriven.co/pt-BR/learn/lenses/): Uma lente convergente (convexa) é mais grossa no centro do que nas bordas e reúne num ponto, o foco, a luz que chega em raios paralelos; uma lente divergente (côncava) é mais fina no centro do que nas bordas e espalha a luz. As duas funcionam assim porque a luz se refrata nas superfícies curvas da lente.
+- [평면거울의 상](https://prism.adriven.co/learn/plane-mirror/): 평면거울의 상은 물체가 거울 앞에 있는 거리와 같은 거리만큼 거울 뒤에 있는 것처럼 보이는 모습으로, 물체와 크기가 같고 똑바로 서 있습니다. 거울에 반사된 빛이 눈에 들어올 때, 그 빛이 거울 뒤의 한 점에서 오는 것처럼 보이기 때문에 생기는 상입니다.
+- [Images in a plane mirror](https://prism.adriven.co/en/learn/plane-mirror/): The image in a plane (flat) mirror appears as far behind the mirror as the object is in front of it, and it is the same size as the object and upright. It forms because light reflected from the mirror enters your eye as if it came from a single point behind the mirror.
 
 ## 앱 소개 / The app
 

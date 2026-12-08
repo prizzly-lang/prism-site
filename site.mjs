@@ -376,6 +376,7 @@ export const CONCEPTS = [
   { slug: 'straight-light', ko: '빛의 직진과 그림자', en: 'Straight-line light and shadows', ja: '光の直進と影', 'zh-Hans': '光的直线传播与影子', es: 'Propagación rectilínea de la luz y sombras', fr: 'Propagation rectiligne de la lumière et ombres', id: 'Perambatan lurus cahaya dan bayangan', de: 'Geradlinige Ausbreitung des Lichts und Schatten', 'pt-BR': 'Propagação retilínea da luz e sombras' },
   { slug: 'refraction', ko: '빛의 굴절', en: 'Refraction of light', ja: '光の屈折', 'zh-Hans': '光的折射', es: 'Refracción de la luz', fr: 'Réfraction de la lumière', id: 'Pembiasan cahaya', de: 'Brechung des Lichts', 'pt-BR': 'Refração da luz' },
   { slug: 'lenses', ko: '볼록·오목 렌즈', en: 'Convex and concave lenses', ja: '凸レンズと凹レンズ', 'zh-Hans': '凸透镜与凹透镜', es: 'Lentes convexas y cóncavas', fr: 'Lentilles convexes et concaves', id: 'Lensa cembung dan cekung', de: 'Sammel- und Zerstreuungslinsen', 'pt-BR': 'Lentes convergentes e divergentes' },
+  { slug: 'plane-mirror', ko: '평면거울의 상', en: 'Images in a plane mirror', ja: '平面鏡の像', 'zh-Hans': '平面镜成像', es: 'Imágenes en un espejo plano', fr: 'Image dans un miroir plan', id: 'Bayangan pada cermin datar', de: 'Bilder im ebenen Spiegel', 'pt-BR': 'Imagens no espelho plano' },
 ];
 
 /**
