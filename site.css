@@ -402,15 +402,13 @@
   .site-nav {
     flex: 1 1 auto;
   }
-  .site-nav ul,
-  .lang-switch ul {
+  .site-nav ul {
     list-style: none;
     display: flex;
     flex-wrap: wrap;
     gap: 0 var(--s-3);
   }
-  .site-nav a,
-  .lang-switch a {
+  .site-nav a {
     display: inline-flex;
     align-items: center;
     min-height: var(--tap);
@@ -427,19 +425,79 @@
   .site-nav a[aria-current] {
     border-bottom-color: var(--ink);
   }
+  /*
+    언어 전환: <details> 드롭다운(2026-12-08, 언어가 아홉 이상). 목록은 머리말 오른쪽 끝에 맞춰
+    떠서 375px에서도 화면 밖으로 나가지 않는다. 안쪽 여백은 padding 대신 투명 테두리로 준다:
+    체험판 페이지는 게임 CSS의 `* { padding: 0 }`(층 없음)이 사이트 층을 이긴다(play-page.mjs).
+    현재 언어 표시는 굵기 + 왼쪽 막대(색만으로 알리지 않는다).
+  */
   .lang-switch {
+    position: relative;
     font-size: var(--t-small);
   }
+  .lang-switch summary {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-1);
+    min-height: var(--tap);
+    color: var(--ink);
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+  }
+  .lang-switch summary::-webkit-details-marker {
+    display: none;
+  }
+  .lang-switch summary::after {
+    content: '';
+    flex: none;
+    width: 7px;
+    height: 7px;
+    margin: 0 2px 3px 2px;
+    border-right: 1.5px solid var(--ink);
+    border-bottom: 1.5px solid var(--ink);
+    transform: rotate(45deg);
+    transition: transform var(--duration) ease;
+  }
+  .lang-switch details[open] summary::after {
+    transform: translateY(3px) rotate(-135deg);
+  }
+  .lang-switch__icon {
+    flex: none;
+  }
   .lang-switch ul {
-    gap: 0 var(--s-2);
+    position: absolute;
+    right: 0;
+    top: 100%;
+    z-index: 5;
+    display: grid;
+    min-width: 12rem;
+    max-width: calc(100vw - 2 * var(--s-3));
+    max-height: 70vh;
+    overflow-y: auto;
+    list-style: none;
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    background: var(--paper-raised);
   }
   .lang-switch a {
+    display: flex;
+    align-items: center;
+    min-height: var(--tap);
+    border-inline: var(--s-2) solid transparent;
     color: var(--ink-dim);
+    text-decoration: none;
+  }
+  .lang-switch a:hover {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: var(--line);
   }
   .lang-switch a[aria-current] {
     color: var(--ink);
     font-weight: 600;
-    border-bottom-color: var(--ink);
+    /* 투명 테두리 밑으로 배경이 보이므로, 왼쪽 끝 4px에 잉크 막대를 그린다. */
+    background: linear-gradient(var(--ink), var(--ink)) left / 4px 100% no-repeat border-box;
   }
   @media (max-width: 40rem) {
     .site-nav {

@@ -28,6 +28,7 @@
  * - 2026-12-03: 일본어·중국어(간체)를 더했다. 분량·구성은 ko와 같다(절·단계·문단·그림·확인 문제·다른 점 하나씩 대응). 「오늘의 빛 퍼즐」 링크는 /ja/daily/·/zh-Hans/daily/로.
  *   교육과정은 일본 中1「光と音」(빛이 여러 색으로 나뉨)의 발전, 중국 八年级「光现象」의 빛의 분산(色散)·물체의 색에 이었다.
  * - 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 한국·NGSS·KS3 대신 스페인 LOMLOE(초등 3주기·ESO 물리화학)와 프랑스(cycle 4 물리화학, seconde 「Ondes et signaux」)에 「이어진다」 수준으로 잇고 심화 활동이라고 밝혔다. 게임이 두 언어를 지원하지 않아 원리 카드는 영어판(en-ch5.webp)을 쓰고, 원리 그림은 color-filter-es/fr.svg다.
+ * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 교육과정은 인도네시아 Kurikulum Merdeka(IPA SD fase C·SMP fase D), 독일 Lehrplan(Sachunterricht·Sekundarstufe I 광학, 주마다 다름), 브라질 BNCC(Ciências 초·중)에 「이어진다」 수준으로만 잇고 BNCC 번호는 쓰지 않았다. 게임이 세 언어를 지원하지 않아 원리 카드는 영어판(en-ch5.webp), 원리 그림은 color-filter-id/de/pt-BR.svg. 셀로판지는 id 「kertas mika」, de 「Farbfolie」로 옮겼다.
  */
 export default {
   slug: 'color-filters',
@@ -35,7 +36,7 @@ export default {
   chapter: 5,
   date: '2026-11-28',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   worksheet: null,
   text: {
     ko: {
@@ -478,6 +479,228 @@ export default {
         'Dans le jeu, la lumière n’a pas d’intensité : une couleur est seulement présente ou absente. En réalité, l’intensité de la lumière diminue à chaque filtre traversé.',
         'Le jeu n’a pas de filtre jaune ni cyan. Un vrai filtre jaune laisse passer à la fois le rouge et le vert.',
         'Un vrai filtre ne laisse pas passer une seule couleur, mais une plage de longueurs d’onde assez large. Le jeu simplifie cela en trois couleurs : rouge, vert et bleu.',
+      ],
+    },
+
+    id: {
+      title: 'Filter warna',
+      seoTitle: 'Cara kerja filter warna: percobaan dengan kertas mika warna | PRISM',
+      subtitle: 'PRISM, bab 5 “Filtering” (menyaring)',
+      desc: 'Mengapa dunia terlihat merah jika dilihat lewat kertas mika merah? Pelajari cara filter warna menyaring cahaya lewat percobaan senter dan kertas mika, mengapa makin gelap jika filter ditumpuk, dan cara bab 5 gim teka-teki cahaya PRISM memakainya.',
+      definition: 'Filter warna adalah bahan bening yang hanya meloloskan cahaya warnanya sendiri dan menyerap hampir semua sisanya: cahaya putih yang melewati filter merah keluar sebagai cahaya merah, sedangkan cahaya biru tidak bisa melewati filter merah.',
+      level: 'Kelas 5–6 SD sampai SMP',
+      minutes: '10 menit',
+      materials: 'Satu senter LED cahaya putih, kertas mika (plastik bening berwarna) merah, hijau, dan biru (lebih baik lagi jika ada kuning dan sian), karet gelang, dinding putih atau selembar kertas putih, beberapa benda berwarna (gelas merah, daun hijau, dan sebagainya), dan ruangan yang gelap.',
+      curriculum: 'Kurikulum Merdeka tidak memiliki capaian pembelajaran yang khusus membahas filter warna, jadi kamu bisa memakai halaman ini sebagai kegiatan pengayaan. Halaman ini berkaitan dengan materi cahaya dan sifat-sifatnya di IPA SD fase C (kelas 5–6) dan IPA SMP fase D: warna sebuah benda bergantung pada cahaya yang diserap dan dipantulkannya.',
+      body: [
+        ['h2', 'Percobaan kecil'],
+        ['p', 'Tutup bagian depan senter putih dengan kertas mika merah, ikat dengan karet gelang, lalu di ruangan gelap arahkan ke dinding putih. Senter memancarkan cahaya putih, tetapi di dinding muncul bercak cahaya merah. Ganti-ganti kertas mikanya dan coba langkah-langkah berikut.'],
+        ['ol', [
+          'Sinari dinding melalui selapis kertas mika merah. Perhatikan apakah muncul bercak merah di dinding. Coba juga dengan kertas mika hijau dan biru.',
+          'Tumpuk selapis kertas mika hijau di atas kertas mika merah, tutup senter dengan keduanya, lalu sinari dinding. Lihat seberapa terang bercaknya dan bandingkan dengan saat hanya selapis. Kertas mika tidak sempurna, jadi mungkin tidak benar-benar gelap, tetapi jelas terlihat lebih redup.',
+          'Matikan senter dan nyalakan lampu ruangan. Pegang kertas mika merah di depan mata, lalu lihat benda merah dan benda hijau. Sebutkan mana yang terlihat lebih terang dan mana yang terlihat gelap.',
+          '(Coba lebih jauh) Jika kamu punya kertas mika kuning dan sian, tumpuk keduanya dan sinari dinding putih. Akan terlihat warna yang mendekati hijau.',
+        ]],
+        ['note', '<strong>Keselamatan</strong>: jangan arahkan cahaya senter langsung ke mata orang. Jangan memakai penunjuk laser. Pakai senter yang tidak cepat panas, seperti senter LED, agar kertas mika tidak menjadi panas.'],
+
+        ['h2', 'Apa yang terjadi?'],
+        ['p', 'Cahaya putih adalah campuran cahaya berbagai warna (seperti yang kamu lihat di <a href="/id/learn/dispersion/">dispersi cahaya</a>, prisma memisahkan warna-warna itu). Kertas mika merah <strong>meloloskan warna merah dan menyerap warna lainnya</strong>. Karena itu hanya warna merah yang sampai ke dinding. Kertas mika tidak membuat warna merah yang baru; ia menyaring warna lainnya.'],
+        ['img', {
+          src: '/img/learn/color-filter-id.svg',
+          alt: 'Gambar: Atas: cahaya putih melewati filter merah dan hanya cahaya merah yang keluar. Bawah: cahaya biru diserap oleh filter merah dan tidak bisa lewat.',
+          w: 640,
+          h: 310,
+        }],
+        ['p', 'Pada langkah kedua, bercak menjadi lebih gelap saat kertas mika hijau ditumpuk karena alasan yang sama. Cahaya yang sudah melewati kertas mika merah hampir hanya tinggal merah, dan kertas mika hijau menyerap warna merah. Setiap kali ditumpuk, cahaya yang lolos hanya bisa berkurang, tidak pernah bertambah, jadi makin banyak filter yang ditumpuk, makin gelap hasilnya. Kertas mika kuning meloloskan merah dan hijau, sedangkan kertas mika sian meloloskan hijau dan biru; jika keduanya ditumpuk, hanya hijau yang tersisa, yaitu warna yang diloloskan keduanya.'],
+        ['p', 'Ini kebalikan dari <a href="/id/learn/light-mixing/">pencampuran cahaya</a>. Pencampuran cahaya menambahkan warna sehingga makin terang, sedangkan filter mengurangi warna sehingga makin gelap. Pencampuran yang mengurangi cahaya seperti ini disebut pencampuran “subtraktif”. Cat dan tinta printer yang makin gelap saat dicampur juga merupakan peristiwa sejenis.'],
+        ['h3', 'Apakah warna benda juga mirip idenya?'],
+        ['p', 'Pada langkah ketiga, jika dilihat lewat kertas mika merah, benda merah terlihat terang dan benda hijau terlihat gelap. Benda merah memantulkan cahaya merah dengan baik, sedangkan benda hijau hanya sedikit memantulkan cahaya merah. Warna sebuah benda juga berasal dari “warna cahaya apa yang dipantulkannya dan warna cahaya apa yang diserapnya”.'],
+
+        ['h2', 'Di mana filter dipakai?'],
+        ['ul', [
+          '<strong>Fotografi dan film</strong>: filter warna dipasang di depan lensa untuk mengubah suasana atau mengurangi warna yang tidak diinginkan.',
+          '<strong>Lampu panggung</strong>: lembaran film berwarna dipasang di depan lampu putih untuk membuat cahaya berwarna seperti merah atau biru.',
+          '<strong>Lampu lalu lintas</strong>: penutup berwarna hanya mengeluarkan satu warna tertentu dari cahaya lampunya.',
+        ]],
+
+        ['h2', 'Satu adegan dalam gim'],
+        ['p', 'Dalam PRISM, gim teka-teki cahaya buatan A Driven, kepingan filter pertama kali muncul di bab 5, “Filtering” (menyaring). Filter tidak membelokkan cahaya: cahaya diteruskan lurus, tetapi <strong>hanya warna filter yang tersisa</strong>. Cahaya putih yang melewati filter merah menjadi merah, dan jika cahaya biru sampai di filter merah, tidak ada yang tersisa sehingga berkas cahaya berhenti di situ. Gim ini memiliki tiga filter: merah, hijau, dan biru.'],
+        ['img', {
+          src: '/img/optics/en-ch5.webp',
+          alt: 'Kartu prinsip bab 5 PRISM, “Filtering” (dalam bahasa Inggris, seperti di dalam gim). Di papan kiri, sebelum diketuk, cahaya putih dari sumber cahaya di kiri dibelokkan ke bawah oleh cermin dan menjauh dari filter merah dan kristal merah. Di papan kanan, setelah diketuk, cermin sudah berputar sehingga cahaya putih naik, melewati filter merah, hanya merah yang tersisa, dan kristal merah menyala. Di bawahnya ada penjelasan tentang penyaringan dan aturan gim.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Seperti yang kamu pelajari di bab 4, kristal hanya menyala jika warna gabungan yang diterimanya <strong>tepat sama</strong> dengan warna targetnya. Jika cahaya putih langsung mengenai kristal merah, cahaya itu berisi merah, hijau, dan biru, jadi kristal tetap padam. Cahaya harus lebih dulu melewati filter merah agar hanya merah yang tersisa. Filter adalah “kepingan yang mencegah warna yang tidak boleh diterima sebuah kristal sampai ke kristal itu”.'],
+        ['p', 'Kartu prinsip hanya menunjukkan satu filter, tetapi di semua papan bab 5 kamu harus memisahkan cahaya putih menjadi warna-warna dengan <a href="/id/learn/dispersion/">prisma</a>, membagi berkas cahaya dengan <a href="/id/learn/beam-splitter/">cermin setengah tembus</a>, lalu memilih dengan filter hanya warna yang diperlukan untuk dikirim ke setiap kristal. Filter juga muncul di bab 6, dan kamu bisa menemuinya di <a href="/id/daily/">teka-teki cahaya hari ini</a>. Di kelas, sebelum mengetuk apa pun, minta murid menjawab dulu: “Jika cahaya ini melewati filter, warna apa yang tersisa? Jika tidak ada yang tersisa, di mana cahaya ini berhenti?”'],
+      ],
+      check: [
+        {
+          q: 'Jika filter merah disinari cahaya putih, cahaya warna apa yang keluar? Lalu apa yang terjadi jika disinari cahaya biru?',
+          a: 'Dari cahaya putih hanya merah yang tersisa, jadi yang keluar adalah cahaya merah. Cahaya biru diserap oleh filter merah sehingga hampir tidak ada yang keluar.',
+        },
+        {
+          q: 'Mengapa cahaya makin gelap jika makin banyak filter warna ditumpuk?',
+          a: 'Filter hanya menyerap dan menyaring cahaya yang bukan warnanya sendiri; filter tidak bisa membuat cahaya baru. Setiap lapisan hanya mengurangi cahaya yang lolos, jadi makin gelap.',
+        },
+        {
+          q: 'Di PRISM, apakah kristal merah menyala jika cahaya putih langsung mengenainya? Apa yang diperlukan untuk menyalakannya?',
+          a: 'Tidak menyala. Cahaya putih berisi merah, hijau, dan biru sekaligus, sehingga berbeda dari warna target, yaitu merah. Cahaya harus lebih dulu melewati filter merah agar hanya merah yang tersisa.',
+        },
+      ],
+      differs: [
+        'Filter di dalam gim ada tiga (merah, hijau, dan biru); warnanya sendiri diloloskan utuh dan warna lainnya dihapus sepenuhnya. Filter sungguhan juga sedikit menyerap cahaya warnanya sendiri sehingga agak meredupkannya, dan sedikit meloloskan warna lain.',
+        'Cahaya di dalam gim tidak punya kecerahan; warna hanya menyala atau padam. Di dunia nyata, kekuatan cahaya berkurang setiap kali melewati filter.',
+        'Di dalam gim tidak ada filter kuning atau sian. Filter kuning sungguhan meloloskan merah dan hijau sekaligus.',
+        'Filter sungguhan tidak meloloskan satu warna saja, tetapi rentang panjang gelombang yang cukup lebar. Gim menyederhanakannya menjadi tiga warna: merah, hijau, dan biru.',
+      ],
+    },
+
+    de: {
+      title: 'Farbfilter',
+      seoTitle: 'Wie Farbfilter funktionieren: ein Versuch mit Farbfolie | PRISM',
+      subtitle: 'PRISM, Kapitel 5 „Filtering“ (Filtern)',
+      desc: 'Warum sieht die Welt durch rote Folie rot aus? Entdecke mit einem Versuch mit Taschenlampe und Farbfolie, wie ein Farbfilter Licht aussiebt, warum es dunkler wird, wenn man Filter übereinanderlegt, und wie Kapitel 5 des Lichträtsels PRISM sie einsetzt.',
+      definition: 'Ein Farbfilter ist ein durchsichtiges Material, das nur Licht seiner eigenen Farbe durchlässt und fast alles andere absorbiert: Weißes Licht, das durch einen roten Filter geht, kommt rot heraus, und blaues Licht kommt durch einen roten Filter nicht hindurch.',
+      level: 'Klasse 5 bis 9',
+      minutes: '10 Minuten',
+      materials: 'Eine LED-Taschenlampe mit weißem Licht, rote, grüne und blaue Farbfolie (Transparentfolie oder Cellophan; Gelb und Cyan sind noch besser, wenn du sie hast), Gummibänder, eine weiße Wand oder ein Blatt weißes Papier, ein paar farbige Gegenstände (ein roter Becher, ein grünes Blatt usw.) und ein dunkler Raum.',
+      curriculum: 'Die Lehrpläne haben kein eigenes Thema nur für Farbfilter, deshalb kannst du diese Seite als Vertiefung nutzen. Sie steht in Verbindung mit dem Thema Licht im Sachunterricht der Grundschule und mit der Optik im Physikunterricht der Sekundarstufe I: Die Farbe eines Gegenstands hängt davon ab, welches Licht er absorbiert und welches er zurückwirft. Die genauen Inhalte unterscheiden sich je nach Bundesland.',
+      body: [
+        ['h2', 'Ein kleiner Versuch'],
+        ['p', 'Bedecke die Vorderseite einer weißen Taschenlampe mit roter Folie, halte sie mit einem Gummiband fest und leuchte in einem dunklen Raum auf eine weiße Wand. Die Taschenlampe gibt weißes Licht, aber auf der Wand erscheint ein roter Lichtfleck. Wechsle die Folie und probiere die folgenden Schritte aus.'],
+        ['ol', [
+          'Leuchte durch eine Lage rote Folie auf die Wand. Achte darauf, ob ein roter Fleck entsteht. Probiere es auch mit grüner und blauer Folie.',
+          'Lege eine Lage grüne Folie auf die rote, decke die Taschenlampe mit beiden ab und leuchte auf die Wand. Sieh dir an, wie hell der Fleck ist, und vergleiche ihn mit dem bei einer Lage. Folie ist nicht perfekt, deshalb wird es vielleicht nicht ganz dunkel, aber deutlich dunkler.',
+          'Schalte die Taschenlampe aus und mach das Licht im Raum an. Halte die rote Folie vor dein Auge und schau einen roten und einen grünen Gegenstand an. Sag, welcher heller und welcher dunkler aussieht.',
+          '(Zum Weitermachen) Wenn du gelbe und cyanfarbene Folie hast, lege sie übereinander und leuchte damit auf die weiße Wand. Du siehst eine Farbe, die fast grün ist.',
+        ]],
+        ['note', '<strong>Sicherheit</strong>: Leuchte niemandem direkt in die Augen. Benutze keinen Laserpointer. Nimm eine Lampe, die wenig Wärme abgibt, zum Beispiel eine LED-Taschenlampe, damit die Folie nicht heiß wird.'],
+
+        ['h2', 'Was ist passiert?'],
+        ['p', 'Weißes Licht ist eine Mischung aus Licht vieler Farben (wie du bei der <a href="/de/learn/dispersion/">Dispersion des Lichts</a> gesehen hast, trennt ein Prisma diese Farben). Die rote Folie <strong>lässt Rot durch und absorbiert die anderen Farben</strong>. Deshalb kommt nur Rot an der Wand an. Die Folie hat das Rot nicht neu gemacht, sondern die anderen Farben herausgefiltert.'],
+        ['img', {
+          src: '/img/learn/color-filter-de.svg',
+          alt: 'Abbildung: Oben: Weißes Licht geht durch einen roten Filter, und nur rotes Licht kommt heraus. Unten: Blaues Licht wird vom roten Filter absorbiert und kommt nicht durch.',
+          w: 640,
+          h: 310,
+        }],
+        ['p', 'Im zweiten Schritt wird der Fleck aus demselben Grund dunkler, wenn du die grüne Folie dazulegst. Das Licht, das durch die rote Folie gekommen ist, ist fast nur noch rot, und die grüne Folie absorbiert Rot. Jede weitere Lage kann Licht nur wegnehmen, nie hinzufügen; je mehr Filter du übereinanderlegst, desto dunkler wird es. Gelbe Folie lässt Rot und Grün durch, cyanfarbene Folie Grün und Blau; legst du beide übereinander, bleibt nur Grün übrig, die Farbe, die beide durchlassen.'],
+        ['p', 'Das ist die Gegenrichtung zur <a href="/de/learn/light-mixing/">Farbmischung des Lichts</a>. Beim Mischen von Licht kommen Farben hinzu, und es wird heller; mit Filtern werden Farben weggenommen, und es wird dunkler. Diese Mischung, die Licht wegnimmt, nennt man „subtraktive“ Farbmischung. Dass Malfarben und Druckertinte beim Mischen dunkler werden, ist ein Vorgang derselben Art.'],
+        ['h3', 'Funktioniert die Farbe von Gegenständen ähnlich?'],
+        ['p', 'Im dritten Schritt sieht der rote Gegenstand durch die rote Folie hell aus und der grüne dunkel. Der rote Gegenstand wirft rotes Licht gut zurück, der grüne dagegen kaum. Auch die Farbe eines Gegenstands kommt daher, „welche Farben des Lichts er zurückwirft und welche er absorbiert“.'],
+
+        ['h2', 'Wo werden Filter verwendet?'],
+        ['ul', [
+          '<strong>Fotografie und Film</strong>: Ein Farbfilter vor dem Objektiv verändert die Stimmung oder schwächt eine unerwünschte Farbe ab.',
+          '<strong>Bühnenbeleuchtung</strong>: Eine farbige Folie vor einem weißen Scheinwerfer erzeugt rotes, blaues oder anderes farbiges Licht.',
+          '<strong>Ampeln</strong>: Eine farbige Abdeckung lässt vom Licht der Lampe nur eine bestimmte Farbe heraus.',
+        ]],
+
+        ['h2', 'Eine Szene aus dem Spiel'],
+        ['p', 'In PRISM, dem Lichträtsel von A Driven, tauchen Filterteile zum ersten Mal in Kapitel 5 „Filtering“ (Filtern) auf. Ein Filter lenkt das Licht nicht ab: Er lässt es geradeaus durch, <strong>behält aber nur die Farbe des Filters</strong>. Weißes Licht, das durch einen roten Filter geht, wird rot, und wenn blaues Licht auf einen roten Filter trifft, bleibt nichts übrig, also endet der Strahl genau dort. Das Spiel hat drei Filter: Rot, Grün und Blau.'],
+        ['img', {
+          src: '/img/optics/en-ch5.webp',
+          alt: 'Prinzipkarte zu Kapitel 5 von PRISM, „Filtering“ (auf Englisch, wie im Spiel). Auf dem linken Spielfeld, vor dem Tippen, wird das weiße Licht der linken Lichtquelle von einem Spiegel nach unten abgelenkt und läuft vom roten Filter und vom roten Kristall weg. Auf dem rechten Spielfeld, nach dem Tippen, hat sich der Spiegel gedreht: Das weiße Licht geht nach oben, durch den roten Filter, nur Rot bleibt übrig, und der rote Kristall leuchtet auf. Darunter stehen eine Erklärung zum Filtern und die Spielregel.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Wie du in Kapitel 4 gelernt hast, leuchtet ein Kristall nur, wenn die zusammengesetzte Farbe <strong>genau</strong> seiner Zielfarbe entspricht. Trifft weißes Licht direkt auf einen roten Kristall, enthält es Rot, Grün und Blau, also bleibt der Kristall aus. Das Licht muss zuerst durch einen roten Filter, damit nur Rot übrig bleibt. Der Filter ist „das Teil, das eine Farbe von einem Kristall fernhält, der sie nicht bekommen darf“.'],
+        ['p', 'Die Prinzipkarte zeigt nur einen einzigen Filter, aber auf allen Spielfeldern von Kapitel 5 musst du weißes Licht mit einem <a href="/de/learn/dispersion/">Prisma</a> in Farben zerlegen, Strahlen mit einem <a href="/de/learn/beam-splitter/">halbdurchlässigen Spiegel</a> teilen und mit Filtern nur die nötigen Farben auswählen, um sie zu jedem Kristall zu schicken. Filter kommen auch in Kapitel 6 vor, und du kannst ihnen im <a href="/de/daily/">Lichträtsel des Tages</a> begegnen. Lass im Unterricht vor dem ersten Tippen erst sagen: „Welche Farbe bleibt übrig, wenn dieses Licht durch den Filter geht? Und wenn nichts übrig bleibt, wo endet es?“'],
+      ],
+      check: [
+        {
+          q: 'Welche Farbe hat das Licht, das herauskommt, wenn du einen roten Filter mit weißem Licht beleuchtest? Und was passiert mit blauem Licht?',
+          a: 'Vom weißen Licht bleibt nur Rot übrig, also kommt rotes Licht heraus. Blaues Licht wird vom roten Filter absorbiert, und fast nichts kommt heraus.',
+        },
+        {
+          q: 'Warum wird das Licht dunkler, je mehr Farbfilter man übereinanderlegt?',
+          a: 'Ein Filter absorbiert nur das Licht, das nicht seine Farbe hat, und filtert es heraus; neues Licht kann er nicht erzeugen. Jede Lage verringert das durchgelassene Licht nur, deshalb wird es dunkler.',
+        },
+        {
+          q: 'Leuchtet in PRISM ein roter Kristall, wenn weißes Licht ihn direkt trifft? Was braucht man, um ihn zum Leuchten zu bringen?',
+          a: 'Nein. Weißes Licht enthält Rot, Grün und Blau zugleich und ist damit anders als die Zielfarbe Rot. Es muss zuerst durch einen roten Filter, damit nur Rot übrig bleibt.',
+        },
+      ],
+      differs: [
+        'Im Spiel gibt es drei Filter (Rot, Grün und Blau), die ihre eigene Farbe vollständig behalten und die anderen ganz entfernen. Ein echter Filter absorbiert auch etwas Licht seiner eigenen Farbe, macht sie also etwas dunkler, und lässt ein wenig von anderen Farben durch.',
+        'Im Spiel hat Licht keine Helligkeit: Farben sind nur an oder aus. In Wirklichkeit wird das Licht jedes Mal schwächer, wenn es durch einen Filter geht.',
+        'Im Spiel gibt es keine gelben oder cyanfarbenen Filter. Ein echter gelber Filter lässt Rot und Grün zugleich durch.',
+        'Ein echter Filter lässt nicht genau eine Farbe durch, sondern einen ziemlich breiten Bereich von Wellenlängen. Das Spiel vereinfacht das auf drei Farben: Rot, Grün und Blau.',
+      ],
+    },
+
+    'pt-BR': {
+      title: 'Filtros de cor',
+      seoTitle: 'Como funcionam os filtros de cor: experimento com papel celofane | PRISM',
+      subtitle: 'PRISM, capítulo 5 “Filtering” (filtragem)',
+      desc: 'Por que o mundo fica vermelho visto através de um papel celofane vermelho? Descubra como um filtro de cor seleciona a luz com um experimento de lanterna e celofane, por que tudo escurece quando você sobrepõe filtros e como o capítulo 5 do quebra-cabeça de luz PRISM usa isso.',
+      definition: 'Um filtro de cor é um material transparente que deixa passar só a luz da sua própria cor e absorve quase todo o resto: a luz branca que atravessa um filtro vermelho sai vermelha, e a luz azul não consegue atravessar um filtro vermelho.',
+      level: 'Do 5º ao 9º ano do Ensino Fundamental',
+      minutes: '10 minutos',
+      materials: 'Uma lanterna de LED de luz branca, papel celofane vermelho, verde e azul (se tiver amarelo e ciano, melhor ainda), elásticos, uma parede branca ou uma folha de papel branco, alguns objetos coloridos (um copo vermelho, uma folha verde etc.) e um cômodo escuro.',
+      curriculum: 'A BNCC não tem uma habilidade dedicada só aos filtros de cor, então você pode usar esta página como atividade de aprofundamento. Ela se relaciona com o estudo da luz em Ciências nos anos iniciais e nos anos finais do Ensino Fundamental, incluindo a decomposição da luz branca: a cor de um objeto depende de qual luz ele absorve e qual luz ele reflete.',
+      body: [
+        ['h2', 'Um pequeno experimento'],
+        ['p', 'Cubra a frente de uma lanterna branca com papel celofane vermelho, prenda com um elástico e, num cômodo escuro, aponte para uma parede branca. A lanterna emite luz branca, mas na parede aparece uma mancha de luz vermelha. Troque o celofane e experimente os passos a seguir.'],
+        ['ol', [
+          'Ilumine a parede através de uma camada de celofane vermelho. Veja se aparece uma mancha vermelha. Experimente também com celofane verde e azul.',
+          'Coloque uma camada de celofane verde em cima do vermelho, cubra a lanterna com os dois e ilumine a parede. Veja o quanto a mancha está clara e compare com a de uma camada só. O celofane não é perfeito, então pode ser que não fique totalmente escuro, mas fica visivelmente mais escuro.',
+          'Desligue a lanterna e acenda a luz do cômodo. Coloque o celofane vermelho na frente do olho e olhe para um objeto vermelho e um verde. Diga qual parece mais claro e qual parece mais escuro.',
+          '(Para ir além) Se você tiver celofane amarelo e ciano, sobreponha os dois e ilumine a parede branca. Você verá uma cor parecida com verde.',
+        ]],
+        ['note', '<strong>Segurança</strong>: não aponte a lanterna diretamente para os olhos de ninguém. Não use apontador laser. Use uma lanterna que esquente pouco, como uma de LED, para o celofane não esquentar.'],
+
+        ['h2', 'O que aconteceu?'],
+        ['p', 'A luz branca é uma mistura de luzes de muitas cores (como você viu em <a href="/pt-BR/learn/dispersion/">dispersão da luz</a>, um prisma separa essas cores). O celofane vermelho <strong>deixa passar o vermelho e absorve as outras cores</strong>. Por isso, só o vermelho chega à parede. O celofane não criou o vermelho: ele tirou as outras cores.'],
+        ['img', {
+          src: '/img/learn/color-filter-pt-BR.svg',
+          alt: 'Figura: Em cima: a luz branca atravessa um filtro vermelho e só sai luz vermelha. Embaixo: a luz azul é absorvida pelo filtro vermelho e não passa.',
+          w: 640,
+          h: 310,
+        }],
+        ['p', 'No segundo passo, a mancha escurece quando você acrescenta o celofane verde pelo mesmo motivo. A luz que atravessou o celofane vermelho é quase só vermelha, e o celofane verde absorve o vermelho. Cada camada que você acrescenta só pode tirar luz, nunca acrescentar, então quanto mais filtros você sobrepõe, mais escuro fica. O celofane amarelo deixa passar o vermelho e o verde, e o ciano deixa passar o verde e o azul; se você sobrepõe os dois, só sobra o verde, a cor que os dois deixam passar.'],
+        ['p', 'Isso vai no sentido contrário da <a href="/pt-BR/learn/light-mixing/">mistura de luzes</a>. Quando misturamos luzes, somamos cores e tudo fica mais claro; com filtros, subtraímos cores e tudo escurece. Essa mistura que tira luz se chama mistura “subtrativa”. As tintas de pintura e de impressora que escurecem quando misturadas são um fenômeno do mesmo tipo.'],
+        ['h3', 'A cor dos objetos funciona de um jeito parecido?'],
+        ['p', 'No terceiro passo, através do celofane vermelho, o objeto vermelho parece claro e o verde parece escuro. O objeto vermelho reflete bem a luz vermelha, e o verde reflete muito pouca luz vermelha. A cor de um objeto também vem de “quais cores de luz ele reflete e quais ele absorve”.'],
+
+        ['h2', 'Onde os filtros são usados?'],
+        ['ul', [
+          '<strong>Fotografia e cinema</strong>: um filtro de cor na frente da lente muda o clima da imagem ou reduz uma cor indesejada.',
+          '<strong>Iluminação de palco</strong>: uma folha colorida na frente de um refletor branco produz luz vermelha, azul etc.',
+          '<strong>Semáforos</strong>: uma tampa colorida só deixa sair uma cor específica da luz da lâmpada.',
+        ]],
+
+        ['h2', 'Uma cena do jogo'],
+        ['p', 'Em PRISM, o quebra-cabeça de luz da A Driven, as peças de filtro aparecem pela primeira vez no capítulo 5, “Filtering” (filtragem). Um filtro não desvia a luz: deixa passar em linha reta, mas <strong>só mantém a cor do filtro</strong>. A luz branca que atravessa um filtro vermelho fica vermelha, e se a luz azul chega a um filtro vermelho não sobra nada, então o raio termina ali mesmo. O jogo tem três filtros: vermelho, verde e azul.'],
+        ['img', {
+          src: '/img/optics/en-ch5.webp',
+          alt: 'Cartão do princípio do capítulo 5 de PRISM, “Filtering” (em inglês, como aparece no jogo). No tabuleiro da esquerda, antes do toque, a luz branca da fonte de luz da esquerda é desviada para baixo por um espelho e se afasta do filtro vermelho e do cristal vermelho. No tabuleiro da direita, depois do toque, o espelho girou: a luz branca sobe, atravessa o filtro vermelho, só sobra o vermelho e o cristal vermelho acende. Embaixo há uma explicação da filtragem e a regra do jogo.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Como você aprendeu no capítulo 4, um cristal só acende quando a cor combinada é <strong>exatamente igual</strong> ao seu alvo. Se a luz branca chega direto a um cristal vermelho, ela contém vermelho, verde e azul, então o cristal continua apagado. Ela precisa atravessar antes um filtro vermelho para que só sobre o vermelho. O filtro é “a peça que impede que chegue a um cristal uma cor que ele não deve receber”.'],
+        ['p', 'O cartão do princípio mostra um filtro só, mas em todos os tabuleiros do capítulo 5 é preciso separar a luz branca em cores com um <a href="/pt-BR/learn/dispersion/">prisma</a>, dividir os raios com um <a href="/pt-BR/learn/beam-splitter/">espelho semitransparente</a> e escolher com filtros só as cores necessárias para enviá-las a cada cristal. Os filtros também aparecem no capítulo 6, e você pode encontrá-los no <a href="/pt-BR/daily/">quebra-cabeça de luz do dia</a>. Na aula, antes de tocar em qualquer coisa, peça aos alunos que digam: “Se esta luz atravessar o filtro, que cor sobra? E se não sobrar nada, onde ela termina?”'],
+      ],
+      check: [
+        {
+          q: 'Se você ilumina um filtro vermelho com luz branca, de que cor é a luz que sai? E o que acontece se você o ilumina com luz azul?',
+          a: 'Da luz branca só sobra o vermelho, então sai luz vermelha. A luz azul é absorvida pelo filtro vermelho e quase nada sai.',
+        },
+        {
+          q: 'Por que a luz escurece quanto mais filtros de cor você sobrepõe?',
+          a: 'Um filtro só absorve e elimina a luz que não é da sua cor; ele não consegue criar luz nova. Cada camada só reduz a luz que passa, então tudo escurece.',
+        },
+        {
+          q: 'No PRISM, um cristal vermelho acende se a luz branca chega direto nele? O que é preciso para acendê-lo?',
+          a: 'Não acende. A luz branca tem vermelho, verde e azul ao mesmo tempo, e isso é diferente da cor alvo, o vermelho. Primeiro ela precisa atravessar um filtro vermelho para que só sobre o vermelho.',
+        },
+      ],
+      differs: [
+        'No jogo há três filtros (vermelho, verde e azul) que mantêm a própria cor inteira e eliminam completamente as outras. Um filtro real também absorve um pouco da luz da própria cor, então a escurece um pouco, e deixa passar um pouco das outras cores.',
+        'No jogo a luz não tem brilho: as cores só estão acesas ou apagadas. Na realidade, a intensidade da luz diminui toda vez que ela atravessa um filtro.',
+        'No jogo não há filtros amarelos nem ciano. Um filtro amarelo real deixa passar o vermelho e o verde ao mesmo tempo.',
+        'Um filtro real não deixa passar uma única cor, mas uma faixa de comprimentos de onda bem larga. O jogo simplifica isso em três cores: vermelho, verde e azul.',
       ],
     },
   },

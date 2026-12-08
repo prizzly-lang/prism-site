@@ -9,12 +9,14 @@
  * 게임의 언어: 페이지가 `<meta name="prism-lang">`으로 알려 주면 게임 설정이 「기기 설정」일 때
  * 그 언어로 뜬다(prism `src/game/i18n.ts`의 `pageLang`). 한국어 `/play/`에는 적지 않는다.
  * 예전 링크(스토어 설명, 글, 다른 언어 페이지)가 전부 `/play/`를 가리키므로 거기서는 예전처럼
- * 브라우저 언어를 따른다. 게임이 모르는 사이트 언어(스페인어·프랑스어)는 영어로 띄운다.
+ * 브라우저 언어를 따른다. 게임이 모르는 사이트 언어(스페인어·프랑스어·인도네시아어·독일어·포르투갈어(브라질))는 영어로 띄운다.
  *
  * 배치: 머리말 아래를 게임이 꽉 채운다. 게임은 캔버스 크기를 부모 크기(clientWidth/Height)로
  * 재므로 `#app`을 화면 전체(fixed) 대신 머리말 아래 영역(absolute)에 둔다. 바닥글은 두지 않는다
  * (게임 화면 아래로 스크롤이 생긴다). 검색과 화면 읽기 프로그램을 위해 제목과 한 줄 설명을
  * 화면 밖에 둔다.
+ *
+ * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 셋 다 게임이 모르는 언어라 es·fr처럼 영어로 띄운다.
  */
 
 import { readdirSync } from 'node:fs';
@@ -59,6 +61,21 @@ const PLAY_TEXT = {
     title: 'Démo de PRISM : 14 puzzles gratuits dans le navigateur',
     ogTitle: 'Démo de PRISM : 14 puzzles sans installation',
     desc: 'Sans installation, directement dans votre navigateur. Jouez gratuitement aux 14 niveaux du chapitre 1 de PRISM, un puzzle à une seule règle où chaque toucher fait dévier la lumière. Le jeu est en anglais.',
+  },
+  id: {
+    title: 'Demo PRISM: mainkan 14 teka-teki gratis di browser',
+    ogTitle: 'Demo PRISM: 14 teka-teki tanpa instalasi',
+    desc: 'Tanpa instalasi, langsung di browser. Mainkan gratis 14 level bab 1 PRISM, teka-teki dengan satu aturan saja: setiap ketukan membelokkan cahaya. Gimnya dalam bahasa Inggris.',
+  },
+  de: {
+    title: 'PRISM-Demo: 14 Rätsel kostenlos im Browser spielen',
+    ogTitle: 'PRISM-Demo: 14 Rätsel ohne Installation',
+    desc: 'Ohne Installation, direkt im Browser. Spiel die 14 Level von Kapitel 1 von PRISM kostenlos: ein Rätsel mit nur einer Regel, bei dem jedes Tippen das Licht umlenkt. Das Spiel ist auf Englisch.',
+  },
+  'pt-BR': {
+    title: 'Demo do PRISM: jogue 14 quebra-cabeças grátis no navegador',
+    ogTitle: 'Demo do PRISM: 14 quebra-cabeças sem instalar nada',
+    desc: 'Sem instalar nada, direto no navegador. Jogue de graça os 14 níveis do capítulo 1 do PRISM, um quebra-cabeça de uma regra só em que cada toque desvia a luz. O jogo está em inglês.',
   },
 };
 

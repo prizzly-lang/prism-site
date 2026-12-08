@@ -13,6 +13,9 @@
  *
  * 2026-12-03: 스페인어·프랑스어를 더했다. 게임이 두 언어를 지원하지 않아 챕터 이름은 영어 화면 이름에
  * 뜻을 붙이고(CHAPTER_GLOSS), 구조화 데이터의 학년·주제 문구에 es·fr을 더했다. 하루연산 안내는 한국어만.
+ *
+ * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 게임이 이 셋도 지원하지 않아 es·fr처럼
+ * 영어 챕터 이름에 뜻을 붙인다. 독일어는 탭 수를 「Züge」(수)로 센다(fr의 coups와 같은 방식).
  */
 
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
@@ -24,10 +27,13 @@ import { harumathHref } from './crosslinks.mjs';
 
 const DIFFS = ['easy', 'normal', 'hard'];
 
-/** 게임은 스페인어·프랑스어를 지원하지 않아 챕터 이름이 영어로 뜬다. 영어 이름 옆에 붙일 뜻. */
+/** 게임은 스페인어·프랑스어·인도네시아어·독일어·포르투갈어를 지원하지 않아 챕터 이름이 영어로 뜬다. 영어 이름 옆에 붙일 뜻. */
 const CHAPTER_GLOSS = {
   es: { Reflect: 'reflejar', Split: 'dividir', Disperse: 'dispersar', Mix: 'mezclar', Refine: 'refinar', Converge: 'converger', Polarize: 'polarizar' },
   fr: { Reflect: 'réfléchir', Split: 'diviser', Disperse: 'disperser', Mix: 'mélanger', Refine: 'affiner', Converge: 'converger', Polarize: 'polariser' },
+  id: { Reflect: 'memantulkan', Split: 'membagi', Disperse: 'menguraikan', Mix: 'mencampur', Refine: 'menyaring', Converge: 'memusatkan', Polarize: 'memolarisasi' },
+  de: { Reflect: 'reflektieren', Split: 'teilen', Disperse: 'zerlegen', Mix: 'mischen', Refine: 'verfeinern', Converge: 'bündeln', Polarize: 'polarisieren' },
+  'pt-BR': { Reflect: 'refletir', Split: 'dividir', Disperse: 'dispersar', Mix: 'misturar', Refine: 'refinar', Converge: 'convergir', Polarize: 'polarizar' },
 };
 
 const T = {
@@ -319,6 +325,150 @@ const T = {
     harumath: () => '',
     printFoot: 'Les solutions paraissent le lendemain sur prism.adriven.co/fr/daily/',
   },
+  id: {
+    title: 'Teka-teki cahaya harian',
+    desc: 'Tiga teka-teki cahaya baru setiap hari (mudah, sedang, sulit). Putar cermin dan prisma untuk mengirim cahaya ke kristal. Selesaikan langsung di peramban atau cetak di kertas A4, lalu periksa jawabannya keesokan harinya. Tanpa pendaftaran.',
+    lead: 'Setiap hari ada tiga papan baru. Ketuk kepingan seperti cermin atau prisma untuk memutarnya 90°. Papan selesai saat semua kristal menyala. Setiap papan hanya punya satu jawaban, dan jawabannya muncul di halaman ini keesokan harinya.',
+    legend: [
+      'Bentuk kecil menunjukkan warna cahaya: segitiga (▲) merah, persegi (■) hijau, dan lingkaran (●) biru. Jika ada dua bentuk, itu warna campuran kedua cahaya tersebut.',
+      'Kotak adalah sumber cahaya. Kotak putih memancarkan cahaya berwarna sesuai bentuk di dalamnya; kotak yang hitam penuh memancarkan cahaya putih. Cahaya keluar dari sisi kotak yang runcing.',
+      'Kristal (segi enam) hanya menyala jika semua cahaya yang mengenainya, bila dijumlahkan, warnanya tepat sama dengan bentuk di dalamnya. Jika ada satu warna saja yang berlebih, kristal tidak menyala.',
+    ],
+    legendBeams: 'Garis menunjukkan jalan yang dilalui cahaya: cahaya putih berupa garis utuh, merah garis putus-putus panjang, hijau garis titik dan strip berselang-seling, dan biru garis titik-titik.',
+    legendSplitter: 'Pelat dengan warna abu-abu di antara dua garis adalah cermin setengah tembus. Cahaya menembusnya lurus sekaligus dipantulkan seperti oleh cermin, sehingga terbagi menjadi dua.',
+    legendPrism: 'Segitiga abu-abu adalah prisma. Jika cahaya putih masuk lewat alasnya yang tebal, merah keluar lurus, sedangkan hijau dan biru berbelok ke kedua sisi. Cahaya lain lewat begitu saja.',
+    legendFilter: 'Lingkaran abu-abu adalah filter warna. Hanya warna yang ditunjukkan bentuk di dalamnya yang bisa lewat; warna lain tersaring.',
+    legendPolarizer: 'Lingkaran bergaris adalah polarisator. Cahaya yang tidak terpolarisasi melewatinya dan keluar terpolarisasi searah garis-garisnya; cahaya yang sudah terpolarisasi hanya lewat jika arahnya sama dengan garis-garis itu. Sumber cahaya dengan garis abu-abu pada kotaknya memancarkan cahaya yang sudah terpolarisasi.',
+    diff: { easy: 'Mudah', normal: 'Sedang', hard: 'Sulit' },
+    chapter: (n, name) => `Kepingan dari bab ${n} gim, “${name}”${CHAPTER_GLOSS.id[name] ? ` (${CHAPTER_GLOSS.id[name]})` : ''}`,
+    par: (n) => `Paling sedikit: ${n} ketukan`,
+    taps: 'Ketukan',
+    lit: 'Kristal {n}/{total}',
+    reset: 'Mulai lagi',
+    solved: 'Selesai! {n} ketukan (paling sedikit {par})',
+    writeTaps: 'Berapa kali kamu mengetuk? ______ ketukan',
+    streak: 'Beruntun {n} hari',
+    streakNote: 'Menunjukkan berapa hari berturut-turut kamu menyelesaikan ketiga papan. Catatan ini hanya disimpan di peramban perangkat ini dan tidak dikirim ke mana pun.',
+    share: 'Bagikan hasil',
+    print: 'Cetak di A4',
+    shareTitle: 'PRISM: teka-teki cahaya harian {date}',
+    shareLine: '{name} {n} ketukan (paling sedikit {par})',
+    shareUnsolved: '{name} belum selesai',
+    copied: 'Hasil disalin. Tempelkan di mana saja untuk mengirimnya.',
+    copyFailed: 'Peramban ini tidak dapat membagikan atau menyalin hasilnya.',
+    noscript: 'JavaScript dimatikan, jadi papan tidak bisa diselesaikan di layar. Cetak halaman ini dan selesaikan di kertas.',
+    pieces: { mirror: 'cermin', splitter: 'cermin setengah tembus', prism: 'prisma', polarizer: 'polarisator' },
+    yesterday: (d) => `Jawaban kemarin (${d})`,
+    answersFor: (d) => `Jawaban untuk ${d}`,
+    answerNote: 'Lingkaran hitam berangka menunjukkan berapa kali kepingan itu harus diketuk. Garis menunjukkan jalan cahaya saat papan sudah selesai. Jika papannya besar dan angkanya berdempetan, lihat daftar di bawah setiap gambar.',
+    tapList: 'Kepingan yang diketuk',
+    times: (n) => `${n} kali`,
+    archive: 'Teka-teki sebelumnya',
+    archiveTitle: (d) => `Teka-teki cahaya untuk ${d}`,
+    archiveDesc: (d) => `Tiga teka-teki cahaya untuk ${d}, beserta jawabannya.`,
+    toToday: 'Ke teka-teki hari ini',
+    more: 'Jelajahi lebih lanjut',
+    learn: 'Pelajari sifat-sifat cahaya',
+    play: 'Mainkan bab 1 aplikasi di peramban (gimnya berbahasa Inggris)',
+    harumath: () => '',
+    printFoot: 'Jawaban muncul keesokan harinya di prism.adriven.co/id/daily/',
+  },
+  de: {
+    title: 'Lichträtsel des Tages',
+    desc: 'Jeden Tag drei neue Lichträtsel (leicht, mittel, schwer). Drehe Spiegel und Prismen, um das Licht zu den Kristallen zu lenken. Löse sie direkt im Browser oder drucke sie auf A4 aus und sieh dir am nächsten Tag die Lösungen an. Ohne Anmeldung.',
+    lead: 'Jeden Tag gibt es drei neue Spielfelder. Tippst du auf ein Teil wie einen Spiegel oder ein Prisma, dreht es sich um 90°. Ein Spielfeld ist gelöst, wenn alle Kristalle leuchten. Jedes Spielfeld hat genau eine Lösung, und die Lösungen erscheinen am nächsten Tag auf dieser Seite.',
+    legend: [
+      'Kleine Formen stehen für die Farbe des Lichts: Das Dreieck (▲) ist Rot, das Quadrat (■) Grün und der Kreis (●) Blau. Zwei Formen zusammen bedeuten die Mischung dieser beiden Lichtfarben.',
+      'Kästen sind Lichtquellen. Ein weißer Kasten sendet Licht in der Farbe der Form darin; ein ganz schwarzer Kasten sendet weißes Licht. Das Licht tritt an der spitzen Seite des Kastens aus.',
+      'Ein Kristall (Sechseck) leuchtet nur, wenn alles Licht, das ihn erreicht, zusammen genau die Farbe der Form darin ergibt. Kommt auch nur eine Farbe zu viel an, bleibt er dunkel.',
+    ],
+    legendBeams: 'Die Linien zeigen den Weg des Lichts: weißes Licht als durchgezogene Linie, Rot als lange Striche, Grün als Strichpunktlinie (Punkte und Striche im Wechsel) und Blau als gepunktete Linie.',
+    legendSplitter: 'Eine Platte mit Grau zwischen zwei Linien ist ein halbdurchlässiger Spiegel. Das Licht geht geradeaus hindurch und wird gleichzeitig wie an einem Spiegel reflektiert, es teilt sich also in zwei.',
+    legendPrism: 'Das graue Dreieck ist ein Prisma. Tritt weißes Licht durch seine dicke Grundseite ein, geht Rot geradeaus weiter, während Grün und Blau zu beiden Seiten abbiegen. Jedes andere Licht geht unverändert hindurch.',
+    legendFilter: 'Der graue Kreis ist ein Farbfilter. Er lässt nur die Farbe der Form darin durch und hält die anderen zurück.',
+    legendPolarizer: 'Der gestreifte Kreis ist ein Polarisator. Unpolarisiertes Licht geht hindurch und ist danach in Richtung der Streifen polarisiert; bereits polarisiertes Licht kommt nur durch, wenn seine Richtung mit den Streifen übereinstimmt. Eine Lichtquelle mit grauen Streifen auf dem Kasten sendet bereits polarisiertes Licht.',
+    diff: { easy: 'Leicht', normal: 'Mittel', hard: 'Schwer' },
+    chapter: (n, name) => `Teile aus Kapitel ${n} des Spiels, „${name}“${CHAPTER_GLOSS.de[name] ? ` (${CHAPTER_GLOSS.de[name]})` : ''}`,
+    par: (n) => `Mindestens ${n} Züge`,
+    taps: 'Züge',
+    lit: 'Kristalle {n}/{total}',
+    reset: 'Neu beginnen',
+    solved: 'Gelöst! {n} Züge (mindestens {par})',
+    writeTaps: 'Wie viele Züge? ______ Züge',
+    streak: 'Tage in Folge: {n}',
+    streakNote: 'Zeigt, an wie vielen Tagen in Folge du alle drei Spielfelder gelöst hast. Die Aufzeichnung wird nur im Browser dieses Geräts gespeichert und nirgendwohin gesendet.',
+    share: 'Ergebnis teilen',
+    print: 'Auf A4 drucken',
+    shareTitle: 'PRISM: Lichträtsel des Tages {date}',
+    shareLine: '{name} {n} Züge (mindestens {par})',
+    shareUnsolved: '{name} noch nicht gelöst',
+    copied: 'Ergebnis kopiert. Füge es ein, wo du möchtest, um es zu verschicken.',
+    copyFailed: 'Dieser Browser konnte das Ergebnis weder teilen noch kopieren.',
+    noscript: 'JavaScript ist ausgeschaltet, daher kannst du die Spielfelder nicht am Bildschirm lösen. Drucke die Seite aus und löse sie auf Papier.',
+    pieces: { mirror: 'Spiegel', splitter: 'halbdurchlässiger Spiegel', prism: 'Prisma', polarizer: 'Polarisator' },
+    yesterday: (d) => `Lösungen von gestern (${d})`,
+    answersFor: (d) => `Lösungen vom ${d}`,
+    answerNote: 'Ein schwarzer Kreis mit einer Zahl zeigt, wie oft du auf dieses Teil tippen musst. Die Linien zeigen den Weg des Lichts, wenn das Spielfeld gelöst ist. Wenn die Zahlen auf großen Spielfeldern dicht beieinanderliegen, sieh dir die Liste unter jedem Bild an.',
+    tapList: 'Teile zum Antippen',
+    times: (n) => `${n}-mal`,
+    archive: 'Frühere Rätsel',
+    archiveTitle: (d) => `Lichträtsel vom ${d}`,
+    archiveDesc: (d) => `Die drei Lichträtsel vom ${d}, mit Lösungen.`,
+    toToday: 'Zum heutigen Rätsel',
+    more: 'Weiter entdecken',
+    learn: 'Lerne, wie sich Licht verhält',
+    play: 'Kapitel 1 der App im Browser spielen (das Spiel ist auf Englisch)',
+    harumath: () => '',
+    printFoot: 'Die Lösungen erscheinen am nächsten Tag auf prism.adriven.co/de/daily/',
+  },
+  'pt-BR': {
+    title: 'Quebra-cabeça de luz do dia',
+    desc: 'Três novos quebra-cabeças de luz todos os dias (fácil, médio e difícil). Gire espelhos e prismas para levar a luz até os cristais. Resolva no navegador ou imprima em A4 e confira as respostas no dia seguinte. Sem cadastro.',
+    lead: 'Todos os dias saem três tabuleiros novos. Ao tocar em uma peça, como um espelho ou um prisma, ela gira 90°. O tabuleiro está resolvido quando todos os cristais acendem. Cada tabuleiro tem uma única solução, e as respostas aparecem nesta página no dia seguinte.',
+    legend: [
+      'As figuras pequenas indicam a cor da luz: o triângulo (▲) é vermelho, o quadrado (■) é verde e o círculo (●) é azul. Se houver duas figuras, é a cor que resulta da mistura dessas duas luzes.',
+      'As caixas são fontes de luz. Uma caixa branca emite luz da cor da figura que tem dentro; uma caixa toda preta emite luz branca. A luz sai pelo lado pontudo da caixa.',
+      'Um cristal (hexágono) só acende se toda a luz que chega até ele, somada, der exatamente a cor da figura que tem dentro. Se chegar uma única cor a mais, ele não acende.',
+    ],
+    legendBeams: 'As linhas mostram o caminho da luz: a luz branca é uma linha contínua; a vermelha, traços longos; a verde, uma linha de traços e pontos alternados; e a azul, uma linha pontilhada.',
+    legendSplitter: 'Uma placa com cinza entre duas linhas é um espelho semitransparente. A luz o atravessa em linha reta e, ao mesmo tempo, é refletida como num espelho, por isso se divide em duas.',
+    legendPrism: 'O triângulo cinza é um prisma. Se a luz branca entra pela sua base grossa, o vermelho sai reto e o verde e o azul se desviam para cada lado. Qualquer outra luz o atravessa sem mudar.',
+    legendFilter: 'O círculo cinza é um filtro de cor. Ele só deixa passar a cor indicada pela figura de dentro e retém as outras.',
+    legendPolarizer: 'O círculo listrado é um polarizador. A luz não polarizada o atravessa e sai polarizada na direção das listras; a luz que já está polarizada só passa se a sua direção coincidir com a das listras. Uma fonte com listras cinza na caixa emite luz já polarizada.',
+    diff: { easy: 'Fácil', normal: 'Médio', hard: 'Difícil' },
+    chapter: (n, name) => `Peças do capítulo ${n} do jogo, “${name}”${CHAPTER_GLOSS['pt-BR'][name] ? ` (${CHAPTER_GLOSS['pt-BR'][name]})` : ''}`,
+    par: (n) => `Mínimo: ${n} toques`,
+    taps: 'Toques',
+    lit: 'Cristais {n}/{total}',
+    reset: 'Começar de novo',
+    solved: 'Resolvido! {n} toques (mínimo {par})',
+    writeTaps: 'Quantos toques você deu? ______ toques',
+    streak: 'Dias seguidos: {n}',
+    streakNote: 'Mostra quantos dias seguidos você resolveu os três tabuleiros. O registro fica salvo só no navegador deste dispositivo e não é enviado para lugar nenhum.',
+    share: 'Compartilhar resultado',
+    print: 'Imprimir em A4',
+    shareTitle: 'PRISM: quebra-cabeça de luz do dia {date}',
+    shareLine: '{name} {n} toques (mínimo {par})',
+    shareUnsolved: '{name} ainda não resolvido',
+    copied: 'Resultado copiado. Cole onde quiser para enviar.',
+    copyFailed: 'Este navegador não conseguiu compartilhar nem copiar o resultado.',
+    noscript: 'O JavaScript está desativado, então não dá para resolver os tabuleiros na tela. Imprima a página e resolva no papel.',
+    pieces: { mirror: 'espelho', splitter: 'espelho semitransparente', prism: 'prisma', polarizer: 'polarizador' },
+    yesterday: (d) => `Respostas de ontem (${d})`,
+    answersFor: (d) => `Respostas de ${d}`,
+    answerNote: 'O círculo preto com um número indica quantas vezes é preciso tocar nessa peça. As linhas mostram o caminho da luz quando o tabuleiro está resolvido. Se o tabuleiro for grande e os números ficarem muito juntos, consulte a lista abaixo de cada imagem.',
+    tapList: 'Peças para tocar',
+    times: (n) => `${n} ${n === 1 ? 'vez' : 'vezes'}`,
+    archive: 'Quebra-cabeças anteriores',
+    archiveTitle: (d) => `Quebra-cabeças de luz de ${d}`,
+    archiveDesc: (d) => `Os três quebra-cabeças de luz de ${d}, com as respostas.`,
+    toToday: 'Ir para o quebra-cabeça de hoje',
+    more: 'Continue explorando',
+    learn: 'Aprenda como a luz se comporta',
+    play: 'Jogue no navegador o capítulo 1 do app (o jogo está em inglês)',
+    harumath: () => '',
+    printFoot: 'As respostas aparecem no dia seguinte em prism.adriven.co/pt-BR/daily/',
+  },
 };
 
 /**
@@ -331,7 +481,7 @@ const CHAPTER_NAMES = {
 };
 const chapterNameOf = (b, lang) => b.chapterName[lang] ?? CHAPTER_NAMES[lang]?.[b.chapter - 1] ?? b.chapterName.en;
 
-const LOCALE = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP', 'zh-Hans': 'zh-CN', es: 'es-ES', fr: 'fr-FR' };
+const LOCALE = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP', 'zh-Hans': 'zh-CN', es: 'es-ES', fr: 'fr-FR', id: 'id-ID', de: 'de-DE', 'pt-BR': 'pt-BR' };
 const longDate = (lang, d) =>
   new Intl.DateTimeFormat(LOCALE[lang], { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric', weekday: 'long' }).format(new Date(`${d}T00:00:00Z`));
 const shortDate = (lang, d) =>
@@ -441,12 +591,12 @@ function todayPage(lang, days) {
       inLanguage: lang,
       url: ORIGIN + path,
       learningResourceType: 'Puzzle',
-      educationalLevel: { ko: '초등 5학년 이상', ja: '小学校高学年から', 'zh-Hans': '小学高年级及以上', es: 'A partir de 5.º de primaria', fr: 'À partir du CM2' }[lang] ?? 'Ages 10 and up',
+      educationalLevel: { ko: '초등 5학년 이상', ja: '小学校高学年から', 'zh-Hans': '小学高年级及以上', es: 'A partir de 5.º de primaria', fr: 'À partir du CM2', id: 'Mulai kelas 5 SD', de: 'Ab 10 Jahren', 'pt-BR': 'A partir do 5º ano do Ensino Fundamental' }[lang] ?? 'Ages 10 and up',
       isAccessibleForFree: true,
       dateModified: day.date,
       publisher: ORG,
       teaches: ['reflection', 'dispersion', 'light-mixing'].map((s) => CONCEPTS.find((c) => c.slug === s)[lang]),
-      about: { '@type': 'Thing', name: { ko: '광학', en: 'Optics', ja: '光学', 'zh-Hans': '光学', es: 'Óptica', fr: 'Optique' }[lang] },
+      about: { '@type': 'Thing', name: { ko: '광학', en: 'Optics', ja: '光学', 'zh-Hans': '光学', es: 'Óptica', fr: 'Optique', id: 'Optika', de: 'Optik', 'pt-BR': 'Óptica' }[lang] },
     }],
     main: `      <header class="page-head">
         <h1>${esc(t.title)}</h1>

@@ -6,6 +6,10 @@
  *
  * 기본 내비게이션에 자바스크립트를 쓰지 않는다. 현재 위치는 `aria-current`로 표시하고 CSS가
  * 그 속성에 모양을 건다(색만이 아니라 굵기와 밑 막대).
+ *
+ * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 언어가 아홉(곧 열여섯 안팎)이 되어
+ * 언어 전환을 펼친 목록에서 <details><summary> 드롭다운(자바스크립트 없음)으로 바꿨다. 375px에서 머리말이
+ * 여러 줄로 불어나지 않게 하려는 것이다.
  */
 
 import {
@@ -28,6 +32,9 @@ const OG_ALT = {
   'zh-Hans': '白光经过棱镜分成红色和绿色、点亮两颗晶体的 PRISM 棋盘',
   es: 'Tablero de PRISM: la luz blanca se separa en rojo y verde en un prisma y enciende dos cristales',
   fr: 'Plateau de PRISM : la lumière blanche se sépare en rouge et en vert dans un prisme et allume deux cristaux',
+  id: 'Papan teka-teki PRISM: cahaya putih terurai di prisma menjadi merah dan hijau lalu menyalakan dua kristal',
+  de: 'Ein PRISM-Spielfeld: Weißes Licht wird in einem Prisma in Rot und Grün zerlegt und lässt zwei Kristalle leuchten',
+  'pt-BR': 'Tabuleiro de PRISM: a luz branca se separa em vermelho e verde num prisma e acende dois cristais',
 };
 
 /** 언어별 본문 글꼴. 첫 화면 글자가 이것으로 그려지므로 미리 받는다. */
@@ -142,6 +149,9 @@ ${langSwitch(lang, alternates)}
  * 언어 전환. 각 언어를 자기 글자로 적고 국기를 쓰지 않는다. 현재 언어도 목록에 남겨 굵게
  * 표시한다(빼 버리면 지금 무슨 언어인지가 화면에서 사라진다). 이 페이지의 그 언어판이 없으면
  * 그 언어의 첫 화면으로 보낸다.
+ *
+ * 언어가 아홉을 넘어 펼친 목록은 휴대폰 머리말을 여러 줄로 불린다. 그래서 <details> 드롭다운으로 접는다
+ * (자바스크립트 없음, 키보드·스크린 리더가 그대로 연다). 접힌 머리에는 지구 그림과 지금 언어 이름을 둔다.
  */
 function langSwitch(lang, alternates) {
   const items = LANGS.map((l) => {
@@ -149,7 +159,8 @@ function langSwitch(lang, alternates) {
     const cur = l === lang ? ' aria-current="true"' : '';
     return `<li><a href="${href}" hreflang="${l}" lang="${l}"${cur}>${LANG_NAME[l]}</a></li>`;
   }).join('');
-  return `        <nav class="lang-switch" aria-label="${esc(UI[lang].langNav)}"><ul>${items}</ul></nav>`;
+  const globe = '<svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg>';
+  return `        <nav class="lang-switch" aria-label="${esc(UI[lang].langNav)}"><details><summary>${globe}<span lang="${lang}">${LANG_NAME[lang]}</span></summary><ul>${items}</ul></details></nav>`;
 }
 
 /**

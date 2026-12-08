@@ -31,6 +31,9 @@
  *   빛의 직진·그림자, ESO Física y Química)와 프랑스(cycle 2 « Questionner le monde », cycle 3 « Sciences et technologie »의
  *   propagation rectiligne·ombres, cycle 4 « Des signaux pour observer et communiquer »)에 「se relaciona con」「en lien avec」
  *   수준으로 이었다. 그림 블록은 한국어에 없어서 넣지 않았다.
+ * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다.
+ *   교육과정은 인도네시아 Kurikulum Merdeka(IPAS SD fase C, IPA SMP fase D), 독일(Sachunterricht, Physik Sek. I Optik, 주마다 다름),
+ *   브라질 BNCC(Ciências 초·중, 코드는 확실하지 않아 쓰지 않음)에 일반적인 수준으로만 이었다.
  */
 export default {
   slug: 'straight-light',
@@ -38,7 +41,7 @@ export default {
   chapter: null,
   date: '2026-12-04',
   updated: '2026-12-04',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   worksheet: null,
   text: {
     ko: {
@@ -446,6 +449,210 @@ export default {
         'Un faisceau du jeu est une ligne orientée dans une seule direction, sans largeur physique ni intensité calculées. La vraie lumière s’affaiblit à mesure qu’elle s’étale.',
         'Il n’y a pas d’ombres dans le jeu. La lumière qui atteint un mur ou un cristal s’arrête simplement là, et la zone située derrière n’est pas dessinée plus sombre.',
         'La vraie lumière ne va pas toujours tout droit non plus. Là où le milieu qu’elle traverse change, par exemple quand elle passe de l’air à l’eau, elle est déviée (réfraction), et le jeu ne calcule pas ce changement de direction.',
+      ],
+    },
+
+    id: {
+      title: 'Perambatan lurus cahaya dan bayangan',
+      seoTitle: 'Cahaya merambat lurus: mengapa bayangan terbentuk dan berubah ukuran | PRISM',
+      subtitle: 'Percobaan senter dan bayangan tangan · konsep IPA',
+      desc: 'Mengapa cahaya merambat lurus? Dengan tiga karton berlubang dan sebuah senter, kamu membuktikan bahwa cahaya merambat lurus, lalu mengetahui mengapa bayangan terbentuk dan mengapa ukurannya berubah, dijelaskan agar mudah dipahami siswa SD.',
+      definition: 'Perambatan lurus cahaya adalah sifat cahaya yang bergerak dalam garis lurus tanpa berbelok di dalam bahan yang seragam seperti udara; jika cahaya terhalang benda yang tidak tembus cahaya, di belakang benda itu terbentuk bagian gelap yang tidak terkena cahaya dari sumber tersebut, yaitu bayangan.',
+      level: 'Kelas 5–6 SD',
+      minutes: '15 menit',
+      materials: 'Satu senter, tiga lembar karton bergelombang atau kertas hitam yang sama besar (tumpuk ketiganya lalu lubangi sekaligus dengan ujung pensil agar lubangnya sama tinggi), plastisin atau penjepit, seutas benang, dinding putih atau selembar kertas putih, benda seperti tangan atau mainan, penggaris, dan ruangan yang gelap.',
+      curriculum: 'Halaman ini berkaitan dengan Kurikulum Merdeka. Di SD, mata pelajaran IPAS fase C (kelas 5–6) membahas cahaya dan sifat-sifatnya, termasuk cahaya yang merambat lurus dan terbentuknya bayangan; kedua percobaan di halaman ini sesuai untuk tingkat itu. Di SMP, IPA fase D membahas cahaya lebih dalam, dan model sinar cahaya yang merambat lurus dipakai untuk menjelaskan bayangan serta gerhana.',
+      body: [
+        ['h2', 'Percobaan kecil'],
+        ['p', 'Ada dua hal yang akan kamu lakukan. Pertama, buktikan apakah cahaya bergerak lurus, lalu lihat bagaimana bayangan berubah.'],
+        ['h3', '1. Cahaya hanya lewat jika lubang-lubangnya sejajar dalam satu garis'],
+        ['ol', [
+          'Tumpuk tiga lembar karton atau kertas hitam, lalu lubangi bagian tengahnya dengan ujung pensil sehingga lubangnya sama tinggi. Berdirikan di atas meja dengan plastisin dan atur agar lubang-lubangnya membentuk satu garis. Jika benang dimasukkan ke lubang-lubang itu dan ditarik kencang, kamu bisa tahu apakah lubangnya sudah segaris; setelah dicek, lepaskan benangnya. Di belakang karton ketiga, berdirikan selembar kertas putih (layar).',
+          'Gelapkan ruangan, letakkan senter di garis yang dibentuk lubang-lubang itu, dekat dengan lubang karton pertama, lalu nyalakan. Lihat apakah muncul titik cahaya kecil yang redup di layar.',
+          'Geser karton tengah ke samping lebih jauh dari lebar satu lubang sehingga lubangnya keluar dari garis, lalu sorotkan lagi. Lihat apakah titik cahaya di layar masih ada.',
+        ]],
+        ['h3', '2. Ukuran dan bentuk bayangan'],
+        ['ol', [
+          'Di ruangan yang gelap, sorotkan senter ke dinding putih. Angkat satu tangan yang terbuka di antara senter dan dinding, lalu lihat bayangan di dinding.',
+          'Dekatkan tangan ke senter, lalu jauhkan ke arah dinding. Perhatikan bagaimana ukuran dan tepi bayangan berubah.',
+          'Bentuk tanganmu seperti burung atau kelinci, lalu minta orang lain menebaknya dari bayangan.',
+        ]],
+        ['note', '<strong>Keselamatan</strong>: jangan menyorotkan senter langsung ke mata orang. Lubang sebaiknya dibuat oleh orang dewasa dengan ujung pensil yang runcing atau pelubang kertas, dan jangan memakai laser pointer. Saat gerhana pun, jangan melihat Matahari dengan mata telanjang atau tanpa pelindung yang tepat.'],
+
+        ['h2', 'Apa yang terjadi?'],
+        ['p', 'Pada percobaan pertama, cahaya hanya sampai ke layar ketika ketiga lubang berada dalam satu garis. Ketika lubang tengah digeser jauh ke samping, cahaya terhalang. Itu karena cahaya tidak berbelok mengikuti lubang, tetapi bergerak dalam <strong>garis lurus</strong>. Inilah <strong>perambatan lurus cahaya</strong>. Di dalam bahan yang sama di mana-mana, seperti udara, cahaya merambat lurus.'],
+        ['p', 'Bayangan pada percobaan kedua terbentuk karena alasan yang sama. Cahaya dari senter bergerak lurus sampai terhalang tanganmu. Tidak ada cahaya yang menembus tangan, sehingga di dinding di belakang tangan terbentuk bagian gelap yang tidak terkena cahaya. Itulah <strong>bayangan</strong>. Bayangan bukan sesuatu yang baru muncul, melainkan tempat yang tidak terkena cahaya.'],
+        ['p', 'Jika tangan didekatkan ke senter, bayangan menjadi lebih besar. Kalau senter dianggap sebagai satu titik, cahaya yang menyebar dari titik itu lewat menyentuh tepi tanganmu dan terus bergerak lurus, sehingga makin dekat tangan ke sumber cahaya, makin lebar cahaya yang melewati tepi tangan itu menyebar saat sampai di dinding. Jika tangan ditempelkan ke dinding, bayangan hampir sama besar dengan tangan dan tepinya juga lebih tajam.'],
+        ['p', 'Tepi bayangan makin kabur jika sumber cahayanya makin besar. Sumber cahaya yang hampir berupa titik, seperti satu LED kecil, menghasilkan bayangan yang tajam, sedangkan lampu neon yang lebar atau langit berawan menghasilkan bayangan bertepi kabur. Sumber cahaya yang besar menyinari tepi benda dari banyak arah, sehingga di sekeliling bagian yang benar-benar gelap muncul bagian remang-remang tempat cahaya hanya terhalang sebagian.'],
+        ['h3', 'Bayangan dan gerhana'],
+        ['p', 'Gerhana matahari terjadi ketika Bulan berada di antara Matahari dan Bumi sehingga bayangan Bulan jatuh di sebagian Bumi. Gerhana bulan terjadi ketika Bulan masuk ke dalam bayangan Bumi. Bayangan di luar angkasa bekerja dengan prinsip yang sama seperti bayangan tanganmu.'],
+
+        ['h2', 'Di mana perambatan lurus cahaya terlihat?'],
+        ['ul', [
+          '<strong>Berkas sinar matahari di sela awan</strong>: cahaya matahari dihamburkan oleh debu dan butiran air di udara sehingga jalurnya yang lurus tampak seperti garis-garis, dan bagian gelap di antara garis-garis itu adalah bayangan awan.',
+          '<strong>Jam matahari</strong>: karena Bumi berputar, Matahari tampak bergerak di langit, dan arah serta panjang bayangan tongkatnya berubah.',
+          '<strong>Memeriksa kelurusan</strong>: ketika tukang kayu melihat sebilah papan dari ujung ke ujung dengan satu mata untuk memeriksa apakah papan itu bengkok, ia memanfaatkan sifat cahaya yang datang dalam garis lurus.',
+        ]],
+
+        ['h2', 'Satu adegan dalam game'],
+        ['p', 'Di PRISM, puzzle cahaya buatan A Driven, berkas cahaya bergerak lurus ke satu arah mengikuti petak-petak. Berkas itu tidak berbelok sendiri sampai bertemu kepingan seperti cermin atau prisma; kamu harus mengetuk kepingan yang bisa diputar, seperti cermin, untuk mengubah jalur cahaya. Jika cahaya mengenai dinding, kristal, atau sumber cahaya, cahaya berhenti di situ.'],
+        ['p', 'Di dalam game tidak ada bayangan. Bagian di belakang dinding tidak menjadi gelap; cahaya hanya berhenti di dinding. Meski begitu, gagasan bahwa “cahaya bergerak lurus dan berhenti di tempat ia terhalang” membuat papan puzzle lebih mudah dibaca. Mulailah dari sumber cahaya dan ikuti dengan matamu sejauh mana cahaya bergerak lurus. Setelah itu, lanjutkan ke halaman <a href="/id/learn/reflection/">pemantulan</a> untuk membelokkan jalur cahaya dengan cermin, dan coba juga <a href="/id/daily/">puzzle cahaya hari ini</a>.'],
+      ],
+      check: [
+        {
+          q: 'Pada percobaan tiga karton berlubang, mengapa cahaya tidak sampai ke layar jika karton tengah digeser jauh ke samping?',
+          a: 'Cahaya bergerak dalam garis lurus sehingga tidak bisa berbelok mengikuti lubang. Jika lubang-lubangnya tidak lagi segaris, cahaya terhalang oleh karton tengah.',
+        },
+        {
+          q: 'Mengapa bayangan terbentuk?',
+          a: 'Cahaya bergerak lurus, dan jika terhalang benda yang tidak tembus cahaya, cahaya tidak sampai ke bagian di belakang benda itu. Bagian yang tidak terkena cahaya itulah bayangan.',
+        },
+        {
+          q: 'Jika tangan didekatkan ke senter, apa yang terjadi pada bayangan di dinding?',
+          a: 'Bayangan menjadi lebih besar. Makin dekat tangan ke sumber cahaya, makin lebar cahaya yang lewat lurus di tepi tangan menyebar sebelum sampai di dinding.',
+        },
+      ],
+      differs: [
+        'Di dalam game, cahaya bergerak mengikuti petak hanya ke atas, bawah, kiri, atau kanan. Cahaya dari bola lampu atau senter sungguhan menyebar ke segala arah.',
+        'Satu berkas cahaya di dalam game adalah garis dengan satu arah, dan lebar fisik maupun kekuatannya tidak dihitung. Cahaya sungguhan makin lemah saat menyebar.',
+        'Di dalam game tidak ada bayangan. Cahaya yang mengenai dinding atau kristal hanya berhenti di situ, dan bagian di belakangnya tidak digambar lebih gelap.',
+        'Cahaya sungguhan juga tidak selalu bergerak lurus. Di tempat bahan yang dilaluinya berganti, misalnya saat masuk dari udara ke air, cahaya berbelok (pembiasan), dan game ini tidak menghitung pembelokan seperti itu.',
+      ],
+    },
+
+    de: {
+      title: 'Geradlinige Ausbreitung des Lichts und Schatten',
+      seoTitle: 'Licht breitet sich geradlinig aus: Warum Schatten entstehen und ihre Größe ändern | PRISM',
+      subtitle: 'Experiment mit Taschenlampe und Handschatten · Sachthema',
+      desc: 'Warum breitet sich Licht geradlinig aus? Mit drei gelochten Karten und einer Taschenlampe prüfst du, dass Licht geradeaus geht, und erfährst, warum Schatten entstehen und warum sich ihre Größe ändert – so erklärt, dass es auch Grundschulkinder verstehen.',
+      definition: 'Die geradlinige Ausbreitung des Lichts ist die Eigenschaft, dass sich Licht in einem gleichmäßigen Stoff wie Luft auf einer geraden Linie ausbreitet, ohne abzuknicken; wird es von einem undurchsichtigen Gegenstand aufgehalten, entsteht dahinter ein dunkler Bereich, den das Licht dieser Lichtquelle nicht erreicht: der Schatten.',
+      level: 'Klasse 5 und 6',
+      minutes: '15 Minuten',
+      materials: 'Eine Taschenlampe, drei gleich große Stücke Wellpappe oder schwarzes Papier (lege sie übereinander und stich mit einer Bleistiftspitze ein kleines Loch durch alle drei, damit die Löcher auf gleicher Höhe liegen), Knete oder Klammern, ein Stück Faden, eine weiße Wand oder ein weißes Blatt Papier, ein Gegenstand wie deine Hand oder ein Spielzeug, ein Lineal und ein dunkler Raum.',
+      curriculum: 'Die Seite passt zu den Lehrplänen der Länder, die sich je nach Bundesland unterscheiden. In der Grundschule geht es im Sachunterricht um Licht und Schatten: Lichtquellen, die geradlinige Ausbreitung des Lichts und die Entstehung von Schatten. Die beiden Experimente auf dieser Seite passen zu diesem Niveau. In der Sekundarstufe I greift der Physikunterricht im Bereich Optik die geradlinige Ausbreitung des Lichts und das Modell des Lichtstrahls wieder auf, mit dem sich Schatten sowie Sonnen- und Mondfinsternisse erklären lassen.',
+      body: [
+        ['h2', 'Ein kleines Experiment'],
+        ['p', 'Du machst zwei Dinge. Zuerst prüfst du, ob Licht geradeaus geht, danach schaust du, wie sich ein Schatten verändert.'],
+        ['h3', '1. Licht kommt nur durch, wenn die Löcher in einer Reihe liegen'],
+        ['ol', [
+          'Lege die drei Stücke Pappe oder schwarzes Papier übereinander und stich mit einer Bleistiftspitze ein Loch in die Mitte; so liegen die Löcher auf gleicher Höhe. Stelle sie mit Knete auf dem Tisch auf und richte sie so aus, dass die Löcher in einer Reihe liegen. Wenn du einen Faden durch die Löcher ziehst und ihn straff spannst, siehst du, ob sie auf einer Linie liegen; danach nimmst du den Faden wieder heraus. Hinter die dritte Pappe stellst du ein weißes Blatt Papier (den Schirm).',
+          'Mach den Raum dunkel, halte die Taschenlampe auf die Linie, die die Löcher bilden, dicht an das Loch der ersten Pappe, und schalte sie ein. Schau, ob auf dem Schirm ein kleiner, schwacher Lichtfleck erscheint.',
+          'Schiebe die mittlere Pappe um mehr als die Breite eines Lochs zur Seite, sodass ihr Loch aus der Reihe gerät, und leuchte noch einmal. Schau, ob der Lichtfleck auf dem Schirm noch da ist.',
+        ]],
+        ['h3', '2. Größe und Form des Schattens'],
+        ['ol', [
+          'Leuchte in einem dunklen Raum mit der Taschenlampe auf eine weiße Wand. Halte eine offene Hand zwischen Taschenlampe und Wand und schau dir den Schatten an der Wand an.',
+          'Bring die Hand nah an die Taschenlampe und dann weiter weg zur Wand hin. Achte darauf, wie sich die Größe und der Rand des Schattens verändern.',
+          'Forme mit deinen Händen einen Vogel oder einen Hasen und lass jemanden am Schatten erraten, was es ist.',
+        ]],
+        ['note', '<strong>Sicherheit</strong>: Leuchte niemandem mit der Taschenlampe direkt in die Augen. Die Löcher sollte ein Erwachsener mit einer spitzen Bleistiftspitze oder einem Locher machen, und benutze keinen Laserpointer. Schau auch bei einer Sonnenfinsternis nie ohne geeigneten Schutz oder mit bloßem Auge in die Sonne.'],
+
+        ['h2', 'Was ist passiert?'],
+        ['p', 'Im ersten Experiment kam das Licht nur dann auf dem Schirm an, wenn alle drei Löcher in einer Reihe lagen. Als das mittlere Loch weit zur Seite geschoben wurde, wurde das Licht aufgehalten. Das Licht hat sich nicht gebogen, um den Löchern zu folgen, sondern ist auf einer <strong>geraden Linie</strong> gegangen. Das ist die <strong>geradlinige Ausbreitung des Lichts</strong>. In einem Stoff, der überall gleich ist, wie Luft, geht Licht geradeaus.'],
+        ['p', 'Der Schatten im zweiten Experiment entsteht aus demselben Grund. Das Licht der Taschenlampe geht geradeaus, bis deine Hand es aufhält. Durch die Hand kommt kein Licht hindurch, deshalb entsteht an der Wand hinter ihr ein dunkler Bereich, den das Licht nicht erreicht. Das ist der <strong>Schatten</strong>. Ein Schatten ist nichts Neues, das entsteht, sondern die Stelle, an die kein Licht gelangt.'],
+        ['p', 'Wenn du die Hand näher an die Taschenlampe bringst, wird der Schatten größer. Stellst du dir die Taschenlampe als einen Punkt vor, streift das Licht, das sich von diesem Punkt ausbreitet, den Rand deiner Hand und geht geradeaus weiter. Je näher die Hand an der Lichtquelle ist, desto weiter ist dieses Licht auseinandergelaufen, wenn es an der Wand ankommt. Hältst du die Hand dicht an die Wand, ist der Schatten fast so groß wie die Hand, und sein Rand ist schärfer.'],
+        ['p', 'Der Rand des Schattens wird umso unschärfer, je größer die Lichtquelle ist. Eine fast punktförmige Lichtquelle wie eine einzelne kleine LED wirft einen scharfen Schatten, eine breite Leuchtstoffröhre oder ein bewölkter Himmel dagegen Schatten mit unscharfem Rand. Eine große Lichtquelle beleuchtet den Rand eines Gegenstands aus vielen Richtungen, deshalb entsteht um den ganz dunklen Teil herum ein Halbschatten, in dem nur ein Teil des Lichts abgedeckt ist.'],
+        ['h3', 'Schatten und Finsternisse'],
+        ['p', 'Eine Sonnenfinsternis entsteht, wenn sich der Mond zwischen Sonne und Erde schiebt und sein Schatten auf einen Teil der Erde fällt. Eine Mondfinsternis entsteht, wenn der Mond in den Schatten der Erde gerät. Schatten im Weltall funktionieren genauso wie der Schatten deiner Hand.'],
+
+        ['h2', 'Wo zeigt sich die geradlinige Ausbreitung?'],
+        ['ul', [
+          '<strong>Sonnenstrahlen zwischen Wolken</strong>: Das Sonnenlicht wird an Staub und Wassertröpfchen in der Luft gestreut, deshalb sieht man seinen geraden Weg als Linien, und die dunklen Streifen dazwischen sind die Schatten der Wolken.',
+          '<strong>Sonnenuhr</strong>: Weil sich die Erde dreht, scheint die Sonne über den Himmel zu wandern, und der Schatten des Stabs ändert Richtung und Länge.',
+          '<strong>Prüfen, ob etwas gerade ist</strong>: Wenn ein Tischler mit einem Auge an einem Brett entlangpeilt, um zu sehen, ob es verzogen ist, nutzt er, dass das Licht geradlinig zu ihm kommt.',
+        ]],
+
+        ['h2', 'Eine Szene aus dem Spiel'],
+        ['p', 'In PRISM, dem Lichtpuzzle von A Driven, geht ein Lichtstrahl entlang der Felder geradeaus in eine Richtung. Er knickt nicht von selbst ab, bis er auf ein Teil wie einen Spiegel oder ein Prisma trifft; du musst ein drehbares Teil wie einen Spiegel antippen, um den Weg des Lichts zu ändern. Trifft der Strahl auf eine Wand, einen Kristall oder eine Lichtquelle, endet er dort.'],
+        ['p', 'Im Spiel gibt es keine Schatten. Der Bereich hinter einer Wand wird nicht dunkler; das Licht hört einfach an der Wand auf. Trotzdem macht der Gedanke „Licht geht geradeaus und endet dort, wo es aufgehalten wird“ die Spielfelder leichter lesbar. Beginne bei einer Lichtquelle und verfolge mit den Augen, wie weit der Strahl geradeaus geht. Danach kannst du auf der Seite zur <a href="/de/learn/reflection/">Reflexion</a> den Weg des Lichts mit einem Spiegel umlenken, und probiere auch die <a href="/de/daily/">Lichtpuzzles des Tages</a> aus.'],
+      ],
+      check: [
+        {
+          q: 'Warum kommt beim Experiment mit den drei gelochten Karten kein Licht mehr auf dem Schirm an, wenn du die mittlere Karte weit zur Seite schiebst?',
+          a: 'Licht breitet sich auf einer geraden Linie aus und kann sich nicht biegen, um den Löchern zu folgen. Wenn die Löcher nicht mehr in einer Reihe liegen, hält die mittlere Karte das Licht auf.',
+        },
+        {
+          q: 'Warum entsteht ein Schatten?',
+          a: 'Licht geht geradeaus, und wenn ein undurchsichtiger Gegenstand es aufhält, erreicht es den Bereich hinter dem Gegenstand nicht. Dieser Bereich, den das Licht nicht erreicht, ist der Schatten.',
+        },
+        {
+          q: 'Was passiert mit dem Schatten an der Wand, wenn du die Hand näher an die Taschenlampe bringst?',
+          a: 'Der Schatten wird größer. Je näher die Hand an der Lichtquelle ist, desto weiter läuft das Licht, das geradlinig am Rand der Hand vorbeigeht, auseinander, bevor es an der Wand ankommt.',
+        },
+      ],
+      differs: [
+        'Im Spiel geht das Licht entlang der Felder nur nach oben, unten, links oder rechts. Das Licht einer echten Glühbirne oder Taschenlampe breitet sich in alle Richtungen aus.',
+        'Ein Lichtstrahl im Spiel ist eine Linie mit nur einer Richtung, und seine physikalische Breite oder Stärke wird nicht berechnet. Echtes Licht wird schwächer, je weiter es sich ausbreitet.',
+        'Im Spiel gibt es keine Schatten. Licht, das auf eine Wand oder einen Kristall trifft, endet einfach dort, und der Bereich dahinter wird nicht dunkler gezeichnet.',
+        'Auch echtes Licht geht nicht immer geradeaus. Wo der Stoff wechselt, durch den es geht, etwa beim Übergang von Luft in Wasser, wird es abgelenkt (Brechung), und das Spiel berechnet diese Richtungsänderung nicht.',
+      ],
+    },
+
+    'pt-BR': {
+      title: 'A propagação retilínea da luz e as sombras',
+      seoTitle: 'A luz se propaga em linha reta: por que as sombras se formam e mudam de tamanho | PRISM',
+      subtitle: 'Experimento com lanterna e sombras com as mãos · conceito de ciências',
+      desc: 'Por que a luz anda em linha reta? Com três cartões furados e uma lanterna, você comprova que a luz se propaga em linha reta e descobre por que as sombras se formam e por que o tamanho delas muda, com uma explicação que qualquer estudante do Ensino Fundamental entende.',
+      definition: 'A propagação retilínea da luz é a propriedade de a luz avançar em linha reta, sem se desviar, dentro de um material uniforme como o ar; quando um objeto opaco bloqueia a passagem, forma-se atrás dele uma região escura aonde a luz daquela fonte não chega: a sombra.',
+      level: '5.º e 6.º anos do Ensino Fundamental',
+      minutes: '15 minutos',
+      materials: 'Uma lanterna, três pedaços iguais de papelão ondulado ou de papel preto (empilhe os três e faça com a ponta de um lápis um furinho que atravesse todos, assim os furos ficam na mesma altura), massinha de modelar ou prendedores, um pedaço de linha, uma parede branca ou uma folha de papel branco, um objeto como a sua mão ou um brinquedo, uma régua e um cômodo escuro.',
+      curriculum: 'Esta página se relaciona com a BNCC. Em Ciências, nos anos iniciais do Ensino Fundamental, as crianças observam a luz e seus efeitos, como a passagem da luz pelos objetos e a formação de sombras; os dois experimentos desta página combinam com esse nível. Nos anos finais, Ciências estuda a luz com mais detalhe, e o modelo do raio de luz que avança em linha reta ajuda a explicar as sombras e os eclipses.',
+      body: [
+        ['h2', 'Um pequeno experimento'],
+        ['p', 'Você vai fazer duas coisas. Primeiro, verifica se a luz anda em linha reta e, depois, observa como uma sombra muda.'],
+        ['h3', '1. A luz só passa se os furos estiverem em fila'],
+        ['ol', [
+          'Empilhe os três pedaços de papelão ou papel preto e faça um furo no meio com a ponta de um lápis: assim os furos ficam na mesma altura. Deixe-os em pé sobre a mesa com massinha e posicione-os de modo que os furos fiquem em fila. Se você passar uma linha pelos furos e esticá-la bem, vai saber se estão em linha reta; depois de conferir, tire a linha. Atrás do terceiro papelão, coloque em pé uma folha de papel branco (a tela).',
+          'Escureça o cômodo, coloque a lanterna na linha formada pelos furos, bem perto do furo do primeiro papelão, e acenda. Veja se aparece na tela um ponto de luz pequeno e fraco.',
+          'Desloque o papelão do meio para o lado, mais do que a largura de um furo, para que o furo saia da fila, e ilumine de novo. Veja se o ponto de luz continua na tela.',
+        ]],
+        ['h3', '2. O tamanho e a forma da sombra'],
+        ['ol', [
+          'Em um cômodo escuro, aponte a lanterna para uma parede branca. Coloque uma mão aberta entre a lanterna e a parede e observe a sombra na parede.',
+          'Aproxime a mão da lanterna e depois afaste-a em direção à parede. Repare como mudam o tamanho e a borda da sombra.',
+          'Faça com as mãos a forma de um passarinho ou de um coelho e peça para alguém adivinhar o que é olhando a sombra.',
+        ]],
+        ['note', '<strong>Segurança</strong>: nunca aponte a lanterna diretamente para os olhos de alguém. Os furos devem ser feitos por um adulto, com a ponta afiada de um lápis ou com um furador, e não use apontador laser. Nem durante um eclipse olhe para o Sol a olho nu ou sem a proteção adequada.'],
+
+        ['h2', 'O que aconteceu?'],
+        ['p', 'No primeiro experimento, a luz só chegou à tela quando os três furos estavam em fila. Quando o furo do meio foi bem deslocado para o lado, a luz ficou bloqueada. A luz não fez uma curva para seguir os furos: ela avançou em <strong>linha reta</strong>. Isso é a <strong>propagação retilínea da luz</strong>. Em um material que é igual em todos os lugares, como o ar, a luz anda em linha reta.'],
+        ['p', 'A sombra do segundo experimento se forma pelo mesmo motivo. A luz da lanterna anda em linha reta até a sua mão bloquear a passagem. Nenhuma luz atravessa a mão, então na parede, atrás dela, fica uma região escura aonde a luz não chega. Isso é a <strong>sombra</strong>. A sombra não é algo novo que aparece: é o lugar aonde a luz não chega.'],
+        ['p', 'Se você aproxima a mão da lanterna, a sombra fica maior. Se imaginar a lanterna como um ponto, a luz que sai desse ponto passa raspando a borda da sua mão e continua em linha reta; quanto mais perto a mão está da fonte de luz, mais essa luz já se abriu quando chega à parede. Se você encostar a mão na parede, a sombra fica quase do mesmo tamanho da mão e a borda fica mais nítida.'],
+        ['p', 'A borda da sombra fica mais borrada quanto maior é a fonte de luz. Uma fonte quase pontual, como um único LED pequeno, faz uma sombra nítida; uma lâmpada fluorescente comprida ou um céu nublado fazem sombras de borda difusa. Uma fonte grande ilumina a borda do objeto de muitas direções, então em volta da parte totalmente escura aparece uma região de penumbra, onde só uma parte da luz é bloqueada.'],
+        ['h3', 'As sombras e os eclipses'],
+        ['p', 'Um eclipse solar acontece quando a Lua fica entre o Sol e a Terra e a sombra dela cai sobre uma parte da Terra. Um eclipse lunar acontece quando a Lua entra na sombra da Terra. As sombras no espaço funcionam do mesmo jeito que a sombra da sua mão.'],
+
+        ['h2', 'Onde a propagação em linha reta aparece?'],
+        ['ul', [
+          '<strong>Raios de sol entre as nuvens</strong>: a luz do sol se espalha na poeira e nas gotinhas de água do ar, por isso o caminho reto dela aparece como linhas, e as faixas escuras entre elas são as sombras das nuvens.',
+          '<strong>Relógio de sol</strong>: como a Terra gira, o Sol parece se mover no céu, e a sombra da haste muda de direção e de comprimento.',
+          '<strong>Conferir se algo está reto</strong>: quando um marceneiro olha uma tábua de ponta a ponta com um olho só para ver se está empenada, ele aproveita o fato de a luz chegar até ele em linha reta.',
+        ]],
+
+        ['h2', 'Uma cena do jogo'],
+        ['p', 'Em PRISM, o quebra-cabeça de luz da A Driven, o feixe de luz avança pelas casas em uma só direção e em linha reta. Ele não muda de direção sozinho até encontrar uma peça como um espelho ou um prisma; você precisa tocar em uma peça que pode girar, como um espelho, para mudar o caminho da luz. Quando o feixe chega a uma parede, a um cristal ou a uma fonte de luz, ele termina ali.'],
+        ['p', 'No jogo não há sombras. A região atrás de uma parede não fica escura: a luz simplesmente para na parede. Mesmo assim, a ideia de que “a luz anda em linha reta e, se algo bloqueia, termina ali” deixa os tabuleiros mais fáceis de ler. Comece em uma fonte de luz e siga com os olhos até onde o feixe vai em linha reta. Depois, na página da <a href="/pt-BR/learn/reflection/">reflexão</a>, desvie o caminho da luz com um espelho, e experimente também os <a href="/pt-BR/daily/">quebra-cabeças de luz do dia</a>.'],
+      ],
+      check: [
+        {
+          q: 'No experimento dos três cartões furados, se você deslocar bastante para o lado o cartão do meio, por que a luz deixa de chegar à tela?',
+          a: 'A luz avança em linha reta e não consegue fazer uma curva para seguir os furos. Quando os furos deixam de estar em fila, o cartão do meio bloqueia a luz.',
+        },
+        {
+          q: 'Por que uma sombra se forma?',
+          a: 'A luz anda em linha reta e, se um objeto opaco bloqueia a passagem, ela não chega à região atrás dele. Essa região aonde a luz não chega é a sombra.',
+        },
+        {
+          q: 'Se você aproxima a mão da lanterna, o que acontece com a sombra na parede?',
+          a: 'A sombra fica maior. Quanto mais perto a mão está da fonte de luz, mais se abre a luz que passa em linha reta pela borda da mão antes de chegar à parede.',
+        },
+      ],
+      differs: [
+        'No jogo, a luz avança pelas casas só para cima, para baixo, para a esquerda ou para a direita. A luz de uma lâmpada ou de uma lanterna de verdade se espalha em todas as direções.',
+        'Um feixe do jogo é uma linha com uma só direção, e a largura física e a intensidade dele não são calculadas. A luz de verdade vai ficando mais fraca à medida que se espalha.',
+        'No jogo não há sombras. A luz que chega a uma parede ou a um cristal simplesmente termina ali, e a região de trás não é desenhada mais escura.',
+        'A luz de verdade também não anda sempre em linha reta. Onde muda o material por onde ela passa, como ao entrar do ar na água, ela se desvia (refração), e o jogo não calcula essa mudança de direção.',
       ],
     },
   },

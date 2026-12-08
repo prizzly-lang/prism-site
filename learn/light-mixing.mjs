@@ -33,6 +33,8 @@
  *   ESO Física y Química)와 프랑스(cycle 3 Sciences et technologie, cycle 4 「Des signaux pour observer et
  *   communiquer」의 색)에 「이어진다」 수준으로 썼다. 원리 그림은 `light-mixing-es/fr.svg`, 게임 카드는 영어판
  *   `en-ch4.webp`(카드 글이 영어임을 alt에 밝혔다). 챕터 이름은 화면 이름 「Mix」에 뜻을 붙였다.
+ * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 원리 그림은 `light-mixing-<lang>.svg`(alt = learn-diagrams.mjs의 desc),
+ *   게임 카드는 es/fr처럼 영어판 `en-ch4.webp`(카드 글이 영어임을 alt에 밝힘). 교육과정은 dispersion.mjs와 같은 수준으로 썼다(BNCC 코드 없음).
  */
 export default {
   slug: 'light-mixing',
@@ -40,7 +42,7 @@ export default {
   chapter: 4,
   date: '2026-11-26',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   worksheet: null,
   text: {
     ko: {
@@ -471,6 +473,222 @@ export default {
         'Dans le jeu, chaque couleur est seulement allumée ou éteinte, sans notion de luminosité. En réalité, en faisant varier l’intensité des trois lumières, on peut obtenir bien d’autres couleurs, comme l’orange, le rose ou le vert pomme.',
         'Dans le jeu, les faisceaux ne se mélangent pas dans l’air et ne s’additionnent que dans les cristaux. En réalité aussi, les faisceaux lumineux ne se mélangent pas dans l’air : ils se croisent et poursuivent leur chemin. Mais quand deux lumières arrivent sur le même mur ou dans le même œil, on y voit la couleur obtenue par leur somme. Dans le jeu, c’est le cristal qui joue ce rôle.',
         'Les cristaux du jeu ne s’allument que si la couleur obtenue est exactement identique. Un œil réel voit parfois deux couleurs proches comme une seule et même couleur.',
+      ],
+    },
+
+    id: {
+      title: 'Pencampuran cahaya berwarna',
+      seoTitle: 'Pencampuran cahaya dan warna primer cahaya: merah, hijau, dan biru | PRISM',
+      subtitle: 'PRISM, bab 4 “Mix” (mencampur)',
+      desc: 'Mengapa cahaya merah, hijau, dan biru yang ditumpuk menghasilkan kuning, magenta, sian, dan putih? Kita pelajari pencampuran cahaya lewat percobaan senter, tiga jenis sel kerucut di mata, warna layar, dan bab 4 puzzle cahaya PRISM.',
+      definition: 'Pencampuran cahaya (pencampuran aditif) adalah menumpuk cahaya dengan warna berbeda sehingga terlihat warna baru: jika dua dari cahaya merah, hijau, dan biru ditumpuk, hasilnya kuning, magenta, atau sian, dan jika ketiganya ditumpuk, cahayanya tampak hampir putih.',
+      level: 'SMP (SD kelas 5–6 lewat percobaan)',
+      minutes: '10 menit',
+      materials: 'Tiga senter, kertas plastik (selofan) merah, hijau, dan biru (atau lembar plastik bening berwarna), karet gelang, dinding putih atau kertas putih, dan ruangan gelap.',
+      curriculum: 'Dalam Kurikulum Merdeka di Indonesia, cahaya dan sifat-sifatnya dipelajari dalam IPA (IPAS) SD fase C (kelas 5–6), lalu cahaya dipelajari lagi dalam IPA SMP fase D (kelas 7–9). Halaman ini berkaitan dengan materi cahaya dan warna tersebut: percobaannya cocok untuk SD, dan bagian “Apa yang terjadi?” serta “Apakah cahaya kuning benar-benar kuning?” cocok untuk SMP sebagai pengayaan tentang pencampuran aditif dan penglihatan warna.',
+      body: [
+        ['h2', 'Percobaan kecil'],
+        ['p', 'Tutup bagian depan tiga senter masing-masing dengan selofan merah, hijau, dan biru, lalu ikat dengan karet gelang. Di ruangan gelap, sorotkan ketiga senter ke dinding putih. Mula-mula nyalakan satu per satu, lalu dua-dua, dan terakhir tumpuk ketiganya.'],
+        ['ol', [
+          'Nyalakan satu senter saja setiap kali. Di dinding muncul satu titik cahaya merah, satu hijau, dan satu biru.',
+          'Sorotkan senter merah dan hijau ke titik yang sama. Lihat warna apa yang terbentuk. Dengan cara yang sama, coba juga merah dan biru, serta hijau dan biru.',
+          'Tumpuk ketiga senter di satu titik. Lihat bagaimana warnanya. Jika senter diletakkan sekitar 1 m dari dinding dan ditopang dengan buku atau selotip, cahayanya lebih mudah dikumpulkan di satu titik. Gunakan selofan satu lapis saja (dua lapis membuat cahaya jauh lebih redup). Walaupun tidak putih sempurna, kalau tampak hampir putih, kamu berhasil.',
+        ]],
+        ['note', '<strong>Keselamatan</strong>: jangan arahkan cahaya senter langsung ke mata orang. Jangan gunakan laser pointer. Agar selofan tidak panas, gunakan senter yang tidak banyak mengeluarkan panas, seperti senter LED.'],
+
+        ['h2', 'Apa yang terjadi?'],
+        ['p', 'Tempat merah dan hijau bertumpuk tampak <strong>kuning</strong>, tempat merah dan biru bertumpuk tampak <strong>magenta</strong> (merah keunguan), dan tempat hijau dan biru bertumpuk tampak <strong>sian</strong> (biru kehijauan). Jika ketiga cahaya ditumpuk, warnanya tampak hampir <strong>putih</strong>. Merah, hijau, dan biru disebut <strong>warna primer cahaya</strong>.'],
+        ['img', {
+          src: '/img/learn/light-mixing-id.svg',
+          alt: 'Gambar: Tiga lingkaran cahaya merah, hijau, dan biru saling bertumpuk di atas latar gelap. Di tempat merah dan hijau bertumpuk, cahayanya kuning; hijau dan biru menghasilkan sian; merah dan biru menghasilkan magenta; dan bagian tengah, tempat ketiganya bertumpuk, berwarna putih.',
+          w: 640,
+          h: 380,
+        }],
+        ['p', 'Pencampuran ini kebalikan dari mencampur cat. Cat makin gelap jika makin banyak dicampur, tetapi cahaya makin terang jika makin banyak ditumpuk. Pencampuran yang menjumlahkan cahaya seperti ini disebut “pencampuran aditif”. Jika <a href="/id/learn/dispersion/">dispersi cahaya</a> yang kita lihat sebelumnya menguraikan cahaya putih menjadi warna-warna, pencampuran aditif mengumpulkan kembali warna-warna itu menjadi cahaya putih.'],
+        ['h3', 'Apakah cahaya kuning benar-benar kuning?'],
+        ['p', 'Kuning di dinding tidak muncul karena ada cahaya baru dengan panjang gelombang kuning. Retina mata manusia memiliki tiga jenis <strong>sel kerucut</strong> yang membedakan warna; masing-masing paling peka terhadap cahaya kelompok merah, hijau, atau biru, dan rentang kepekaannya saling bertumpang tindih. Ketika cahaya merah dan hijau masuk bersama dan merangsang dua jenis sel itu sekaligus, otak menafsirkan sinyal itu sebagai kuning. Jadi, kuning yang tampak sama bisa berasal dari satu panjang gelombang kuning, bisa juga dari gabungan merah dan hijau.'],
+
+        ['h2', 'Di mana pencampuran cahaya digunakan?'],
+        ['ul', [
+          '<strong>Layar televisi, ponsel, dan komputer</strong>: membuat semua warna dengan mengatur kecerahan tiga jenis titik kecil: merah, hijau, dan biru. Jika layar dilihat dengan kaca pembesar, titik-titik itu terlihat.',
+          '<strong>Lampu panggung</strong>: kekuatan lampu merah, hijau, dan biru diubah-ubah untuk menghasilkan cahaya dengan warna yang diinginkan.',
+          '<strong>Printer dan cat</strong> memakai prinsip yang berbeda. Warna-warnanya menyerap cahaya, sehingga hasil campurannya makin gelap. Ini dilanjutkan di konsep berikutnya, “Filter warna”.',
+        ]],
+
+        ['h2', 'Adegan dalam game'],
+        ['p', 'Puzzle cahaya PRISM buatan A Driven membahas kristal kuning, magenta, dan sian secara mendalam di bab 4, “Mix” (mencampur). Setiap kristal punya warna tujuan yang harus dinyalakan. Kristal merah harus terkena cahaya merah, dan kristal kuning harus terkena <strong>cahaya merah dan hijau sekaligus</strong>.'],
+        ['img', {
+          src: '/img/optics/en-ch4.webp',
+          alt: 'Kartu prinsip bab 4 PRISM, “Mixing” (pencampuran), dengan teks berbahasa Inggris seperti yang tampil di game. Di papan kiri, sebelum diketuk, berkas merah dari sumber cahaya di kiri menuju ke kanan sampai ke kristal kuning, tetapi berkas hijau dari kanan bawah dibelokkan ke bawah oleh cermin dan tidak mengenai kristal, sehingga kristal tetap padam. Di papan kanan, setelah diketuk, cermin berputar dan berkas hijau naik sampai ke kristal yang sama, yang kemudian menyala. Di bawahnya ada penjelasan tentang pencampuran cahaya dan aturan game.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Ada dua aturan. Pertama, berkas-berkas cahaya tidak bercampur di udara. Warna baru dijumlahkan ketika cahaya mengenai sebuah kristal. Kedua, kristal hanya menyala jika warna gabungannya <strong>tepat sama</strong> dengan warna tujuannya. Jika kristal kuning hanya terkena cahaya merah, warnanya kurang sehingga kristal tetap padam; jika terkena merah, hijau, dan biru sekaligus, hasilnya putih, bukan kuning, sehingga kristal juga tetap padam.'],
+        ['p', 'Karena itu, di bab 4 kamu harus memecahkan dua pertanyaan sekaligus: “cahaya warna apa yang dikirim ke kristal mana?” dan “siapa yang menghalangi warna yang tidak boleh sampai ke kristal ini?”. Jika satu berkas cahaya dibagi dengan <a href="/id/learn/beam-splitter/">cermin setengah tembus</a>, warna yang sama bisa dikirim ke dua kristal, jadi konsep sebelumnya juga terpakai. Di <a href="/id/daily/">puzzle cahaya hari ini</a> juga sering muncul kristal berwarna. Di kelas, sebelum mengetuk apa pun, minta siswa mengatakan dulu “kristal ini perlu cahaya warna apa, dan warna apa yang tidak boleh sampai ke sini?”.'],
+      ],
+      check: [
+        {
+          q: 'Jika cahaya merah dan hijau ditumpuk, warna apa yang terbentuk? Bagaimana jika biru dan hijau ditumpuk?',
+          a: 'Merah dan hijau menjadi kuning, dan hijau dan biru menjadi sian (biru kehijauan). Merah dan biru menjadi magenta (merah keunguan).',
+        },
+        {
+          q: 'Apa bedanya mencampur cat dengan mencampur cahaya?',
+          a: 'Cat makin banyak menyerap cahaya jika makin banyak dicampur sehingga makin gelap, sedangkan cahaya makin terang jika makin banyak ditumpuk. Karena itu, jika ketiga warna primer cahaya ditumpuk, hasilnya bukan warna gelap, melainkan cahaya putih.',
+        },
+        {
+          q: 'Di PRISM, apakah kristal kuning menyala jika terkena cahaya merah, hijau, dan biru sekaligus?',
+          a: 'Tidak menyala. Ketiga warna itu jika digabung menjadi putih, yang berbeda dari warna tujuannya, yaitu kuning. Kristal hanya menyala jika warna gabungannya tepat sama dengan warna tujuannya.',
+        },
+      ],
+      differs: [
+        'Dalam game hanya ada merah, hijau, dan biru serta empat gabungannya (kuning, magenta, sian, dan putih). Cahaya sungguhan memiliki panjang gelombang dan tingkat kecerahan yang tak terhingga banyaknya.',
+        'Dalam game, setiap warna hanya menyala atau padam, tanpa tingkat kecerahan. Dalam kenyataan, jika kekuatan ketiga cahaya diubah-ubah, kamu bisa membuat jauh lebih banyak warna, seperti jingga, merah muda, atau hijau muda.',
+        'Dalam game, berkas cahaya tidak bercampur di udara dan hanya dijumlahkan di kristal. Dalam kenyataan pun, berkas cahaya tidak bercampur di udara: berkas-berkas itu saling bersilangan dan terus melaju. Namun, jika dua cahaya mengenai dinding yang sama atau mata yang sama, di tempat itu terlihat warna gabungannya. Dalam game, kristallah yang berperan sebagai tempat itu.',
+        'Kristal dalam game hanya menyala jika warna gabungannya tepat sama. Mata sungguhan kadang melihat dua warna yang mirip sebagai warna yang sama.',
+      ],
+    },
+
+    de: {
+      title: 'Die Mischung von farbigem Licht',
+      seoTitle: 'Additive Farbmischung und Grundfarben des Lichts: Rot, Grün und Blau | PRISM',
+      subtitle: 'PRISM, Kapitel 4 „Mix“ (mischen)',
+      desc: 'Warum ergeben rotes, grünes und blaues Licht übereinander Gelb, Magenta, Cyan und Weiß? Wir finden es heraus mit einem Taschenlampen-Versuch, den drei Arten von Zapfen im Auge, den Farben von Bildschirmen und Kapitel 4 des Lichtpuzzles PRISM.',
+      definition: 'Bei der Mischung von farbigem Licht (additive Farbmischung) werden Lichter verschiedener Farben überlagert, sodass eine neue Farbe zu sehen ist: Überlagert man zwei der Lichter Rot, Grün und Blau, entsteht Gelb, Magenta oder Cyan, und alle drei zusammen sehen fast weiß aus.',
+      level: 'Sekundarstufe I (in Klasse 5 und 6 als Versuch)',
+      minutes: '10 Minuten',
+      materials: 'Drei Taschenlampen, rote, grüne und blaue Transparentfolie (Zellophan), Gummibänder, eine weiße Wand oder ein Blatt weißes Papier und ein dunkler Raum.',
+      curriculum: 'In Deutschland regelt jedes Bundesland seine Lehrpläne selbst, die Inhalte unterscheiden sich daher. Licht und seine Eigenschaften kommen meist schon im Sachunterricht der Grundschule vor, und in der Sekundarstufe I wird Licht im Physikunterricht im Bereich Optik wieder behandelt, oft auch mit Farben. Diese Seite steht in Verbindung mit diesen Inhalten zu Licht und Farbe: Der Versuch passt schon für jüngere Kinder, und die Abschnitte „Was ist passiert?“ und „Ist gelbes Licht wirklich gelb?“ eignen sich in der Sekundarstufe I als Vertiefung zur additiven Farbmischung und zum Farbensehen.',
+      body: [
+        ['h2', 'Ein kleiner Versuch'],
+        ['p', 'Decke die Vorderseite von drei Taschenlampen mit roter, grüner und blauer Folie ab, auf jede eine Farbe, und halte sie mit einem Gummiband fest. Richte die drei Taschenlampen in einem dunklen Raum auf eine weiße Wand. Schalte sie zuerst einzeln ein, dann zu zweit und zum Schluss alle drei übereinander.'],
+        ['ol', [
+          'Schalte immer nur eine Taschenlampe ein. An der Wand erscheint ein roter, ein grüner und ein blauer Lichtfleck.',
+          'Leuchte mit der roten und der grünen Taschenlampe auf dieselbe Stelle. Schau, welche Farbe entsteht. Mach dasselbe mit Rot und Blau und mit Grün und Blau.',
+          'Überlagere alle drei Taschenlampen an derselben Stelle. Schau, wie die Farbe aussieht. Wenn du die Taschenlampen etwa 1 m vor der Wand auf Bücher legst oder mit Klebeband festmachst, lässt sich das Licht leichter an einer Stelle zusammenbringen. Nimm nur eine Lage Folie (mit zwei Lagen wird das Licht viel dunkler). Auch wenn es kein perfektes Weiß wird: Sieht es fast weiß aus, hat es geklappt.',
+        ]],
+        ['note', '<strong>Sicherheit</strong>: Leuchte niemandem mit der Taschenlampe direkt in die Augen. Benutze keinen Laserpointer. Damit die Folie nicht heiß wird, nimm Taschenlampen, die wenig Wärme abgeben, zum Beispiel LED-Lampen.'],
+
+        ['h2', 'Was ist passiert?'],
+        ['p', 'Wo sich Rot und Grün überlagern, sieht man <strong>Gelb</strong>; wo sich Rot und Blau überlagern, <strong>Magenta</strong> (ein purpurnes Rosa), und wo sich Grün und Blau überlagern, <strong>Cyan</strong> (ein grünliches Blau). Überlagerst du alle drei Lichter, sieht es fast <strong>weiß</strong> aus. Rot, Grün und Blau heißen <strong>Grundfarben des Lichts</strong>.'],
+        ['img', {
+          src: '/img/learn/light-mixing-de.svg',
+          alt: 'Abbildung: Drei Kreise aus rotem, grünem und blauem Licht überlagern sich auf dunklem Hintergrund. Wo sich Rot und Grün überlagern, ist das Licht gelb; Grün und Blau ergeben Cyan, Rot und Blau ergeben Magenta, und die Mitte, wo sich alle drei überlagern, ist weiß.',
+          w: 640,
+          h: 380,
+        }],
+        ['p', 'Diese Mischung ist das Gegenteil vom Mischen von Malfarben. Malfarben werden umso dunkler, je mehr man sie mischt, Licht dagegen wird umso heller, je mehr man es überlagert. Diese Mischung, bei der Licht addiert wird, heißt „additive Farbmischung“. Wenn <a href="/de/learn/dispersion/">die Dispersion des Lichts</a>, die wir vorher gesehen haben, weißes Licht in Farben zerlegt, dann bringt die additive Farbmischung diese Farben wieder zu weißem Licht zusammen.'],
+        ['h3', 'Ist gelbes Licht wirklich gelb?'],
+        ['p', 'Das Gelb an der Wand entsteht nicht dadurch, dass neues Licht mit gelber Wellenlänge erzeugt wird. Die Netzhaut des menschlichen Auges hat drei Arten von <strong>Zapfen</strong>, die Sinneszellen, die Farben unterscheiden; jede Art reagiert am besten auf Licht aus dem roten, grünen oder blauen Bereich, und ihre Bereiche überlappen sich. Wenn rotes und grünes Licht zusammen ankommen und zwei Zapfenarten gleichzeitig reizen, deutet das Gehirn dieses Signal als Gelb. Ein gleich aussehendes Gelb kann also eine einzige gelbe Wellenlänge sein oder die Summe aus Rot und Grün.'],
+
+        ['h2', 'Wo wird die Mischung von Licht genutzt?'],
+        ['ul', [
+          '<strong>Fernseher, Handy- und Computerbildschirme</strong>: Sie erzeugen alle Farben, indem sie die Helligkeit von drei Arten winziger Punkte regeln: rot, grün und blau. Schaust du mit einer Lupe auf einen Bildschirm, kannst du diese Punkte sehen.',
+          '<strong>Bühnenbeleuchtung</strong>: Man verändert die Stärke roter, grüner und blauer Scheinwerfer, um Licht in der gewünschten Farbe zu bekommen.',
+          '<strong>Drucker und Malfarben</strong> funktionieren nach einem anderen Prinzip. Die Farben schlucken Licht, und beim Mischen wird das Ergebnis dunkler. Das geht im nächsten Begriff, „Farbfilter“, weiter.',
+        ]],
+
+        ['h2', 'Eine Szene aus dem Spiel'],
+        ['p', 'Das Lichtpuzzle PRISM von A Driven beschäftigt sich in Kapitel 4, „Mix“ (mischen), ausführlich mit gelben, magentafarbenen und cyanfarbenen Kristallen. Jeder Kristall hat eine Zielfarbe, mit der er eingeschaltet werden muss. Beim roten Kristall muss rotes Licht ankommen, beim gelben Kristall <strong>rotes und grünes Licht zugleich</strong>.'],
+        ['img', {
+          src: '/img/optics/en-ch4.webp',
+          alt: 'Prinzip-Karte zu Kapitel 4 von PRISM, „Mixing“ (Mischung), mit englischem Text, wie sie im Spiel erscheint. Auf dem linken Spielfeld, vor dem Tippen, läuft der rote Strahl der Lichtquelle links nach rechts bis zu einem gelben Kristall, aber der grüne Strahl von rechts unten wird an einem Spiegel nach unten abgelenkt und verfehlt den Kristall, der deshalb aus bleibt. Auf dem rechten Spielfeld, nach dem Tippen, ist der Spiegel gedreht, der grüne Strahl steigt bis zum selben Kristall auf, und dieser leuchtet. Darunter stehen eine Erklärung der Lichtmischung und die Spielregel.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Es gibt zwei Regeln. Erstens: Lichtstrahlen mischen sich nicht in der Luft. Die Farben addieren sich erst, wenn das Licht auf einen Kristall trifft. Zweitens: Ein Kristall leuchtet nur, wenn die addierte Farbe <strong>genau gleich</strong> seiner Zielfarbe ist. Kommt beim gelben Kristall nur rotes Licht an, fehlt etwas, und er bleibt aus; kommen Rot, Grün und Blau an, ergibt das Weiß und nicht Gelb, also bleibt er ebenfalls aus.'],
+        ['p', 'Deshalb musst du in Kapitel 4 zwei Fragen zugleich lösen: „Welches farbige Licht schicke ich zu welchem Kristall?“ und „Wer hält die Farben ab, die diesen Kristall nicht erreichen dürfen?“ Teilst du einen Strahl mit einem <a href="/de/learn/beam-splitter/">halbdurchlässigen Spiegel</a>, kannst du dieselbe Farbe zu zwei Kristallen schicken, so kommt auch der vorige Begriff zum Einsatz. Im <a href="/de/daily/">Lichtpuzzle des Tages</a> gibt es oft farbige Kristalle. Lass im Unterricht vor dem ersten Tippen zuerst sagen: „Welche Lichtfarbe braucht dieser Kristall, und welche Farben dürfen ihn nicht erreichen?“'],
+      ],
+      check: [
+        {
+          q: 'Welche Farbe entsteht, wenn du rotes und grünes Licht überlagerst? Und wenn du Blau und Grün überlagerst?',
+          a: 'Rot und Grün ergeben Gelb, Grün und Blau ergeben Cyan (ein grünliches Blau). Rot und Blau ergeben Magenta (ein purpurnes Rosa).',
+        },
+        {
+          q: 'Was ist der Unterschied zwischen dem Mischen von Malfarben und dem Mischen von Licht?',
+          a: 'Malfarben schlucken umso mehr Licht, je mehr man sie mischt, und werden dunkler; Licht dagegen wird umso heller, je mehr man es überlagert. Deshalb ergeben die drei Grundfarben des Lichts übereinander keine dunkle Farbe, sondern weißes Licht.',
+        },
+        {
+          q: 'Leuchtet in PRISM ein gelber Kristall, wenn rotes, grünes und blaues Licht ihn erreichen?',
+          a: 'Nein. Die drei Farben zusammen ergeben Weiß, und das ist nicht das gelbe Ziel. Ein Kristall leuchtet nur, wenn die addierte Farbe genau gleich seiner Zielfarbe ist.',
+        },
+      ],
+      differs: [
+        'Im Spiel gibt es nur Rot, Grün und Blau und ihre vier Kombinationen (Gelb, Magenta, Cyan und Weiß). Echtes Licht hat unendlich viele Wellenlängen und Helligkeitsstufen.',
+        'Im Spiel ist jede Farbe nur an oder aus, ohne Helligkeitsstufen. In Wirklichkeit kannst du durch unterschiedliche Stärke der drei Lichter viel mehr Farben erzeugen, etwa Orange, Rosa oder Hellgrün.',
+        'Im Spiel mischen sich Strahlen nicht in der Luft und addieren sich nur in Kristallen. Auch in Wirklichkeit mischen sich Lichtstrahlen nicht in der Luft: Sie kreuzen sich und laufen weiter. Treffen zwei Lichter aber auf dieselbe Wand oder ins selbe Auge, sieht man an dieser Stelle die addierte Farbe. Im Spiel übernimmt der Kristall die Rolle dieser Stelle.',
+        'Die Kristalle im Spiel leuchten nur, wenn die addierte Farbe genau gleich ist. Ein echtes Auge sieht zwei ähnliche Farben manchmal als dieselbe Farbe.',
+      ],
+    },
+
+    'pt-BR': {
+      title: 'A mistura de luzes coloridas',
+      seoTitle: 'Mistura aditiva da luz e cores primárias: vermelho, verde e azul | PRISM',
+      subtitle: 'PRISM, capítulo 4 “Mix” (misturar)',
+      desc: 'Por que luz vermelha, verde e azul sobrepostas dão amarelo, magenta, ciano e branco? Descobrimos com um experimento com lanternas, os três tipos de cones do olho, as cores das telas e o capítulo 4 do quebra-cabeça de luz PRISM.',
+      definition: 'A mistura de luzes (mistura aditiva) consiste em sobrepor luzes de cores diferentes para que se veja uma cor nova: ao sobrepor duas das luzes vermelha, verde e azul, obtém-se amarelo, magenta ou ciano, e ao sobrepor as três, vê-se uma luz quase branca.',
+      level: 'anos finais do Ensino Fundamental (no 5º ano, como experimento)',
+      minutes: '10 minutos',
+      materials: 'Três lanternas, papel celofane vermelho, verde e azul (ou filme transparente colorido), elásticos, uma parede branca ou uma folha de papel branco e um cômodo escuro.',
+      curriculum: 'No Brasil, a Base Nacional Comum Curricular (BNCC) trata da luz em Ciências do Ensino Fundamental: nos anos iniciais, com a luz e sua interação com os materiais, e nos anos finais, com a luz e as cores. Esta página se relaciona com esses conteúdos sobre luz e cor: o experimento serve para os anos iniciais, e as seções “O que aconteceu?” e “A luz amarela é amarela de verdade?” se encaixam nos anos finais como aprofundamento sobre a mistura aditiva e a visão das cores.',
+      body: [
+        ['h2', 'Um pequeno experimento'],
+        ['p', 'Cubra a frente de três lanternas com celofane vermelho, verde e azul, um em cada, e prenda com um elástico. Em um cômodo escuro, aponte as três lanternas para uma parede branca. Primeiro acenda uma de cada vez, depois de duas em duas e, por último, sobreponha as três.'],
+        ['ol', [
+          'Acenda uma lanterna de cada vez. Na parede aparece uma mancha de luz vermelha, uma verde e uma azul.',
+          'Ilumine o mesmo ponto com a lanterna vermelha e a verde ao mesmo tempo. Veja que cor se forma. Faça o mesmo com a vermelha e a azul, e com a verde e a azul.',
+          'Sobreponha as três lanternas no mesmo ponto. Veja como fica a cor. Se você colocar as lanternas a cerca de 1 m da parede, apoiadas em livros ou presas com fita adesiva, fica mais fácil juntar a luz em um só ponto. Use uma única camada de celofane (com duas camadas a luz fica muito mais fraca). Mesmo que não saia um branco perfeito, se parecer quase branco, deu certo!',
+        ]],
+        ['note', '<strong>Segurança</strong>: não aponte a luz das lanternas diretamente para os olhos de ninguém. Não use apontador laser. Para o celofane não esquentar, use lanternas que esquentem pouco, como as de LED.'],
+
+        ['h2', 'O que aconteceu?'],
+        ['p', 'Onde o vermelho e o verde se sobrepõem, vê-se <strong>amarelo</strong>; onde o vermelho e o azul se sobrepõem, <strong>magenta</strong> (um rosa arroxeado); e onde o verde e o azul se sobrepõem, <strong>ciano</strong> (um azul esverdeado). Se você sobrepuser as três luzes, a cor parece quase <strong>branca</strong>. O vermelho, o verde e o azul são chamados de <strong>cores primárias da luz</strong>.'],
+        ['img', {
+          src: '/img/learn/light-mixing-pt-BR.svg',
+          alt: 'Figura: Três círculos de luz vermelha, verde e azul se sobrepõem sobre um fundo escuro. Onde o vermelho e o verde se cruzam, a luz é amarela; o verde e o azul dão ciano; o vermelho e o azul dão magenta, e o centro, onde os três se sobrepõem, é branco.',
+          w: 640,
+          h: 380,
+        }],
+        ['p', 'Essa mistura é o contrário de misturar tintas. As tintas ficam mais escuras quanto mais são misturadas, mas a luz fica mais clara quanto mais é sobreposta. Essa mistura em que as luzes se somam se chama “mistura aditiva” (síntese aditiva). Se <a href="/pt-BR/learn/dispersion/">a dispersão da luz</a>, que vimos antes, separa a luz branca em cores, a mistura aditiva junta de novo essas cores para formar luz branca.'],
+        ['h3', 'A luz amarela é amarela de verdade?'],
+        ['p', 'O amarelo na parede não aparece porque surge uma luz nova com comprimento de onda amarelo. A retina do olho humano tem três tipos de <strong>cones</strong>, as células que distinguem as cores; cada tipo responde melhor à luz da faixa do vermelho, do verde ou do azul, e essas faixas se sobrepõem. Quando a luz vermelha e a verde chegam juntas e estimulam ao mesmo tempo dois tipos de cones, o cérebro interpreta esse sinal como amarelo. Assim, um mesmo amarelo pode ser um único comprimento de onda amarelo ou a soma de vermelho e verde.'],
+
+        ['h2', 'Onde se usa a mistura de luzes?'],
+        ['ul', [
+          '<strong>Telas de televisão, celular e computador</strong>: formam todas as cores ajustando o brilho de três tipos de pontinhos: vermelhos, verdes e azuis. Se você olhar uma tela com uma lupa, vai ver esses pontos.',
+          '<strong>Iluminação de palco</strong>: muda-se a intensidade de refletores vermelhos, verdes e azuis para conseguir luz da cor desejada.',
+          '<strong>Impressoras e tintas</strong> funcionam com outro princípio. As cores absorvem luz e, ao misturá-las, o resultado fica mais escuro. Isso continua no próximo conceito, “Filtros de cor”.',
+        ]],
+
+        ['h2', 'Uma cena do jogo'],
+        ['p', 'O quebra-cabeça de luz PRISM, da A Driven, trabalha a fundo os cristais amarelos, magenta e ciano no capítulo 4, “Mix” (misturar). Cada cristal tem uma cor-alvo que precisa ser acesa. Ao cristal vermelho precisa chegar luz vermelha, e ao cristal amarelo, <strong>luz vermelha e verde ao mesmo tempo</strong>.'],
+        ['img', {
+          src: '/img/optics/en-ch4.webp',
+          alt: 'Cartão do princípio do capítulo 4 do PRISM, “Mixing” (mistura), com o texto em inglês, como aparece no jogo. No tabuleiro da esquerda, antes de tocar, o feixe vermelho da fonte de luz da esquerda vai para a direita até um cristal amarelo, mas o feixe verde que vem de baixo à direita é desviado para baixo por um espelho e não chega ao cristal, que continua apagado. No tabuleiro da direita, depois de tocar, o espelho girou e o feixe verde sobe até o mesmo cristal, que se acende. Embaixo há uma explicação da mistura de luzes e a regra do jogo.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Há duas regras. Primeira: os feixes de luz não se misturam no ar. As cores só se somam quando a luz chega a um cristal. Segunda: um cristal só acende quando a cor somada é <strong>exatamente igual</strong> à sua cor-alvo. Se ao cristal amarelo chega só luz vermelha, falta cor e ele continua apagado; se chegam a vermelha, a verde e a azul, o resultado é branco, não amarelo, então ele também continua apagado.'],
+        ['p', 'Por isso, no capítulo 4 é preciso resolver duas perguntas ao mesmo tempo: “que luz colorida mando para cada cristal?” e “quem bloqueia as cores que não podem chegar a este cristal?”. Se você dividir um feixe com um <a href="/pt-BR/learn/beam-splitter/">espelho semitransparente</a>, pode mandar a mesma cor para dois cristais, então o conceito anterior também entra em jogo. No <a href="/pt-BR/daily/">quebra-cabeça de luz do dia</a> aparecem muitas vezes cristais coloridos. Em sala de aula, antes de tocar em qualquer coisa, peça aos alunos que digam primeiro “de que cor de luz este cristal precisa e que cores não podem chegar até ele?”.'],
+      ],
+      check: [
+        {
+          q: 'Se você sobrepuser luz vermelha e verde, que cor se forma? E se sobrepuser azul e verde?',
+          a: 'O vermelho e o verde dão amarelo, e o verde e o azul dão ciano (um azul esverdeado). O vermelho e o azul dão magenta (um rosa arroxeado).',
+        },
+        {
+          q: 'Qual é a diferença entre misturar tintas e misturar luzes?',
+          a: 'As tintas absorvem mais luz quanto mais são misturadas, por isso ficam mais escuras; a luz, ao contrário, fica mais clara quanto mais é sobreposta. Por isso, ao sobrepor as três cores primárias da luz, não se obtém uma cor escura, mas luz branca.',
+        },
+        {
+          q: 'No PRISM, se luz vermelha, verde e azul chegarem a um cristal amarelo, ele acende?',
+          a: 'Não acende. As três cores juntas dão branco, que é diferente do amarelo da cor-alvo. Um cristal só acende quando a cor somada é exatamente igual à sua cor-alvo.',
+        },
+      ],
+      differs: [
+        'No jogo só existem vermelho, verde e azul e suas quatro combinações (amarelo, magenta, ciano e branco). A luz real tem infinitos comprimentos de onda e níveis de brilho.',
+        'No jogo, cada cor está só acesa ou apagada, sem níveis de brilho. Na realidade, se você mudar a intensidade das três luzes, pode conseguir muito mais cores, como laranja, rosa ou verde-claro.',
+        'No jogo, os feixes não se misturam no ar e só se somam nos cristais. Na realidade, os feixes de luz também não se misturam no ar: eles se cruzam e seguem seu caminho. Mas, quando duas luzes chegam à mesma parede ou ao mesmo olho, nesse ponto se vê a cor somada. No jogo, o cristal faz o papel desse ponto.',
+        'Os cristais do jogo só acendem se a cor somada for exatamente igual. O olho real às vezes vê duas cores parecidas como se fossem a mesma.',
       ],
     },
   },

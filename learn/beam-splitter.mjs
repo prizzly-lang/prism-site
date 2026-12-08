@@ -38,6 +38,9 @@
  * - 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 한국어판처럼 「교과 밖 심화」로 쓰고, 바탕인 반사만 스페인 LOMLOE
  *   (초등 3주기 Conocimiento del Medio, ESO Física y Química)와 프랑스 cycle 3·cycle 4·seconde 「Ondes et signaux」에 이었다.
  *   원리 카드는 게임이 두 언어를 지원하지 않아 영어 카드(en-ch2, 680×1052)를, 원리 그림은 -es/-fr.svg를 쓴다.
+ * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 교육과정은 「교과 밖 심화」로 쓰고 바탕인 반사만 Kurikulum Merdeka
+ *   (IPAS SD fase C, IPA SMP fase D), 독일 Sachunterricht·Sek. I Physik Optik(주마다 다름), 브라질 BNCC Ciências에 이었다. 원리 카드는 영어 카드
+ *   (en-ch2, 680×1052), 그림은 -id/-de/-pt-BR.svg. 이름: cermin setengah tembus / halbdurchlässiger Spiegel (Strahlteiler) / espelho semitransparente.
  */
 export default {
   slug: 'beam-splitter',
@@ -45,7 +48,7 @@ export default {
   chapter: 2,
   date: '2026-11-19',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   worksheet: 'path-of-light',
   text: {
     ko: {
@@ -524,6 +527,246 @@ export default {
         'Une vraie plaque a une épaisseur : sa face arrière produit une deuxième réflexion, plus faible, et la lumière qui la traverse en biais ressort légèrement décalée sur le côté. Dans le jeu, le faisceau se sépare exactement en deux au centre de la case.',
         'En réalité, on peut placer un miroir semi-réfléchissant sous n’importe quel angle. Dans le jeu, comme le miroir, il n’a que deux positions, « / » et « \\ » : le faisceau qui tourne part donc toujours à 90°.',
         'En réalité, si l’on réunit en un même endroit des lumières que l’on a séparées, des franges d’interférence claires et sombres peuvent apparaître ; les interféromètres s’en servent. Il n’y a pas d’interférences dans le jeu.',
+      ],
+    },
+
+    id: {
+      title: 'Cermin setengah tembus (pemecah berkas)',
+      seoTitle: 'Cermin setengah tembus (beam splitter): cara kerja cermin yang membagi cahaya menjadi dua | PRISM',
+      subtitle: 'PRISM bab 2 “Split” (membelah)',
+      desc: 'Cara cermin setengah tembus (pemecah berkas, beam splitter) membagi satu berkas cahaya menjadi dua: percobaan dengan lembaran bening dan senter, kaca jendela di malam hari, teleprompter, LIGO, dan bab 2 puzzle cahaya PRISM.',
+      definition: 'Cermin setengah tembus (pemecah berkas) adalah komponen optik yang meneruskan sebagian cahaya yang datang dan memantulkan sebagian lainnya, sehingga satu berkas cahaya terbagi menjadi dua berkas.',
+      level: 'Kelas 5–6 SD · SMP (pengayaan di luar kurikulum)',
+      minutes: '10 menit',
+      materials: 'Senter, lembaran plastik bening (tutup kotak CD kosong atau alas tulis bening), dan selembar kertas putih.',
+      curriculum: 'Kurikulum Merdeka tidak membahas cermin setengah tembus secara langsung; ini adalah topik pengayaan di luar kurikulum. Dasarnya, yaitu pemantulan cahaya, berkaitan dengan materi cahaya dan sifat-sifatnya dalam IPAS SD fase C (kelas 5–6) dan materi cahaya dalam IPA SMP fase D.',
+      body: [
+        ['h2', 'Percobaan kecil'],
+        ['p', 'Kamu tidak memerlukan cermin setengah tembus sungguhan, karena lembaran plastik bening pun memantulkan sedikit cahaya. Makin gelap ruangan, makin jelas hasilnya.'],
+        ['ol', [
+          'Letakkan senter mendatar di atas meja dan sorotkan ke dinding. Temukan <strong>titik cahaya</strong> yang muncul di dinding.',
+          'Pegang lembaran bening berdiri di antara senter dan dinding, sehingga cahaya mengenainya secara miring (sekitar 45°). Lihat apakah titik cahaya di dinding masih ada.',
+          'Bayangkan lembaran itu sebagai pintu yang setengah terbuka. Jika sisi yang terlihat dari arah senter menghadap ke kiri, dirikan kertas putih di sebelah kiri lembaran; jika menghadap ke kanan, di sebelah kanan. Letakkan kertas kira-kira sejengkal dari lembaran. Cari <strong>titik cahaya kedua</strong> di kertas. Titik ini jauh lebih redup daripada titik di dinding. Kalau tidak terlihat, geser kertas pelan-pelan di sekitar lembaran sampai ketemu.',
+          'Putar lembaran sedikit demi sedikit. Perhatikan titik cahaya mana yang bergerak. Kalau titik cahaya keluar dari kertas, geser kertas mengikutinya.',
+        ]],
+        ['note', '<strong>Keselamatan</strong>: pakai lembaran plastik, bukan potongan kaca yang bisa pecah. Jangan pernah mengarahkan cahaya senter atau cahaya yang dipantulkan lembaran ke mata orang. Jangan memakai penunjuk laser.'],
+
+        ['h2', 'Apa yang terjadi?'],
+        ['p', 'Satu berkas cahaya terbagi menjadi dua di lembaran itu. Sebagian besar cahaya <strong>menembus</strong> lembaran dan terus lurus sampai ke dinding, sedangkan sebagian lagi <strong>dipantulkan</strong> oleh permukaan lembaran ke kertas di sampingnya. Benda yang tampak bening pun tidak meneruskan seluruh cahaya.'],
+        ['img', {
+          src: '/img/learn/beam-splitter-id.svg',
+          alt: 'Gambar: Seberkas cahaya datang dari kiri dan mengenai cermin setengah tembus yang dipasang miring 45 derajat. Sebagian cahaya menembusnya lurus dan terus ke kanan; sebagian lagi dipantulkan dan berbelok ke atas. Kedua berkas yang keluar digambar lebih tipis daripada berkas yang datang.',
+          w: 640,
+          h: 300,
+        }],
+        ['p', 'Saat lembaran diputar, hanya titik cahaya di kertas yang bergerak; titik di dinding hampir tetap di tempatnya. Cahaya pantul mengikuti arah lembaran, tetapi cahaya yang menembus terus bergerak ke arah semula.'],
+        ['p', 'Kaca dan plastik bening memantulkan sekitar 4% cahaya yang datang hampir tegak lurus pada setiap permukaannya. Lembaran memiliki permukaan depan dan belakang, jadi totalnya sekitar 8%, dan sedikit lebih banyak jika cahaya datang miring. Itulah sebabnya titik cahaya di kertas redup. Pemantulan terjadi sekali di permukaan depan dan sekali di permukaan belakang, tetapi pada titik cahaya senter keduanya hampir bertumpuk sehingga terlihat sebagai satu titik.'],
+        ['p', '<strong>Kaca jendela di malam hari.</strong> Hal yang sama bisa kamu lihat setiap malam. Jika pada malam hari kamu melihat jendela dari ruangan yang lampunya menyala, bayanganmu sendiri terlihat. Pada siang hari kaca memantulkan cahaya dengan cara yang sama, tetapi cahaya dari luar jauh lebih terang sehingga pantulan yang redup itu tenggelam.'],
+
+        ['h2', 'Cermin setengah tembus sungguhan'],
+        ['p', 'Walaupun disebut setengah tembus, cermin ini tidak buram seperti kertas minyak. Ini adalah lembaran yang memperlihatkan sisi seberangnya dengan jernih, sekaligus memantulkan seperti cermin.'],
+        ['p', 'Cermin setengah tembus di laboratorium dibuat dengan melapisi pelat kaca dengan logam yang sangat tipis, atau dengan menumpuk beberapa lapisan tipis yang bening. Dengan mengatur tebal dan bahan lapisan, perbandingan cahaya yang dipantulkan dan yang diteruskan bisa ditentukan. Yang paling banyak dipakai adalah yang membagi sama rata (50:50), tetapi ada juga yang sengaja dibuat berat sebelah, seperti 70:30 atau 90:10. Karena membagi (split) berkas cahaya (beam), dalam bahasa Inggris komponen ini disebut beam splitter atau pemecah berkas.'],
+        ['p', 'Bagaimanapun cahaya dibagi, tidak ada cahaya baru yang muncul. <strong>Cahaya yang menembus, cahaya yang dipantulkan, dan sedikit cahaya yang diserap pelat, jika dijumlahkan, sama dengan cahaya yang datang.</strong> Karena itu kedua berkas hasil pembagian lebih redup daripada cahaya yang datang. Cahaya yang keluar dari cermin setengah tembus 50:50 masing-masing kira-kira setengah dari terang semula.'],
+        ['h3', 'Dipakai di mana?'],
+        ['ul', [
+          '<strong>Teleprompter</strong>: alat yang memungkinkan pembawa berita membaca naskah sambil menatap kamera. Kaca yang dipasang miring di depan lensa kamera memantulkan tulisan dari layar di bawahnya ke arah pembawa berita. Kamera di belakang kaca merekam pembawa berita dengan cahaya yang menembus kaca.',
+          '<strong>Cermin satu arah (yang hanya tembus pandang dari satu sisi)</strong>: kaca yang dilapisi logam tipis dipasang di antara ruangan yang terang dan ruangan yang gelap. Di ruangan terang, pantulan cahaya dari ruangan itu sendiri jauh lebih terang, sehingga kaca terlihat seperti cermin; di ruangan gelap, cahaya yang datang dari seberang lebih terang, sehingga kaca terlihat seperti jendela. Prinsipnya sama dengan kaca jendela di malam hari.',
+          '<strong>Layar di kaca depan mobil (head-up display)</strong>: menampilkan informasi seperti kecepatan pada kaca depan. Kaca memantulkan cahaya itu ke arah pengemudi, sementara cahaya dari jalan tetap menembus kaca.',
+          '<strong>Interferometer</strong>: jika cahaya dibagi dua dengan cermin setengah tembus, dikirim melalui jalan yang berbeda, lalu disatukan lagi, perubahan panjang jalan yang sangat kecil pun bisa terdeteksi. LIGO, yang pertama kali mendeteksi gelombang gravitasi pada 14 September 2015, adalah interferometer semacam ini. Panjang masing-masing dari kedua lengannya 4 km.',
+        ]],
+
+        ['h2', 'Di dalam game'],
+        ['p', 'PRISM, puzzle cahaya buatan A Driven, pertama kali menghadirkan cermin setengah tembus di bab 2, “Split” (membelah). Seperti cermin, cermin setengah tembus diletakkan diagonal di dalam satu kotak petak, dan jika diketuk berganti antara bentuk “/” dan bentuk “\\”. Cermin ini digambar dengan dua garis agar bisa dibedakan dari cermin biasa.'],
+        ['p', 'Ketika cahaya mengenai cermin setengah tembus, cahaya menjadi dua. Yang satu <strong>terus lurus</strong> ke arah semula, dan yang lain <strong>berbelok 90°</strong> seperti saat bertemu cermin dengan bentuk yang sama. Warna kedua cahaya sama dengan cahaya yang datang. Jika diketuk, hanya arah cahaya yang berbelok yang berganti ke sisi sebaliknya; cahaya yang lurus tetap sama. Ini sama dengan percobaan tadi, ketika titik cahaya di dinding tetap di tempatnya meskipun lembaran diputar.'],
+        ['img', {
+          src: '/img/optics/en-ch2.webp',
+          alt: 'Kartu prinsip bab 2 PRISM, “Split” (membelah), dalam bahasa Inggris seperti yang tampil di game. Pada papan “Before tap” (sebelum diketuk), cahaya hijau dari sumber cahaya di kiri terbagi dua oleh cermin setengah tembus berbentuk “\\”: satu terus lurus ke kanan dan satu berbelok ke bawah. Kristal di atas padam. Pada papan “After tap” (setelah diketuk), cermin setengah tembus berubah menjadi bentuk “/”. Cahaya yang lurus tetap sama, dan cahaya yang berbelok kini naik ke atas dan menyalakan kristal hijau. Di bawahnya ada penjelasan singkat tentang cermin setengah tembus dan aturan game.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Karena jumlah berkas cahaya bertambah, satu sumber cahaya bisa menyalakan beberapa kristal. Setelah melewati satu cermin setengah tembus, cahaya menjadi dua cabang, dan jika salah satunya melewati cermin setengah tembus lagi, menjadi tiga cabang. Ke-32 papan di bab 2 mengajukan pertanyaan yang sama: “di mana cahaya ini harus dibagi agar sampai ke semua kristal?”. Beberapa papan juga memiliki dinding. Dinding menyerap cahaya yang mengenainya, sehingga cahaya berhenti di sana.'],
+        ['p', '<a href="/play/">Versi coba di browser</a> hanya sampai bab 1, yang berisi cermin saja (game-nya berbahasa Inggris). Cermin setengah tembus sering muncul di <a href="/id/daily/">puzzle cahaya hari ini</a>, yang menghadirkan tiga papan baru setiap hari, dan juga ada di papan kedua lembar kerja cetak di bawah. Di kelas, minta siswa menggambar <em>sebelum</em> mengetuk: “cahaya akan terbagi menjadi berapa cabang, dan masing-masing akan sampai ke mana?”.'],
+      ],
+      check: [
+        {
+          q: 'Ada cermin setengah tembus yang memantulkan 30% cahaya yang datang. Jika cahaya yang diserap pelat diabaikan, berapa persen cahaya yang menembus?',
+          a: '70%. Cahaya yang menembus dan cahaya yang dipantulkan, jika dijumlahkan, harus sama dengan cahaya yang datang, jadi 100% - 30% = 70%. Dalam kenyataan, pelat menyerap sedikit cahaya, sehingga hasilnya sedikit lebih kecil.',
+        },
+        {
+          q: 'Pada malam hari, di ruangan yang lampunya menyala, bayanganmu terlihat di kaca jendela. Mengapa pada siang hari bayangan itu hampir tidak terlihat?',
+          a: 'Kaca memantulkan sebagian cahaya dengan cara yang sama, baik siang maupun malam. Pada siang hari, cahaya dari luar yang menembus kaca jauh lebih terang, sehingga pantulan yang redup tidak mencolok. Pada malam hari di luar gelap, sehingga yang tersisa hanya bayanganmu yang dipantulkan.',
+        },
+        {
+          q: 'Di PRISM, cahaya yang bergerak ke kanan bertemu cermin setengah tembus berbentuk “\\”. Apa yang terjadi? Bagaimana jika diketuk sekali?',
+          a: 'Cahaya terbagi dua: satu terus ke kanan dan satu berbelok ke bawah. Jika diketuk sekali, cermin menjadi berbentuk “/”: cahaya yang ke kanan tetap sama, dan hanya cahaya yang berbelok yang berganti arah ke atas.',
+        },
+      ],
+      differs: [
+        'Setelah melewati cermin setengah tembus sungguhan, kedua berkas cahaya lebih redup daripada cahaya yang datang. Game tidak memperhitungkan terang cahaya: berapa kali pun cahaya dibagi, setiap cabang tetap menyalakan kristal sepenuhnya.',
+        'Pada cermin setengah tembus sungguhan, perbandingan pembagian cahaya berbeda-beda untuk setiap produk, dan juga sedikit berubah menurut sudut datang cahaya dan warnanya. Pelat juga menyerap sedikit cahaya. Cermin setengah tembus di game selalu membagi cahaya warna apa pun dengan cara yang sama: satu cahaya yang lurus dan satu cahaya yang berbelok.',
+        'Pelat sungguhan memiliki ketebalan, sehingga permukaan belakangnya menghasilkan satu pantulan lemah lagi, dan cahaya yang menembus secara miring sedikit bergeser ke samping. Di dalam game, cahaya terbagi tepat menjadi dua di tengah kotak.',
+        'Dalam kenyataan, cermin setengah tembus bisa diletakkan dengan sudut berapa pun. Di dalam game, seperti cermin, hanya ada dua posisi, “/” dan “\\”, sehingga cahaya yang berbelok selalu terpisah dengan sudut 90°.',
+        'Dalam kenyataan, jika cahaya yang sudah dibagi dikumpulkan lagi di satu tempat, bisa muncul pola interferensi berupa pita terang dan gelap, dan interferometer memanfaatkan hal ini. Di dalam game tidak ada interferensi.',
+      ],
+    },
+
+    de: {
+      title: 'Halbdurchlässiger Spiegel (Strahlteiler)',
+      seoTitle: 'Halbdurchlässiger Spiegel (Strahlteiler): So teilt er Licht in zwei Strahlen | PRISM',
+      subtitle: 'PRISM, Kapitel 2 „Split“ (teilen)',
+      desc: 'Wie ein halbdurchlässiger Spiegel (Strahlteiler) ein Lichtbündel in zwei teilt: ein Versuch mit einer durchsichtigen Platte und einer Taschenlampe, das Fenster bei Nacht, der Teleprompter, LIGO und Kapitel 2 des Lichtpuzzles PRISM.',
+      definition: 'Ein halbdurchlässiger Spiegel (Strahlteiler) ist ein optisches Bauteil, das einen Teil des ankommenden Lichts durchlässt und einen Teil reflektiert und so ein Lichtbündel in zwei Lichtbündel teilt.',
+      level: 'Klasse 5–6 · Sekundarstufe I (Vertiefung über den Lehrplan hinaus)',
+      minutes: '10 Minuten',
+      materials: 'Eine Taschenlampe, eine durchsichtige Kunststoffplatte (der Deckel einer leeren CD-Hülle oder eine durchsichtige Schreibunterlage) und ein Blatt weißes Papier.',
+      curriculum: 'Halbdurchlässige Spiegel kommen in den Lehrplänen nicht direkt vor; es ist ein Vertiefungsthema über den Lehrplan hinaus. Die Grundlage, die Reflexion des Lichts, steht im Zusammenhang mit dem Thema Licht im Sachunterricht der Grundschule und mit der Optik im Physikunterricht der Sekundarstufe I (je nach Bundesland unterschiedlich eingeordnet).',
+      body: [
+        ['h2', 'Ein kleiner Versuch'],
+        ['p', 'Du brauchst keinen echten halbdurchlässigen Spiegel, denn auch eine durchsichtige Kunststoffplatte reflektiert ein wenig Licht. Je dunkler das Zimmer, desto besser siehst du es.'],
+        ['ol', [
+          'Leg die Taschenlampe flach auf den Tisch und leuchte auf eine Wand. Such den <strong>Lichtfleck</strong> an der Wand.',
+          'Halte die durchsichtige Platte aufrecht zwischen Taschenlampe und Wand, sodass das Licht schräg (etwa unter 45°) auf sie trifft. Schau, ob der Fleck an der Wand noch da ist.',
+          'Stell dir die Platte als halb offene Tür vor. Ist die Seite, die du von der Taschenlampe aus siehst, nach links gedreht, stell das weiße Blatt links neben die Platte; ist sie nach rechts gedreht, rechts daneben. Stell das Blatt etwa eine Handspanne von der Platte entfernt auf. Such auf dem Blatt einen <strong>zweiten Lichtfleck</strong>. Er ist viel schwächer als der Fleck an der Wand. Wenn du ihn nicht siehst, bewege das Blatt langsam um die Platte herum, bis du ihn findest.',
+          'Dreh die Platte nur ganz wenig. Beobachte, welcher der beiden Lichtflecken sich bewegt. Wenn der Fleck vom Blatt wandert, zieh das Blatt hinterher.',
+        ]],
+        ['note', '<strong>Sicherheit</strong>: Nimm eine Kunststoffplatte statt eines Glasstücks, das zerbrechen könnte. Leuchte niemandem mit der Taschenlampe oder mit dem von der Platte zurückgeworfenen Licht in die Augen. Benutze keinen Laserpointer.'],
+
+        ['h2', 'Was ist passiert?'],
+        ['p', 'An der Platte hat sich ein einziges Lichtbündel in zwei geteilt. Der größte Teil ist <strong>durch</strong> die Platte hindurchgegangen und geradeaus bis zur Wand gelaufen, ein Teil wurde an ihrer Oberfläche <strong>reflektiert</strong> und ist auf das Blatt daneben gefallen. Selbst ein Gegenstand, der durchsichtig aussieht, lässt nicht das ganze Licht durch.'],
+        ['img', {
+          src: '/img/learn/beam-splitter-de.svg',
+          alt: 'Abbildung: Ein Lichtstrahl kommt von links und trifft auf einen halbdurchlässigen Spiegel, der im Winkel von 45 Grad steht. Ein Teil des Lichts geht geradeaus hindurch und läuft weiter nach rechts; ein anderer Teil wird reflektiert und biegt nach oben ab. Die beiden austretenden Strahlen sind dünner gezeichnet als der einfallende Strahl.',
+          w: 640,
+          h: 300,
+        }],
+        ['p', 'Wenn du die Platte drehst, bewegt sich nur der Fleck auf dem Blatt; der Fleck an der Wand bleibt fast an derselben Stelle. Das reflektierte Licht folgt der Ausrichtung der Platte, das durchgehende Licht läuft dagegen in seiner ursprünglichen Richtung weiter.'],
+        ['p', 'Glas und durchsichtiger Kunststoff reflektieren an jeder Oberfläche etwa 4 % des Lichts, das fast senkrecht auftrifft. Eine Platte hat eine Vorder- und eine Rückseite, zusammen sind es also etwa 8 %, und etwas mehr, wenn das Licht schräg einfällt. Deshalb ist der Fleck auf dem Blatt so schwach. Es gibt eine Reflexion an der Vorderseite und eine an der Rückseite, aber beim Lichtfleck einer Taschenlampe fallen beide fast zusammen und wirken wie einer.'],
+        ['p', '<strong>Das Fenster bei Nacht.</strong> Dasselbe kannst du jeden Abend sehen. Schaust du nachts aus einem beleuchteten Zimmer auf das Fenster, siehst du dein Spiegelbild. Tagsüber reflektiert das Glas genauso, aber das Licht von draußen ist viel heller und überdeckt die schwache Spiegelung.'],
+
+        ['h2', 'Echte halbdurchlässige Spiegel'],
+        ['p', 'Obwohl sie „halbdurchlässig“ heißen, sind sie nicht trüb wie Butterbrotpapier. Es sind Platten, durch die man klar hindurchsieht und die gleichzeitig wie ein Spiegel reflektieren.'],
+        ['p', 'Halbdurchlässige Spiegel für das Labor werden hergestellt, indem man eine Glasplatte mit einer hauchdünnen Metallschicht überzieht oder mehrere durchsichtige Schichten übereinander aufbringt. Über Dicke und Material dieser Schichten legt man fest, wie viel Licht reflektiert wird und wie viel hindurchgeht. Am verbreitetsten ist die Teilung zu gleichen Teilen (50:50), es gibt aber auch absichtlich ungleiche wie 70:30 oder 90:10. Weil sie ein Lichtbündel (beam) teilen (split), heißen sie auf Englisch beam splitter, auf Deutsch Strahlteiler.'],
+        ['p', 'Wie auch immer geteilt wird: Es entsteht kein neues Licht. <strong>Durchgelassenes Licht, reflektiertes Licht und das bisschen Licht, das die Platte schluckt, ergeben zusammen immer das ankommende Licht.</strong> Deshalb sind beide Teilbündel schwächer als das ankommende Licht. Bei einem 50:50-Strahlteiler hat jedes Bündel etwa die Hälfte der ursprünglichen Helligkeit.'],
+        ['h3', 'Wo werden sie verwendet?'],
+        ['ul', [
+          '<strong>Teleprompter</strong>: ein Gerät, mit dem Nachrichtensprecherinnen und -sprecher den Text ablesen können, während sie in die Kamera schauen. Eine schräg vor das Kameraobjektiv gestellte Glasscheibe spiegelt die Schrift eines darunterliegenden Bildschirms zur sprechenden Person. Die Kamera hinter der Scheibe filmt die Person mit dem Licht, das durch das Glas hindurchgeht.',
+          '<strong>Einwegspiegel (Spionspiegel, nur von einer Seite durchsichtig)</strong>: Eine Glasscheibe mit dünner Metallschicht sitzt zwischen einem hellen und einem dunklen Raum. Im hellen Raum ist die Spiegelung des eigenen Lichts viel heller, deshalb wirkt die Scheibe wie ein Spiegel; im dunklen Raum ist das Licht von der anderen Seite heller, deshalb wirkt sie wie ein Fenster. Es ist dasselbe Prinzip wie beim Fenster bei Nacht.',
+          '<strong>Anzeigen in der Windschutzscheibe (Head-up-Display)</strong>: Sie spiegeln Angaben wie die Geschwindigkeit in die Windschutzscheibe. Das Glas reflektiert dieses Licht zur Person am Steuer, und das Licht von der Straße geht einfach hindurch.',
+          '<strong>Interferometer</strong>: Teilt man Licht mit einem halbdurchlässigen Spiegel in zwei, schickt beide Teile auf verschiedene Wege und führt sie dann wieder zusammen, kann man selbst winzige Längenänderungen eines der beiden Wege bemerken. LIGO, das am 14. September 2015 zum ersten Mal Gravitationswellen nachgewiesen hat, ist ein solches Interferometer. Jeder seiner beiden Arme ist 4 km lang.',
+        ]],
+
+        ['h2', 'Im Spiel'],
+        ['p', 'PRISM, das Lichtpuzzle von A Driven, führt halbdurchlässige Spiegel in Kapitel 2, „Split“ (teilen), ein. Wie Spiegel stehen sie diagonal in einem Feld des Rasters und wechseln beim Antippen zwischen der Form „/“ und der Form „\\“. Sie werden mit zwei Linien gezeichnet, damit man sie von Spiegeln unterscheiden kann.'],
+        ['p', 'Trifft ein Strahl auf einen halbdurchlässigen Spiegel, werden daraus zwei. Einer läuft <strong>geradeaus weiter</strong> in seiner bisherigen Richtung, der andere wird <strong>um 90° abgelenkt</strong>, so als träfe er auf einen Spiegel derselben Form. Beide haben dieselbe Farbe wie der ankommende Strahl. Beim Antippen wechselt nur der abgelenkte Strahl die Seite; der geradeaus laufende bleibt, wie er ist. Das ist wie im Versuch, als der Fleck an der Wand stehen blieb, während du die Platte gedreht hast.'],
+        ['img', {
+          src: '/img/optics/en-ch2.webp',
+          alt: 'Prinzipkarte zu Kapitel 2, „Split“ (teilen), von PRISM (auf Englisch, wie im Spiel). Auf dem Spielfeld „Before tap“ (vor dem Tippen) teilt ein halbdurchlässiger Spiegel in Form von „\\“ den grünen Strahl einer Lichtquelle links in zwei: Ein Strahl läuft geradeaus nach rechts, der andere wird nach unten abgelenkt. Der Kristall oben ist aus. Auf dem Spielfeld „After tap“ (nach dem Tippen) hat der halbdurchlässige Spiegel die Form „/“. Der gerade Strahl bleibt gleich, und der abgelenkte läuft jetzt nach oben und bringt den grünen Kristall zum Leuchten. Darunter stehen eine kurze Erklärung des halbdurchlässigen Spiegels und die Spielregel.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Weil die Zahl der Strahlen wächst, kann eine einzige Lichtquelle mehrere Kristalle zum Leuchten bringen. Nach einem halbdurchlässigen Spiegel teilt sich das Licht in zwei Zweige, und läuft einer davon durch einen weiteren halbdurchlässigen Spiegel, in drei. Die 32 Spielfelder von Kapitel 2 stellen alle dieselbe Frage: „Wo muss ich dieses Licht teilen, damit es alle Kristalle erreicht?“ Auf einigen Spielfeldern gibt es auch Wände. Eine Wand schluckt das Licht, das auf sie trifft, der Strahl endet also dort.'],
+        ['p', 'Die <a href="/play/">Probeversion im Browser</a> reicht bis Kapitel 1, in dem es nur Spiegel gibt (das Spiel ist auf Englisch). Halbdurchlässige Spiegel kommen oft im <a href="/de/daily/">Lichtpuzzle des Tages</a> vor, das jeden Tag drei neue Spielfelder bringt, und auch im zweiten Spielfeld des Arbeitsblatts zum Ausdrucken unten. Lass im Unterricht die Schülerinnen und Schüler <em>vor</em> dem Tippen zeichnen, in wie viele Strahlen sich das Licht teilt und wo jeder ankommt.'],
+      ],
+      check: [
+        {
+          q: 'Ein halbdurchlässiger Spiegel reflektiert 30 % des ankommenden Lichts. Wie viel Prozent gehen hindurch, wenn man das Licht, das die Platte schluckt, nicht berücksichtigt?',
+          a: '70 %. Durchgelassenes und reflektiertes Licht müssen zusammen das ankommende Licht ergeben, also 100 % - 30 % = 70 %. In Wirklichkeit schluckt die Platte ein wenig, deshalb ist es etwas weniger.',
+        },
+        {
+          q: 'Nachts siehst du in einem beleuchteten Zimmer dein Spiegelbild im Fenster. Warum sieht man es tagsüber kaum?',
+          a: 'Das Glas reflektiert tagsüber und nachts denselben Anteil des Lichts. Tagsüber ist das Licht, das von draußen durch das Glas hereinkommt, viel heller, sodass die schwache Spiegelung nicht auffällt. Nachts ist es draußen dunkel, und nur dein Spiegelbild bleibt übrig.',
+        },
+        {
+          q: 'In PRISM trifft ein Strahl, der nach rechts läuft, auf einen halbdurchlässigen Spiegel in Form von „\\“. Was passiert? Und wenn du ihn einmal antippst?',
+          a: 'Der Strahl teilt sich in zwei: Einer läuft weiter nach rechts, der andere wird nach unten abgelenkt. Nach einmal Tippen hat er die Form „/“: Der Strahl nach rechts bleibt gleich, nur der abgelenkte läuft jetzt nach oben.',
+        },
+      ],
+      differs: [
+        'Hinter einem echten halbdurchlässigen Spiegel sind beide Bündel schwächer als das ankommende Licht. Das Spiel berücksichtigt die Helligkeit des Lichts nicht: Wie oft du einen Strahl auch teilst, jeder Zweig bringt einen Kristall voll zum Leuchten.',
+        'Bei echten halbdurchlässigen Spiegeln ist das Teilungsverhältnis von Produkt zu Produkt verschieden und hängt auch ein wenig vom Einfallswinkel und von der Farbe des Lichts ab. Außerdem schluckt die Platte etwas Licht. Im Spiel teilt der halbdurchlässige Spiegel Licht jeder Farbe immer gleich: in einen Strahl, der geradeaus läuft, und einen, der abgelenkt wird.',
+        'Eine echte Platte hat eine Dicke, deshalb entsteht an ihrer Rückseite noch eine schwächere Reflexion, und Licht, das schräg hindurchgeht, wird ein wenig zur Seite versetzt. Im Spiel teilt sich der Strahl genau in der Mitte des Feldes in zwei.',
+        'In Wirklichkeit kann man einen halbdurchlässigen Spiegel unter jedem beliebigen Winkel aufstellen. Im Spiel hat er wie ein Spiegel nur zwei Stellungen, „/“ und „\\“, deshalb zweigt der abgelenkte Strahl immer unter 90° ab.',
+        'Führt man in Wirklichkeit geteiltes Licht an einer Stelle wieder zusammen, können helle und dunkle Interferenzstreifen entstehen, und Interferometer nutzen genau das. Im Spiel gibt es keine Interferenz.',
+      ],
+    },
+
+    'pt-BR': {
+      title: 'Espelho semitransparente (divisor de feixe)',
+      seoTitle: 'Espelho semitransparente (divisor de feixe): como ele divide a luz em duas | PRISM',
+      subtitle: 'PRISM, capítulo 2 “Split” (dividir)',
+      desc: 'Como um espelho semitransparente (divisor de feixe) divide um feixe de luz em dois: um experimento com uma placa transparente e uma lanterna, a janela à noite, o teleprompter, o LIGO e o capítulo 2 do quebra-cabeça de luz PRISM.',
+      definition: 'Um espelho semitransparente (divisor de feixe) é uma peça óptica que deixa passar uma parte da luz que chega e reflete outra parte, dividindo assim um feixe de luz em dois.',
+      level: '5º e 6º ano · anos finais do Ensino Fundamental (aprofundamento, fora do currículo)',
+      minutes: '10 minutos',
+      materials: 'Uma lanterna, uma placa de plástico transparente (a tampa de uma caixinha de CD vazia ou uma prancheta transparente) e uma folha de papel branco.',
+      curriculum: 'A BNCC não trata diretamente dos espelhos semitransparentes: é um tema de aprofundamento, fora do currículo. A base, a reflexão da luz, relaciona-se com o estudo da luz em Ciências nos anos iniciais e nos anos finais do Ensino Fundamental.',
+      body: [
+        ['h2', 'Um pequeno experimento'],
+        ['p', 'Não é preciso ter um espelho semitransparente de verdade, porque uma placa de plástico transparente também reflete um pouco de luz. Quanto mais escuro o cômodo, melhor dá para ver.'],
+        ['ol', [
+          'Deite a lanterna sobre a mesa e ilumine uma parede. Encontre o <strong>ponto de luz</strong> que aparece na parede.',
+          'Segure a placa transparente em pé entre a lanterna e a parede, de modo que a luz chegue a ela inclinada (uns 45°). Veja se o ponto na parede continua lá.',
+          'Imagine que a placa é uma porta entreaberta. Se a face que você vê do lado da lanterna está virada para a esquerda, coloque a folha branca em pé à esquerda da placa; se está virada para a direita, à direita. Deixe a folha a um palmo da placa. Procure na folha um <strong>segundo ponto de luz</strong>. Ele é muito mais fraco que o da parede. Se não o encontrar, mova a folha devagar em volta da placa até achá-lo.',
+          'Gire a placa bem pouquinho. Observe qual dos dois pontos de luz se move. Se o ponto sair da folha, mova a folha para acompanhá-lo.',
+        ]],
+        ['note', '<strong>Segurança</strong>: use uma placa de plástico em vez de um pedaço de vidro, que pode quebrar. Nunca aponte a luz da lanterna nem a luz refletida pela placa para os olhos de alguém. Não use apontador laser.'],
+
+        ['h2', 'O que aconteceu?'],
+        ['p', 'Ao chegar à placa, um único feixe de luz se dividiu em dois. A maior parte <strong>atravessou</strong> a placa e seguiu reta até a parede, e uma parte foi <strong>refletida</strong> pela superfície dela e chegou à folha ao lado. Nem um objeto que parece transparente deixa passar toda a luz.'],
+        ['img', {
+          src: '/img/learn/beam-splitter-pt-BR.svg',
+          alt: 'Figura: Um feixe de luz chega pela esquerda e atinge um espelho semitransparente colocado a 45 graus. Uma parte da luz o atravessa em linha reta e segue para a direita; outra parte é refletida e vira para cima. Os dois feixes que saem estão desenhados mais finos que o feixe que chega.',
+          w: 640,
+          h: 300,
+        }],
+        ['p', 'Ao girar a placa, só o ponto da folha se move; o da parede fica quase no mesmo lugar. A luz refletida acompanha a posição da placa, mas a luz que a atravessa continua na direção em que vinha.'],
+        ['p', 'O vidro e o plástico transparente refletem, em cada superfície, cerca de 4% da luz que chega quase de frente. Uma placa tem uma face da frente e uma face de trás, então no total são cerca de 8%, e um pouco mais se a luz chega inclinada. É por isso que o ponto na folha é tão fraco. Há uma reflexão na face da frente e outra na de trás, mas no ponto de uma lanterna as duas quase coincidem e parecem uma só.'],
+        ['p', '<strong>A janela à noite.</strong> Você pode ver a mesma coisa todas as noites. Se à noite você olha para a janela de um cômodo com a luz acesa, vê o seu reflexo. De dia o vidro reflete do mesmo jeito, mas a luz que vem de fora é muito mais forte e encobre esse reflexo fraquinho.'],
+
+        ['h2', 'Espelhos semitransparentes de verdade'],
+        ['p', 'Apesar do nome semitransparente, eles não são embaçados como papel vegetal. São placas através das quais se vê com nitidez e que, ao mesmo tempo, refletem como um espelho.'],
+        ['p', 'Os espelhos semitransparentes de laboratório são feitos cobrindo uma placa de vidro com uma camada finíssima de metal ou empilhando várias camadas transparentes. Ajustando a espessura e o material dessas camadas, define-se a proporção de luz refletida e de luz que passa. O mais comum é dividir meio a meio (50:50), mas também existem divisões desiguais de propósito, como 70:30 ou 90:10. Como dividem (em inglês, split) um feixe de luz (beam), são chamados em inglês de beam splitter, ou divisor de feixe.'],
+        ['p', 'Seja qual for a divisão, não surge luz nova. <strong>A luz que passa, a luz refletida e a pouca luz que a placa absorve somam sempre a luz que chegou.</strong> Por isso os dois feixes são mais fracos que a luz que chegou. Com um espelho semitransparente 50:50, cada feixe tem mais ou menos metade do brilho inicial.'],
+        ['h3', 'Onde eles são usados?'],
+        ['ul', [
+          '<strong>Teleprompter</strong>: é o aparelho que permite a quem apresenta o jornal ler o texto enquanto olha para a câmera. Um vidro inclinado na frente da lente da câmera reflete para o apresentador as letras de uma tela que fica embaixo. A câmera, atrás do vidro, filma o apresentador com a luz que atravessa o vidro.',
+          '<strong>Espelho espião (que só deixa ver de um lado)</strong>: um vidro com uma fina camada de metal é colocado entre uma sala iluminada e uma sala escura. Na sala iluminada, o reflexo da própria luz é muito mais forte, então o vidro parece um espelho; na sala escura, a luz que vem do outro lado é mais forte, então ele parece uma janela. É o mesmo princípio da janela à noite.',
+          '<strong>Telas no para-brisa do carro (head-up display)</strong>: projetam informações como a velocidade no para-brisa. O vidro reflete essa luz para quem dirige, e a luz que vem da estrada simplesmente o atravessa.',
+          '<strong>Interferômetros</strong>: se você divide a luz em duas com um espelho semitransparente, manda cada parte por um caminho diferente e depois as junta de novo, consegue perceber uma mudança minúscula no comprimento de qualquer um dos caminhos. O LIGO, que detectou ondas gravitacionais pela primeira vez em 14 de setembro de 2015, é um interferômetro desse tipo. Cada um dos seus dois braços mede 4 km.',
+        ]],
+
+        ['h2', 'No jogo'],
+        ['p', 'PRISM, o quebra-cabeça de luz da A Driven, apresenta os espelhos semitransparentes pela primeira vez no capítulo 2, “Split” (dividir). Assim como os espelhos, eles ficam na diagonal dentro de uma casa da grade e, quando você toca neles, alternam entre a forma “/” e a forma “\\”. São desenhados com duas linhas para que dê para diferenciá-los dos espelhos.'],
+        ['p', 'Quando um raio chega a um espelho semitransparente, vira dois. Um <strong>segue reto</strong> na direção em que vinha, e o outro <strong>gira 90°</strong>, como se encontrasse um espelho com a mesma forma. Os dois têm a mesma cor do raio que chegou. Quando você toca nele, só o raio que gira troca de lado; o que segue reto não muda. É igual ao experimento, quando o ponto na parede ficou parado mesmo com a placa girando.'],
+        ['img', {
+          src: '/img/optics/en-ch2.webp',
+          alt: 'Cartão do princípio do capítulo 2, “Split” (dividir), de PRISM (em inglês, como aparece no jogo). No tabuleiro “Before tap” (antes de tocar), um espelho semitransparente em forma de “\\” divide em dois o raio verde de uma fonte de luz à esquerda: um raio segue reto para a direita e o outro gira para baixo. O cristal de cima está apagado. No tabuleiro “After tap” (depois de tocar), o espelho semitransparente passou a ter a forma “/”. O raio reto não muda, e o outro agora gira para cima e acende o cristal verde. Embaixo há uma breve explicação dos espelhos semitransparentes e a regra do jogo.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Como o número de raios aumenta, uma única fonte de luz pode acender vários cristais. Ao passar por um espelho semitransparente a luz se divide em dois ramos, e se um deles passa por outro espelho semitransparente, em três. Os 32 tabuleiros do capítulo 2 fazem a mesma pergunta: “onde é preciso dividir esta luz para que ela chegue a todos os cristais?”. Alguns tabuleiros também têm paredes. Uma parede absorve a luz que chega até ela, então o raio termina ali.'],
+        ['p', 'A <a href="/play/">versão de teste para o navegador</a> vai até o capítulo 1, que só tem espelhos (o jogo está em inglês). Os espelhos semitransparentes aparecem com frequência no <a href="/pt-BR/daily/">quebra-cabeça de luz do dia</a>, com três tabuleiros novos todos os dias, e também no segundo tabuleiro da folha de atividades para imprimir, logo abaixo. Na aula, peça aos alunos que desenhem, <em>antes</em> de tocar, em quantos raios a luz vai se dividir e aonde cada um vai chegar.'],
+      ],
+      check: [
+        {
+          q: 'Um espelho semitransparente reflete 30% da luz que chega. Se você não levar em conta a luz que a placa absorve, que porcentagem da luz o atravessa?',
+          a: '70%. A luz que passa e a luz refletida têm de somar a luz que chegou, então 100% - 30% = 70%. Na realidade a placa absorve um pouco, então o valor real é um pouco menor.',
+        },
+        {
+          q: 'À noite, em um cômodo com a luz acesa, você vê o seu reflexo na janela. Por que de dia ele quase não aparece?',
+          a: 'O vidro reflete a mesma parte da luz de dia e à noite. De dia, a luz que entra de fora através do vidro é muito mais forte, e o reflexo, tão fraco, passa despercebido. À noite está escuro lá fora e só sobra o seu reflexo.',
+        },
+        {
+          q: 'No PRISM, um raio que vai para a direita encontra um espelho semitransparente em forma de “\\”. O que acontece? E se você tocar nele uma vez?',
+          a: 'O raio se divide em dois: um continua para a direita e o outro gira para baixo. Se você tocar uma vez, ele passa a ter a forma “/”: o raio que vai para a direita não muda, e só o que gira passa a ir para cima.',
+        },
+      ],
+      differs: [
+        'Depois de um espelho semitransparente de verdade, os dois feixes são mais fracos que o que chegou. O jogo não leva em conta o brilho da luz: por mais vezes que você divida um raio, cada ramo acende um cristal por completo.',
+        'Nos espelhos semitransparentes de verdade, a proporção em que a luz é dividida muda de um modelo para outro e também varia um pouco conforme o ângulo com que a luz chega e a cor dela. Além disso, a placa absorve um pouco de luz. No jogo, o espelho semitransparente divide sempre a luz de qualquer cor do mesmo jeito: um raio que segue reto e outro que gira.',
+        'Uma placa de verdade tem espessura, então a face de trás produz mais uma reflexão, mais fraca, e a luz que a atravessa inclinada sai um pouco deslocada para o lado. No jogo, o raio se divide exatamente em dois no centro da casa.',
+        'Na realidade, um espelho semitransparente pode ser colocado em qualquer ângulo. No jogo, assim como os espelhos, ele só tem duas posições, “/” e “\\”, então o raio que gira sempre sai a 90°.',
+        'Se na realidade você junta de novo em um mesmo lugar a luz que dividiu, podem aparecer franjas claras e escuras de interferência, e os interferômetros aproveitam esse efeito. No jogo não há interferência.',
       ],
     },
   },

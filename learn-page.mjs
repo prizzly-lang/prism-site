@@ -4,6 +4,8 @@
  * 한 줄 정의(답변 엔진 인용용) → 대상·시간·준비물·교육과정 → 본문(실험·설명·게임 속 장면) →
  * 확인 문제(정답은 접기) → 게임과 다른 점 → 관련 학습지·해 보기 → 이전·다음.
  * 학습 페이지에는 스토어 버튼을 직접 두지 않고 「해 보기」(체험판)로 보낸다.
+ * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 대상 학년은 각 나라 학제로 옮겼다
+ * (인도네시아 SD 5~6학년·SMP, 독일 Sekundarstufe I, 브라질 Ensino Fundamental 5~9학년).
  */
 
 import { ORIGIN, ORG, updatedLine, APP_ID, UI, CONCEPTS, CONCEPT_LANGS, esc, homeOf, learnPath, prefix } from './site.mjs';
@@ -126,6 +128,54 @@ const T = {
     nextH: 'Pour aller plus loin',
     worksheet: 'Fiche à imprimer',
     play: 'Jouer au chapitre 1 de PRISM dans le navigateur',
+  },
+  id: {
+    indexTitle: 'Belajar tentang cahaya',
+    indexDesc: 'Pelajari sifat-sifat cahaya, dari pemantulan sampai polarisasi, dengan percobaan kecil dan gim teka-teki cahaya PRISM. Halaman optika untuk siswa kelas 5–6 SD, siswa SMP, dan guru.',
+    indexLead: 'Sifat cahaya kami jelaskan satu per satu, masing-masing dengan percobaan kecil yang bisa kamu coba di rumah atau di kelas. Tujuh yang pertama mengikuti urutan tujuh bab gim PRISM, dan sesudahnya adalah konsep pelajaran IPA yang tidak punya bab di gim.',
+    soon: 'Segera hadir',
+    guide: 'Melihat ketujuh konsep sekaligus: panduan untuk guru',
+    level: 'Untuk',
+    minutes: 'Waktu',
+    materials: 'Bahan',
+    curriculum: 'Kurikulum',
+    checkH: 'Cek pemahamanmu',
+    differsH: 'Di sini gim berbeda dari cahaya sebenarnya',
+    nextH: 'Lanjutkan',
+    worksheet: 'Lembar kerja untuk dicetak',
+    play: 'Mainkan bab 1 PRISM di peramban',
+  },
+  de: {
+    indexTitle: 'Licht verstehen',
+    indexDesc: 'Lerne die Eigenschaften des Lichts kennen, von der Reflexion bis zur Polarisation, mit kleinen Experimenten und dem Licht-Puzzlespiel PRISM. Optik-Seiten für Kinder ab etwa 10 Jahren, die Sekundarstufe I und Lehrkräfte.',
+    indexLead: 'Eine Eigenschaft des Lichts nach der anderen, jede mit einem kleinen Experiment, das du zu Hause oder im Unterricht ausprobieren kannst. Die ersten sieben folgen den sieben Kapiteln des Spiels PRISM, danach kommen Themen aus dem Schulunterricht, für die es im Spiel kein Kapitel gibt.',
+    soon: 'Demnächst',
+    guide: 'Alle sieben Themen auf einen Blick: der Leitfaden für Lehrkräfte',
+    level: 'Für',
+    minutes: 'Dauer',
+    materials: 'Material',
+    curriculum: 'Lehrplan',
+    checkH: 'Teste dein Wissen',
+    differsH: 'Hier unterscheidet sich das Spiel vom echten Licht',
+    nextH: 'Weitermachen',
+    worksheet: 'Arbeitsblatt zum Ausdrucken',
+    play: 'Kapitel 1 von PRISM im Browser spielen',
+  },
+  'pt-BR': {
+    indexTitle: 'Aprenda sobre a luz',
+    indexDesc: 'Aprenda as propriedades da luz, da reflexão à polarização, com pequenos experimentos e o jogo de quebra-cabeça de luz PRISM. Páginas de óptica para o 5º ao 9º ano do Ensino Fundamental e professores.',
+    indexLead: 'Explicamos as propriedades da luz uma a uma, cada uma com um pequeno experimento que você pode fazer em casa ou na sala de aula. As sete primeiras seguem os sete capítulos do jogo PRISM, e as seguintes são conceitos de Ciências da escola que não têm capítulo no jogo.',
+    soon: 'Em breve',
+    guide: 'Os sete conceitos de uma vez: o guia para professores',
+    level: 'Para',
+    minutes: 'Tempo',
+    materials: 'Materiais',
+    curriculum: 'Currículo',
+    checkH: 'Verifique o que você aprendeu',
+    differsH: 'Aqui o jogo é diferente da luz real',
+    nextH: 'Continue',
+    worksheet: 'Atividade para imprimir',
+    play: 'Jogue o capítulo 1 de PRISM no navegador',
   },
 };
 

@@ -17,6 +17,7 @@
  * 본문에 적힌 사실은 전부 코드에서 확인한 것이다. 근거 파일을 각 절에 적어뒀다.
  * 숫자가 바뀌면 `prism` 저장소의 `tools/level-stats.ts`를 다시 돌려 고친다.
  * 2026-12-03: 스페인어·프랑스어를 더했다(요청에 따라). 한국어판 구조를 따랐고, 챕터 이름은 게임 화면의 영어 이름(Reflect 등)에 뜻을 괄호로 붙였다. 그림은 없다.
+ * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. es·fr처럼 챕터 이름은 영어 이름에 뜻을 괄호로 붙였고, 「Perfect」도 영어 그대로 두었다. 소수점은 세 언어 모두 쉼표(2,6), 20만은 200.000으로 적었다.
  */
 
 /** 글이 사는 경로. 언어별 규칙은 랜딩 페이지와 같다(한국어는 루트). */
@@ -822,13 +823,406 @@ for (let state = 0; state < total; state++) {
       ],
     ],
   },
+
+  id: {
+    title: 'Aku tidak menyusun papan teka-teki dengan tangan',
+    desc: 'Level PRISM dibuat secara terbalik, dimulai dari jawabannya. Sebuah papan baru dirilis setelah dibuktikan lewat pencarian menyeluruh bahwa jawabannya tepat satu, dan jumlah ketukan minimum yang ditampilkan adalah nilai minimum sebenarnya, yang dihitung dengan pencarian melebar (BFS).',
+    lead: 'Pekerjaan paling mahal dalam membuat game teka-teki bukanlah menyusun papan, melainkan <strong>memastikan papan itu benar-benar bisa diselesaikan</strong>. Dengan 240 papan, itu bukan skala yang bisa dikerjakan manusia. Jadi aku membalik urutannya.',
+    dateLabel: '22 September 2026',
+    update: 'Tambahan (12 November 2026): versi 1.5 menambahkan bab ketujuh, “Polarize” (polarisasi), berisi 60 papan, sehingga sekarang ada 300 papan. Papan baru juga melewati generator yang sama dan pemeriksaan yang sama. Tulisan di bawah ini adalah catatan saat membuat 240 papan pertama.',
+    body: [
+      ['h2', 'Masalahnya: yang dibuat dengan tangan tidak bisa diverifikasi'],
+      [
+        'p',
+        'PRISM hanya punya satu aturan. Ketuk sebuah kepingan, kepingan itu berputar 90 derajat, dan cahaya langsung menemukan jalur baru. Jika semua kristal disinari tepat dengan warna yang diminta secara bersamaan, papan itu selesai.',
+      ],
+      [
+        'p',
+        'Aturan yang sederhana tidak berarti papannya mudah disusun. Untuk memastikan apakah susunan kepingan “memang bisa diselesaikan”, manusia pada akhirnya harus menyelesaikannya sendiri, dan kalau gagal, tidak ada cara untuk membedakan apakah papan itu <em>sulit</em> atau <em>mustahil</em>. Membuat 240 papan dengan cara itu tidak mungkin.',
+      ],
+
+      ['h2', 'Membalik: mulai dari jawaban'],
+      [
+        'p',
+        'Aku memakai pendekatan standar generator teka-teki rotasi. Alih-alih membuat papan lalu mencari jawabannya, <strong>jawabannya dibuat lebih dulu, lalu diacak.</strong>',
+      ],
+      [
+        'ol',
+        [
+          'Letakkan sumber cahaya dan kepingan, lalu alirkan cahayanya.',
+          'Letakkan kristal berwarna sama <strong>di tempat yang benar-benar dicapai cahaya</strong>. Pada saat itu, keadaan terjawab sudah lengkap secara konstruktif.',
+          'Acak papan dengan memutar kepingan secara terbalik sebanyak jumlah ketukan target.',
+        ],
+      ],
+      [
+        'p',
+        'Dengan cara ini, <strong>level yang tidak bisa diselesaikan tidak mungkin ada</strong>, karena semuanya berangkat dari jawaban. Mengembalikan putaran pengacakan itulah jawabannya.',
+      ],
+
+      ['h2', '“Bisa diselesaikan” saja tidak cukup'],
+      [
+        'p',
+        'Kalau berhenti di sini, akan muncul banyak teka-teki yang buruk, karena ikut tercampur papan yang bisa diselesaikan tetapi <strong>jawabannya lebih dari satu</strong>. Kalau jawabannya dua, logika tidak bisa mempersempit pilihan, dan kamu bisa saja berhasil hanya karena memutar kepingan sembarangan.',
+      ],
+      [
+        'p',
+        'Karena itu, setiap kandidat diperiksa secara menyeluruh. <strong>Semua kombinasi</strong> kepingan yang bisa diputar dicoba, lalu dihitung berapa banyak keadaan selesai. Jika hasilnya tidak tepat 1, kandidat itu dibuang.',
+      ],
+      [
+        'pre',
+        `let total = 1;
+for (let i = 0; i < n; i++) {
+  total *= radix[i];          // kalikan jumlah keadaan putaran tiap kepingan
+  if (total > maxStates) return null;
+}
+for (let state = 0; state < total; state++) {
+  // uraikan state menjadi nilai putaran tiap kepingan, lalu
+  if (tracer.isSolved(scratch)) count++;
+}`,
+      ],
+      [
+        'p',
+        'Jika ruang keadaan melebihi 200.000, penghitungan dihentikan dan <strong>kandidat itu juga dibuang.</strong> Tidak ada yang diloloskan dengan alasan “mungkin jawabannya tunggal”. Papan yang tidak bisa dibuktikan tidak dirilis.',
+      ],
+      [
+        'p',
+        'Pemeriksaan ini punya satu efek samping yang tidak terduga: <strong>kepingan yang menganggur tersaring dengan sendirinya.</strong> Kepingan yang tidak terkena cahaya memberi hasil yang sama bagaimanapun diputar. Akibatnya, keadaan selesai terhitung berlipat sebanyak jumlah putaran kepingan itu, jawabannya menjadi 2 atau lebih, dan papan itu gugur. Semua kepingan putar yang ada di layar pasti terpakai.',
+      ],
+
+      ['h2', 'Jumlah ketukan minimum bukan perkiraan'],
+      [
+        'p',
+        'Setiap level menampilkan jumlah ketukan minimum. Jika kamu menyelesaikannya dalam jumlah itu, kamu mendapat “Perfect” (sempurna). Nilai ini bukan target kira-kira, melainkan <strong>nilai minimum yang sebenarnya</strong>.',
+      ],
+      [
+        'p',
+        'Di sini, jawaban yang tunggal kembali berperan. Jika jawabannya hanya satu, jumlah dari “berapa kali lagi tiap kepingan harus diputar sampai ke jawaban” itulah jumlah ketukan minimum. Karena itu, generator tidak perlu <em>memperkirakan</em> jumlah ketukan minimum, tetapi bisa <strong>menetapkannya</strong>. Cukup tentukan targetnya, lalu putar terbalik sebanyak itu.',
+      ],
+      [
+        'p',
+        'Lalu ketepatan penetapan itu <strong>diperiksa ulang secara independen.</strong> Papan yang sudah diacak diselesaikan dari awal dengan pencarian melebar (BFS), dan jika panjang terpendek yang ditemukan berbeda dari nilai yang ditetapkan, kandidat itu dibuang. Kalau generator punya bug, bug itu tertangkap di sini.',
+      ],
+
+      ['h2', 'Sebagian besar dibuang'],
+      [
+        'p',
+        'Lolos pembuktian tidak ada gunanya kalau papannya tidak seru. Karena itu, ada gerbang kualitas tambahan. Papan yang terlalu mudah, papan yang sudah terjawab sejak awal, papan yang kekurangan kristal, papan yang cahayanya tidak pernah berbelok sekali pun, dan papan yang tidak benar-benar memunculkan fenomena yang ingin diajarkan bab itu (dispersi, warna campuran) semuanya digugurkan.',
+      ],
+      [
+        'p',
+        'Tingkat kelulusannya rendah. Di bab-bab akhir yang kepingannya makin banyak, petak kosong untuk jalur cahaya makin langka, dan penempatan kristal menghabiskan sebagian besar percobaan. <strong>Untuk mengisi 45 papan bab 6, dibutuhkan percobaan dalam skala sejuta kali.</strong> Ini skrip yang dijalankan sekali saat menyiapkan rilis, jadi hasilnya lebih penting daripada waktunya.',
+      ],
+      [
+        'p',
+        'Berapa banyak kandidat yang digugurkan tiap gerbang dihitung dan ditampilkan, karena hanya itulah dasar untuk menyetel pengaturan tiap bab.',
+      ],
+
+      ['h2', 'Dibuktikan ulang pada yang dirilis'],
+      [
+        'p',
+        'Generator yang berjalan dengan benar dan <strong>berkas yang benar-benar dirilis itu benar</strong> adalah dua fakta yang berbeda. Karena itu, pemeriksaan yang sama dijalankan lagi pada data level final. Di setiap commit, tiga hal diperiksa untuk seluruh 240 papan: apakah bisa diselesaikan, apakah papan benar-benar selesai jika diketuk mengikuti jalur yang diberikan solver, dan apakah jawabannya tepat satu.',
+      ],
+      [
+        'p',
+        'Karena tes ini belum ada, pernah terjadi satu insiden. Perbaikan <em>rendering</em> yang memotong berkas cahaya sedikit lebih awal di depan kepingan penyerap membuat titik ujung segmen cahaya menjadi bukan bilangan bulat, padahal gerbang di generator menentukan “apakah cahaya sampai di sini” dari bulat-tidaknya titik ujung itu. Sejak saat itu, semua level yang punya dinding jadi gugur. Meski begitu, semua tes tetap hijau, <strong>karena yang diverifikasi hanya hasil yang sudah di-commit, bukan aturan pembuatannya.</strong>',
+      ],
+      [
+        'p',
+        'Sekarang, sampai-tidaknya cahaya ditentukan bukan dari koordinat titik ujung, melainkan dari <strong>posisi dan arah rambatnya</strong>. Seberapa pendek pun rendering memotong berkas cahaya, hasilnya tidak berubah.',
+      ],
+
+      ['h2', 'Hasilnya'],
+      [
+        'p',
+        '240 papan dalam 6 bab. Rata-rata jumlah ketukan minimum naik secara monoton dari bab ke bab.',
+      ],
+      [
+        'table',
+        [
+          ['Bab', 'Jumlah papan', 'Ketukan minimum', 'Rata-rata'],
+          ['I “Reflect” (pemantulan)', '14', '1–4', '2,6'],
+          ['II “Split” (pemisahan)', '32', '1–6', '3,7'],
+          ['III “Disperse” (dispersi)', '44', '1–8', '5,1'],
+          ['IV “Mix” (pencampuran)', '52', '1–8', '5,7'],
+          ['V “Refine” (penyaringan)', '53', '1–11', '7,2'],
+          ['VI “Converge” (pemusatan)', '45', '2–11', '8,3'],
+        ],
+      ],
+      [
+        'p',
+        'Bagi pemain, semua cerita ini berarti satu hal: <strong>kalau kamu buntu, pasti ada alasannya.</strong> Tidak ada papan yang selesai karena untung-untungan, dan jumlah ketukan yang ditampilkan benar-benar bisa dicapai. Kalau ada papan yang belum bisa kamu selesaikan, itu bukan bug, melainkan logika yang belum terlihat.',
+      ],
+    ],
+  },
+
+  de: {
+    title: 'Ich habe die Rätselfelder nicht von Hand gebaut',
+    desc: 'Die Level von PRISM werden rückwärts aus der Lösung erzeugt. Ein Spielfeld wird erst veröffentlicht, nachdem durch vollständige Suche bewiesen ist, dass es genau eine Lösung hat, und die angezeigte Mindestzahl an Tipps ist das echte Minimum, berechnet mit Breitensuche.',
+    lead: 'Das Teuerste an einem Rätselspiel ist nicht, das Spielfeld zu entwerfen, sondern <strong>zu prüfen, ob dieses Spielfeld wirklich lösbar ist</strong>. Bei 240 Spielfeldern ist das nichts mehr, was ein Mensch schaffen kann. Also habe ich die Reihenfolge umgedreht.',
+    dateLabel: '22. September 2026',
+    update: 'Nachtrag (12. November 2026): Mit Version 1.5 kam ein siebtes Kapitel, „Polarize“ (Polarisation), mit 60 Spielfeldern hinzu, es sind jetzt also 300. Auch die neuen Spielfelder liefen durch denselben Generator und dieselben Prüfungen. Was folgt, ist das Protokoll davon, wie die ersten 240 entstanden sind.',
+    body: [
+      ['h2', 'Das Problem: Was von Hand gebaut ist, lässt sich nicht prüfen'],
+      [
+        'p',
+        'PRISM hat nur eine Regel. Tippst du ein Teil an, dreht es sich um 90 Grad, und das Licht findet sofort einen neuen Weg. Bekommen alle Kristalle gleichzeitig genau die Farbe, die sie verlangen, ist das Spielfeld gelöst.',
+      ],
+      [
+        'p',
+        'Eine einfache Regel heißt nicht, dass sich Spielfelder leicht entwerfen lassen. Um zu prüfen, ob eine Anordnung von Teilen „überhaupt lösbar ist“, muss ein Mensch sie am Ende selbst lösen, und wenn das nicht klappt, gibt es keine Möglichkeit zu unterscheiden, ob das Spielfeld <em>schwer</em> oder <em>unmöglich</em> ist. So lassen sich keine 240 Spielfelder bauen.',
+      ],
+
+      ['h2', 'Umdrehen: bei der Lösung anfangen'],
+      [
+        'p',
+        'Ich habe den üblichen Ansatz für Generatoren von Drehrätseln verwendet. Statt ein Spielfeld zu bauen und dann seine Lösung zu suchen, <strong>wird zuerst die Lösung gebaut und dann durcheinandergebracht.</strong>',
+      ],
+      [
+        'ol',
+        [
+          'Lichtquellen und Teile platzieren und das Licht laufen lassen.',
+          'Einen Kristall in dieser Farbe <strong>genau dort hinsetzen, wo das Licht tatsächlich ankommt</strong>. In diesem Moment ist der gelöste Zustand konstruktionsbedingt fertig.',
+          'Die Teile so oft rückwärts drehen, wie die angestrebte Zahl an Tipps vorgibt, und das Feld damit durcheinanderbringen.',
+        ],
+      ],
+      [
+        'p',
+        'So <strong>kann es kein unlösbares Level geben</strong>, denn alles beginnt bei der Lösung. Die Drehungen des Durcheinanderbringens rückgängig zu machen, ist genau die Lösung.',
+      ],
+
+      ['h2', '„Lösbar“ reicht nicht'],
+      [
+        'p',
+        'Wer hier aufhört, bekommt viele schlechte Rätsel, denn es rutschen Spielfelder durch, die zwar lösbar sind, aber <strong>mehrere Lösungen</strong> haben. Bei zwei Lösungen lässt sich nichts mehr logisch eingrenzen, und man landet auch mal durch planloses Drehen beim Ziel.',
+      ],
+      [
+        'p',
+        'Deshalb wird jeder Kandidat vollständig durchsucht. Es werden <strong>alle Kombinationen</strong> der drehbaren Teile durchprobiert und die gelösten Zustände gezählt. Ist das Ergebnis nicht genau 1, wird der Kandidat verworfen.',
+      ],
+      [
+        'pre',
+        `let total = 1;
+for (let i = 0; i < n; i++) {
+  total *= radix[i];          // multipliziert die Zahl der Drehzustände jedes Teils
+  if (total > maxStates) return null;
+}
+for (let state = 0; state < total; state++) {
+  // zerlegt state in die Drehung jedes Teils und
+  if (tracer.isSolved(scratch)) count++;
+}`,
+      ],
+      [
+        'p',
+        'Übersteigt der Zustandsraum 200.000, wird das Zählen abgebrochen und <strong>auch dieser Kandidat verworfen.</strong> Nichts kommt mit einem „wahrscheinlich eindeutig“ durch. Ein Spielfeld, das nicht bewiesen werden konnte, wird nicht veröffentlicht.',
+      ],
+      [
+        'p',
+        'Diese Prüfung hatte einen Nebeneffekt, mit dem ich nicht gerechnet hatte: <strong>Untätige Teile werden automatisch aussortiert.</strong> Ein Teil, das kein Licht abbekommt, liefert dasselbe Ergebnis, egal wie man es dreht. Dann werden die gelösten Zustände um die Zahl seiner Drehungen vervielfacht, es gibt 2 oder mehr Lösungen, und das Spielfeld fällt durch. Jedes drehbare Teil auf dem Bildschirm wird zwingend gebraucht.',
+      ],
+
+      ['h2', 'Die Mindestzahl an Tipps ist keine Schätzung'],
+      [
+        'p',
+        'Jedes Level zeigt eine Mindestzahl an Tipps an. Löst du es innerhalb dieser Zahl, gibt es „Perfect“ (perfekt). Dieser Wert ist kein grob gesetztes Ziel, sondern <strong>das echte Minimum</strong>.',
+      ],
+      [
+        'p',
+        'Hier arbeitet die Eindeutigkeit der Lösung noch einmal mit. Gibt es nur eine Lösung, ist die Summe aus „wie oft muss jedes Teil noch gedreht werden, bis es in der Lösung steht“ genau die Mindestzahl an Tipps. Deshalb muss der Generator diese Zahl nicht <em>schätzen</em>, sondern kann sie <strong>festlegen</strong>. Man wählt ein Ziel und dreht genau so oft rückwärts.',
+      ],
+      [
+        'p',
+        'Und ob diese Festlegung stimmt, wird <strong>unabhängig noch einmal geprüft.</strong> Das durcheinandergebrachte Spielfeld wird mit Breitensuche von vorn gelöst, und weicht die gefundene kürzeste Länge vom festgelegten Wert ab, wird der Kandidat verworfen. Hat der Generator einen Bug, fällt er hier auf.',
+      ],
+
+      ['h2', 'Die meisten werden verworfen'],
+      [
+        'p',
+        'Den Beweis zu bestehen nützt nichts, wenn das Spielfeld keinen Spaß macht. Deshalb kommen weitere Qualitätsfilter hinzu. Aussortiert werden Spielfelder, die zu leicht sind, die schon gelöst sind, die zu wenige Kristalle haben, in denen das Licht kein einziges Mal abknickt, und in denen das Phänomen, das das Kapitel vermitteln will (Dispersion, Mischfarben), gar nicht auftritt.',
+      ],
+      [
+        'p',
+        'Die Durchlassquote ist niedrig. In den späteren Kapiteln mit mehr Teilen werden freie Felder, durch die das Licht laufen kann, knapp, und das Platzieren der Kristalle verschlingt die meisten Versuche. <strong>Um die 45 Spielfelder von Kapitel 6 zu füllen, braucht es Versuche in der Größenordnung von einer Million.</strong> Es ist ein Skript, das einmal bei der Vorbereitung einer Version läuft, also zählt das Ergebnis mehr als die Zeit.',
+      ],
+      [
+        'p',
+        'Wie viele Kandidaten welcher Filter verworfen hat, wird gezählt und ausgegeben, denn das ist die einzige Grundlage, um die Einstellungen eines Kapitels abzustimmen.',
+      ],
+
+      ['h2', 'Am Veröffentlichten wird erneut bewiesen'],
+      [
+        'p',
+        'Dass der Generator richtig gelaufen ist und dass <strong>die tatsächlich ausgelieferte Datei richtig ist</strong>, sind zwei verschiedene Tatsachen. Deshalb laufen dieselben Prüfungen noch einmal über die endgültigen Leveldaten. Bei jedem Commit werden für alle 240 Spielfelder drei Dinge geprüft: Ist es lösbar, wird es wirklich gelöst, wenn man den Weg des Solvers nachtippt, und gibt es genau eine Lösung?',
+      ],
+      [
+        'p',
+        'Weil dieser Test fehlte, gab es einmal einen Unfall. Eine Verbesserung beim <em>Rendering</em>, die den Lichtstrahl vor absorbierenden Teilen etwas früher enden ließ, machte die Endpunkte der Lichtsegmente zu nicht ganzzahligen Werten, während der Filter des Generators anhand der Ganzzahligkeit des Endpunkts entschied, ob „das Licht hier ankommt“. Von da an fielen alle Level mit Wänden durch. Trotzdem waren alle Tests grün, <strong>weil sie nur die bereits committeten Ergebnisse prüften und nicht die Erzeugungsregeln.</strong>',
+      ],
+      [
+        'p',
+        'Heute wird das Ankommen des Lichts nicht mehr über die Koordinaten des Endpunkts entschieden, sondern über <strong>Position und Ausbreitungsrichtung</strong>. Wie kurz das Rendering den Strahl auch abschneidet, das Ergebnis bleibt gleich.',
+      ],
+
+      ['h2', 'Das Ergebnis'],
+      [
+        'p',
+        '240 Spielfelder in 6 Kapiteln. Die durchschnittliche Mindestzahl an Tipps steigt von Kapitel zu Kapitel monoton an.',
+      ],
+      [
+        'table',
+        [
+          ['Kapitel', 'Spielfelder', 'Mindestzahl an Tipps', 'Durchschnitt'],
+          ['I „Reflect“ (Reflexion)', '14', '1–4', '2,6'],
+          ['II „Split“ (Aufteilung)', '32', '1–6', '3,7'],
+          ['III „Disperse“ (Dispersion)', '44', '1–8', '5,1'],
+          ['IV „Mix“ (Mischung)', '52', '1–8', '5,7'],
+          ['V „Refine“ (Filterung)', '53', '1–11', '7,2'],
+          ['VI „Converge“ (Bündelung)', '45', '2–11', '8,3'],
+        ],
+      ],
+      [
+        'p',
+        'Für Spielende bedeutet das alles nur eins: <strong>Wenn du feststeckst, gibt es immer einen Grund.</strong> Kein Spielfeld löst sich durch Glück, und die angezeigte Zahl an Tipps ist tatsächlich erreichbar. Wenn du ein Spielfeld nicht lösen kannst, ist das kein Bug, sondern eine Logik, die du noch nicht gesehen hast.',
+      ],
+    ],
+  },
+
+  'pt-BR': {
+    title: 'Não montei os tabuleiros do quebra-cabeça à mão',
+    desc: 'Os níveis de PRISM são gerados de trás para frente, a partir da solução. Um tabuleiro só é publicado depois de se provar, por busca exaustiva, que ele tem exatamente uma solução, e o número mínimo de toques exibido é o mínimo real, calculado com busca em largura.',
+    lead: 'A parte mais cara de fazer um jogo de quebra-cabeça não é montar o tabuleiro, e sim <strong>verificar se esse tabuleiro tem mesmo solução</strong>. Com 240 tabuleiros, não é algo que uma pessoa dê conta de fazer. Então inverti a ordem.',
+    dateLabel: '22 de setembro de 2026',
+    update: 'Acréscimo (12 de novembro de 2026): a versão 1.5 trouxe um sétimo capítulo, “Polarize” (polarização), com mais 60 tabuleiros, então agora são 300. Os novos passaram pelo mesmo gerador e pelas mesmas verificações. O que vem abaixo é o registro de como os primeiros 240 foram feitos.',
+    body: [
+      ['h2', 'O problema: o que é feito à mão não pode ser verificado'],
+      [
+        'p',
+        'PRISM tem uma única regra. Ao tocar numa peça, ela gira 90 graus e a luz encontra na hora um novo caminho. Se todos os cristais recebem ao mesmo tempo exatamente a cor que pedem, o tabuleiro está resolvido.',
+      ],
+      [
+        'p',
+        'Uma regra simples não quer dizer que montar tabuleiros seja fácil. Para conferir se um arranjo de peças “tem solução”, uma pessoa acaba tendo que resolvê-lo ela mesma, e, se não conseguir, não há como saber se o tabuleiro é <em>difícil</em> ou <em>impossível</em>. Não dá para fazer 240 tabuleiros assim.',
+      ],
+
+      ['h2', 'Inverter: começar pela solução'],
+      [
+        'p',
+        'Usei a abordagem padrão dos geradores de quebra-cabeças de rotação. Em vez de montar um tabuleiro e procurar sua solução, <strong>primeiro se monta a solução e depois ela é embaralhada.</strong>',
+      ],
+      [
+        'ol',
+        [
+          'Colocam-se as fontes de luz e as peças, e deixa-se a luz correr.',
+          'Coloca-se um cristal daquela cor <strong>onde a luz chega de verdade</strong>. Nesse momento, o estado resolvido fica completo por construção.',
+          'Embaralha-se girando as peças para trás tantas vezes quanto o número de toques desejado.',
+        ],
+      ],
+      [
+        'p',
+        'Assim, <strong>não pode existir um nível sem solução</strong>, porque se partiu da solução. Desfazer os giros do embaralhamento é justamente a solução.',
+      ],
+
+      ['h2', '“Tem solução” não basta'],
+      [
+        'p',
+        'Se você parar aí, vão sair muitos quebra-cabeças ruins, porque entram no meio tabuleiros que têm solução, mas <strong>mais de uma</strong>. Com duas soluções, a lógica não permite eliminar opções, e você acaba acertando de tanto girar peças ao acaso.',
+      ],
+      [
+        'p',
+        'Por isso cada candidato passa por uma verificação exaustiva. Testam-se <strong>todas as combinações</strong> das peças que podem girar e conta-se quantos estados resolvidos existem. Se não for exatamente 1, o candidato é descartado.',
+      ],
+      [
+        'pre',
+        `let total = 1;
+for (let i = 0; i < n; i++) {
+  total *= radix[i];          // multiplica o número de giros possíveis de cada peça
+  if (total > maxStates) return null;
+}
+for (let state = 0; state < total; state++) {
+  // converte state no giro de cada peça e
+  if (tracer.isSolved(scratch)) count++;
+}`,
+      ],
+      [
+        'p',
+        'Se o espaço de estados passar de 200.000, a contagem é abandonada e <strong>esse candidato também é descartado.</strong> Nada passa com um “provavelmente é única”. Um tabuleiro que não pôde ser provado não é publicado.',
+      ],
+      [
+        'p',
+        'Essa verificação teve um efeito colateral que eu não esperava: <strong>ela elimina automaticamente as peças que não fazem nada.</strong> Uma peça que a luz não alcança dá o mesmo resultado, gire como girar. Aí os estados resolvidos se multiplicam pelo número de giros dela, passam a existir 2 soluções ou mais e o tabuleiro é eliminado. Todas as peças giratórias que aparecem na tela são usadas, sem exceção.',
+      ],
+
+      ['h2', 'O número mínimo de toques não é uma estimativa'],
+      [
+        'p',
+        'Cada nível mostra um número mínimo de toques. Se você resolver dentro desse número, ganha “Perfect” (perfeito). Esse valor não é uma meta aproximada, e sim <strong>o mínimo real</strong>.',
+      ],
+      [
+        'p',
+        'Aqui o fato de a solução ser única trabalha de novo. Se só há uma solução, a soma de “quantos giros a mais cada peça precisa para chegar à solução” é exatamente o número mínimo de toques. Por isso o gerador não precisa <em>estimar</em> esse número: ele pode <strong>defini-lo</strong>. Basta escolher uma meta e girar para trás exatamente essa quantidade.',
+      ],
+      [
+        'p',
+        'E depois <strong>se confere de forma independente</strong> se o valor definido está certo. O tabuleiro embaralhado é resolvido do zero com busca em largura e, se o menor comprimento encontrado for diferente do valor definido, o candidato é descartado. Se o gerador tiver um bug, ele aparece aqui.',
+      ],
+
+      ['h2', 'A maioria é descartada'],
+      [
+        'p',
+        'Passar na prova não adianta nada se o tabuleiro não for divertido. Por isso há mais filtros de qualidade. São descartados os tabuleiros fáceis demais, os que já começam resolvidos, os que têm poucos cristais, aqueles em que a luz não muda de direção nem uma vez e aqueles em que o fenômeno que o capítulo quer ensinar (dispersão, mistura de cores) não chega a acontecer.',
+      ],
+      [
+        'p',
+        'A taxa de aprovação é baixa. Nos capítulos finais há mais peças, as casas vazias por onde a luz pode passar ficam raras e posicionar os cristais consome a maior parte das tentativas. <strong>Preencher os 45 tabuleiros do capítulo 6 exige na casa de um milhão de tentativas.</strong> É um script que roda uma vez na preparação de cada versão, então o resultado importa mais que o tempo.',
+      ],
+      [
+        'p',
+        'O gerador conta e exibe quantos candidatos cada filtro descartou, porque essa é a única base para ajustar a configuração de cada capítulo.',
+      ],
+
+      ['h2', 'A prova é refeita sobre o que foi publicado'],
+      [
+        'p',
+        'O gerador ter funcionado direito e <strong>o arquivo que foi publicado estar correto</strong> são dois fatos diferentes. Por isso as mesmas verificações são repetidas sobre os dados finais dos níveis. A cada commit, verificam-se três coisas nos 240 tabuleiros: se tem solução, se tocar seguindo o caminho dado pelo solucionador resolve de verdade, e se a solução é exatamente uma.',
+      ],
+      [
+        'p',
+        'Por falta desse teste, houve um acidente uma vez. Uma melhoria de <em>renderização</em> que cortava o raio um pouco antes das peças que absorvem a luz fez os extremos dos segmentos de luz deixarem de ser números inteiros, e o filtro do gerador decidia “a luz chegou aqui?” com base em o extremo ser inteiro ou não. A partir daí, todos os níveis com paredes passaram a ser descartados. Mesmo assim, todos os testes continuavam verdes, <strong>porque só verificavam os resultados já salvos no commit, e não as regras de geração.</strong>',
+      ],
+      [
+        'p',
+        'Hoje a chegada da luz não é decidida pelas coordenadas do extremo, e sim pela <strong>posição e pela direção de propagação</strong>. Não importa mais o quanto a renderização encurte o raio.',
+      ],
+
+      ['h2', 'O resultado'],
+      [
+        'p',
+        '240 tabuleiros em 6 capítulos. O número mínimo de toques médio cresce de forma monótona de um capítulo para o outro.',
+      ],
+      [
+        'table',
+        [
+          ['Capítulo', 'Tabuleiros', 'Mínimo de toques', 'Média'],
+          ['I “Reflect” (reflexão)', '14', '1–4', '2,6'],
+          ['II “Split” (divisão)', '32', '1–6', '3,7'],
+          ['III “Disperse” (dispersão)', '44', '1–8', '5,1'],
+          ['IV “Mix” (mistura)', '52', '1–8', '5,7'],
+          ['V “Refine” (filtragem)', '53', '1–11', '7,2'],
+          ['VI “Converge” (convergência)', '45', '2–11', '8,3'],
+        ],
+      ],
+      [
+        'p',
+        'Para quem joga, tudo isso significa uma coisa só: <strong>se você travar, sempre há um motivo.</strong> Nenhum tabuleiro se resolve por sorte, e o número de toques exibido pode mesmo ser alcançado. Se existe um tabuleiro que você não consegue resolver, não é um bug, e sim uma lógica que você ainda não enxergou.',
+      ],
+    ],
+  },
 };
 
 export default {
   slug: SLUG,
   date: DATE,
   updated: UPDATED,
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   type: 'TechArticle',
   sources: SOURCES,
   text: TEXT,

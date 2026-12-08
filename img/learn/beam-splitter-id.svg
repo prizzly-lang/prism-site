@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-labelledby="t d" xml:lang="id">
+  <title id="t">Cermin setengah tembus (beam splitter) membagi satu berkas cahaya menjadi dua</title>
+  <desc id="d">Seberkas cahaya datang dari kiri dan mengenai cermin setengah tembus yang dipasang miring 45 derajat. Sebagian cahaya menembusnya lurus dan terus ke kanan; sebagian lagi dipantulkan dan berbelok ke atas. Kedua berkas yang keluar digambar lebih tipis daripada berkas yang datang.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+    <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#f4f0e8"/>
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif">
+<line x1="30" y1="170" x2="320" y2="170" stroke="#e0a800" stroke-width="9" stroke-linecap="round"/><line x1="30" y1="170" x2="189.5" y2="170" stroke="none" marker-end="url(#mid)"/>
+    <line x1="320" y1="170" x2="610" y2="170" stroke="#e0a800" stroke-width="5" stroke-linecap="round"/><line x1="320" y1="170" x2="479.5" y2="170" stroke="none" marker-end="url(#mid)"/>
+    <line x1="320" y1="170" x2="320" y2="24" stroke="#e0a800" stroke-width="5" stroke-linecap="round"/><line x1="320" y1="170" x2="320" y2="89.69999999999999" stroke="none" marker-end="url(#mid)"/>
+    <line x1="272" y1="218" x2="368" y2="122" stroke="#7fa6b5" stroke-width="10" stroke-opacity="0.75" stroke-linecap="round"/>
+    <line x1="272" y1="218" x2="368" y2="122" stroke="#1d1d1b" stroke-width="1.5"/>
+    <text x="40" y="152" font-size="18" text-anchor="start" fill="#1d1d1b">cahaya datang</text>
+    <text x="604" y="136" font-size="18" text-anchor="end" fill="#1d1d1b"><tspan x="604" dy="0">cahaya tembus</tspan><tspan x="604" dy="22.5">(sebagian)</tspan></text>
+    <text x="334" y="44" font-size="18" text-anchor="start" fill="#1d1d1b">cahaya dipantulkan (sebagian)</text>
+    <text x="354" y="242" font-size="18" text-anchor="start" fill="#1d1d1b">cermin setengah tembus</text>
+  </g>
+</svg>

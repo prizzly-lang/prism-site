@@ -33,6 +33,7 @@
  * - 2026-12-03: 일본어·중국어(간체)를 더했다. 분량·구성은 ko와 같다(절·단계·문단·그림·확인 문제·다른 점 하나씩 대응). 「오늘의 빛 퍼즐」 링크는 /ja/daily/·/zh-Hans/daily/로.
  *   교육과정은 ko처럼 「직접 다루는 단원은 확인하지 못함, 발전(拓展)」으로 쓰고 일본 中1「光と音」·중국 八年级「光的色散」을 바탕으로만 들었다.
  * - 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 스페인 LOMLOE(초등 3주기 흰빛의 분해, ESO 물리화학의 빛)와 프랑스 seconde 「Ondes et signaux」(분산, 방출 스펙트럼)에 「이어진다」 수준으로 잇고 심화 활동이라고 밝혔다. 게임이 두 언어를 지원하지 않아 원리 카드는 영어판(en-ch6.webp)을 쓰고, 원리 그림은 spectrum-es/fr.svg다.
+ * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 교육과정은 es·fr처럼 「직접 다루는 기준은 확인하지 못함, 심화」로 쓰고 인도네시아 Kurikulum Merdeka(IPA SD fase C·SMP fase D), 독일 Lehrplan(Sachunterricht·Sekundarstufe I 광학, 주마다 다름), 브라질 BNCC(Ciências 초·중)에 「이어진다」 수준으로만 이었다. BNCC 번호는 쓰지 않았다. 원리 카드는 영어판(en-ch6.webp), 원리 그림은 spectrum-id/de/pt-BR.svg. 형광등은 id 「lampu neon」(인도네시아 일상어), de 「Leuchtstoffröhre」, pt-BR 「lâmpada fluorescente」.
  */
 export default {
   slug: 'spectroscopy',
@@ -40,7 +41,7 @@ export default {
   chapter: 6,
   date: '2026-11-30',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   worksheet: null,
   text: {
     ko: {
@@ -477,6 +478,225 @@ export default {
         'Le prisme du jeu ne sépare la lumière qu’en trois faisceaux : rouge, vert et bleu. Un vrai spectre est une bande d’innombrables couleurs qui se suivent.',
         'Dans le jeu, une couleur est seulement présente ou absente ; rien ne mesure son intensité. Un vrai spectroscope mesure l’intensité de chaque couleur et la trace sur un graphique.',
         'Un vrai spectroscope commence par rétrécir la lumière avec une fente fine. Dans le jeu, la source donne dès le départ un seul faisceau fin.',
+      ],
+    },
+
+    id: {
+      title: 'Spektroskopi',
+      seoTitle: 'Apa itu spektroskopi: cara cahaya mengungkap bahan penyusun bintang | PRISM',
+      subtitle: 'PRISM, bab 6 “Convergence” (konvergensi)',
+      desc: 'Bintang terlalu jauh untuk dikunjungi, jadi bagaimana kita tahu bintang terbuat dari apa? Pelajari spektroskopi, cara memisahkan cahaya menurut warnanya, lewat percobaan potongan CD, sidik jari unsur, helium yang lebih dulu ditemukan di Matahari, dan bab 6 gim teka-teki cahaya PRISM.',
+      definition: 'Spektroskopi adalah cara memisahkan cahaya menurut panjang gelombang (warna) untuk melihat warna apa saja yang ada di dalamnya dan seberapa banyak. Setiap unsur memancarkan atau menyerap warnanya sendiri, jadi dengan memisahkan cahaya bintang kita bisa tahu unsur apa yang ada di lapisan luar bintang itu.',
+      level: 'Kelas 5–6 SD sampai SMP',
+      minutes: '15 menit',
+      materials: 'Satu CD atau DVD bekas (potongan yang sudah dipotong orang dewasa sebelumnya), kertas hitam, gunting, selotip, beberapa lampu yang berbeda (bohlam pijar atau lampu LED, dan lampu neon), dan ruangan yang gelap.',
+      curriculum: 'Kami belum memastikan adanya capaian pembelajaran dalam Kurikulum Merdeka yang membahas topik ini secara langsung, jadi kamu bisa memakai halaman ini sebagai kegiatan pengayaan. Halaman ini berkaitan dengan materi cahaya di IPA SD fase C (kelas 5–6), termasuk penguraian cahaya putih, dan di IPA SMP fase D. Akan membantu jika kamu lebih dulu membaca halaman dispersi cahaya dan filter warna.',
+      body: [
+        ['h2', 'Percobaan kecil'],
+        ['p', 'Permukaan CD yang berkilau, tempat data direkam, memiliki alur yang sangat rapat sehingga mengirim cahaya setiap warna ke arah yang berbeda. Kamu bisa memakainya sebagai pengganti prisma untuk memisahkan cahaya menurut warnanya. Yang kamu perlukan hanya sepotong CD dan beberapa lampu.'],
+        ['ol', [
+          'Hadapkan permukaan rekam (sisi yang berkilau) potongan CD ke arah lampu, lalu miringkan perlahan di dekat mata. Pada sudut tertentu, pita pelangi bisa terlihat. Jika pita tidak terlihat, putar potongan itu dan ubah sudutnya.',
+          'Dekatkan tepi lurus dua lembar kertas hitam dengan jarak sekitar 1 milimeter untuk membuat celah sempit, lalu tutupi lampu sehingga cahaya hanya keluar lewat celah itu. Jika arah celah disejajarkan dengan arah alur CD (garis-garis melingkar), pita warna terlihat tajam dan tidak kabur.',
+          'Bandingkan bohlam pijar atau lampu LED dengan lampu neon secara bergantian. Bohlam pijar dan LED putih seharusnya terlihat sebagai pita warna yang hampir menyambung; pada lampu neon, perhatikan apakah ada garis terang yang terpisah-pisah di atas pita. Gambarlah perbedaan pita dari setiap lampu.',
+        ]],
+        ['note', '<strong>Keselamatan</strong>: jangan melihat Matahari lewat CD, karena matamu bisa rusak. Jangan juga menatap lampu terang terlalu lama; lihat sebentar-sebentar saja. Jangan memakai penunjuk laser. CD harus dipotong oleh orang dewasa, dengan ditutupi kain agar serpihannya tidak terpental. Tepi potongan CD tajam, jadi peganglah dengan hati-hati. Hati-hati juga saat menggunting kertas. Tergantung bentuk lampu di ruangan, efeknya mungkin sulit terlihat; jika tidak terlihat, ubah sudut dan jaraknya.'],
+
+        ['h2', 'Apa yang terjadi?'],
+        ['p', 'Cahaya putih adalah campuran berbagai warna, dan alat seperti prisma atau CD memisahkan warna-warna itu (seperti yang kamu lihat di <a href="/id/learn/dispersion/">dispersi cahaya</a>). Deretan warna yang dipisahkan seperti ini disebut <strong>spektrum</strong>, dan mengamati spektrum disebut spektroskopi.'],
+        ['p', 'Cahaya dari benda padat yang sangat panas, seperti filamen bohlam pijar, keluar sebagai pita tempat semua warna menyambung tanpa putus. Tetapi cahaya yang dipancarkan gas yang dirangsang listrik berbeda. Unsur dalam gas hanya memancarkan <strong>warna-warna tertentu miliknya sendiri</strong>, sehingga di spektrum muncul garis-garis terang. Letak garis itu berbeda untuk setiap unsur, seperti sidik jari. Pada lampu neon, zat berpendar di bagian dalamnya memancarkan cahaya dengan banyak warna, sehingga garis-garis uap raksa terlihat di atas pita yang menyambung. Karena itu, dengan melihat letak garis suatu cahaya, kita bisa tahu unsur apa yang memancarkannya.'],
+        ['img', {
+          src: '/img/learn/spectrum-id.svg',
+          alt: 'Gambar: Pita atas adalah spektrum kontinu cahaya putih: warnanya bersambung tanpa putus dari ungu, sekitar 400 nm, sampai merah, sekitar 700 nm. Pita bawah adalah cahaya dari gas hidrogen: di atas latar hitam hanya ada garis terang pada 410, 434, 486, dan 656 nm. Setiap unsur punya letak garisnya sendiri, seperti sidik jari.',
+          w: 640,
+          h: 320,
+        }],
+        ['h3', 'Bagaimana kita tahu isi sebuah bintang?'],
+        ['p', 'Sebaliknya, unsur juga bisa <strong>menyerap</strong> cahaya dengan warna yang sama dengan warna yang dipancarkannya. Jika cahaya yang menyambung melewati gas yang lebih dingin, warna-warna yang diserap unsur dalam gas itu hilang dan tampak sebagai garis gelap. Jika cahaya Matahari dipisahkan, muncul banyak garis gelap: itulah jejak warna yang diserap unsur-unsur di atmosfer luar Matahari.'],
+        ['p', 'Dengan cara ini kita bisa tahu bintang terbuat dari apa tanpa pergi ke sana. Helium dikenal pada tahun 1868, saat gerhana, sebagai garis kuning yang asing di spektrum Matahari, lebih dulu daripada di Bumi, sehingga namanya diambil dari “helios”, kata Yunani untuk Matahari. Helium baru ditemukan di Bumi pada tahun 1895.'],
+
+        ['h2', 'Di mana spektroskopi dipakai?'],
+        ['ul', [
+          '<strong>Astronomi</strong>: cahaya bintang dan galaksi yang jauh dipisahkan untuk mengetahui komposisi dan suhunya.',
+          '<strong>Ilmu forensik dan pengujian bahan</strong>: zat dalam jumlah sangat sedikit pun bisa dikenali dari warna cahaya yang dipancarkan atau diserapnya.',
+          '<strong>Kembang api</strong>: warna kembang api berasal dari warna yang dipancarkan unsur-unsur yang dimasukkan ke dalamnya.',
+        ]],
+
+        ['h2', 'Satu adegan dalam gim'],
+        ['p', 'Bab 6 PRISM, gim teka-teki cahaya buatan A Driven, berjudul “Convergence” (konvergensi) dan <strong>tidak punya kepingan baru</strong>: bab ini menggabungkan kepingan-kepingan yang sudah kamu pelajari. Dalam adegan kartu prinsip, cahaya putih melewati prisma dan terpisah menjadi merah, hijau, dan biru, lalu cermin diputar sehingga hanya cahaya hijau yang sampai ke kristal hijau.'],
+        ['img', {
+          src: '/img/optics/en-ch6.webp',
+          alt: 'Kartu prinsip bab 6 PRISM, “Convergence” (dalam bahasa Inggris, seperti di dalam gim). Di papan kiri, sebelum diketuk, cahaya putih dari sumber cahaya melewati prisma dan terpisah menjadi tiga berkas, merah, hijau, dan biru; berkas hijau mengenai cermin, dibelokkan ke atas, dan menjauh dari kristal hijau. Di papan kanan, setelah diketuk, cermin sudah berputar sehingga berkas hijau dibelokkan ke bawah dan kristal hijau menyala. Di bawahnya ada penjelasan tentang alat optik sungguhan dan aturan gim.',
+          w: 680,
+          h: 1188,
+        }],
+        ['p', 'Spektroskop sungguhan menyempitkan cahaya, memisahkan warna dengan prisma, dan mengukur kekuatan setiap warna. Satu-satunya bagian yang mirip di dalam gim adalah langkah memisahkan warna dengan prisma. Di papan bab 6, kamu memisahkan warna dengan <a href="/id/learn/dispersion/">prisma</a>, membagi berkas cahaya dengan <a href="/id/learn/beam-splitter/">cermin setengah tembus</a>, dan menyaring warna yang tidak diperlukan dengan <a href="/id/learn/color-filters/">filter</a> agar setiap kristal hanya menerima warna yang dibutuhkannya. Tingkat “sulit” di <a href="/id/daily/">teka-teki cahaya hari ini</a> bergiliran antara bab 5, 6, dan 7, jadi papan bab 6 muncul setiap beberapa hari. Di kelas, sebelum mengetuk apa pun, minta murid menjawab dulu: “Di papan ini, warna apa yang harus dikirim, dan ke mana?”'],
+        ['note', 'Gim ini tidak melakukan analisis spektrum. Tidak ada garis gelap dan tidak ada pencarian unsur. Gim ini adalah teka-teki mencari jalan bagi berkas cahaya dengan prisma, cermin, dan filter.'],
+      ],
+      check: [
+        {
+          q: 'Jika cahaya bohlam pijar dan cahaya lampu neon diamati dengan spektroskopi, apa beda spektrumnya?',
+          a: 'Cahaya bohlam pijar terlihat sebagai pita tempat semua warna menyambung tanpa putus. Lampu neon menunjukkan garis-garis terang dengan warna tertentu yang terpisah-pisah di atas pita yang menyambung. Garis-garis itu adalah cahaya yang dipancarkan uap raksa di dalamnya.',
+        },
+        {
+          q: 'Mengapa letak garis di spektrum bisa menunjukkan unsur apa yang ada?',
+          a: 'Karena setiap unsur memancarkan atau menyerap warna cahaya tertentu yang berbeda dari unsur lain, sehingga letak garisnya berbeda untuk setiap unsur, seperti sidik jari.',
+        },
+        {
+          q: 'Pada kartu prinsip bab 6 PRISM, apa yang diperlukan untuk menyalakan kristal hijau?',
+          a: 'Cahaya putih harus dipisahkan dulu dengan prisma, lalu cermin diputar agar berkas hijau mengenai kristal hijau.',
+        },
+      ],
+      differs: [
+        'Di dalam gim tidak ada alat yang membaca spektrum untuk mengenali unsur. Garis gelap maupun garis terang juga tidak muncul.',
+        'Prisma di dalam gim hanya memisahkan cahaya menjadi tiga berkas: merah, hijau, dan biru. Spektrum sungguhan adalah pita berisi warna yang tak terhitung banyaknya dan saling menyambung.',
+        'Di dalam gim, warna hanya menyala atau padam; tidak ada yang mengukur kekuatannya. Spektroskop sungguhan mengukur kekuatan setiap warna dan menggambarkannya dalam grafik.',
+        'Spektroskop sungguhan lebih dulu menyempitkan cahaya dengan celah tipis. Di dalam gim, sumber cahaya sejak awal sudah memancarkan satu berkas tipis.',
+      ],
+    },
+
+    de: {
+      title: 'Spektroskopie',
+      seoTitle: 'Was ist Spektroskopie? Wie Licht verrät, woraus Sterne bestehen | PRISM',
+      subtitle: 'PRISM, Kapitel 6 „Convergence“ (Konvergenz)',
+      desc: 'Sterne sind viel zu weit weg, um sie zu besuchen. Woher wissen wir also, woraus sie bestehen? Entdecke die Spektroskopie, die Licht nach Farben zerlegt, mit einem Versuch mit einem CD-Stück, dem Fingerabdruck der Elemente, dem zuerst in der Sonne entdeckten Helium und Kapitel 6 des Lichträtsels PRISM.',
+      definition: 'Spektroskopie ist ein Verfahren, bei dem man Licht nach Wellenlängen (Farben) zerlegt, um zu sehen, welche Farben es enthält und wie viel davon. Jedes Element sendet eigene Farben aus oder absorbiert sie, deshalb kann man am zerlegten Sternenlicht erkennen, welche Elemente es in den äußeren Schichten eines Sterns gibt.',
+      level: 'Klasse 5 bis 9',
+      minutes: '15 Minuten',
+      materials: 'Eine CD oder DVD, die nicht mehr gebraucht wird (ein Stück, das ein Erwachsener vorher abgeschnitten hat), schwarzes Papier, eine Schere, Klebeband, verschiedene Lampen (eine Glühlampe oder LED-Lampe und eine Leuchtstoffröhre) und ein dunkler Raum.',
+      curriculum: 'Wir haben in den Lehrplänen keine Stelle gefunden, die dieses Thema direkt behandelt, deshalb kannst du diese Seite als Vertiefung nutzen. Sie steht in Verbindung mit dem Thema Licht im Sachunterricht der Grundschule und mit der Optik im Physikunterricht der Sekundarstufe I, etwa der Zerlegung von weißem Licht. Die genauen Inhalte unterscheiden sich je nach Bundesland. Es hilft, vorher die Seiten zur Dispersion des Lichts und zu Farbfiltern zu lesen.',
+      body: [
+        ['h2', 'Ein kleiner Versuch'],
+        ['p', 'Die glänzende Seite einer CD, auf der die Daten gespeichert sind, hat extrem feine Rillen, die Licht jeder Farbe in eine andere Richtung schicken. Du kannst sie statt eines Prismas benutzen, um Licht nach Farben zu zerlegen. Du brauchst nur ein Stück CD und ein paar Lampen.'],
+        ['ol', [
+          'Richte die beschriebene (glänzende) Seite des CD-Stücks zu einer Lampe und kippe es langsam nahe am Auge. In einem bestimmten Winkel kann ein Regenbogenstreifen erscheinen. Wenn du keinen siehst, dreh das Stück und ändere den Winkel.',
+          'Halte die geraden Kanten von zwei Blättern schwarzem Papier etwa 1 Millimeter auseinander, sodass ein schmaler Spalt entsteht, und decke die Lampe so ab, dass Licht nur durch den Spalt kommt. Wenn du den Spalt in dieselbe Richtung wie die Rillen der CD (die kreisförmigen Linien) drehst, wird der Farbstreifen scharf statt verschwommen.',
+          'Vergleiche nacheinander eine Glühlampe oder LED-Lampe mit einer Leuchtstoffröhre. Die Glühlampe und die weiße LED sollten einen fast durchgehenden Farbstreifen zeigen; bei der Leuchtstoffröhre achte darauf, ob auf dem Streifen einzelne helle Linien mit Abstand zu sehen sind. Zeichne, wie sich der Streifen von Lampe zu Lampe unterscheidet.',
+        ]],
+        ['note', '<strong>Sicherheit</strong>: Schau niemals durch die CD in die Sonne, das kann deine Augen schädigen. Starre auch helle Lampen nicht lange an, sondern schau nur kurz hin. Benutze keinen Laserpointer. Ein Erwachsener schneidet die CD für dich und deckt sie dabei mit einem Tuch ab, damit keine Splitter herumfliegen. Die Kanten des Stücks sind scharf, also geh vorsichtig damit um. Sei auch beim Schneiden des Papiers mit der Schere vorsichtig. Je nach Form der Lampen im Raum ist der Effekt vielleicht schwer zu sehen; ändere dann Winkel und Abstand.'],
+
+        ['h2', 'Was ist passiert?'],
+        ['p', 'Weißes Licht ist eine Mischung aus Farben, und Dinge wie ein Prisma oder eine CD trennen diese Farben (wie du bei der <a href="/de/learn/dispersion/">Dispersion des Lichts</a> gesehen hast). Das so entstandene Farbband heißt <strong>Spektrum</strong>, und das Untersuchen von Spektren ist die Spektroskopie.'],
+        ['p', 'Das Licht eines sehr heißen festen Körpers, etwa des Glühfadens einer Glühlampe, bildet ein Band, in dem alle Farben ohne Unterbrechung ineinander übergehen. Das Licht eines Gases, das durch Strom angeregt wird, ist aber anders. Die Elemente eines Gases senden nur <strong>ihre eigenen, immer gleichen Farben</strong> aus, deshalb erscheinen im Spektrum helle Linien. Diese Linien liegen bei jedem Element an anderen Stellen, wie ein Fingerabdruck. In einer Leuchtstoffröhre sendet der Leuchtstoff auf der Innenseite Licht in vielen Farben aus, deshalb liegen die Linien des Quecksilberdampfs auf einem durchgehenden Band. Darum kann man an der Lage der Linien eines Lichts erkennen, welches Element es aussendet.'],
+        ['img', {
+          src: '/img/learn/spectrum-de.svg',
+          alt: 'Abbildung: Das obere Band ist das kontinuierliche Spektrum von weißem Licht: Es reicht ohne Lücke von Violett bei etwa 400 nm bis Rot bei etwa 700 nm. Das untere Band ist Licht von Wasserstoffgas: Auf schwarzem Grund gibt es nur bei 410, 434, 486 und 656 nm helle Linien. Jedes Element hat seine Linien an eigenen Stellen, wie ein Fingerabdruck.',
+          w: 640,
+          h: 320,
+        }],
+        ['h3', 'Woher wissen wir, was in einem Stern steckt?'],
+        ['p', 'Umgekehrt kann ein Element Licht derselben Farben, die es aussendet, auch <strong>verschlucken</strong> (absorbieren). Wenn durchgehendes Licht durch ein kühleres Gas geht, fehlen genau die Farben, die die Elemente dieses Gases absorbiert haben, und erscheinen als dunkle Linien. Zerlegt man das Sonnenlicht, sieht man viele dunkle Linien: Es sind die Spuren der Farben, die Elemente in der äußeren Atmosphäre der Sonne absorbiert haben.'],
+        ['p', 'Mit dieser Methode können wir herausfinden, woraus ein Stern besteht, ohne hinzufliegen. Helium wurde 1868 bei einer Sonnenfinsternis als unbekannte gelbe Linie im Spektrum der Sonne entdeckt, noch bevor man es auf der Erde kannte, und bekam deshalb seinen Namen von „helios“, dem griechischen Wort für Sonne. Auf der Erde fand man es erst 1895.'],
+
+        ['h2', 'Wo wird Spektroskopie eingesetzt?'],
+        ['ul', [
+          '<strong>Astronomie</strong>: Man zerlegt das Licht von Sternen und fernen Galaxien, um ihre Zusammensetzung und Temperatur herauszufinden.',
+          '<strong>Kriminaltechnik und Materialprüfung</strong>: Selbst eine winzige Menge eines Stoffes lässt sich an den Farben des Lichts erkennen, die er aussendet oder absorbiert.',
+          '<strong>Feuerwerk</strong>: Die Farben des Feuerwerks kommen von den Farben, die die hineingemischten Elemente aussenden.',
+        ]],
+
+        ['h2', 'Eine Szene aus dem Spiel'],
+        ['p', 'Kapitel 6 von PRISM, dem Lichträtsel von A Driven, heißt „Convergence“ (Konvergenz) und hat <strong>keine neuen Teile</strong>: Es verbindet die Teile, die du bisher kennengelernt hast. In der Szene auf der Prinzipkarte geht weißes Licht durch ein Prisma und teilt sich in Rot, Grün und Blau, und durch Drehen eines Spiegels kommt nur das grüne Licht zum grünen Kristall.'],
+        ['img', {
+          src: '/img/optics/en-ch6.webp',
+          alt: 'Prinzipkarte zu Kapitel 6 von PRISM, „Convergence“ (auf Englisch, wie im Spiel). Auf dem linken Spielfeld, vor dem Tippen, geht das weiße Licht der Lichtquelle durch ein Prisma und teilt sich in drei Strahlen, Rot, Grün und Blau; der grüne Strahl trifft auf einen Spiegel, wird nach oben abgelenkt und läuft vom grünen Kristall weg. Auf dem rechten Spielfeld, nach dem Tippen, hat sich der Spiegel gedreht: Der grüne Strahl wird nach unten abgelenkt, und der grüne Kristall leuchtet auf. Darunter stehen eine Erklärung zu echten optischen Instrumenten und die Spielregel.',
+          w: 680,
+          h: 1188,
+        }],
+        ['p', 'Ein echtes Spektroskop engt das Licht ein, trennt die Farben mit einem Prisma und misst, wie stark jede Farbe ist. Das Einzige, was im Spiel daran erinnert, ist der Schritt, in dem ein Prisma die Farben trennt. Auf den Spielfeldern von Kapitel 6 trennst du Farben mit einem <a href="/de/learn/dispersion/">Prisma</a>, teilst Strahlen mit einem <a href="/de/learn/beam-splitter/">halbdurchlässigen Spiegel</a> und filterst mit <a href="/de/learn/color-filters/">Farbfiltern</a> überflüssige Farben heraus, damit jeder Kristall nur die Farben bekommt, die er braucht. Die Stufe „schwer“ im <a href="/de/daily/">Lichträtsel des Tages</a> wechselt reihum zwischen den Kapiteln 5, 6 und 7, deshalb kommt alle paar Tage ein Spielfeld aus Kapitel 6. Lass im Unterricht vor dem ersten Tippen erst sagen: „Welche Farbe muss auf diesem Spielfeld wohin?“'],
+        ['note', 'Das Spiel macht keine Spektralanalyse. Es gibt keine dunklen Linien und keine Suche nach Elementen. Es ist ein Rätsel, bei dem du mit Prismen, Spiegeln und Filtern Wege für Lichtstrahlen findest.'],
+      ],
+      check: [
+        {
+          q: 'Wenn du das Licht einer Glühlampe und das einer Leuchtstoffröhre spektroskopisch zerlegst, wie unterscheiden sich ihre Spektren?',
+          a: 'Das Licht der Glühlampe bildet ein Band, in dem alle Farben ohne Unterbrechung ineinander übergehen. Die Leuchtstoffröhre zeigt auf einem durchgehenden Band helle Linien bestimmter Farben mit Abstand voneinander. Diese Linien sind das Licht des Quecksilberdampfs in ihrem Inneren.',
+        },
+        {
+          q: 'Warum kann man an der Lage der Linien in einem Spektrum erkennen, um welches Element es sich handelt?',
+          a: 'Weil jedes Element bestimmte Farben des Lichts aussendet oder absorbiert, die sich von denen anderer Elemente unterscheiden. Deshalb liegen die Linien bei jedem Element an anderen Stellen, wie ein Fingerabdruck.',
+        },
+        {
+          q: 'Was war auf der Prinzipkarte zu Kapitel 6 von PRISM nötig, um den grünen Kristall zum Leuchten zu bringen?',
+          a: 'Das weiße Licht musste zuerst mit dem Prisma zerlegt werden, dann musste der Spiegel gedreht werden, damit der grüne Strahl den grünen Kristall trifft.',
+        },
+      ],
+      differs: [
+        'Im Spiel gibt es kein Gerät, das ein Spektrum liest, um ein Element zu erkennen. Es erscheinen auch keine dunklen oder hellen Linien.',
+        'Das Prisma im Spiel teilt das Licht nur in drei Strahlen: Rot, Grün und Blau. Ein echtes Spektrum ist ein Band aus unzähligen Farben, die ineinander übergehen.',
+        'Im Spiel sind Farben nur an oder aus; nichts misst, wie stark sie sind. Ein echtes Spektroskop misst die Stärke jeder Farbe und stellt sie in einem Diagramm dar.',
+        'Ein echtes Spektroskop engt das Licht zuerst mit einem schmalen Spalt ein. Im Spiel gibt die Lichtquelle von Anfang an einen einzigen dünnen Strahl ab.',
+      ],
+    },
+
+    'pt-BR': {
+      title: 'Espectroscopia',
+      seoTitle: 'O que é espectroscopia: como a luz revela do que as estrelas são feitas | PRISM',
+      subtitle: 'PRISM, capítulo 6 “Convergence” (convergência)',
+      desc: 'As estrelas estão longe demais para visitarmos, então como sabemos do que elas são feitas? Descubra a espectroscopia, que separa a luz por cores, com um experimento com um pedaço de CD, a impressão digital dos elementos, o hélio descoberto primeiro no Sol e o capítulo 6 do quebra-cabeça de luz PRISM.',
+      definition: 'A espectroscopia é uma forma de separar a luz por comprimentos de onda (cores) para ver quais cores ela contém e em que quantidade. Cada elemento emite ou absorve suas próprias cores, então, separando a luz de uma estrela, podemos saber quais elementos existem nas suas camadas externas.',
+      level: 'Do 5º ao 9º ano do Ensino Fundamental',
+      minutes: '15 minutos',
+      materials: 'Um CD ou DVD que não sirva mais (um pedaço que um adulto tenha cortado antes), papel preto, tesoura, fita adesiva, várias lâmpadas diferentes (uma lâmpada incandescente ou de LED e uma fluorescente) e um cômodo escuro.',
+      curriculum: 'Não confirmamos nenhuma habilidade da BNCC que trate deste tema diretamente, então você pode usar esta página como atividade de aprofundamento. Ela se relaciona com o estudo da luz em Ciências nos anos iniciais e nos anos finais do Ensino Fundamental, incluindo a decomposição da luz branca. Ajuda ler antes as páginas sobre dispersão da luz e filtros de cor.',
+      body: [
+        ['h2', 'Um pequeno experimento'],
+        ['p', 'A face brilhante de um CD, onde ficam gravados os dados, tem sulcos finíssimos que mandam a luz de cada cor numa direção diferente. Você pode usá-la no lugar de um prisma para separar a luz por cores. Basta um pedaço de CD e algumas lâmpadas.'],
+        ['ol', [
+          'Vire a face gravada (o lado brilhante) do pedaço de CD para uma lâmpada e incline-o devagar perto do olho. Em certo ângulo, pode aparecer uma faixa de arco-íris. Se você não a vir, gire o pedaço e mude o ângulo.',
+          'Aproxime as bordas retas de duas folhas de papel preto deixando uma distância de mais ou menos 1 milímetro para formar uma fenda estreita, e cubra a lâmpada de modo que a luz só saia pela fenda. Se você alinhar a fenda na mesma direção dos sulcos do CD (as linhas circulares), a faixa de cores fica nítida em vez de borrada.',
+          'Compare uma lâmpada incandescente ou de LED com uma fluorescente. A incandescente e a de LED branca devem aparecer como uma faixa de cores quase contínua; na fluorescente, procure linhas brilhantes separadas em cima da faixa. Desenhe como a faixa de cada lâmpada é diferente.',
+        ]],
+        ['note', '<strong>Segurança</strong>: nunca olhe para o Sol através do CD; você pode machucar os olhos. Também não fique olhando fixamente para uma lâmpada forte por muito tempo: olhe só por um instante. Não use apontador laser. O CD deve ser cortado por um adulto, coberto com um pano para que não voem pedaços. As bordas do pedaço cortam, então manuseie com cuidado. Tenha cuidado também ao recortar o papel com a tesoura. Dependendo do formato das lâmpadas do cômodo, pode ser difícil ver o efeito; se não der para ver, mude o ângulo e a distância.'],
+
+        ['h2', 'O que aconteceu?'],
+        ['p', 'A luz branca é uma mistura de cores, e objetos como um prisma ou um CD separam essas cores (como você viu em <a href="/pt-BR/learn/dispersion/">dispersão da luz</a>). A faixa de cores que se obtém assim se chama <strong>espectro</strong>, e estudar os espectros é a espectroscopia.'],
+        ['p', 'A luz de um sólido muito quente, como o filamento de uma lâmpada incandescente, sai como uma faixa em que todas as cores vêm em sequência, sem interrupção. Mas a luz emitida por um gás excitado pela eletricidade é diferente. Os elementos de um gás só emitem <strong>suas próprias cores, sempre as mesmas</strong>, então aparecem linhas brilhantes no espectro. As linhas ficam em lugares diferentes para cada elemento, como uma impressão digital. Numa lâmpada fluorescente, a substância fluorescente do interior emite luz de muitas cores, de modo que as linhas do vapor de mercúrio aparecem em cima de uma faixa contínua. Por isso, olhando onde estão as linhas de uma luz, dá para saber qual elemento a emite.'],
+        ['img', {
+          src: '/img/learn/spectrum-pt-BR.svg',
+          alt: 'Figura: A faixa de cima é o espectro contínuo da luz branca: vai sem interrupção do violeta, perto de 400 nm, até o vermelho, perto de 700 nm. A faixa de baixo é a luz do gás hidrogênio: sobre um fundo preto, só há linhas brilhantes em 410, 434, 486 e 656 nm. Cada elemento tem suas linhas em lugares próprios, como uma impressão digital.',
+          w: 640,
+          h: 320,
+        }],
+        ['h3', 'Como sabemos o que há dentro de uma estrela?'],
+        ['p', 'Ao contrário, um elemento também pode <strong>absorver</strong> luz das mesmas cores que emite. Quando uma luz contínua atravessa um gás mais frio, faltam, na forma de linhas escuras, justamente as cores que os elementos desse gás absorveram. Se você separar a luz do Sol, aparecem muitas linhas escuras: são as marcas das cores absorvidas pelos elementos da atmosfera externa do Sol.'],
+        ['p', 'Com esse método, podemos saber do que uma estrela é feita sem ir até ela. O hélio foi conhecido em 1868, durante um eclipse, como uma linha amarela desconhecida no espectro do Sol, antes de ser encontrado na Terra, e por isso recebeu o nome de “helios”, a palavra grega para Sol. Na Terra, ele só foi encontrado em 1895.'],
+
+        ['h2', 'Onde a espectroscopia é usada?'],
+        ['ul', [
+          '<strong>Astronomia</strong>: a luz das estrelas e de galáxias distantes é separada para descobrir sua composição e sua temperatura.',
+          '<strong>Ciência forense e análise de materiais</strong>: mesmo uma quantidade muito pequena de uma substância pode ser identificada pelas cores de luz que ela emite ou absorve.',
+          '<strong>Fogos de artifício</strong>: as cores dos fogos vêm das cores emitidas pelos elementos colocados dentro deles.',
+        ]],
+
+        ['h2', 'Uma cena do jogo'],
+        ['p', 'O capítulo 6 de PRISM, o quebra-cabeça de luz da A Driven, se chama “Convergence” (convergência) e <strong>não tem peças novas</strong>: ele combina as peças que você aprendeu até agora. Na cena do cartão do princípio, a luz branca atravessa um prisma e se separa em vermelho, verde e azul, e, girando um espelho, só a luz verde chega ao cristal verde.'],
+        ['img', {
+          src: '/img/optics/en-ch6.webp',
+          alt: 'Cartão do princípio do capítulo 6 de PRISM, “Convergence” (em inglês, como aparece no jogo). No tabuleiro da esquerda, antes do toque, a luz branca da fonte de luz atravessa um prisma e se separa em três raios, vermelho, verde e azul; o raio verde bate num espelho, é desviado para cima e se afasta do cristal verde. No tabuleiro da direita, depois do toque, o espelho girou: o raio verde é desviado para baixo e o cristal verde acende. Embaixo há uma explicação sobre instrumentos ópticos reais e a regra do jogo.',
+          w: 680,
+          h: 1188,
+        }],
+        ['p', 'Um espectroscópio de verdade estreita a luz, separa as cores com um prisma e mede a intensidade de cada cor. A única coisa parecida no jogo é a etapa de separar as cores com um prisma. Nos tabuleiros do capítulo 6, você separa as cores com um <a href="/pt-BR/learn/dispersion/">prisma</a>, divide os raios com um <a href="/pt-BR/learn/beam-splitter/">espelho semitransparente</a> e tira com <a href="/pt-BR/learn/color-filters/">filtros</a> as cores que sobram para mandar a cada cristal só as que ele precisa. O nível “difícil” do <a href="/pt-BR/daily/">quebra-cabeça de luz do dia</a> vai se revezando entre os capítulos 5, 6 e 7, então a cada poucos dias aparece um tabuleiro do capítulo 6. Na aula, antes de tocar em qualquer coisa, peça aos alunos que digam: “Neste tabuleiro, que cor precisa ir para onde?”'],
+        ['note', 'O jogo não faz análise espectral. Não tem linhas escuras nem serve para identificar elementos. É um quebra-cabeça em que você procura o caminho dos raios de luz com prismas, espelhos e filtros.'],
+      ],
+      check: [
+        {
+          q: 'Se você analisar com espectroscopia a luz de uma lâmpada incandescente e a de uma fluorescente, em que os espectros delas são diferentes?',
+          a: 'A luz da lâmpada incandescente aparece como uma faixa em que todas as cores vêm em sequência, sem interrupção. Na fluorescente aparecem linhas brilhantes de cores específicas, separadas entre si, em cima de uma faixa contínua. Essas linhas são a luz emitida pelo vapor de mercúrio do seu interior.',
+        },
+        {
+          q: 'Por que, olhando onde estão as linhas de um espectro, dá para saber de qual elemento se trata?',
+          a: 'Porque cada elemento emite ou absorve cores de luz específicas, diferentes das dos outros, então o lugar onde as linhas aparecem muda de um elemento para outro, como uma impressão digital.',
+        },
+        {
+          q: 'No cartão do princípio do capítulo 6 de PRISM, o que era preciso para acender o cristal verde?',
+          a: 'Era preciso separar a luz branca com o prisma e depois girar o espelho para que o raio verde chegasse ao cristal verde.',
+        },
+      ],
+      differs: [
+        'No jogo não há nenhum aparelho que leia um espectro para identificar um elemento. Também não aparecem linhas escuras nem linhas brilhantes.',
+        'O prisma do jogo só separa a luz em três raios: vermelho, verde e azul. Um espectro real é uma faixa de inúmeras cores em sequência.',
+        'No jogo as cores só estão acesas ou apagadas; nada mede a intensidade delas. Um espectroscópio real mede a intensidade de cada cor e a representa num gráfico.',
+        'Um espectroscópio real começa estreitando a luz com uma fenda fina. No jogo, a fonte de luz já emite desde o início um único raio fino.',
       ],
     },
   },

@@ -6,6 +6,8 @@
  *
  * 2026-12-03: 스페인어·프랑스어를 더했다. 한국어 FAQ를 그대로(1.5 판매 방식 문구 그대로) 옮겼고,
  * 답장 언어에 대한 약속은 원문에 없어 더하지 않았다.
+ * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. es·fr처럼 앱 메뉴 이름은
+ * 영어(Settings, Restore purchase) 그대로 두고 뜻을 괄호로 달았다(게임은 이 세 언어를 지원하지 않는다).
  */
 
 export default {
@@ -147,6 +149,75 @@ export default {
         ['p', 'Non. Nous n’ajouterons ni publicité ni abonnement. Un paiement unique, et c’est tout (sur iOS, un achat intégré qui ouvre tout après le chapitre 1 ; sur Android, le prix de l’application).'],
         ['h3', 'Je souhaite être remboursé.'],
         ['p', 'Les remboursements des achats effectués sur l’App Store sont traités par Apple. Vous pouvez en faire la demande sur <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. Les remboursements des achats effectués sur Google Play suivent la politique de remboursement de Google Play. Consultez <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">les informations sur les remboursements dans l’aide Google Play</a> et, si vous avez besoin d’aide, écrivez à <a href="mailto:prism@adriven.co">prism@adriven.co</a>.'],
+      ],
+    },
+
+    id: {
+      title: 'Dukungan dan kontak',
+      desc: 'Kontak PRISM dan pertanyaan yang sering diajukan.',
+      summary: 'Kirimkan apa saja ke <a href="mailto:prism@adriven.co">prism@adriven.co</a>. Kami membalas dalam dua hari kerja.',
+      body: [
+        ['h2', 'Pertanyaan yang sering diajukan'],
+        ['h3', 'Aku tidak bisa menyelesaikan puzzle. Apakah levelnya mustahil?'],
+        ['p', 'Tidak. Ke-300 level dimasukkan <strong>setelah dibuktikan dengan komputer bahwa masing-masing punya tepat satu solusi</strong>. Jumlah ketukan minimum yang tampil di layar juga bukan perkiraan, melainkan minimum sebenarnya yang ditemukan lewat pencarian menyeluruh. Selain itu, supaya kamu tidak terjebak di satu level, level yang sudah terbuka tidak harus diselesaikan berurutan: kamu bisa langsung lanjut ke puzzle berikutnya dari daftar level.'],
+        ['h3', 'Cahaya sudah mengenai kristal, tetapi kristalnya tidak menyala.'],
+        ['p', 'Kristal hanya menyala jika warnanya <strong>tepat sama dengan warna yang diminta</strong>. Jika kristal yang meminta merah menerima merah dan hijau sekaligus, hasilnya kuning dan gagal. Periksa jalur cahaya, apakah ada cahaya yang tidak perlu ikut tercampur. Ini bukan bug, melainkan aturannya.'],
+        ['h3', 'Aku sulit membedakan warna.'],
+        ['p', 'Setiap kristal juga menampilkan warna yang dimintanya dalam bentuk gambar: <strong>merah adalah segitiga, hijau persegi, biru lingkaran</strong>. Warna campuran seperti kuning menampilkan segitiga dan persegi berdampingan. Ke-300 puzzle bisa diselesaikan tanpa melihat warna sama sekali. Jika ada yang masih bisa diperbaiki, beri tahu kami: saran tentang aksesibilitas menjadi prioritas utama kami.'],
+        ['h3', 'Progresku hilang.'],
+        ['p', 'Progres hanya disimpan di perangkat dan tidak dicadangkan ke server mana pun (tidak ada pendaftaran, dan aplikasi hanya terhubung ke internet saat melakukan pembelian). Jika aplikasi dihapus, progres ikut terhapus. Saat berganti perangkat, progres bisa ikut berpindah melalui cadangan perangkat iCloud (iPhone dan iPad) atau cadangan perangkat Android.'],
+        ['h3', 'Aku sudah membelinya, tetapi levelnya terkunci. (iPhone dan iPad)'],
+        ['p', 'Jika kamu mendapatkan PRISM saat masih berupa aplikasi berbayar (sampai versi 1.5), semuanya terbuka dengan sendirinya. Jika kamu membayar di perangkat lain, ketuk "Restore purchase" (pulihkan pembelian) di "Settings" (pengaturan); aplikasinya tampil dalam bahasa Inggris. Jika masih terkunci, kirimkan bukti pembelianmu ke <a href="mailto:prism@adriven.co">prism@adriven.co</a>. Di Android, kamu membayar saat mengunduh aplikasi, jadi ke-300 level sudah terbuka sejak awal.'],
+        ['h3', 'Apakah nanti ada iklan atau langganan?'],
+        ['p', 'Tidak. Kami tidak akan memasang iklan maupun langganan. Satu kali pembayaran sudah mencakup semuanya (di iOS, pembelian dalam aplikasi yang membuka semua setelah bab 1; di Android, harga aplikasinya).'],
+        ['h3', 'Aku ingin pengembalian dana.'],
+        ['p', 'Pengembalian dana untuk pembelian di App Store diproses oleh Apple. Kamu bisa mengajukannya di <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. Pengembalian dana untuk pembelian di Google Play mengikuti kebijakan pengembalian dana Google Play. Lihat <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">informasi pengembalian dana di Pusat Bantuan Google Play</a>, dan jika butuh bantuan, kirimkan email ke <a href="mailto:prism@adriven.co">prism@adriven.co</a>.'],
+      ],
+    },
+
+    de: {
+      title: 'Support und Kontakt',
+      desc: 'Kontakt zu PRISM und häufige Fragen.',
+      summary: 'Schreib uns zu allem an <a href="mailto:prism@adriven.co">prism@adriven.co</a>. Wir antworten innerhalb von zwei Werktagen.',
+      body: [
+        ['h2', 'Häufige Fragen'],
+        ['h3', 'Ich kann ein Rätsel nicht lösen. Ist das Level unlösbar?'],
+        ['p', 'Nein. Alle 300 Level wurden erst aufgenommen, <strong>nachdem maschinell bewiesen wurde, dass sie genau eine Lösung haben</strong>. Die angezeigte Mindestzahl an Tipps ist auch keine Schätzung, sondern das tatsächliche Minimum, ermittelt durch vollständige Suche. Damit du nicht an einem Level hängen bleibst, musst du die offenen Level außerdem nicht der Reihe nach schaffen: Du kannst in der Levelliste direkt zum nächsten Rätsel gehen.'],
+        ['h3', 'Das Licht erreicht einen Kristall, aber er leuchtet nicht.'],
+        ['p', 'Ein Kristall leuchtet nur, wenn die Farbe <strong>genau der geforderten Farbe entspricht</strong>. Bekommt ein Kristall, der Rot verlangt, Rot und Grün zugleich, ergibt das Gelb, und das zählt nicht. Prüfe den Lichtweg, ob sich unnötiges Licht dazumischt. Das ist kein Fehler, sondern die Regel.'],
+        ['h3', 'Ich kann die Farben schwer unterscheiden.'],
+        ['p', 'Auf jedem Kristall ist die geforderte Farbe auch als Form eingraviert: <strong>Rot ist ein Dreieck, Grün ein Quadrat, Blau ein Kreis</strong>. Eine Mischfarbe wie Gelb zeigt ein Dreieck und ein Quadrat nebeneinander. Alle 300 Rätsel lassen sich lösen, ohne überhaupt Farben zu sehen. Wenn sich noch etwas verbessern lässt, sag uns Bescheid: Vorschläge zur Barrierefreiheit haben bei uns höchste Priorität.'],
+        ['h3', 'Mein Fortschritt ist weg.'],
+        ['p', 'Der Fortschritt wird nur auf dem Gerät gespeichert und auf keinem Server gesichert (es gibt keine Registrierung, und die App geht nur für einen Kauf online). Wenn du die App löschst, wird der Fortschritt mitgelöscht. Beim Gerätewechsel kann er mit dem iCloud-Geräte-Backup (iPhone und iPad) oder dem Android-Geräte-Backup übertragen werden.'],
+        ['h3', 'Ich habe schon gekauft, aber Level sind gesperrt. (iPhone und iPad)'],
+        ['p', 'Wenn du PRISM bekommen hast, als es noch eine kostenpflichtige App war (bis Version 1.5), wird alles automatisch freigeschaltet. Wenn du auf einem anderen Gerät bezahlt hast, tippe in „Settings“ (Einstellungen) auf „Restore purchase“ (Kauf wiederherstellen); die App wird auf Englisch angezeigt. Wenn es dann noch gesperrt ist, schick deinen Kaufbeleg an <a href="mailto:prism@adriven.co">prism@adriven.co</a>. Unter Android bezahlst du beim Herunterladen, daher sind alle 300 Level von Anfang an offen.'],
+        ['h3', 'Wird es Werbung oder ein Abo geben?'],
+        ['p', 'Nein. Es wird weder Werbung noch ein Abo geben. Eine einmalige Zahlung ist alles (unter iOS ein In-App-Kauf, der alles nach Kapitel 1 öffnet, unter Android der Preis der App).'],
+        ['h3', 'Ich möchte eine Erstattung.'],
+        ['p', 'Erstattungen für Käufe im App Store wickelt Apple ab. Du kannst sie unter <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a> beantragen. Erstattungen für Käufe bei Google Play richten sich nach den Erstattungsrichtlinien von Google Play. Sieh dir <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">die Informationen zu Erstattungen in der Google Play-Hilfe</a> an und schreib an <a href="mailto:prism@adriven.co">prism@adriven.co</a>, wenn du Hilfe brauchst.'],
+      ],
+    },
+
+    'pt-BR': {
+      title: 'Suporte e contato',
+      desc: 'Contato do PRISM e perguntas frequentes.',
+      summary: 'Escreva para <a href="mailto:prism@adriven.co">prism@adriven.co</a> sobre qualquer assunto. Respondemos em até dois dias úteis.',
+      body: [
+        ['h2', 'Perguntas frequentes'],
+        ['h3', 'Não consigo resolver um quebra-cabeça. O nível é impossível?'],
+        ['p', 'Não. Os 300 níveis foram incluídos <strong>depois de comprovado por computador que cada um tem exatamente uma solução</strong>. O número mínimo de toques mostrado na tela também não é uma estimativa: é o mínimo real, encontrado por busca exaustiva. Além disso, para que você não fique preso em um nível, os níveis abertos não precisam ser concluídos em ordem: você pode ir direto para o próximo quebra-cabeça pela lista de níveis.'],
+        ['h3', 'A luz chega a um cristal, mas ele não acende.'],
+        ['p', 'Um cristal só acende quando a cor é <strong>exatamente igual à que ele pede</strong>. Se um cristal que pede vermelho recebe vermelho e verde ao mesmo tempo, isso forma amarelo e não vale. Confira o caminho da luz para ver se alguma luz desnecessária está se misturando. Não é um bug: é a regra.'],
+        ['h3', 'Tenho dificuldade para distinguir as cores.'],
+        ['p', 'Cada cristal também traz gravada em forma de figura a cor que pede: <strong>vermelho é um triângulo, verde um quadrado, azul um círculo</strong>. Uma cor misturada, como o amarelo, mostra um triângulo e um quadrado lado a lado. Dá para resolver os 300 quebra-cabeças sem enxergar cor nenhuma. Se algo puder melhorar, conte para a gente: sugestões de acessibilidade são nossa maior prioridade.'],
+        ['h3', 'Meu progresso sumiu.'],
+        ['p', 'O progresso fica salvo só no dispositivo e não tem cópia em nenhum servidor (não há cadastro, e o app só se conecta à internet para fazer uma compra). Se você apagar o app, o progresso é apagado junto. Ao trocar de dispositivo, ele pode ser transferido pelo backup do dispositivo no iCloud (iPhone e iPad) ou pelo backup do dispositivo Android.'],
+        ['h3', 'Já comprei, mas há níveis bloqueados. (iPhone e iPad)'],
+        ['p', 'Se você baixou o PRISM quando ele era um app pago (até a versão 1.5), tudo é desbloqueado automaticamente. Se você pagou em outro dispositivo, toque em “Restore purchase” (restaurar compra) em “Settings” (configurações); o app aparece em inglês. Se continuar bloqueado, envie seu recibo para <a href="mailto:prism@adriven.co">prism@adriven.co</a>. No Android, você paga ao baixar o app, então os 300 níveis ficam abertos desde o início.'],
+        ['h3', 'Vai ter anúncios ou assinatura?'],
+        ['p', 'Não. Não vamos colocar anúncios nem assinaturas. Um único pagamento é tudo (no iOS, uma compra dentro do app que abre tudo depois do capítulo 1; no Android, o preço do app).'],
+        ['h3', 'Quero um reembolso.'],
+        ['p', 'Os reembolsos de compras na App Store são processados pela Apple. Você pode solicitá-los em <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. Os reembolsos de compras no Google Play seguem a política de reembolso do Google Play. Veja <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">as informações sobre reembolsos na Central de Ajuda do Google Play</a> e, se precisar de ajuda, escreva para <a href="mailto:prism@adriven.co">prism@adriven.co</a>.'],
       ],
     },
   },

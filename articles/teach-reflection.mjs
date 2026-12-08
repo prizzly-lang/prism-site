@@ -14,6 +14,9 @@
  * 2026-12-03: 스페인어·프랑스어를 더했다. 한국 교육과정 단원은 스페인 LOMLOE(초등 5·6학년 Conocimiento del Medio,
  * ESO Física y Química)와 프랑스 cycle 3 Sciences et technologie·cycle 4 Physique-chimie(반사 법칙은 seconde)로
  * 「관련」 수준에서 바꿨다. 「중학교」 표시는 es ESO, fr Collège. 그림 블록은 없다. 체험판이 영어로 뜬다고 한 번 밝혔다.
+ * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 교육과정은 인도네시아 Kurikulum Merdeka(IPAS fase C·IPA fase D),
+ * 독일 Sachunterricht·Physik Sek. I(주마다 다르다고 밝힘), 브라질 BNCC Ciências(코드 없이)로 「관련」 수준. 「중학교」 표시는 id SMP, de Sek. I,
+ * pt-BR Anos finais. 학습지 링크 제목은 같은 날 다른 작업이 옮기는 학습지 제목과 다를 수 있다(이 글을 쓸 때 아직 없었다). id 따옴표는 “ ”.
  */
 
 const SLUG = 'teach-reflection';
@@ -337,13 +340,171 @@ const TEXT = {
       ]],
     ],
   },
+  id: {
+    title: 'Cara mengajarkan pemantulan cahaya dengan gim: rencana pelajaran 20 menit',
+    navTitle: 'Pemantulan cahaya: pelajaran 20 menit',
+    desc: '5 menit percobaan dengan cermin tangan, 8 menit menebak arah cahaya pantul dengan gim teka-teki cahaya, 5 menit merangkum lewat gambar, dan 2 menit pengecekan. Rencana pelajaran pemantulan cahaya untuk kelas 5–6 SD dan kelas 7 SMP, lengkap dengan alat dan bahan, pertanyaan pemantik, serta miskonsepsi yang sering muncul.',
+    lead: 'Pemantulan cahaya cepat dipahami kalau dicoba langsung dengan tangan, tetapi <strong>menebak</strong> ke mana cahaya pantul akan pergi perlu latihan. Rencana pelajaran ini membuat murid mengulang tebakan itu berkali-kali dengan sebuah gim. Gim yang dipakai adalah bab 1 PRISM, teka-teki cahaya buatan A Driven, yang langsung terbuka di peramban tanpa instalasi dan tanpa mendaftar (gimnya berbahasa Inggris).',
+    dateLabel: '24 November 2026',
+    body: [
+      ['h2', 'Sekilas'],
+      ['table', [
+        ['Aspek', 'Isi'],
+        ['Sasaran', 'Pengenalan cahaya dan sifat-sifatnya di kelas 5–6 SD (terkait IPAS fase C, Kurikulum Merdeka) dan pengenalan cahaya di kelas 7 SMP (terkait IPA fase D)'],
+        ['Waktu', '20 menit (di dalam satu pertemuan, atau sebagai 20 menit pertamanya)'],
+        ['Tujuan', 'Mengetahui bahwa cahaya merambat lurus lalu berbelok arah di cermin, dan menebak arah cahaya pantul dari arah cermin'],
+        ['Alat dan bahan', 'Tiap kelompok: 1 cermin tangan, 1 senter, dan 1 tablet atau komputer (dengan peramban); lembar kerja yang sudah dicetak'],
+      ]],
+      ['h2', 'Alur'],
+      ['table', [
+        ['Waktu', 'Kegiatan', 'Yang dilakukan guru'],
+        ['Menit 0–5', 'Percobaan cermin tangan: letakkan cermin mendatar, sorot dengan senter, lalu cari titik cahaya di langit-langit. Miringkan senternya, lalu miringkan cerminnya', 'Sebelum tiap langkah, tanyakan dulu: “Mengapa ada titik cahaya?” “Kalau cermin dimiringkan, ke mana titik cahayanya pergi?”'],
+        ['Menit 5–13', 'Menebak dengan gim: berpasangan, selesaikan bab 1 PRISM. Sebelum yang satu mengetuk, yang lain mengatakan “cahayanya berbelok ke atas” atau “ke bawah”', 'Minta mereka menghitung tebakan yang benar. Kepada pasangan yang buntu, cukup katakan: “Ikuti cahayanya dengan jari. Sekarang berhenti di mana?”'],
+        ['Menit 13–18', 'Merangkum lewat gambar: pada satu papan di halaman depan lembar kerja, gambar jalan cahaya dengan pensil. Untuk SMP, gambar garis normal dan tandai sudut datang dan sudut pantul', 'Tampilkan gambar dua atau tiga kelompok di layar, lalu rumuskan bersama dengan kata-kata: “Cahaya merambat lurus dan hanya berbelok di cermin”'],
+        ['Menit 18–20', 'Mengecek: tulis jawaban untuk satu pertanyaan penutup', 'Tulis di papan tulis salah satu “Pertanyaan penutup” di bawah'],
+      ]],
+      ['h2', 'Persiapan'],
+      ['ul', [
+        'Buka dulu <a href="/play/">versi coba PRISM</a>. Isinya 14 papan bab 1, dan papan yang lebih awal lebih mudah. 4–5 papan pertama sudah cukup untuk pelajaran ini.',
+        'Gunakan lembar kerja <a href="/id/worksheets/reflection-basics/">“Mengarahkan Cahaya dengan Cermin” (SD, dengan kunci jawaban)</a>. Walaupun dicetak hitam putih, warna cahaya tetap bisa dibedakan karena juga ditandai dengan bentuk.',
+        'Kalau perlu penjelasan konsep lebih lanjut, <a href="/id/learn/reflection/">halaman konsep pemantulan cahaya</a> memuat percobaan cermin tangan, hukum pemantulan, dan soal latihan.',
+      ]],
+      ['note', '<strong>Keselamatan</strong>: sepakati sejak awal bahwa tidak ada yang menyorotkan cahaya senter, atau cahaya yang dipantulkan cermin, ke mata teman. Jangan memakai cermin yang retak.'],
+      ['h2', 'Mengapa memakai gim?'],
+      ['p', 'Percobaan cermin tangan menunjukkan bahwa “pemantulan terjadi”, tetapi setelah dicoba sekali, selesai. Di dalam gim, jalan cahaya langsung berubah setiap kali cermin diketuk, jadi “menebak lalu memeriksa” bisa diulang puluhan kali dalam beberapa menit. Setiap papan hanya punya satu jawaban sehingga tidak ada yang selesai secara kebetulan, dan kalau salah, layar memperlihatkan persis di mana cahaya meleset.'],
+      ['p', 'Gimnya lebih sederhana daripada kenyataan. Cahaya hanya bergerak ke atas, bawah, kiri, atau kanan, dan cermin hanya punya dua posisi, “/” dan “\\”, sehingga cahaya selalu berbelok 90°. Di akhir pelajaran, jangan lupa tegaskan bahwa “cermin sungguhan memantulkan cahaya yang datang dari sudut berapa pun dengan sudut yang sama dengan sudut datangnya”.'],
+      ['h2', 'Miskonsepsi yang sering muncul dan apa yang dikatakan'],
+      ['ul', [
+        '<strong>“Cahaya masuk ke dalam cermin”</strong>: tutup cermin dengan tangan, dan titik cahaya di langit-langit hilang. Cahaya memantul kembali dari permukaan cermin.',
+        '<strong>“Ada sesuatu yang keluar dari mata sehingga kita melihat benda”</strong>: kita melihat benda karena cahaya yang dipantulkan benda masuk ke mata kita. Buktinya: kalau lampu dimatikan, benda tidak terlihat.',
+        '<strong>(SMP) “Sudut diukur dari permukaan cermin”</strong>: sudut datang dan sudut pantul diukur dari garis normal, bukan dari permukaan cermin. Meminta murid menggambar garis normal lebih dulu di lembar kerja mengurangi kesalahan ini.',
+      ]],
+      ['h2', 'Pertanyaan penutup'],
+      ['ol', [
+        'Kalau senter disorotkan lurus (tegak lurus) ke cermin, ke mana cahaya pantulnya pergi? (Jawaban: kembali melalui jalan yang sama saat datang)',
+        'Di dalam gim, cahaya yang bergerak ke kanan bertemu cermin “/”. Ke mana cahaya itu pergi? (Jawaban: ke atas)',
+        '(SMP) Kalau sudut datangnya 40°, berapa sudut pantulnya? (Jawaban: 40°)',
+      ]],
+      ['h2', 'Kalau ingin lebih jauh'],
+      ['ul', [
+        'Kelompok yang cepat selesai: papan-papan akhir bab 1 versi coba, atau lembar kerja <a href="/id/worksheets/reflection-two-mirrors/">“Membelokkan Cahaya dengan Dua Cermin”</a> (prinsip periskop).',
+        'Pertemuan berikutnya: urutan lanjutan ke cermin setengah tembus dan prisma ada di <a href="/id/optics/">panduan untuk guru (tujuh bab)</a>.',
+      ]],
+    ],
+  },
+
+  de: {
+    title: 'Lichtreflexion mit einem Spiel unterrichten: eine 20-Minuten-Unterrichtseinheit',
+    navTitle: 'Lichtreflexion: 20-Minuten-Einheit',
+    desc: '5 Minuten Versuch mit dem Handspiegel, 8 Minuten die Richtung des reflektierten Lichts mit einem Lichtpuzzle-Spiel vorhersagen, 5 Minuten mit einer Zeichnung zusammenfassen und 2 Minuten Überprüfung. Eine Unterrichtseinheit zur Reflexion des Lichts für die Grundschule, Klasse 5/6 und Klasse 7, mit Material, Impulsfragen und den häufigsten Fehlvorstellungen.',
+    lead: 'Die Reflexion des Lichts versteht man schnell, wenn man sie mit den Händen ausprobiert, aber <strong>vorherzusagen</strong>, wohin das reflektierte Licht geht, braucht Übung. Diese Unterrichtseinheit lässt diese Vorhersage mit einem Spiel viele Male wiederholen. Das Spiel ist Kapitel 1 von PRISM, einem Lichtpuzzle von A Driven, das sich direkt im Browser öffnet, ohne Installation und ohne Anmeldung (das Spiel ist auf Englisch).',
+    dateLabel: '24. November 2026',
+    body: [
+      ['h2', 'Auf einen Blick'],
+      ['table', [
+        ['Punkt', 'Inhalt'],
+        ['Zielgruppe', 'Einstieg in das Thema Licht und seine Eigenschaften im Sachunterricht der Grundschule bzw. in Klasse 5/6 und Einstieg in die Optik im Physikunterricht der Sekundarstufe I (etwa Klasse 7); die genaue Zuordnung hängt vom Lehrplan des jeweiligen Bundeslandes ab'],
+        ['Dauer', '20 Minuten (innerhalb einer Stunde oder als ihre ersten 20 Minuten)'],
+        ['Ziel', 'Wissen, dass sich Licht geradlinig ausbreitet und an einem Spiegel die Richtung ändert, und die Richtung des reflektierten Lichts aus der Stellung des Spiegels vorhersagen'],
+        ['Material', 'Pro Gruppe: ein Handspiegel, eine Taschenlampe und ein Tablet oder Computer (mit Browser); ausgedruckte Arbeitsblätter'],
+      ]],
+      ['h2', 'Ablauf'],
+      ['table', [
+        ['Zeit', 'Aktivität', 'Aufgabe der Lehrkraft'],
+        ['0–5 Min.', 'Versuch mit dem Handspiegel: Den Spiegel flach hinlegen, mit der Taschenlampe anleuchten und den Lichtfleck an der Decke suchen. Erst die Taschenlampe neigen, dann den Spiegel', 'Vor jedem Schritt zuerst fragen: „Warum entsteht ein Lichtfleck?“ „Wohin wandert der Lichtfleck, wenn wir den Spiegel neigen?“'],
+        ['5–13 Min.', 'Mit dem Spiel vorhersagen: Zu zweit Kapitel 1 von PRISM lösen. Bevor die eine Person tippt, sagt die andere „das Licht biegt nach oben ab“ oder „nach unten“', 'Die richtigen Vorhersagen zählen lassen. Einem festgefahrenen Paar nur sagen: „Fahrt dem Licht mit dem Finger nach. Wo hört es jetzt auf?“'],
+        ['13–18 Min.', 'Mit einer Zeichnung zusammenfassen: Auf einem Spielfeld auf der Vorderseite des Arbeitsblatts den Lichtweg mit Bleistift einzeichnen. In der Sekundarstufe I das Lot zeichnen und Einfallswinkel und Reflexionswinkel markieren', 'Die Zeichnungen von zwei oder drei Gruppen zeigen und gemeinsam in Worte fassen: „Licht geht geradeaus und knickt nur am Spiegel ab“'],
+        ['18–20 Min.', 'Überprüfen: die Antwort auf eine Abschlussfrage aufschreiben', 'Eine der „Abschlussfragen“ unten an die Tafel schreiben'],
+      ]],
+      ['h2', 'Vorbereitung'],
+      ['ul', [
+        'Öffne vorher die <a href="/play/">Demo von PRISM</a>. Sie enthält die 14 Spielfelder von Kapitel 1, die ersten sind die leichtesten. Die ersten 4 bis 5 reichen für diese Einheit.',
+        'Verwende das Arbeitsblatt <a href="/de/worksheets/reflection-basics/">„Licht mit Spiegeln lenken“ (Grundschule, mit Lösungen)</a>. Auch in Schwarz-Weiß gedruckt lassen sich die Lichtfarben unterscheiden, weil sie zusätzlich durch Formen gekennzeichnet sind.',
+        'Wenn das Konzept genauer erklärt werden soll: Die <a href="/de/learn/reflection/">Seite zur Reflexion des Lichts</a> enthält den Versuch mit dem Handspiegel, das Reflexionsgesetz und Kontrollfragen.',
+      ]],
+      ['note', '<strong>Sicherheit</strong>: Vorher vereinbaren, dass niemand das Licht der Taschenlampe oder das von einem Spiegel reflektierte Licht in die Augen eines anderen richtet. Keine gesprungenen Spiegel verwenden.'],
+      ['h2', 'Warum ein Spiel?'],
+      ['p', 'Der Versuch mit dem Handspiegel zeigt, dass „Reflexion stattfindet“, aber hat man ihn einmal gemacht, ist er vorbei. Im Spiel ändert sich der Lichtweg sofort, sobald man einen Spiegel antippt, sodass man „vorhersagen und überprüfen“ in wenigen Minuten dutzende Male wiederholen kann. Jedes Spielfeld hat genau eine Lösung, also löst sich nichts zufällig, und wenn man sich irrt, zeigt der Bildschirm genau, wo das Licht abgewichen ist.'],
+      ['p', 'Das Spiel ist einfacher als die Wirklichkeit. Das Licht geht nur nach oben, unten, links oder rechts, und ein Spiegel hat nur zwei Stellungen, „/“ und „\\“, daher knickt das Licht immer um 90° ab. Weise am Ende der Stunde unbedingt darauf hin, dass „ein echter Spiegel Licht aus jedem beliebigen Winkel reflektiert, und zwar im selben Winkel, in dem es eingefallen ist“.'],
+      ['h2', 'Häufige Fehlvorstellungen und was man sagen kann'],
+      ['ul', [
+        '<strong>„Das Licht geht in den Spiegel hinein“</strong>: Verdecke den Spiegel mit der Hand, und der Lichtfleck an der Decke verschwindet. Das Licht wird an der Spiegeloberfläche zurückgeworfen.',
+        '<strong>„Aus den Augen kommt etwas heraus, und so sehen wir Gegenstände“</strong>: Wir sehen Gegenstände, weil das von ihnen reflektierte Licht in unsere Augen fällt. Der Beleg: Wenn wir das Licht ausschalten, sehen wir sie nicht.',
+        '<strong>(Sek. I) „Winkel werden vom Spiegel aus gemessen“</strong>: Einfallswinkel und Reflexionswinkel werden vom Lot aus gemessen, nicht von der Spiegeloberfläche. Wenn zuerst das Lot auf dem Arbeitsblatt gezeichnet wird, passiert dieser Fehler seltener.',
+      ]],
+      ['h2', 'Abschlussfragen'],
+      ['ol', [
+        'Wenn du die Taschenlampe gerade (senkrecht) auf einen Spiegel richtest, wohin geht das reflektierte Licht? (Antwort: Es kommt auf demselben Weg zurück, auf dem es kam)',
+        'Im Spiel trifft Licht, das nach rechts läuft, auf einen „/“-Spiegel. Wohin geht es? (Antwort: nach oben)',
+        '(Sek. I) Wenn der Einfallswinkel 40° beträgt, wie groß ist der Reflexionswinkel? (Antwort: 40°)',
+      ]],
+      ['h2', 'Wenn du weitermachen willst'],
+      ['ul', [
+        'Schnelle Gruppen: die späteren Spielfelder von Kapitel 1 der Demo oder das Arbeitsblatt <a href="/de/worksheets/reflection-two-mirrors/">„Licht mit zwei Spiegeln umlenken“</a> (das Prinzip des Periskops).',
+        'Nächste Stunde: Wie es mit halbdurchlässigen Spiegeln und Prismen weitergeht, steht im <a href="/de/optics/">Leitfaden für Lehrkräfte (sieben Kapitel)</a>.',
+      ]],
+    ],
+  },
+
+  'pt-BR': {
+    title: 'Como ensinar a reflexão da luz com um jogo: plano de aula de 20 minutos',
+    navTitle: 'Reflexão da luz: aula de 20 minutos',
+    desc: '5 minutos de experimento com um espelho de mão, 8 minutos prevendo a direção da luz refletida com um jogo de quebra-cabeça de luz, 5 minutos para resumir com um desenho e 2 minutos de verificação. Um plano de aula sobre a reflexão da luz para o 5º e o 6º ano e o 7º ano do Ensino Fundamental, com materiais, perguntas para fazer e as concepções equivocadas mais comuns.',
+    lead: 'A reflexão da luz é entendida rapidamente quando você a experimenta com as mãos, mas <strong>prever</strong> para onde a luz refletida vai exige prática. Este plano de aula faz repetir essa previsão muitas vezes com um jogo. O jogo é o capítulo 1 de PRISM, um quebra-cabeça de luz criado pela A Driven, que abre direto no navegador, sem instalar nada e sem cadastro (o jogo está em inglês).',
+    dateLabel: '24 de novembro de 2026',
+    body: [
+      ['h2', 'Visão geral'],
+      ['table', [
+        ['Item', 'Detalhe'],
+        ['Para quem', 'Introdução à luz e suas propriedades no 5º e no 6º ano e à luz no 7º ano do Ensino Fundamental (relaciona-se com Ciências na BNCC, anos iniciais e anos finais)'],
+        ['Duração', '20 minutos (dentro de uma aula ou como os seus primeiros 20 minutos)'],
+        ['Objetivo', 'Saber que a luz se propaga em linha reta e muda de direção num espelho, e prever a direção da luz refletida a partir da posição do espelho'],
+        ['Materiais', 'Por grupo: um espelho de mão, uma lanterna e um tablet ou computador (com navegador); folhas de atividades impressas'],
+      ]],
+      ['h2', 'Roteiro'],
+      ['table', [
+        ['Tempo', 'Atividade', 'O que o professor faz'],
+        ['0 a 5 min', 'Experimento com o espelho: deitar o espelho, iluminá-lo com a lanterna e procurar o ponto de luz no teto. Inclinar a lanterna e depois o espelho', 'Antes de cada passo, perguntar: “Por que aparece um ponto de luz?” “Se inclinarmos o espelho, para onde vai o ponto?”'],
+        ['5 a 13 min', 'Prever com o jogo: em duplas, resolver o capítulo 1 de PRISM. Antes de um tocar, o outro diz “a luz vai virar para cima” ou “para baixo”', 'Pedir que contem os acertos. Para uma dupla travada, dizer só: “Siga a luz com o dedo. Onde ela para agora?”'],
+        ['13 a 18 min', 'Resumir com um desenho: num tabuleiro da frente da folha de atividades, traçar a lápis o caminho da luz. Nos anos finais, desenhar a reta normal e marcar o ângulo de incidência e o de reflexão', 'Projetar os desenhos de dois ou três grupos e formular juntos em palavras: “A luz vai em linha reta e só vira num espelho”'],
+        ['18 a 20 min', 'Verificar: escrever a resposta para uma pergunta de saída', 'Escrever no quadro uma das “Perguntas de saída” abaixo'],
+      ]],
+      ['h2', 'Preparação'],
+      ['ul', [
+        'Abra antes a <a href="/play/">demo de PRISM</a>. Ela tem os 14 tabuleiros do capítulo 1, e os primeiros são os mais fáceis. Os 4 ou 5 primeiros bastam para esta aula.',
+        'Use a folha de atividades <a href="/pt-BR/worksheets/reflection-basics/">“Guie a luz com espelhos” (anos iniciais, com gabarito)</a>. Mesmo impressa em preto e branco, as cores da luz se distinguem porque também são marcadas com formas.',
+        'Se precisar explicar mais o conceito, a <a href="/pt-BR/learn/reflection/">página sobre a reflexão da luz</a> tem o experimento com o espelho de mão, a lei da reflexão e perguntas de verificação.',
+      ]],
+      ['note', '<strong>Segurança</strong>: antes de começar, combine que ninguém aponta a luz da lanterna, nem a luz refletida num espelho, para os olhos de outra pessoa. Não use espelhos trincados.'],
+      ['h2', 'Por que usar um jogo?'],
+      ['p', 'O experimento com o espelho mostra que “a reflexão acontece”, mas, depois de feito uma vez, acabou. No jogo, cada vez que você toca num espelho o caminho da luz muda na hora, então dá para “prever e conferir” dezenas de vezes em poucos minutos. Cada tabuleiro tem uma única solução, então nada se resolve por acaso, e se você errar a tela mostra exatamente onde a luz se desviou.'],
+      ['p', 'O jogo é mais simples que a realidade. A luz só vai para cima, para baixo, para a esquerda ou para a direita, e um espelho só tem duas posições, “/” e “\\”, então a luz sempre vira 90°. No fim da aula, não deixe de destacar que “um espelho de verdade reflete a luz que chega de qualquer ângulo, com o mesmo ângulo com que ela chegou”.'],
+      ['h2', 'Concepções equivocadas comuns e o que dizer'],
+      ['ul', [
+        '<strong>“A luz entra no espelho”</strong>: cubra o espelho com a mão e o ponto de luz no teto some. A luz volta da superfície do espelho.',
+        '<strong>“Sai alguma coisa dos olhos e por isso vemos os objetos”</strong>: vemos porque a luz refletida pelos objetos entra nos nossos olhos. A prova: se apagarmos a luz, não os vemos.',
+        '<strong>(Anos finais) “Os ângulos são medidos a partir do espelho”</strong>: o ângulo de incidência e o de reflexão são medidos a partir da reta normal, não da superfície do espelho. Pedir que desenhem primeiro a reta normal na folha ajuda a evitar esse erro.',
+      ]],
+      ['h2', 'Perguntas de saída'],
+      ['ol', [
+        'Se você apontar a lanterna reta (perpendicular) para um espelho, para onde vai a luz refletida? (Resposta: volta pelo mesmo caminho por onde veio)',
+        'No jogo, uma luz que vai para a direita encontra um espelho “/”. Para onde ela vai? (Resposta: para cima)',
+        '(Anos finais) Se o ângulo de incidência é de 40°, quanto mede o ângulo de reflexão? (Resposta: 40°)',
+      ]],
+      ['h2', 'Para ir além'],
+      ['ul', [
+        'Grupos rápidos: os últimos tabuleiros do capítulo 1 da demo, ou a folha de atividades <a href="/pt-BR/worksheets/reflection-two-mirrors/">“Gire a luz com dois espelhos”</a> (o princípio do periscópio).',
+        'Próxima aula: a sequência com espelhos semitransparentes e prismas está no <a href="/pt-BR/optics/">guia para professores (os sete capítulos)</a>.',
+      ]],
+    ],
+  },
 };
 
 export default {
   slug: SLUG,
   date: DATE,
   updated: UPDATED,
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   type: 'Article',
   ld: () => ({
     learningResourceType: 'lesson plan',

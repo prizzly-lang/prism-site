@@ -11,6 +11,10 @@
  *
  * 2026-12-03: 스페인어·프랑스어(es·fr) 글자를 더했다. desc는 각 개념 페이지 es·fr 블록의 그림 alt와 같은 문장이다
  * (alt 앞에 「Figura: 」「Figure : 」만 붙는다). 프랑스어는 쌍점·쌍반점 앞에 공백을 둔다.
+ *
+ * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. desc도 개념 페이지 그림 alt와 같은 문장이다
+ * (alt 앞에 「Gambar: 」「Abbildung: 」「Figura: 」를 붙인다). 독일어 법선은 「Lot」, 포르투갈어는 「reta normal」.
+ * 세 언어 모두 분산 그림의 빨강 글자가 길어 일본어처럼 redY로 빛줄기 위에 올렸다.
  */
 import { writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
@@ -22,7 +26,7 @@ const OUT = join(ROOT, 'img/learn');
 const INK = '#1d1d1b';
 const BG = '#f4f0e8';
 const FONT = "Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif";
-const LANG_ATTR = { ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-Hans', es: 'es', fr: 'fr' };
+const LANG_ATTR = { ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-Hans', es: 'es', fr: 'fr', id: 'id', de: 'de', 'pt-BR': 'pt-BR' };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -76,6 +80,12 @@ const REFLECTION = {
     desc: 'Un rayo de luz llega inclinado a un espejo plano y se refleja. La línea de puntos perpendicular al espejo en el punto donde llega la luz es la normal. El ángulo entre el rayo incidente y la normal es el ángulo de incidencia; el ángulo entre el rayo reflejado y la normal es el ángulo de reflexión. Los dos ángulos son iguales.' },
   fr: { title: 'La loi de la réflexion : angle d’incidence et angle de réflexion', mirror: 'miroir', normal: 'normale', inRay: 'rayon incident', outRay: 'rayon réfléchi', i: ['angle', 'd’incidence'], r: ['angle de', 'réflexion'], law: 'angle d’incidence = angle de réflexion',
     desc: 'Un rayon de lumière arrive en biais sur un miroir plan et se réfléchit. La ligne pointillée perpendiculaire au miroir, au point où arrive la lumière, est la normale. L’angle entre le rayon incident et la normale est l’angle d’incidence ; l’angle entre le rayon réfléchi et la normale est l’angle de réflexion. Les deux angles sont égaux.' },
+  id: { title: 'Hukum pemantulan cahaya: sudut datang dan sudut pantul', mirror: 'cermin', normal: 'garis normal', inRay: 'sinar datang', outRay: 'sinar pantul', i: ['sudut', 'datang'], r: ['sudut', 'pantul'], law: 'sudut datang = sudut pantul',
+    desc: 'Seberkas cahaya mengenai cermin datar secara miring lalu dipantulkan. Garis putus-putus yang tegak lurus cermin di titik jatuhnya cahaya adalah garis normal. Sudut antara sinar datang dan garis normal adalah sudut datang; sudut antara sinar pantul dan garis normal adalah sudut pantul. Kedua sudut itu sama besar.' },
+  de: { title: 'Das Reflexionsgesetz: Einfallswinkel und Reflexionswinkel', mirror: 'Spiegel', normal: 'Lot', inRay: 'einfallender Strahl', outRay: 'reflektierter Strahl', i: ['Einfalls-', 'winkel'], r: ['Reflexions-', 'winkel'], law: 'Einfallswinkel = Reflexionswinkel',
+    desc: 'Ein Lichtstrahl trifft schräg auf einen ebenen Spiegel und wird reflektiert. Die gestrichelte Linie, die dort, wo das Licht auftrifft, senkrecht auf dem Spiegel steht, ist das Lot. Der Winkel zwischen dem einfallenden Strahl und dem Lot ist der Einfallswinkel; der Winkel zwischen dem reflektierten Strahl und dem Lot ist der Reflexionswinkel. Die beiden Winkel sind gleich groß.' },
+  'pt-BR': { title: 'A lei da reflexão: ângulo de incidência e ângulo de reflexão', mirror: 'espelho', normal: 'reta normal', inRay: 'raio incidente', outRay: 'raio refletido', i: ['ângulo de', 'incidência'], r: ['ângulo de', 'reflexão'], law: 'ângulo de incidência = ângulo de reflexão',
+    desc: 'Um raio de luz chega inclinado a um espelho plano e é refletido. A linha tracejada perpendicular ao espelho, no ponto onde a luz chega, é a reta normal. O ângulo entre o raio incidente e a reta normal é o ângulo de incidência; o ângulo entre o raio refletido e a reta normal é o ângulo de reflexão. Os dois ângulos são iguais.' },
 };
 
 function reflection(lang) {
@@ -123,6 +133,12 @@ const SPLIT = {
     desc: 'Un haz de luz llega por la izquierda y choca con un espejo semitransparente colocado a 45 grados. Una parte de la luz lo atraviesa en línea recta y sigue hacia la derecha; otra parte se refleja y gira hacia arriba. Los dos haces que salen se dibujan más finos que el haz que llega.' },
   fr: { title: 'Un miroir semi-réfléchissant (lame séparatrice) qui fait deux faisceaux d’un seul', inc: 'lumière qui arrive', thru: ['lumière transmise', '(une partie)'], refl: 'lumière réfléchie (une partie)', part: 'miroir semi-réfléchissant',
     desc: 'Un faisceau de lumière arrive par la gauche sur un miroir semi-réfléchissant placé à 45 degrés. Une partie de la lumière le traverse tout droit et continue vers la droite ; une autre partie est réfléchie et part vers le haut. Les deux faisceaux qui sortent sont dessinés plus fins que le faisceau qui arrive.' },
+  id: { title: 'Cermin setengah tembus (beam splitter) membagi satu berkas cahaya menjadi dua', inc: 'cahaya datang', thru: ['cahaya tembus', '(sebagian)'], refl: 'cahaya dipantulkan (sebagian)', part: 'cermin setengah tembus',
+    desc: 'Seberkas cahaya datang dari kiri dan mengenai cermin setengah tembus yang dipasang miring 45 derajat. Sebagian cahaya menembusnya lurus dan terus ke kanan; sebagian lagi dipantulkan dan berbelok ke atas. Kedua berkas yang keluar digambar lebih tipis daripada berkas yang datang.' },
+  de: { title: 'Ein halbdurchlässiger Spiegel (Strahlteiler) macht aus einem Strahl zwei', inc: 'einfallendes Licht', thru: ['durchgelassenes', 'Licht (ein Teil)'], refl: 'reflektiertes Licht (ein Teil)', part: 'halbdurchlässiger Spiegel',
+    desc: 'Ein Lichtstrahl kommt von links und trifft auf einen halbdurchlässigen Spiegel, der im Winkel von 45 Grad steht. Ein Teil des Lichts geht geradeaus hindurch und läuft weiter nach rechts; ein anderer Teil wird reflektiert und biegt nach oben ab. Die beiden austretenden Strahlen sind dünner gezeichnet als der einfallende Strahl.' },
+  'pt-BR': { title: 'Um espelho semitransparente (divisor de feixe) que transforma um feixe em dois', inc: 'luz que chega', thru: ['luz que passa', '(uma parte)'], refl: 'luz refletida (uma parte)', part: 'espelho semitransparente',
+    desc: 'Um feixe de luz chega pela esquerda e atinge um espelho semitransparente colocado a 45 graus. Uma parte da luz o atravessa em linha reta e segue para a direita; outra parte é refletida e vira para cima. Os dois feixes que saem estão desenhados mais finos que o feixe que chega.' },
 };
 
 function beamSplitter(lang) {
@@ -157,6 +173,12 @@ const MIX = {
     desc: 'Tres círculos de luz roja, verde y azul se superponen sobre un fondo oscuro. Donde se cruzan el rojo y el verde la luz es amarilla; el verde y el azul dan cian; el rojo y el azul dan magenta, y el centro, donde se superponen los tres, es blanco.' },
   fr: { title: 'Synthèse additive : lumières rouge, verte et bleue superposées', names: ['rouge', 'vert', 'bleu', 'jaune', 'cyan', 'magenta', 'blanc'],
     desc: 'Trois disques de lumière rouge, verte et bleue se superposent sur un fond sombre. Là où le rouge et le vert se rencontrent, la lumière est jaune ; le vert et le bleu donnent du cyan ; le rouge et le bleu donnent du magenta, et le centre, où les trois se superposent, est blanc.' },
+  id: { title: 'Pencampuran cahaya berwarna: merah, hijau, dan biru yang bertumpuk', names: ['merah', 'hijau', 'biru', 'kuning', 'sian', 'magenta', 'putih'],
+    desc: 'Tiga lingkaran cahaya merah, hijau, dan biru saling bertumpuk di atas latar gelap. Di tempat merah dan hijau bertumpuk, cahayanya kuning; hijau dan biru menghasilkan sian; merah dan biru menghasilkan magenta; dan bagian tengah, tempat ketiganya bertumpuk, berwarna putih.' },
+  de: { title: 'Additive Farbmischung: rotes, grünes und blaues Licht überlagert', names: ['Rot', 'Grün', 'Blau', 'Gelb', 'Cyan', 'Magenta', 'Weiß'],
+    desc: 'Drei Kreise aus rotem, grünem und blauem Licht überlagern sich auf dunklem Hintergrund. Wo sich Rot und Grün überlagern, ist das Licht gelb; Grün und Blau ergeben Cyan, Rot und Blau ergeben Magenta, und die Mitte, wo sich alle drei überlagern, ist weiß.' },
+  'pt-BR': { title: 'Mistura de luzes coloridas: vermelho, verde e azul sobrepostos', names: ['vermelho', 'verde', 'azul', 'amarelo', 'ciano', 'magenta', 'branco'],
+    desc: 'Três círculos de luz vermelha, verde e azul se sobrepõem sobre um fundo escuro. Onde o vermelho e o verde se cruzam, a luz é amarela; o verde e o azul dão ciano; o vermelho e o azul dão magenta, e o centro, onde os três se sobrepõem, é branco.' },
 };
 
 function lightMixing(lang) {
@@ -194,6 +216,12 @@ const FILTER = {
     desc: 'Arriba: la luz blanca atraviesa un filtro rojo y solo sale luz roja. Abajo: la luz azul es absorbida por el filtro rojo y no pasa.' },
   fr: { title: 'Comment un filtre rouge ne laisse passer qu’une partie de la lumière', white: 'lumière blanche', blue: 'lumière bleue', filter: 'filtre rouge', pass: ['seul le rouge', 'passe'], stop: ['ne passe pas', '(absorbée)'],
     desc: 'En haut : la lumière blanche traverse un filtre rouge et il n’en sort que de la lumière rouge. En bas : la lumière bleue est absorbée par le filtre rouge et ne passe pas.' },
+  id: { title: 'Cara filter merah menyaring cahaya', white: 'cahaya putih', blue: 'cahaya biru', filter: 'filter merah', pass: ['hanya merah', 'yang lewat'], stop: ['tidak lewat', '(diserap)'],
+    desc: 'Atas: cahaya putih melewati filter merah dan hanya cahaya merah yang keluar. Bawah: cahaya biru diserap oleh filter merah dan tidak bisa lewat.' },
+  de: { title: 'Wie ein roter Farbfilter Licht herausfiltert', white: 'weißes Licht', blue: 'blaues Licht', filter: 'roter Filter', pass: ['nur Rot', 'kommt durch'], stop: ['kommt nicht durch', '(absorbiert)'],
+    desc: 'Oben: Weißes Licht geht durch einen roten Filter, und nur rotes Licht kommt heraus. Unten: Blaues Licht wird vom roten Filter absorbiert und kommt nicht durch.' },
+  'pt-BR': { title: 'Como um filtro vermelho deixa passar só uma parte da luz', white: 'luz branca', blue: 'luz azul', filter: 'filtro vermelho', pass: ['só passa', 'a luz vermelha'], stop: ['não passa', '(é absorvida)'],
+    desc: 'Em cima: a luz branca atravessa um filtro vermelho e só sai luz vermelha. Embaixo: a luz azul é absorvida pelo filtro vermelho e não passa.' },
 };
 
 function colorFilter(lang) {
@@ -229,6 +257,12 @@ const POL = {
     desc: 'A la izquierda, la luz vibra en todas las direcciones. Después de un polarizador vertical solo queda la luz que vibra de arriba abajo. Esa luz casi no puede atravesar un polarizador horizontal, así que dos polarizadores cruzados se ven oscuros.' },
   fr: { title: 'Pourquoi deux polariseurs croisés arrêtent la lumière', un: ['lumière qui vibre', 'dans tous les sens'], pol: ['lumière qui vibre', 'dans un seul sens'], p1: ['polariseur', '(vertical)'], p2: ['polariseur', '(horizontal)'], dark: ['presque aucune', 'lumière ne passe'],
     desc: 'À gauche, la lumière vibre dans toutes les directions. Après un polariseur vertical, il ne reste que la lumière qui vibre de haut en bas. Cette lumière ne peut presque pas traverser un polariseur horizontal : deux polariseurs croisés paraissent donc sombres.' },
+  id: { title: 'Mengapa dua polarisator yang bersilangan menghalangi cahaya', un: ['cahaya bergetar', 'ke segala arah'], pol: ['cahaya bergetar', 'satu arah saja'], p1: ['polarisator', '(tegak)'], p2: ['polarisator', '(mendatar)'], dark: ['hampir tidak ada', 'cahaya lewat'],
+    desc: 'Di kiri, cahaya bergetar ke segala arah. Setelah melewati polarisator tegak, yang tersisa hanya cahaya yang bergetar naik-turun. Cahaya itu hampir tidak bisa menembus polarisator mendatar, jadi dua polarisator yang bersilangan tampak gelap.' },
+  de: { title: 'Warum zwei gekreuzte Polarisatoren Licht sperren', un: ['Licht, das in alle', 'Richtungen schwingt'], pol: ['Licht, das nur in', 'einer Richtung schwingt'], p1: ['Polarisator', '(senkrecht)'], p2: ['Polarisator', '(waagerecht)'], dark: ['fast kein Licht', 'kommt durch'],
+    desc: 'Links schwingt das Licht in alle Richtungen. Nach einem senkrechten Polarisator bleibt nur Licht übrig, das auf und ab schwingt. Dieses Licht kommt durch einen waagerechten Polarisator fast nicht hindurch, deshalb sehen zwei gekreuzte Polarisatoren dunkel aus.' },
+  'pt-BR': { title: 'Por que dois polarizadores cruzados bloqueiam a luz', un: ['luz que vibra em', 'todas as direções'], pol: ['luz que vibra em', 'uma só direção'], p1: ['polarizador', '(vertical)'], p2: ['polarizador', '(horizontal)'], dark: ['quase nenhuma', 'luz passa'],
+    desc: 'À esquerda, a luz vibra em todas as direções. Depois de um polarizador vertical, só resta a luz que vibra de cima para baixo. Essa luz quase não consegue atravessar um polarizador horizontal, por isso dois polarizadores cruzados parecem escuros.' },
 };
 
 function polarization(lang) {
@@ -275,6 +309,12 @@ const SPEC = {
     desc: 'La banda de arriba es el espectro continuo de la luz blanca: va sin cortes desde el violeta, cerca de 400 nm, hasta el rojo, cerca de 700 nm. La banda de abajo es la luz del hidrógeno gaseoso: sobre un fondo negro solo hay líneas brillantes en 410, 434, 486 y 656 nm. Cada elemento tiene sus líneas en lugares propios, como una huella dactilar.' },
   fr: { title: 'Un spectre continu et le spectre de raies de l’hydrogène', cont: 'Lumière blanche (Soleil, ampoule) : toutes les couleurs, sans coupure', lines: 'Lumière de l’hydrogène gazeux décomposée : quatre raies de couleurs fixes', nm: 'longueur d’onde (nm)',
     desc: 'La bande du haut est le spectre continu de la lumière blanche : il va sans interruption du violet, vers 400 nm, au rouge, vers 700 nm. La bande du bas est la lumière de l’hydrogène gazeux : sur un fond noir, il n’y a de raies brillantes qu’à 410, 434, 486 et 656 nm. Chaque élément a ses raies à des places qui lui sont propres, comme une empreinte digitale.' },
+  id: { title: 'Spektrum kontinu dan spektrum garis hidrogen', cont: 'Cahaya putih (Matahari, lampu) diuraikan: semua warna tanpa putus', lines: 'Cahaya gas hidrogen diuraikan: hanya empat garis berwarna tetap', nm: 'panjang gelombang (nm)',
+    desc: 'Pita atas adalah spektrum kontinu cahaya putih: warnanya bersambung tanpa putus dari ungu, sekitar 400 nm, sampai merah, sekitar 700 nm. Pita bawah adalah cahaya dari gas hidrogen: di atas latar hitam hanya ada garis terang pada 410, 434, 486, dan 656 nm. Setiap unsur punya letak garisnya sendiri, seperti sidik jari.' },
+  de: { title: 'Ein kontinuierliches Spektrum und das Linienspektrum von Wasserstoff', cont: 'Weißes Licht (Sonne, Glühbirne) zerlegt: alle Farben ohne Lücke', lines: 'Licht von Wasserstoffgas zerlegt: nur vier Linien fester Farbe', nm: 'Wellenlänge (nm)',
+    desc: 'Das obere Band ist das kontinuierliche Spektrum von weißem Licht: Es reicht ohne Lücke von Violett bei etwa 400 nm bis Rot bei etwa 700 nm. Das untere Band ist Licht von Wasserstoffgas: Auf schwarzem Grund gibt es nur bei 410, 434, 486 und 656 nm helle Linien. Jedes Element hat seine Linien an eigenen Stellen, wie ein Fingerabdruck.' },
+  'pt-BR': { title: 'Um espectro contínuo e o espectro de linhas do hidrogênio', cont: 'Luz branca (Sol, lâmpada) decomposta: todas as cores, sem falhas', lines: 'Luz do gás hidrogênio decomposta: só quatro linhas de cores fixas', nm: 'comprimento de onda (nm)',
+    desc: 'A faixa de cima é o espectro contínuo da luz branca: vai sem interrupção do violeta, perto de 400 nm, até o vermelho, perto de 700 nm. A faixa de baixo é a luz do gás hidrogênio: sobre um fundo preto, só há linhas brilhantes em 410, 434, 486 e 656 nm. Cada elemento tem suas linhas em lugares próprios, como uma impressão digital.' },
 };
 
 function spectroscopy(lang) {
@@ -313,6 +353,12 @@ const DISP = {
     desc: 'Un rayo de luz blanca entra por la cara izquierda de un prisma triangular de vidrio, se desvía dentro del vidrio y, al salir por la cara derecha, se abre en una banda de colores. El rojo es el que menos se desvía y sale más arriba; el violeta es el que más se desvía y sale más abajo, hacia la base del prisma.' },
   fr: { title: 'Un prisme en verre décompose la lumière blanche en couleurs', white: ['lumière', 'blanche'], prism: 'prisme en verre', red: 'rouge : moins dévié', violet: 'violet : plus dévié',
     desc: 'Un rayon de lumière blanche entre par la face gauche d’un prisme triangulaire en verre, est dévié dans le verre puis, en sortant par la face droite, s’étale en une bande de couleurs. Le rouge est le moins dévié et sort le plus haut ; le violet est le plus dévié et sort le plus bas, du côté de la base du prisme.' },
+  id: { title: 'Prisma kaca menguraikan cahaya putih menjadi berbagai warna', white: 'cahaya putih', prism: 'prisma kaca', red: 'merah: pembiasan terkecil', redY: 146, violet: 'ungu: pembiasan terbesar',
+    desc: 'Seberkas cahaya putih masuk melalui sisi kiri prisma kaca berbentuk segitiga, dibiaskan di dalam kaca, lalu saat keluar melalui sisi kanan menyebar menjadi pita berbagai warna. Merah paling sedikit dibiaskan dan keluar paling atas; ungu paling banyak dibiaskan dan keluar paling bawah, ke arah alas prisma.' },
+  de: { title: 'Ein Glasprisma zerlegt weißes Licht in Farben', white: 'weißes Licht', prism: 'Glasprisma', red: 'Rot: am wenigsten gebrochen', redY: 146, violet: 'Violett: am stärksten gebrochen',
+    desc: 'Ein Strahl weißen Lichts tritt durch die linke Fläche eines dreieckigen Glasprismas ein, wird im Glas gebrochen und fächert sich beim Austritt aus der rechten Fläche zu einem Farbband auf. Rot wird am wenigsten gebrochen und tritt am weitesten oben aus; Violett wird am stärksten gebrochen und tritt am weitesten unten aus, zur Grundseite des Prismas hin.' },
+  'pt-BR': { title: 'Um prisma de vidro decompõe a luz branca em cores', white: 'luz branca', prism: 'prisma de vidro', red: 'vermelho: menor desvio', redY: 146, violet: 'violeta: maior desvio',
+    desc: 'Um raio de luz branca entra pela face esquerda de um prisma triangular de vidro, é desviado dentro do vidro e, ao sair pela face direita, se abre em uma faixa de cores. O vermelho é o que menos se desvia e sai mais acima; o violeta é o que mais se desvia e sai mais abaixo, em direção à base do prisma.' },
 };
 
 function dispersion(lang) {

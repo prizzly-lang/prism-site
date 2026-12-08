@@ -1,5 +1,5 @@
 /**
- * 개념 페이지 10 「볼록·오목 렌즈」(`/learn/lenses/`)의 한·영 문구. 게임에 챕터가 없는 교과 개념(OPTICS-SITE.md 3절
+ * 개념 페이지 10 「볼록·오목 렌즈」(`/learn/lenses/`)의 한·영·일·중(간체)·스페인어·프랑스어 문구. 게임에 챕터가 없는 교과 개념(OPTICS-SITE.md 3절
  * 「게임에 없지만 교과에 있는 개념」)의 셋째 페이지다. 틀은 다른 개념 페이지와 같고 `chapter: null`이다.
  *
  * ## 게임과 닿는 곳 (prism 저장소, `src/engine/beam.ts`에서 확인)
@@ -25,14 +25,26 @@
  *
  * ## 쓰지 않은 것
  * - 가격, 스토어 배지, 「계정」, 게임이 렌즈를 다룬다는 말, 상의 위치·배율을 구하는 렌즈 공식, 실상·허상의 구분, 광선 작도.
+ * - 2026-12-08: 사용자 요청(「빈 페이지 채워」)으로 ja·zh-Hans·es·fr을 한국어와 같은 구성으로 더했다(절·문단·확인 문제 네 개·
+ *   「게임과 다른 점」 네 항목, 안전 문구 강도도 같게). 내부 링크는 언어 접두사를 붙였다(`/ja/learn/refraction/`, `/ja/daily/` 등).
+ *   조각 이름은 reflection·dispersion을 따랐다(ハーフミラー/半透镜/espejo semitransparente/miroir semi-réfléchissant).
+ *   교육과정은 일반적인 수준으로만 이었다. 일본 学習指導要領 中1「光と音」의 凸レンズの働き, 중국 课程标准 初中物理 八年级
+ *   「透镜及其应用」, 스페인 LOMLOE ESO Física y Química(빛의 성질·굴절, 「se relaciona con」), 프랑스 cycle 4 physique-chimie
+ *   「Des signaux pour observer et communiquer」(빛의 전파·광선 모형)와 seconde 「Ondes et signaux」(얇은 볼록렌즈·초점·초점거리,
+ *   「en lien avec」). 성취기준 번호는 쓰지 않았다. 제목은 es는 모양 이름(convexas y cóncavas), fr는 교과서 용어
+ *   (convergentes et divergentes)로 하고 본문에서 다른 이름을 괄호로 함께 적었다.
+ * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 안전 문구 강도는 한국어와 같다(렌즈로 태양을
+ *   보지 않기, 모은 빛은 태운다, 어른과 함께). 제목은 id는 모양 이름(cembung dan cekung), de·pt-BR은 교과서 용어
+ *   (Sammellinsen/Zerstreuungslinsen, convergentes e divergentes)로 하고 본문에서 konvex/konkav, convexa/côncava를 괄호로 적었다.
+ *   교육과정은 id IPA SMP fase D(cahaya, lensa), de Physik Sek I Optik(Bundesland마다 다름), pt-BR BNCC Ciências anos finais(luz)로 일반 수준만.
  */
 export default {
   slug: 'lenses',
   order: 10,
   chapter: null,
   date: '2026-12-07',
-  updated: '2026-12-07',
-  langs: ['ko', 'en'],
+  updated: '2026-12-08',
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   worksheet: null,
   text: {
     ko: {
@@ -178,6 +190,517 @@ export default {
         'A beam in the game goes straight along the cells in only four directions. It changes direction by a fixed rule only at pieces such as a mirror, a beam splitter or a prism, and it never curves smoothly and comes together the way light does at a lens.',
         'A beam in the game travels only as a line joining cells, and there is no calculation that gathers a wide, spread-out bundle of light into one point.',
         'This page explains in words why lenses gather and spread light. It does not cover the lens formula for the position and magnification of an image.',
+      ],
+    },
+
+    ja: {
+      title: '凸レンズと凹レンズ',
+      seoTitle: '凸レンズと凹レンズ：虫眼鏡で日光を集められるのはなぜ？ | PRISM',
+      subtitle: '虫眼鏡と水滴の実験 · 教科の概念',
+      desc: '凸レンズと凹レンズは何がちがうのでしょう？虫眼鏡で日光を1点に集める実験と、水滴で文字を大きく見る実験からレンズのしくみを調べ、めがねやカメラでの使われ方までわかりやすく説明します。',
+      definition: '凸レンズは中央がふちより厚く、平行に入ってきた光を1点（焦点）に集めます。凹レンズは中央がふちより薄く、光を広げます。どちらも、レンズの曲がった面で光が屈折するためです。',
+      level: '小学校高学年以上',
+      minutes: '20分',
+      materials: '虫眼鏡（凸レンズ）1個、白い紙1枚、ものさし、日光の当たる晴れた日（くもりの日や冬は明るい点がぼやけることがあります）、サングラスかつばのある帽子、透明なビニールかラップ1枚、水とスポイト（なければスプーンの先）、文字が書いてある紙、大人1人。',
+      curriculum: '中学校学習指導要領の第1学年「光と音」で、凸レンズの働きを学びます。このページは、凸レンズと凹レンズが光を集めたり広げたりするわけを、その入り口として説明します。',
+      body: [
+        ['h2', '小さな実験'],
+        ['p', '2つのことをやってみます。まず虫眼鏡で日光を紙の上の1点に集め、次に水1滴で文字が大きく見えるようすを見ます。'],
+        ['h3', '1. 虫眼鏡で紙の上に明るい点をつくる'],
+        ['ol', [
+          '大人といっしょに、日光の当たる屋外のコンクリートや土の地面のような燃えない場所に白い紙を置きます。かれた草や落ち葉を取りのぞき、燃えやすいものがないか先にたしかめます。サングラスをかけるか、帽子をかぶります。',
+          '虫眼鏡を紙の上に持ち、日光がレンズを通るようにします。虫眼鏡をゆっくり上下に動かすと、紙の上の明るい円が大きくなったり小さくなったりします。',
+          '明るい円がいちばん小さくなる高さを見つけたら、虫眼鏡をその高さに持ったまま、大人がものさしでレンズと紙のあいだをはかります。この距離が、この虫眼鏡の焦点距離です。はかったら、すぐに虫眼鏡を横にどけるか、おおいます。',
+        ]],
+        ['note', '<strong>安全</strong>：虫眼鏡で太陽を直接見てはいけません。目に大きなけがをすることがあります。集めた日光は紙や布を燃やすことがあり、皮膚もやけどします。白い紙は燃えにくいですが、黒い紙や布は燃えることがあります。集めた光を手や服、人、動物、燃えやすい物に当てないでください。使わないときはレンズにおおいをするか、日光の当たらない場所に置きます。水滴も日光の下では火事の原因になることがあるので、下の実験2は日かげで行い、水滴を日光の当たる場所に置きません。かならず大人といっしょに行います。'],
+        ['h3', '2. 水滴で文字を大きく見る'],
+        ['ol', [
+          '文字が書いてある紙の上に、透明なビニールかラップを平らにのせます。',
+          'スポイトかスプーンの先で、ビニールの上に水を1滴落とします。水滴が丸く盛り上がっている必要があります。',
+          '日かげで水滴の上から顔を近づけ、水滴の下の文字を見ます。水滴の外の文字と大きさをくらべてみます。水滴を小さくしたり大きくしたりして、文字の見え方が変わるかもたしかめます。小さくてより丸く盛り上がった水滴のほうが、文字を大きく見せます。',
+        ]],
+
+        ['h2', '何が起きたのか'],
+        ['p', '虫眼鏡は<strong>凸レンズ</strong>です。中央がふちより厚くなっています。とても遠くにある太陽から来る日光はほぼ平行な光で、この光が凸レンズを通ると内側に曲がって1点に集まります。この点が<strong>焦点</strong>です。紙の上の明るい点がいちばん小さいとき、紙は焦点の位置にあり、その点に日光が集まっているので明るく熱くなります。'],
+        ['p', '光が曲がるわけは<a href="/ja/learn/refraction/">光の屈折</a>です。レンズの曲がった表面で、光が空気からガラス（またはプラスチック）に入るときと、ふたたび出るときに向きが曲がります。凸レンズは中央が厚いので、レンズを通る平行な光はどれも内側（レンズの軸のほう）に曲がります。'],
+        ['p', '<strong>凹レンズ</strong>は反対に、中央がふちより薄くなっています。平行に入ってきた光はレンズを通ると外側に広がっていくので、光を1点に集めることができません。広がった光を逆向きにたどると、1点から出てきたように見えます。そのため、凹レンズでは紙の上に明るい点をつくることができません。'],
+        ['p', '2つ目の実験では、水滴は上がわが丸く盛り上がっているので、小さな凸レンズのように働きます。そのため、水滴の下の文字が大きく見えます。虫眼鏡で文字を見るときにも、同じことが起きています。'],
+        ['h3', 'このページであつかわないこと'],
+        ['p', '物体がレンズからどれだけはなれているときに像がどこにできるか、像が何倍に大きくなるかを計算するレンズの公式はあつかいませんでした。ここでは、どのレンズが光を集め、どのレンズが広げるのか、そしてそのわけだけを説明します。'],
+
+        ['h2', 'レンズはどこで使われているか'],
+        ['ul', [
+          '<strong>めがね</strong>：遠くのものがぼやけて見える近視は凹レンズのめがねで、近くのものがぼやけて見える遠視は凸レンズのめがねで矯正します。',
+          '<strong>カメラ</strong>：凸レンズが物体から来た光を集めて、カメラの内部に像をつくります。',
+          '<strong>顕微鏡</strong>：凸レンズで、とても小さいものを大きく見せます。',
+          '<strong>目の水晶体</strong>：目の中の水晶体がレンズの役目をして、入ってきた光を集め、目のおくの網膜に像を結びます。',
+        ]],
+
+        ['h2', 'ゲームの中では'],
+        ['p', 'A Driven（エイドリブン）の光のパズルPRISMには、レンズはありません。光はマスにそってまっすぐ進み、鏡、ハーフミラー、プリズムのようなピースに出会ったときに、決まったきまりにしたがって向きを変えたり、2本に分かれたり、色に分かれたりします。'],
+        ['p', 'ゲームの光は1点に集まることも、広がることもありません。光を集めたり広げたりするのは、このページで調べた現実のレンズだけです。ゲームで光が曲がるようすは<a href="/ja/learn/reflection/">光の反射</a>のページで、プリズムのピースは<a href="/ja/learn/dispersion/">光の分散</a>のページで見られます。<a href="/ja/daily/">今日のパズル</a>も解いてみてください。'],
+      ],
+      check: [
+        {
+          q: '凸レンズと凹レンズは、形と光へのはたらき方がどうちがうでしょう？',
+          a: '凸レンズは中央がふちより厚く、平行に入ってきた光を1点（焦点）に集めます。凹レンズは中央がふちより薄く、光を広げます。',
+        },
+        {
+          q: 'レンズが光を集めたり広げたりできるのはなぜでしょう？',
+          a: 'レンズの曲がった表面で光が屈折するからです。光が空気からレンズに入るときと出るときに向きが曲がり、レンズの形によって集まったり広がったりします。',
+        },
+        {
+          q: '虫眼鏡で日光を紙に当てるとき、なぜ安全に気をつけなければならないのでしょう？',
+          a: '凸レンズが日光を1点に集めると、その点はとても明るく熱くなり、紙や布を燃やすことがあり、皮膚もやけどします。虫眼鏡で太陽を直接見ると目に大きなけがをすることもあるので、大人といっしょに行い、レンズで太陽を見てはいけません。',
+        },
+        {
+          q: '近視の人と遠視の人は、それぞれどんなレンズのめがねをかけるでしょう？',
+          a: '近視の人は凹レンズのめがねを、遠視の人は凸レンズのめがねをかけます。',
+        },
+      ],
+      differs: [
+        'ゲームにはレンズのピースはありません。光を1点に集めたり広げたりすることは、ゲームでは起きません。',
+        'ゲームの光はマスにそって4つの向きにだけまっすぐ進みます。鏡、ハーフミラー、プリズムのようなピースでだけ決まったきまりで向きが変わり、レンズのように光がなめらかに曲がって集まるようすは出てきません。',
+        'ゲームの光はマスとマスを結ぶ線としてだけ進み、広く広がった光の束を1点に集める計算はありません。',
+        'このページでは、レンズが光を集めたり広げたりするわけをことばで説明しました。像の位置や倍率を求めるレンズの公式はあつかいませんでした。',
+      ],
+    },
+
+    'zh-Hans': {
+      title: '凸透镜和凹透镜',
+      seoTitle: '凸透镜和凹透镜：放大镜为什么能会聚阳光 | PRISM',
+      subtitle: '放大镜和水滴实验 · 课本概念',
+      desc: '凸透镜和凹透镜有什么不同？通过用放大镜把阳光会聚到一点的实验和用水滴把字放大的实验，了解透镜的原理，再看看眼镜和相机里怎样用到透镜，讲得简单易懂。',
+      definition: '凸透镜中间比边缘厚，能把平行射入的光会聚到一点（焦点）；凹透镜中间比边缘薄，会使光发散。两者都是因为光在透镜弯曲的表面发生折射。',
+      level: '小学高年级及以上',
+      minutes: '20 分钟',
+      materials: '放大镜（凸透镜）1 个、白纸 1 张、尺子、有阳光的晴天（阴天或冬天，亮点可能比较模糊）、太阳镜或有帽檐的帽子、一小块透明塑料膜或保鲜膜、水和滴管（没有的话用勺子尖）、印有文字的纸、1 位大人。',
+      curriculum: '对应初中物理八年级“透镜及其应用”一章中认识凸透镜和凹透镜、焦点以及生活中的透镜等内容。',
+      body: [
+        ['h2', '一个小实验'],
+        ['p', '我们做两个实验。先用放大镜把阳光会聚到白纸上的一点，再看看一滴水怎样让字看起来变大。'],
+        ['h3', '1. 用放大镜在纸上照出亮点'],
+        ['ol', [
+          '和大人一起，把白纸放在室外有阳光、不会烧着的地方，比如水泥地或泥土地。先清走干草和落叶，检查周围有没有容易烧着的东西。戴上太阳镜或帽子。',
+          '把放大镜拿在白纸上方，让阳光穿过透镜。慢慢上下移动放大镜，纸上的亮圈会变大又变小。',
+          '找到亮圈最小的高度后，把放大镜保持在这个高度，请大人用尺子量出透镜到白纸的距离。这个距离就是这个放大镜的焦距。量完后，马上把放大镜移开或遮住。',
+        ]],
+        ['note', '<strong>安全</strong>：不能用放大镜直接看太阳，否则眼睛可能严重受伤。会聚的阳光能把纸或布点着，也会烫伤皮肤。白纸不容易烧着，但黑纸和布可能会烧着。不要把会聚的光照在手、衣服、人、动物或容易烧着的东西上；不用时要把透镜盖住，或放在晒不到阳光的地方。水滴在阳光下也可能引起火灾，所以下面的实验 2 要在阴凉处做，不要把水滴放在阳光照得到的地方。一定要和大人一起做。'],
+        ['h3', '2. 用水滴把字放大'],
+        ['ol', [
+          '在印有文字的纸上平铺一块透明塑料膜或保鲜膜。',
+          '用滴管或勺子尖在膜上滴一滴水。水滴要圆圆地鼓起来。',
+          '在阴凉处，从水滴上方低头看水滴下面的字，和水滴外面的字比一比大小。再把水滴做得小一些或大一些，看看字的样子有没有变化。又小又更鼓的水滴，会让字看起来更大。',
+        ]],
+
+        ['h2', '发生了什么'],
+        ['p', '放大镜是<strong>凸透镜</strong>，中间比边缘厚。从非常遥远的太阳射来的阳光几乎是平行光，这些光穿过凸透镜时向内偏折，会聚到一点。这一点就是<strong>焦点</strong>。纸上的亮点最小时，白纸正好在焦点上；阳光会聚在这一点，所以又亮又热。'],
+        ['p', '光会偏折，是因为<a href="/zh-Hans/learn/refraction/">光的折射</a>。在透镜弯曲的表面，光从空气进入玻璃（或塑料）时，以及再射出来时，方向都会偏折。凸透镜中间厚，所以穿过透镜的平行光都向内（朝透镜的主光轴）偏折。'],
+        ['p', '<strong>凹透镜</strong>正好相反，中间比边缘薄。平行射入的光穿过透镜后向外散开，不能会聚到一点。把散开的光反向延长，看起来就像是从一点发出来的。所以用凹透镜不能在纸上照出亮点。'],
+        ['p', '在第二个实验里，水滴上面圆圆地鼓起，就像一个小凸透镜，所以水滴下面的字看起来更大。用放大镜看字时，也是同样的道理。'],
+        ['h3', '本页没有讲的内容'],
+        ['p', '本页没有讲透镜公式，也就是计算物体离透镜多远时像成在哪里、像放大几倍的公式。这里只说明哪种透镜会聚光、哪种透镜发散光，以及其中的原因。'],
+
+        ['h2', '透镜用在哪里'],
+        ['ul', [
+          '<strong>眼镜</strong>：看远处模糊的近视眼用凹透镜眼镜矫正，看近处模糊的远视眼用凸透镜眼镜矫正。',
+          '<strong>相机</strong>：凸透镜把物体射来的光会聚起来，在相机内部成像。',
+          '<strong>显微镜</strong>：用凸透镜把很小的东西放大来看。',
+          '<strong>眼睛的晶状体</strong>：眼睛里的晶状体起到透镜的作用，把进入眼睛的光会聚起来，在眼睛后部的视网膜上成像。',
+        ]],
+
+        ['h2', '游戏里的样子'],
+        ['p', 'A Driven 开发的光线解谜游戏 PRISM 里没有透镜。光沿着格子直线前进，遇到镜子、半透镜、三棱镜这样的零件时，按固定的规则改变方向、分成两束或分成几种颜色。'],
+        ['p', '游戏里的光既不会会聚到一点，也不会散开。会聚光和发散光，只有本页介绍的现实中的透镜才做得到。游戏里光怎样偏折，可以在<a href="/zh-Hans/learn/reflection/">光的反射</a>页面看到；三棱镜零件可以在<a href="/zh-Hans/learn/dispersion/">光的色散</a>页面看到。也来试试<a href="/zh-Hans/daily/">每日谜题</a>吧。'],
+      ],
+      check: [
+        {
+          q: '凸透镜和凹透镜在形状上和对光的作用上有什么不同？',
+          a: '凸透镜中间比边缘厚，能把平行射入的光会聚到一点（焦点）。凹透镜中间比边缘薄，会使光发散。',
+        },
+        {
+          q: '透镜为什么能会聚光或发散光？',
+          a: '因为光在透镜弯曲的表面发生折射。光从空气进入透镜时和射出透镜时方向都会偏折，透镜的形状决定光是会聚还是散开。',
+        },
+        {
+          q: '用放大镜把阳光照到纸上时，为什么要注意安全？',
+          a: '凸透镜把阳光会聚到一点时，这一点会非常亮、非常热，能把纸或布点着，也会烫伤皮肤。用放大镜直接看太阳，眼睛也可能严重受伤，所以要和大人一起做，不能用透镜看太阳。',
+        },
+        {
+          q: '近视的人和远视的人分别戴什么透镜的眼镜？',
+          a: '近视的人戴凹透镜眼镜，远视的人戴凸透镜眼镜。',
+        },
+      ],
+      differs: [
+        '游戏里没有透镜零件。把光会聚到一点或使光散开，在游戏里不会发生。',
+        '游戏里的光只沿着格子朝四个方向直线前进。只有在镜子、半透镜、三棱镜这样的零件上，才按固定的规则改变方向；不会出现像透镜那样光平滑地弯折并会聚的样子。',
+        '游戏里的光只沿着连接格子的线前进，没有把一大束散开的光会聚到一点的计算。',
+        '本页用文字说明了透镜会聚光和发散光的原因，没有讲求像的位置和放大率的透镜公式。',
+      ],
+    },
+
+    es: {
+      title: 'Las lentes convexas y cóncavas',
+      seoTitle: 'Lentes convexas y cóncavas: por qué una lupa concentra la luz del sol | PRISM',
+      subtitle: 'Experimento con una lupa y una gota de agua · concepto de ciencias',
+      desc: '¿En qué se diferencian una lente convexa y una lente cóncava? Con un experimento en el que una lupa concentra la luz del sol en un punto y otro en el que una gota de agua agranda las letras, descubre cómo funcionan las lentes y cómo se usan en las gafas y las cámaras, explicado de forma sencilla.',
+      definition: 'Una lente convexa (convergente) es más gruesa en el centro que en los bordes y reúne en un punto, el foco, la luz que le llega en rayos paralelos; una lente cóncava (divergente) es más delgada en el centro que en los bordes y esparce la luz. Las dos funcionan así porque la luz se refracta en las superficies curvas de la lente.',
+      level: 'A partir de 5.º de primaria',
+      minutes: '20 minutos',
+      materials: 'Una lupa (lente convexa), una hoja de papel blanco, una regla, un día despejado con sol (en un día nublado o en invierno el punto brillante puede verse débil), gafas de sol o una gorra con visera, un trozo de plástico transparente o de film transparente, agua y un cuentagotas (o la punta de una cuchara), una hoja con texto impreso y una persona adulta.',
+      curriculum: 'Se relaciona con el currículo de la LOMLOE: en Física y Química de la ESO se estudian la luz y sus propiedades, entre ellas la refracción, que explica cómo funcionan las lentes.',
+      body: [
+        ['h2', 'Un pequeño experimento'],
+        ['p', 'Vamos a hacer dos cosas. Primero concentraremos la luz del sol en un punto de una hoja de papel con una lupa, y después veremos cómo una gota de agua hace que las letras parezcan más grandes.'],
+        ['h3', '1. Hacer un punto brillante en el papel con una lupa'],
+        ['ol', [
+          'Con una persona adulta, coloca la hoja blanca al sol, al aire libre, en un lugar que no pueda arder, como un suelo de cemento o de tierra. Retira la hierba seca y las hojas caídas, y comprueba antes que no haya cerca nada que arda con facilidad. Ponte gafas de sol o una gorra.',
+          'Sostén la lupa sobre el papel de modo que la luz del sol atraviese la lente. Si subes y bajas la lupa despacio, el círculo brillante del papel se hace más grande y más pequeño.',
+          'Cuando encuentres la altura a la que el círculo brillante es más pequeño, mantén la lupa a esa altura mientras la persona adulta mide con la regla la distancia entre la lente y el papel. Esa distancia es la distancia focal de esta lupa. Después de medir, aparta o tapa la lupa enseguida.',
+        ]],
+        ['note', '<strong>Seguridad</strong>: no mires nunca el Sol directamente con una lupa. Puedes dañarte gravemente los ojos. La luz del sol concentrada puede quemar papel o tela y también causar quemaduras en la piel. El papel blanco no arde con facilidad, pero el papel negro y la tela sí pueden arder. No dirijas la luz concentrada a tus manos ni a tu ropa, a personas o animales, ni a nada que arda con facilidad, y cuando no uses la lente, tápala o guárdala donde no le dé el sol. Una gota de agua también puede provocar un incendio bajo el sol, así que haz el experimento 2 a la sombra y no dejes la gota en un lugar donde le dé el sol. Hazlo siempre con una persona adulta.'],
+        ['h3', '2. Ver las letras más grandes con una gota de agua'],
+        ['ol', [
+          'Coloca bien plano un trozo de plástico transparente o de film sobre una hoja con texto.',
+          'Con el cuentagotas o la punta de una cuchara, deja caer una gota de agua sobre el plástico. La gota debe quedar redondeada, abombada hacia arriba.',
+          'A la sombra, inclínate sobre la gota y mira las letras que hay debajo. Compara su tamaño con el de las letras que quedan fuera de la gota. Prueba también con una gota más pequeña o más grande y comprueba si las letras se ven distintas. Una gota pequeña y más abombada hace que las letras se vean más grandes.',
+        ]],
+
+        ['h2', 'Qué ha pasado'],
+        ['p', 'Una lupa es una <strong>lente convexa</strong>, también llamada convergente. Es más gruesa en el centro que en los bordes. La luz del Sol, que está muy lejos, llega en rayos casi paralelos, y al atravesar una lente convexa se desvía hacia dentro y se reúne en un punto. Ese punto es el <strong>foco</strong>. Cuando el punto brillante del papel es más pequeño, el papel está en el foco, y como la luz del sol se concentra allí, el punto está brillante y caliente.'],
+        ['p', 'La luz se desvía por la <a href="/es/learn/refraction/">refracción de la luz</a>. En la superficie curva de la lente, la luz cambia de dirección al pasar del aire al vidrio (o al plástico), y otra vez al salir. Como la lente convexa es gruesa en el centro, toda la luz paralela que la atraviesa se desvía hacia dentro, hacia el eje de la lente.'],
+        ['p', 'Una <strong>lente cóncava</strong>, o divergente, es lo contrario: es más delgada en el centro que en los bordes. La luz que le llega en rayos paralelos se esparce hacia fuera al atravesarla, así que no puede reunirse en un punto. Si prolongas hacia atrás los rayos que se esparcen, parece que salen de un mismo punto. Por eso con una lente cóncava no se puede hacer un punto brillante en el papel.'],
+        ['p', 'En el segundo experimento, la gota de agua está abombada por arriba, así que funciona como una pequeña lente convexa. Por eso las letras que hay debajo se ven más grandes. Lo mismo ocurre cuando miras letras con una lupa.'],
+        ['h3', 'Lo que no trata esta página'],
+        ['p', 'No hemos tratado la ecuación de las lentes, que sirve para calcular dónde se forma la imagen y cuántas veces se agranda según a qué distancia de la lente esté el objeto. Aquí solo explicamos qué lente reúne la luz y cuál la esparce, y por qué.'],
+
+        ['h2', '¿Dónde se usan las lentes?'],
+        ['ul', [
+          '<strong>Gafas</strong>: la miopía, en la que las cosas lejanas se ven borrosas, se corrige con gafas de lentes cóncavas, y la hipermetropía, en la que las cosas cercanas se ven borrosas, con gafas de lentes convexas.',
+          '<strong>Cámaras</strong>: una lente convexa reúne la luz que llega de un objeto y forma una imagen dentro de la cámara.',
+          '<strong>Microscopios</strong>: con lentes convexas, las cosas muy pequeñas se ven grandes.',
+          '<strong>El cristalino del ojo</strong>: el cristalino, dentro del ojo, hace de lente: reúne la luz que entra y forma una imagen en la retina, al fondo del ojo.',
+        ]],
+
+        ['h2', 'Una escena del juego'],
+        ['p', 'El puzle de luz PRISM, de A Driven, no tiene lentes. El rayo avanza en línea recta por las casillas, y cuando encuentra una pieza como un espejo, un espejo semitransparente o un prisma, cambia de dirección, se divide en dos o se separa en colores según una regla fija.'],
+        ['p', 'En el juego, el rayo ni se reúne en un punto ni se esparce. Reunir y esparcir la luz solo lo hacen las lentes reales que hemos visto en esta página. Puedes ver cómo se desvía un rayo en el juego en la página sobre <a href="/es/learn/reflection/">la reflexión de la luz</a>, y la pieza del prisma en la página sobre <a href="/es/learn/dispersion/">la dispersión de la luz</a>. Prueba también el <a href="/es/daily/">puzle de luz del día</a>.'],
+      ],
+      check: [
+        {
+          q: '¿En qué se diferencian las lentes convexas y las cóncavas por su forma y por lo que hacen con la luz?',
+          a: 'La lente convexa es más gruesa en el centro que en los bordes y reúne en un punto, el foco, la luz que le llega en rayos paralelos. La lente cóncava es más delgada en el centro que en los bordes y esparce la luz.',
+        },
+        {
+          q: '¿Por qué una lente puede reunir o esparcir la luz?',
+          a: 'Porque la luz se refracta en las superficies curvas de la lente. La luz cambia de dirección al entrar en la lente desde el aire y otra vez al salir, y según la forma de la lente se reúne o se esparce.',
+        },
+        {
+          q: '¿Por qué hay que tener cuidado con la seguridad al concentrar la luz del sol en un papel con una lupa?',
+          a: 'Cuando una lente convexa concentra la luz del sol en un punto, ese punto se pone muy brillante y muy caliente, y puede quemar papel o tela y también causar quemaduras en la piel. Mirar el Sol directamente con una lupa también puede dañar gravemente los ojos, así que hay que hacerlo con una persona adulta y no mirar nunca el Sol a través de la lente.',
+        },
+        {
+          q: '¿Qué tipo de lentes llevan en las gafas las personas con miopía y las personas con hipermetropía?',
+          a: 'Las personas con miopía llevan gafas de lentes cóncavas, y las personas con hipermetropía, gafas de lentes convexas.',
+        },
+      ],
+      differs: [
+        'El juego no tiene ninguna pieza de lente. En el juego nunca ocurre que la luz se reúna en un punto o se esparza.',
+        'En el juego, el rayo avanza en línea recta por las casillas y solo en cuatro direcciones. Solo cambia de dirección, según una regla fija, en piezas como un espejo, un espejo semitransparente o un prisma, y nunca se curva suavemente para reunirse como hace la luz en una lente.',
+        'En el juego, el rayo solo avanza como una línea que une casillas, y no hay ningún cálculo que reúna en un punto un haz de luz ancho y esparcido.',
+        'Esta página explica con palabras por qué las lentes reúnen y esparcen la luz. No trata la ecuación de las lentes para calcular la posición y el aumento de la imagen.',
+      ],
+    },
+
+    fr: {
+      title: 'Les lentilles convergentes et divergentes',
+      seoTitle: 'Lentilles convergentes et divergentes : pourquoi une loupe concentre la lumière du soleil | PRISM',
+      subtitle: 'Expérience avec une loupe et une goutte d’eau · notion de sciences',
+      desc: 'Quelle différence entre une lentille convergente et une lentille divergente ? Une expérience où une loupe concentre la lumière du soleil en un point et une autre où une goutte d’eau grossit les lettres montrent simplement comment fonctionnent les lentilles, et comment on les utilise dans les lunettes et les appareils photo.',
+      definition: 'Une lentille convergente (convexe) est plus épaisse au centre qu’au bord et concentre en un point, le foyer, la lumière qui arrive en rayons parallèles ; une lentille divergente (concave) est plus mince au centre qu’au bord et écarte la lumière. Dans les deux cas, c’est parce que la lumière est réfractée sur les faces courbes de la lentille.',
+      level: 'À partir du CM2',
+      minutes: '20 minutes',
+      materials: 'Une loupe (lentille convergente), une feuille de papier blanc, une règle, une journée ensoleillée et dégagée (par temps couvert ou en hiver, le point lumineux peut être peu visible), des lunettes de soleil ou une casquette, un morceau de film plastique transparent, de l’eau et un compte-gouttes (ou le bout d’une cuillère), une feuille avec du texte imprimé et un adulte.',
+      curriculum: 'En lien avec les programmes de l’Éducation nationale : au cycle 4, en physique-chimie, le thème « Des signaux pour observer et communiquer » aborde la propagation de la lumière et le modèle du rayon lumineux. Les lentilles minces convergentes, le foyer et la distance focale sont étudiés en seconde, dans le thème « Ondes et signaux ».',
+      body: [
+        ['h2', 'Une petite expérience'],
+        ['p', 'Il y a deux parties. D’abord, on concentre la lumière du soleil en un point d’une feuille avec une loupe ; ensuite, on regarde comment une seule goutte d’eau fait paraître les lettres plus grandes.'],
+        ['h3', '1. Faire un point lumineux sur le papier avec une loupe'],
+        ['ol', [
+          'Avec un adulte, posez la feuille blanche au soleil, dehors, sur un sol qui ne brûle pas, comme du béton ou de la terre nue. Enlevez l’herbe sèche et les feuilles mortes, et vérifiez d’abord qu’il n’y a rien de facilement inflammable autour. Mettez des lunettes de soleil ou une casquette.',
+          'Tenez la loupe au-dessus du papier pour que la lumière du soleil traverse la lentille. Si vous montez et descendez lentement la loupe, le cercle lumineux sur le papier grandit et rétrécit.',
+          'Quand vous avez trouvé la hauteur où le cercle lumineux est le plus petit, gardez la loupe à cette hauteur pendant que l’adulte mesure avec la règle la distance entre la lentille et le papier. Cette distance est la distance focale de cette loupe. Après la mesure, écartez ou couvrez aussitôt la loupe.',
+        ]],
+        ['note', '<strong>Sécurité</strong> : ne regardez jamais le Soleil directement à travers une loupe. Vous pourriez vous blesser gravement les yeux. La lumière du soleil concentrée peut brûler le papier ou le tissu, et brûler la peau. Le papier blanc brûle difficilement, mais le papier noir et le tissu peuvent brûler. Ne dirigez pas la lumière concentrée vers vos mains ou vos vêtements, vers des personnes ou des animaux, ni vers un objet facilement inflammable, et quand vous n’utilisez pas la lentille, couvrez-la ou rangez-la à l’abri du soleil. Une goutte d’eau peut elle aussi provoquer un incendie au soleil : faites donc l’expérience 2 à l’ombre et ne laissez pas la goutte là où le soleil l’atteint. Faites-le toujours avec un adulte.'],
+        ['h3', '2. Voir les lettres plus grandes à travers une goutte d’eau'],
+        ['ol', [
+          'Posez bien à plat un morceau de film plastique transparent sur une feuille avec du texte.',
+          'Avec un compte-gouttes ou le bout d’une cuillère, déposez une goutte d’eau sur le film. La goutte doit être bien ronde, bombée vers le haut.',
+          'À l’ombre, penchez-vous au-dessus de la goutte et regardez les lettres en dessous. Comparez leur taille à celle des lettres hors de la goutte. Essayez aussi une goutte plus petite ou plus grosse et regardez si les lettres paraissent différentes. Une petite goutte plus bombée fait paraître les lettres plus grandes.',
+        ]],
+
+        ['h2', 'Que s’est-il passé ?'],
+        ['p', 'Une loupe est une <strong>lentille convergente</strong> : elle est plus épaisse au centre qu’au bord (on dit aussi convexe). La lumière du Soleil, qui est très loin, arrive en rayons presque parallèles ; en traversant une lentille convergente, elle est déviée vers l’intérieur et se concentre en un point. Ce point est le <strong>foyer</strong>. Quand le point lumineux sur le papier est le plus petit, le papier se trouve au foyer, et comme la lumière du soleil y est concentrée, le point est lumineux et chaud.'],
+        ['p', 'La lumière est déviée à cause de la <a href="/fr/learn/refraction/">réfraction de la lumière</a>. Sur la face courbe de la lentille, la lumière change de direction quand elle passe de l’air au verre (ou au plastique), puis de nouveau quand elle en ressort. Une lentille convergente est épaisse au centre, donc toute la lumière parallèle qui la traverse est déviée vers l’intérieur, vers l’axe de la lentille.'],
+        ['p', 'Une <strong>lentille divergente</strong> est l’inverse : elle est plus mince au centre qu’au bord (on dit aussi concave). La lumière qui arrive en rayons parallèles s’écarte vers l’extérieur en la traversant, et ne peut donc pas se concentrer en un point. Si l’on prolonge vers l’arrière les rayons qui s’écartent, ils semblent venir d’un même point. C’est pourquoi une lentille divergente ne peut pas faire de point lumineux sur le papier.'],
+        ['p', 'Dans la deuxième expérience, la goutte d’eau est bombée vers le haut, donc elle agit comme une petite lentille convergente. C’est pourquoi les lettres sous la goutte paraissent plus grandes. La même chose se produit quand on lit à travers une loupe.'],
+        ['h3', 'Ce que cette page ne traite pas'],
+        ['p', 'Cette page ne traite pas de la formule des lentilles, qui permet de calculer où se forme l’image et combien de fois elle est agrandie selon la distance entre l’objet et la lentille. Ici, on explique seulement quelle lentille concentre la lumière et laquelle l’écarte, et pourquoi.'],
+
+        ['h2', 'Où trouve-t-on des lentilles ?'],
+        ['ul', [
+          '<strong>Lunettes</strong> : la myopie, où les objets éloignés paraissent flous, se corrige avec des lunettes à lentilles divergentes, et l’hypermétropie, où les objets proches paraissent flous, avec des lunettes à lentilles convergentes.',
+          '<strong>Appareils photo</strong> : une lentille convergente concentre la lumière venue d’un objet pour former une image à l’intérieur de l’appareil.',
+          '<strong>Microscopes</strong> : des lentilles convergentes font paraître grands des objets minuscules.',
+          '<strong>Le cristallin de l’œil</strong> : le cristallin, à l’intérieur de l’œil, joue le rôle d’une lentille : il concentre la lumière qui entre et forme une image sur la rétine, au fond de l’œil.',
+        ]],
+
+        ['h2', 'Une scène du jeu'],
+        ['p', 'Le puzzle de lumière PRISM, d’A Driven, n’a pas de lentilles. Le faisceau avance en ligne droite le long des cases, et quand il rencontre une pièce comme un miroir, un miroir semi-réfléchissant ou un prisme, il change de direction, se divise en deux ou se sépare en couleurs selon une règle fixe.'],
+        ['p', 'Dans le jeu, le faisceau ne se concentre jamais en un point et ne s’écarte jamais. Concentrer et écarter la lumière, seules les vraies lentilles vues sur cette page le font. Vous pouvez voir comment le jeu dévie un faisceau sur la page <a href="/fr/learn/reflection/">la réflexion de la lumière</a>, et découvrir la pièce prisme sur la page <a href="/fr/learn/dispersion/">la dispersion de la lumière</a>. Essayez aussi le <a href="/fr/daily/">puzzle de lumière du jour</a>.'],
+      ],
+      check: [
+        {
+          q: 'En quoi les lentilles convergentes et divergentes diffèrent-elles par leur forme et par leur effet sur la lumière ?',
+          a: 'Une lentille convergente est plus épaisse au centre qu’au bord et concentre en un point, le foyer, la lumière qui arrive en rayons parallèles. Une lentille divergente est plus mince au centre qu’au bord et écarte la lumière.',
+        },
+        {
+          q: 'Pourquoi une lentille peut-elle concentrer ou écarter la lumière ?',
+          a: 'Parce que la lumière est réfractée sur les faces courbes de la lentille. La lumière change de direction quand elle entre dans la lentille depuis l’air et de nouveau quand elle en sort, et la forme de la lentille décide si elle se concentre ou s’écarte.',
+        },
+        {
+          q: 'Pourquoi faut-il faire attention à la sécurité quand on concentre la lumière du soleil sur du papier avec une loupe ?',
+          a: 'Quand une lentille convergente concentre la lumière du soleil en un point, ce point devient très lumineux et très chaud : il peut brûler le papier ou le tissu, et brûler la peau. Regarder le Soleil directement à travers une loupe peut aussi blesser gravement les yeux : il faut donc le faire avec un adulte et ne jamais regarder le Soleil à travers la lentille.',
+        },
+        {
+          q: 'Quelles lentilles portent dans leurs lunettes les personnes myopes et les personnes hypermétropes ?',
+          a: 'Les personnes myopes portent des lunettes à lentilles divergentes, et les personnes hypermétropes des lunettes à lentilles convergentes.',
+        },
+      ],
+      differs: [
+        'Le jeu n’a aucune pièce lentille. Concentrer la lumière en un point ou l’écarter n’arrive jamais dans le jeu.',
+        'Dans le jeu, le faisceau avance en ligne droite le long des cases, dans quatre directions seulement. Il ne change de direction, selon une règle fixe, qu’au niveau de pièces comme un miroir, un miroir semi-réfléchissant ou un prisme, et il ne se courbe jamais doucement pour se concentrer comme la lumière dans une lentille.',
+        'Dans le jeu, le faisceau n’avance que comme une ligne qui relie des cases, et aucun calcul ne concentre en un point un large faisceau de lumière étalé.',
+        'Cette page explique avec des mots pourquoi les lentilles concentrent et écartent la lumière. Elle ne traite pas de la formule des lentilles qui donne la position et le grandissement de l’image.',
+      ],
+    },
+
+    id: {
+      title: 'Lensa cembung dan cekung',
+      seoTitle: 'Lensa cembung dan cekung: mengapa kaca pembesar mengumpulkan cahaya matahari | PRISM',
+      subtitle: 'Percobaan kaca pembesar dan tetes air · konsep pelajaran sains',
+      desc: 'Apa bedanya lensa cembung dan lensa cekung? Dengan percobaan mengumpulkan cahaya matahari di satu titik memakai kaca pembesar dan percobaan memperbesar huruf dengan setetes air, kita mempelajari cara kerja lensa dan penggunaannya pada kacamata dan kamera, dijelaskan dengan mudah.',
+      definition: 'Lensa cembung bagian tengahnya lebih tebal daripada tepinya dan mengumpulkan cahaya sejajar yang datang ke satu titik (titik fokus); lensa cekung bagian tengahnya lebih tipis daripada tepinya dan menyebarkan cahaya. Keduanya bekerja begitu karena cahaya dibiaskan di permukaan lengkung lensa.',
+      level: 'Kelas 5 SD ke atas',
+      minutes: '20 menit',
+      materials: '1 kaca pembesar (lensa cembung), 1 lembar kertas putih, penggaris, hari cerah yang bermatahari (saat mendung atau pada musim dingin titik terangnya bisa redup), kacamata hitam atau topi bertepi, sepotong plastik bening atau plastik pembungkus makanan, air dan pipet tetes (kalau tidak ada, ujung sendok), kertas bertulisan, dan 1 orang dewasa.',
+      curriculum: 'Berkaitan dengan Kurikulum Merdeka: dalam IPA SMP (fase D), materi cahaya membahas pembiasan dan lensa.',
+      body: [
+        ['h2', 'Percobaan kecil'],
+        ['p', 'Kita akan melakukan dua hal. Pertama, kita kumpulkan cahaya matahari di satu titik pada kertas dengan kaca pembesar. Kemudian, kita lihat bagaimana setetes air membuat huruf tampak lebih besar.'],
+        ['h3', '1. Membuat titik terang di kertas dengan kaca pembesar'],
+        ['ol', [
+          'Bersama orang dewasa, letakkan kertas putih di luar ruangan yang terkena sinar matahari, di tempat yang tidak bisa terbakar seperti lantai semen atau tanah. Singkirkan rumput kering dan daun gugur, dan periksa dulu bahwa tidak ada benda yang mudah terbakar di sekitarnya. Pakai kacamata hitam atau topi.',
+          'Pegang kaca pembesar di atas kertas sehingga cahaya matahari melewati lensa. Jika kaca pembesar digerakkan naik turun pelan-pelan, lingkaran terang di kertas membesar dan mengecil.',
+          'Setelah menemukan ketinggian saat lingkaran terang paling kecil, tahan kaca pembesar pada ketinggian itu sementara orang dewasa mengukur jarak antara lensa dan kertas dengan penggaris. Jarak ini adalah jarak fokus kaca pembesar itu. Setelah mengukur, segera singkirkan atau tutup kaca pembesar.',
+        ]],
+        ['note', '<strong>Keselamatan</strong>: jangan pernah melihat Matahari secara langsung melalui kaca pembesar. Matamu bisa rusak parah. Cahaya matahari yang dikumpulkan bisa membakar kertas atau kain dan juga melukai kulit. Kertas putih tidak mudah terbakar, tetapi kertas hitam dan kain bisa terbakar. Jangan arahkan cahaya yang dikumpulkan ke tangan atau pakaian, ke orang, hewan, atau benda yang mudah terbakar, dan saat tidak dipakai, tutup lensa atau simpan di tempat yang tidak terkena sinar matahari. Tetes air pun bisa menimbulkan api di bawah sinar matahari, jadi lakukan percobaan 2 di bawah ini di tempat teduh dan jangan biarkan tetes air berada di tempat yang terkena sinar matahari. Selalu lakukan bersama orang dewasa.'],
+        ['h3', '2. Melihat huruf lebih besar dengan setetes air'],
+        ['ol', [
+          'Letakkan plastik bening atau plastik pembungkus makanan dengan rata di atas kertas bertulisan.',
+          'Dengan pipet tetes atau ujung sendok, teteskan setetes air di atas plastik. Tetes air harus membulat dan menggembung ke atas.',
+          'Di tempat teduh, tundukkan kepala di atas tetes air dan lihat huruf di bawahnya. Bandingkan ukurannya dengan huruf di luar tetes air. Coba juga buat tetes air yang lebih kecil atau lebih besar, lalu periksa apakah huruf tampak berbeda. Tetes air yang kecil dan lebih menggembung membuat huruf tampak lebih besar.',
+        ]],
+
+        ['h2', 'Apa yang terjadi?'],
+        ['p', 'Kaca pembesar adalah <strong>lensa cembung</strong>. Bagian tengahnya lebih tebal daripada tepinya. Cahaya matahari yang datang dari Matahari yang sangat jauh hampir sejajar, dan saat melewati lensa cembung, cahaya itu berbelok ke dalam dan berkumpul di satu titik. Titik ini adalah <strong>titik fokus</strong>. Saat titik terang di kertas paling kecil, kertas berada di titik fokus, dan karena cahaya matahari berkumpul di sana, titik itu terang dan panas.'],
+        ['p', 'Cahaya berbelok karena <a href="/id/learn/refraction/">pembiasan cahaya</a>. Di permukaan lensa yang melengkung, cahaya berubah arah saat masuk dari udara ke kaca (atau plastik), dan sekali lagi saat keluar. Lensa cembung tebal di bagian tengah, sehingga semua cahaya sejajar yang melewatinya berbelok ke dalam (ke arah sumbu lensa).'],
+        ['p', 'Sebaliknya, <strong>lensa cekung</strong> bagian tengahnya lebih tipis daripada tepinya. Cahaya sejajar yang masuk menyebar ke luar saat melewati lensa, sehingga tidak bisa berkumpul di satu titik. Jika cahaya yang menyebar itu diperpanjang ke belakang, cahaya tampak seperti keluar dari satu titik. Karena itu, lensa cekung tidak bisa membuat titik terang di kertas.'],
+        ['p', 'Pada percobaan kedua, bagian atas tetes air menggembung bulat sehingga bekerja seperti lensa cembung kecil. Karena itu, huruf di bawah tetes air tampak lebih besar. Hal yang sama terjadi saat kamu melihat huruf dengan kaca pembesar.'],
+        ['h3', 'Yang tidak dibahas di halaman ini'],
+        ['p', 'Kami tidak membahas rumus lensa, yang dipakai untuk menghitung di mana bayangan terbentuk dan berapa kali bayangan diperbesar menurut jarak benda dari lensa. Di sini kami hanya menjelaskan lensa mana yang mengumpulkan cahaya dan mana yang menyebarkannya, serta alasannya.'],
+
+        ['h2', 'Di mana lensa digunakan?'],
+        ['ul', [
+          '<strong>Kacamata</strong>: rabun jauh (miopi), yaitu benda jauh tampak kabur, dikoreksi dengan kacamata lensa cekung, dan rabun dekat (hipermetropi), yaitu benda dekat tampak kabur, dikoreksi dengan kacamata lensa cembung.',
+          '<strong>Kamera</strong>: lensa cembung mengumpulkan cahaya dari benda dan membentuk bayangan di dalam kamera.',
+          '<strong>Mikroskop</strong>: dengan lensa cembung, benda yang sangat kecil dapat dilihat besar.',
+          '<strong>Lensa mata</strong>: lensa di dalam mata bekerja sebagai lensa, mengumpulkan cahaya yang masuk dan membentuk bayangan di retina, di bagian dalam mata.',
+        ]],
+
+        ['h2', 'Adegan dalam game'],
+        ['p', 'PRISM, puzzle cahaya dari A Driven, tidak memiliki lensa. Cahaya bergerak lurus mengikuti petak, dan ketika bertemu kepingan seperti cermin, cermin setengah tembus, atau prisma, cahaya berubah arah, terbagi dua, atau terurai menjadi warna-warna menurut aturan yang sudah ditetapkan.'],
+        ['p', 'Dalam game, cahaya tidak berkumpul di satu titik dan juga tidak menyebar. Mengumpulkan dan menyebarkan cahaya hanya dilakukan oleh lensa sungguhan yang kita pelajari di halaman ini. Kamu bisa melihat bagaimana cahaya berbelok dalam game di halaman <a href="/id/learn/reflection/">pemantulan cahaya</a>, dan kepingan prisma di halaman <a href="/id/learn/dispersion/">dispersi cahaya</a>. Coba juga <a href="/id/daily/">puzzle cahaya hari ini</a>.'],
+      ],
+      check: [
+        {
+          q: 'Apa bedanya lensa cembung dan lensa cekung dari segi bentuk dan perlakuannya terhadap cahaya?',
+          a: 'Lensa cembung bagian tengahnya lebih tebal daripada tepinya dan mengumpulkan cahaya sejajar yang datang ke satu titik (titik fokus). Lensa cekung bagian tengahnya lebih tipis daripada tepinya dan menyebarkan cahaya.',
+        },
+        {
+          q: 'Mengapa lensa bisa mengumpulkan atau menyebarkan cahaya?',
+          a: 'Karena cahaya dibiaskan di permukaan lengkung lensa. Cahaya berubah arah saat masuk dari udara ke lensa dan saat keluar, lalu berkumpul atau menyebar tergantung bentuk lensa.',
+        },
+        {
+          q: 'Mengapa kita harus memperhatikan keselamatan saat mengumpulkan cahaya matahari di kertas dengan kaca pembesar?',
+          a: 'Saat lensa cembung mengumpulkan cahaya matahari di satu titik, titik itu menjadi sangat terang dan panas sehingga bisa membakar kertas atau kain dan juga melukai kulit. Melihat Matahari secara langsung melalui kaca pembesar juga bisa merusak mata dengan parah, jadi percobaan harus dilakukan bersama orang dewasa dan jangan pernah melihat Matahari melalui lensa.',
+        },
+        {
+          q: 'Lensa apa yang dipakai pada kacamata orang yang rabun jauh dan orang yang rabun dekat?',
+          a: 'Orang yang rabun jauh memakai kacamata lensa cekung, dan orang yang rabun dekat memakai kacamata lensa cembung.',
+        },
+      ],
+      differs: [
+        'Dalam game tidak ada kepingan lensa. Cahaya tidak pernah berkumpul di satu titik atau menyebar dalam game.',
+        'Dalam game, cahaya bergerak lurus mengikuti petak dan hanya ke empat arah. Cahaya hanya berubah arah, menurut aturan yang sudah ditetapkan, pada kepingan seperti cermin, cermin setengah tembus, atau prisma, dan tidak pernah melengkung dengan halus lalu berkumpul seperti cahaya pada lensa.',
+        'Dalam game, cahaya hanya bergerak sebagai garis yang menghubungkan petak, dan tidak ada perhitungan yang mengumpulkan berkas cahaya yang lebar dan menyebar ke satu titik.',
+        'Halaman ini menjelaskan dengan kata-kata mengapa lensa mengumpulkan dan menyebarkan cahaya. Rumus lensa untuk menghitung letak dan perbesaran bayangan tidak dibahas.',
+      ],
+    },
+
+    de: {
+      title: 'Sammellinsen und Zerstreuungslinsen',
+      seoTitle: 'Sammellinse und Zerstreuungslinse: Warum eine Lupe Sonnenlicht bündelt | PRISM',
+      subtitle: 'Versuch mit Lupe und Wassertropfen · Schulstoff Naturwissenschaften',
+      desc: 'Was unterscheidet eine Sammellinse von einer Zerstreuungslinse? Mit einem Versuch, bei dem eine Lupe Sonnenlicht in einem Punkt bündelt, und einem, bei dem ein Wassertropfen Buchstaben vergrößert, lernst du, wie Linsen funktionieren und wie sie in Brillen und Kameras eingesetzt werden, einfach erklärt.',
+      definition: 'Eine Sammellinse (konvexe Linse) ist in der Mitte dicker als am Rand und vereinigt parallel einfallendes Licht in einem Punkt, dem Brennpunkt; eine Zerstreuungslinse (konkave Linse) ist in der Mitte dünner als am Rand und streut das Licht auseinander. Beides liegt daran, dass Licht an den gewölbten Flächen der Linse gebrochen wird.',
+      level: 'Ab Klasse 5',
+      minutes: '20 Minuten',
+      materials: 'Eine Lupe (Sammellinse), ein Blatt weißes Papier, ein Lineal, ein klarer, sonniger Tag (bei bewölktem Himmel oder im Winter kann der helle Punkt schwach sein), eine Sonnenbrille oder eine Kappe mit Schirm, ein Stück durchsichtige Folie oder Frischhaltefolie, Wasser und eine Pipette (sonst die Spitze eines Löffels), ein Blatt mit gedrucktem Text und ein Erwachsener.',
+      curriculum: 'Passt zum Physikunterricht der Sekundarstufe I: Im Themenbereich Optik werden die Brechung des Lichts und Linsen behandelt. Wann genau, ist je nach Bundesland unterschiedlich geregelt.',
+      body: [
+        ['h2', 'Ein kleiner Versuch'],
+        ['p', 'Wir machen zwei Dinge. Zuerst bündeln wir mit einer Lupe Sonnenlicht in einem Punkt auf einem Blatt Papier, danach sehen wir, wie ein einziger Wassertropfen Buchstaben größer aussehen lässt.'],
+        ['h3', '1. Mit der Lupe einen hellen Punkt auf dem Papier erzeugen'],
+        ['ol', [
+          'Lege zusammen mit einem Erwachsenen das weiße Blatt draußen in die Sonne, an einen Ort, der nicht brennen kann, etwa auf Beton oder blanke Erde. Räume trockenes Gras und Laub weg und prüfe vorher, dass nichts leicht Brennbares in der Nähe ist. Setz eine Sonnenbrille oder eine Kappe auf.',
+          'Halte die Lupe über das Papier, sodass das Sonnenlicht durch die Linse fällt. Wenn du die Lupe langsam auf und ab bewegst, wird der helle Kreis auf dem Papier größer und kleiner.',
+          'Wenn du die Höhe gefunden hast, in der der helle Kreis am kleinsten ist, halte die Lupe in dieser Höhe, während der Erwachsene mit dem Lineal den Abstand zwischen Linse und Papier misst. Dieser Abstand ist die Brennweite dieser Lupe. Nach dem Messen nimm die Lupe sofort zur Seite oder decke sie ab.',
+        ]],
+        ['note', '<strong>Sicherheit</strong>: Schau niemals mit einer Lupe direkt in die Sonne. Deine Augen können schwer verletzt werden. Gebündeltes Sonnenlicht kann Papier oder Stoff entzünden und auch die Haut verbrennen. Weißes Papier brennt nicht so leicht, aber schwarzes Papier und Stoff können brennen. Richte das gebündelte Licht nicht auf deine Hände oder deine Kleidung, auf Menschen oder Tiere oder auf leicht brennbare Dinge, und decke die Linse ab oder bewahre sie an einem Ort ohne Sonnenlicht auf, wenn du sie nicht benutzt. Auch ein Wassertropfen kann in der Sonne ein Feuer auslösen. Mach Versuch 2 unten deshalb im Schatten und lass den Tropfen nicht dort liegen, wo die Sonne hinscheint. Mach den Versuch immer zusammen mit einem Erwachsenen.'],
+        ['h3', '2. Buchstaben durch einen Wassertropfen größer sehen'],
+        ['ol', [
+          'Lege ein Stück durchsichtige Folie oder Frischhaltefolie glatt auf ein Blatt mit Text.',
+          'Gib mit der Pipette oder der Löffelspitze einen Wassertropfen auf die Folie. Der Tropfen soll rund nach oben gewölbt sein.',
+          'Beuge dich im Schatten über den Tropfen und betrachte die Buchstaben darunter. Vergleiche ihre Größe mit den Buchstaben außerhalb des Tropfens. Probiere auch einen kleineren oder größeren Tropfen und prüfe, ob die Buchstaben anders aussehen. Ein kleiner, stärker gewölbter Tropfen lässt die Buchstaben größer aussehen.',
+        ]],
+
+        ['h2', 'Was ist passiert?'],
+        ['p', 'Eine Lupe ist eine <strong>Sammellinse</strong> (konvexe Linse). Sie ist in der Mitte dicker als am Rand. Das Licht der sehr weit entfernten Sonne kommt fast parallel an; beim Durchgang durch eine Sammellinse wird es nach innen abgelenkt und in einem Punkt vereinigt. Dieser Punkt ist der <strong>Brennpunkt</strong>. Wenn der helle Punkt auf dem Papier am kleinsten ist, liegt das Papier im Brennpunkt, und weil sich dort das Sonnenlicht sammelt, ist der Punkt hell und heiß.'],
+        ['p', 'Dass das Licht abgelenkt wird, liegt an der <a href="/de/learn/refraction/">Brechung des Lichts</a>. An der gewölbten Oberfläche der Linse ändert das Licht seine Richtung, wenn es von Luft in Glas (oder Kunststoff) übergeht, und noch einmal, wenn es wieder austritt. Weil eine Sammellinse in der Mitte dick ist, wird alles parallele Licht, das hindurchgeht, nach innen (zur Linsenachse hin) abgelenkt.'],
+        ['p', 'Eine <strong>Zerstreuungslinse</strong> (konkave Linse) ist umgekehrt in der Mitte dünner als am Rand. Parallel einfallendes Licht läuft beim Durchgang nach außen auseinander und kann deshalb nicht in einem Punkt vereinigt werden. Verlängert man die auseinanderlaufenden Strahlen nach hinten, scheinen sie aus einem Punkt zu kommen. Darum kann man mit einer Zerstreuungslinse keinen hellen Punkt auf dem Papier erzeugen.'],
+        ['p', 'Im zweiten Versuch ist der Wassertropfen oben rund gewölbt und wirkt deshalb wie eine kleine Sammellinse. Darum sehen die Buchstaben unter dem Tropfen größer aus. Dasselbe passiert, wenn du Buchstaben durch eine Lupe betrachtest.'],
+        ['h3', 'Was diese Seite nicht behandelt'],
+        ['p', 'Die Linsengleichung, mit der man berechnet, wo das Bild entsteht und wie stark es vergrößert wird, je nachdem wie weit der Gegenstand von der Linse entfernt ist, haben wir nicht behandelt. Hier erklären wir nur, welche Linse Licht sammelt und welche es zerstreut, und warum.'],
+
+        ['h2', 'Wo werden Linsen verwendet?'],
+        ['ul', [
+          '<strong>Brillen</strong>: Kurzsichtigkeit, bei der weit entfernte Dinge unscharf aussehen, wird mit einer Brille mit Zerstreuungslinsen korrigiert, Weitsichtigkeit, bei der nahe Dinge unscharf aussehen, mit einer Brille mit Sammellinsen.',
+          '<strong>Kameras</strong>: Eine Sammellinse vereinigt das Licht, das von einem Gegenstand kommt, und erzeugt im Inneren der Kamera ein Bild.',
+          '<strong>Mikroskope</strong>: Mit Sammellinsen sieht man winzige Dinge groß.',
+          '<strong>Die Augenlinse</strong>: Die Linse im Auge wirkt als Linse: Sie bündelt das einfallende Licht und erzeugt ein Bild auf der Netzhaut im Augeninneren.',
+        ]],
+
+        ['h2', 'Eine Szene aus dem Spiel'],
+        ['p', 'Das Lichtpuzzle PRISM von A Driven hat keine Linsen. Der Lichtstrahl läuft geradeaus an den Feldern entlang, und wenn er auf ein Teil wie einen Spiegel, einen halbdurchlässigen Spiegel oder ein Prisma trifft, ändert er nach einer festen Regel die Richtung, teilt sich in zwei oder wird in Farben zerlegt.'],
+        ['p', 'Im Spiel wird der Lichtstrahl weder in einem Punkt gesammelt noch zerstreut. Licht sammeln und zerstreuen können nur die echten Linsen, die wir auf dieser Seite kennengelernt haben. Wie das Spiel einen Lichtstrahl umlenkt, siehst du auf der Seite <a href="/de/learn/reflection/">Reflexion des Lichts</a>, das Prisma auf der Seite <a href="/de/learn/dispersion/">Dispersion des Lichts</a>. Probier auch das <a href="/de/daily/">Lichtpuzzle des Tages</a>.'],
+      ],
+      check: [
+        {
+          q: 'Wie unterscheiden sich Sammellinsen und Zerstreuungslinsen in ihrer Form und in dem, was sie mit Licht machen?',
+          a: 'Eine Sammellinse ist in der Mitte dicker als am Rand und vereinigt parallel einfallendes Licht in einem Punkt, dem Brennpunkt. Eine Zerstreuungslinse ist in der Mitte dünner als am Rand und streut das Licht auseinander.',
+        },
+        {
+          q: 'Warum kann eine Linse Licht sammeln oder zerstreuen?',
+          a: 'Weil das Licht an den gewölbten Flächen der Linse gebrochen wird. Das Licht ändert seine Richtung, wenn es aus der Luft in die Linse eintritt und wenn es wieder austritt, und je nach Form der Linse wird es gesammelt oder zerstreut.',
+        },
+        {
+          q: 'Warum muss man auf Sicherheit achten, wenn man mit einer Lupe Sonnenlicht auf Papier bündelt?',
+          a: 'Wenn eine Sammellinse Sonnenlicht in einem Punkt bündelt, wird dieser Punkt sehr hell und heiß und kann Papier oder Stoff entzünden und auch die Haut verbrennen. Wer mit einer Lupe direkt in die Sonne schaut, kann sich außerdem die Augen schwer verletzen. Deshalb macht man den Versuch zusammen mit einem Erwachsenen und schaut niemals durch die Linse in die Sonne.',
+        },
+        {
+          q: 'Welche Linsen tragen kurzsichtige und weitsichtige Menschen in ihrer Brille?',
+          a: 'Kurzsichtige Menschen tragen eine Brille mit Zerstreuungslinsen, weitsichtige Menschen eine Brille mit Sammellinsen.',
+        },
+      ],
+      differs: [
+        'Im Spiel gibt es kein Linsenteil. Dass Licht in einem Punkt gesammelt oder zerstreut wird, kommt im Spiel nicht vor.',
+        'Im Spiel läuft der Lichtstrahl geradeaus an den Feldern entlang und nur in vier Richtungen. Er ändert seine Richtung nur an Teilen wie einem Spiegel, einem halbdurchlässigen Spiegel oder einem Prisma nach einer festen Regel und biegt sich nie sanft, um sich zu sammeln, wie Licht in einer Linse.',
+        'Im Spiel läuft der Lichtstrahl nur als Linie, die Felder verbindet, und es gibt keine Rechnung, die ein breites, auseinanderlaufendes Lichtbündel in einem Punkt vereinigt.',
+        'Diese Seite erklärt in Worten, warum Linsen Licht sammeln und zerstreuen. Die Linsengleichung zur Berechnung von Bildort und Vergrößerung wird nicht behandelt.',
+      ],
+    },
+
+    'pt-BR': {
+      title: 'Lentes convergentes e divergentes',
+      seoTitle: 'Lentes convergentes e divergentes: por que uma lupa concentra a luz do sol | PRISM',
+      subtitle: 'Experimento com uma lupa e uma gota de água · conceito de ciências',
+      desc: 'Qual é a diferença entre uma lente convergente e uma lente divergente? Com um experimento em que uma lupa concentra a luz do sol num ponto e outro em que uma gota de água aumenta as letras, descubra como as lentes funcionam e como são usadas em óculos e câmeras, explicado de forma simples.',
+      definition: 'Uma lente convergente (convexa) é mais grossa no centro do que nas bordas e reúne num ponto, o foco, a luz que chega em raios paralelos; uma lente divergente (côncava) é mais fina no centro do que nas bordas e espalha a luz. As duas funcionam assim porque a luz se refrata nas superfícies curvas da lente.',
+      level: 'A partir do 5º ano',
+      minutes: '20 minutos',
+      materials: 'Uma lupa (lente convergente), uma folha de papel branco, uma régua, um dia limpo e ensolarado (em dia nublado ou no inverno o ponto brilhante pode ficar fraco), óculos de sol ou um boné com aba, um pedaço de plástico transparente ou de filme plástico, água e um conta-gotas (ou a ponta de uma colher), uma folha com texto impresso e um adulto.',
+      curriculum: 'Relaciona-se com a BNCC: em Ciências, nos anos finais do Ensino Fundamental, estuda-se a luz e seus fenômenos, entre eles a refração, que explica como as lentes funcionam.',
+      body: [
+        ['h2', 'Um pequeno experimento'],
+        ['p', 'Vamos fazer duas coisas. Primeiro, vamos concentrar a luz do sol num ponto de uma folha de papel com uma lupa; depois, vamos ver como uma gota de água faz as letras parecerem maiores.'],
+        ['h3', '1. Fazer um ponto brilhante no papel com uma lupa'],
+        ['ol', [
+          'Com um adulto, coloque a folha branca ao sol, ao ar livre, num lugar que não pegue fogo, como um chão de cimento ou de terra. Tire a grama seca e as folhas caídas, e confira antes que não há nada fácil de pegar fogo por perto. Use óculos de sol ou um boné.',
+          'Segure a lupa sobre o papel de modo que a luz do sol atravesse a lente. Se você subir e descer a lupa devagar, o círculo brilhante no papel fica maior e menor.',
+          'Quando encontrar a altura em que o círculo brilhante fica menor, mantenha a lupa nessa altura enquanto o adulto mede com a régua a distância entre a lente e o papel. Essa distância é a distância focal dessa lupa. Depois de medir, afaste ou cubra a lupa imediatamente.',
+        ]],
+        ['note', '<strong>Segurança</strong>: nunca olhe diretamente para o Sol através de uma lupa. Seus olhos podem sofrer lesões graves. A luz do sol concentrada pode queimar papel ou tecido e também queimar a pele. O papel branco não queima com facilidade, mas papel preto e tecido podem pegar fogo. Não aponte a luz concentrada para suas mãos ou sua roupa, para pessoas ou animais, nem para nada que pegue fogo com facilidade, e quando não estiver usando a lente, cubra-a ou guarde-a num lugar sem sol. Uma gota de água também pode provocar fogo sob o sol, então faça o experimento 2, abaixo, na sombra e não deixe a gota num lugar onde bata sol. Faça sempre com um adulto.'],
+        ['h3', '2. Ver as letras maiores com uma gota de água'],
+        ['ol', [
+          'Coloque bem esticado um pedaço de plástico transparente ou de filme plástico sobre uma folha com texto.',
+          'Com o conta-gotas ou a ponta de uma colher, pingue uma gota de água sobre o plástico. A gota deve ficar arredondada, abaulada para cima.',
+          'Na sombra, incline-se sobre a gota e olhe as letras que estão debaixo dela. Compare o tamanho com o das letras fora da gota. Experimente também uma gota menor ou maior e veja se as letras parecem diferentes. Uma gota pequena e mais abaulada faz as letras parecerem maiores.',
+        ]],
+
+        ['h2', 'O que aconteceu?'],
+        ['p', 'Uma lupa é uma <strong>lente convergente</strong> (convexa). Ela é mais grossa no centro do que nas bordas. A luz do Sol, que está muito longe, chega em raios quase paralelos; ao atravessar uma lente convergente, ela se desvia para dentro e se reúne num ponto. Esse ponto é o <strong>foco</strong>. Quando o ponto brilhante no papel está menor, o papel está no foco, e como a luz do sol se concentra ali, o ponto fica brilhante e quente.'],
+        ['p', 'A luz se desvia por causa da <a href="/pt-BR/learn/refraction/">refração da luz</a>. Na superfície curva da lente, a luz muda de direção ao passar do ar para o vidro (ou o plástico), e outra vez ao sair. Como a lente convergente é grossa no centro, toda a luz paralela que a atravessa se desvia para dentro, em direção ao eixo da lente.'],
+        ['p', 'Uma <strong>lente divergente</strong> (côncava) é o contrário: é mais fina no centro do que nas bordas. A luz que chega em raios paralelos se espalha para fora ao atravessá-la, por isso não consegue se reunir num ponto. Se você prolongar para trás os raios que se espalham, parece que eles saem de um mesmo ponto. Por isso não é possível fazer um ponto brilhante no papel com uma lente divergente.'],
+        ['p', 'No segundo experimento, a gota de água é abaulada em cima, então funciona como uma pequena lente convergente. Por isso as letras debaixo dela parecem maiores. A mesma coisa acontece quando você olha letras com uma lupa.'],
+        ['h3', 'O que esta página não trata'],
+        ['p', 'Não tratamos da equação das lentes, que serve para calcular onde a imagem se forma e quantas vezes ela é ampliada conforme a distância entre o objeto e a lente. Aqui explicamos apenas qual lente reúne a luz e qual a espalha, e por quê.'],
+
+        ['h2', 'Onde as lentes são usadas?'],
+        ['ul', [
+          '<strong>Óculos</strong>: a miopia, em que as coisas distantes parecem borradas, é corrigida com óculos de lentes divergentes, e a hipermetropia, em que as coisas próximas parecem borradas, com óculos de lentes convergentes.',
+          '<strong>Câmeras</strong>: uma lente convergente reúne a luz que vem de um objeto e forma uma imagem dentro da câmera.',
+          '<strong>Microscópios</strong>: com lentes convergentes, coisas muito pequenas são vistas grandes.',
+          '<strong>O cristalino do olho</strong>: o cristalino, dentro do olho, funciona como uma lente: reúne a luz que entra e forma uma imagem na retina, no fundo do olho.',
+        ]],
+
+        ['h2', 'Uma cena do jogo'],
+        ['p', 'O quebra-cabeça de luz PRISM, da A Driven, não tem lentes. O feixe de luz avança em linha reta pelas casas e, quando encontra uma peça como um espelho, um espelho semitransparente ou um prisma, muda de direção, se divide em dois ou se separa em cores segundo uma regra fixa.'],
+        ['p', 'No jogo, o feixe de luz não se reúne num ponto nem se espalha. Reunir e espalhar a luz é algo que só as lentes reais que vimos nesta página fazem. Você pode ver como o jogo desvia um feixe de luz na página sobre <a href="/pt-BR/learn/reflection/">a reflexão da luz</a>, e a peça do prisma na página sobre <a href="/pt-BR/learn/dispersion/">a dispersão da luz</a>. Experimente também o <a href="/pt-BR/daily/">quebra-cabeça de luz do dia</a>.'],
+      ],
+      check: [
+        {
+          q: 'Como as lentes convergentes e divergentes se diferenciam pela forma e pelo que fazem com a luz?',
+          a: 'A lente convergente é mais grossa no centro do que nas bordas e reúne num ponto, o foco, a luz que chega em raios paralelos. A lente divergente é mais fina no centro do que nas bordas e espalha a luz.',
+        },
+        {
+          q: 'Por que uma lente consegue reunir ou espalhar a luz?',
+          a: 'Porque a luz se refrata nas superfícies curvas da lente. A luz muda de direção ao entrar na lente vinda do ar e outra vez ao sair, e conforme o formato da lente ela se reúne ou se espalha.',
+        },
+        {
+          q: 'Por que é preciso tomar cuidado com a segurança ao concentrar a luz do sol num papel com uma lupa?',
+          a: 'Quando uma lente convergente concentra a luz do sol num ponto, esse ponto fica muito brilhante e muito quente e pode queimar papel ou tecido e também queimar a pele. Olhar diretamente para o Sol através de uma lupa também pode causar lesões graves nos olhos, por isso é preciso fazer o experimento com um adulto e nunca olhar para o Sol através da lente.',
+        },
+        {
+          q: 'Que tipo de lente usam nos óculos as pessoas com miopia e as pessoas com hipermetropia?',
+          a: 'As pessoas com miopia usam óculos de lentes divergentes, e as pessoas com hipermetropia, óculos de lentes convergentes.',
+        },
+      ],
+      differs: [
+        'O jogo não tem nenhuma peça de lente. No jogo, a luz nunca se reúne num ponto nem se espalha.',
+        'No jogo, o feixe de luz avança em linha reta pelas casas e só em quatro direções. Ele só muda de direção, segundo uma regra fixa, em peças como um espelho, um espelho semitransparente ou um prisma, e nunca se curva suavemente para se reunir como a luz numa lente.',
+        'No jogo, o feixe de luz só avança como uma linha que liga casas, e não há nenhum cálculo que reúna num ponto um feixe de luz largo e espalhado.',
+        'Esta página explica com palavras por que as lentes reúnem e espalham a luz. Não trata da equação das lentes para calcular a posição e o aumento da imagem.',
       ],
     },
   },

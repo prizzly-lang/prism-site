@@ -1,5 +1,5 @@
 /**
- * 개념 페이지 9 「빛의 굴절」(`/learn/refraction/`)의 한·영 문구. 게임에 챕터가 없는 교과 개념(OPTICS-SITE.md 3절
+ * 개념 페이지 9 「빛의 굴절」(`/learn/refraction/`)의 한·영·일·중·서·프 문구. 게임에 챕터가 없는 교과 개념(OPTICS-SITE.md 3절
  * 「게임에 없지만 교과에 있는 개념」)의 둘째 페이지다. 틀은 다른 개념 페이지와 같고 `chapter: null`이다.
  *
  * ## 게임과 닿는 곳 (prism 저장소, v1.6 브랜치)
@@ -17,17 +17,29 @@
  * ## 교육과정
  * - `WORKSHEETS.md` 4절 표에 굴절 행이 없어 성취기준 번호를 쓰지 않았다. 같은 문서 3절의 E2 설명(중학교
  *   「빛과 파동」 반사·굴절)만 근거로 「중학교에서 다룬다」고만 썼고 「심화」라고 단정하지 않았다.
+ * - 2026-12-08: 사용자 요청(「빈 페이지 채워」)으로 ja·zh-Hans·es·fr을 한국어와 같은 구성으로 더했다(절·문단·
+ *   확인 문제 셋·「게임과 다른 점」 넷). 교육과정은 학년·단원 수준에서만 이었다: 일본 学習指導要領 中1「光と音」
+ *   (반사와 함께 光の屈折), 중국 课程标准 初中物理 八年级「光现象」 光的折射, 스페인 LOMLOE ESO Física y Química
+ *   (「se relaciona con」, 반사와 함께 굴절), 프랑스 cycle 4 physique-chimie 「Des signaux pour observer et
+ *   communiquer」(「en lien avec」, 굴절의 정식 학습은 seconde라고 reflection.mjs와 같게 적음). 성취기준 번호는 쓰지 않았다.
+ *   수직선은 각 언어의 표준어 法線/法线/la normale를 괄호로 붙였다. 조각 이름은 dispersion·reflection과 같다
+ *   (鏡·ハーフミラー·プリズム / 镜子·半透镜·三棱镜 / espejo·espejo semitransparente·prisma / miroir·miroir
+ *   semi-réfléchissant·prisme). 게임 언어는 이 페이지에서 언급하지 않는다(es·fr은 게임에서 영어로 뜬다).
  *
  * ## 쓰지 않은 것
  * - 가격, 스토어 배지, 「계정」, 게임이 굴절·렌즈를 다룬다는 말, 스넬의 법칙 식, 전반사(다음 페이지).
+ * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. es·fr과 같은 구성. 교육과정은 일반 수준으로만:
+ *   id Kurikulum Merdeka IPA SMP fase D(cahaya, 반사와 함께 pembiasan), de Physik Sek I Optik(Bundesland마다 다름),
+ *   pt-BR BNCC Ciências anos finais(luz). 수직선은 garis normal / Lot / reta normal, 스넬 법칙은 hukum Snellius /
+ *   Brechungsgesetz von Snellius / lei de Snell.
  */
 export default {
   slug: 'refraction',
   order: 9,
   chapter: null,
   date: '2026-12-06',
-  updated: '2026-12-06',
-  langs: ['ko', 'en'],
+  updated: '2026-12-08',
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   worksheet: null,
   text: {
     ko: {
@@ -161,6 +173,475 @@ export default {
         'The game’s prism piece sends out white light split into colors when it enters the base, but it does not compute a physical quantity such as a refractive index. The game sets the directions by its own rule.',
         'Real light bends by many different amounts depending on the angle at which it meets the boundary. A beam in the game only has four directions, so these continuous angles never appear.',
         'This page explains in words which way light bends and why. It does not cover how to calculate exactly how much it bends (Snell’s law).',
+      ],
+    },
+
+    ja: {
+      title: '光の屈折',
+      seoTitle: '光の屈折とは？コップの水で硬貨が浮き上がって見えるわけ | PRISM',
+      subtitle: 'コップと硬貨の実験 · 教科の概念',
+      desc: '光はなぜ水に入るときに曲がるのでしょう？コップの中の硬貨が浮き上がって見える実験と、鉛筆が折れ曲がって見える実験で光の屈折をたしかめ、プールが浅く見えるわけまでわかりやすく説明します。',
+      definition: '光の屈折とは、光が空気から水に入るときのように、ある物質から別の物質へななめに入ると、物質によって光の速さがちがうために、2つの物質の境界面で進む向きが曲がる現象です。',
+      level: '小学校高学年〜中学生',
+      minutes: '15分',
+      materials: '不透明で底が平らなコップ（紙コップでもかまいません）1個、硬貨1枚とテープ、水、透明なプラスチックのコップ（またはガラスのコップ）1個、鉛筆1本、手伝ってくれる友だち1人。',
+      curriculum: '中学校学習指導要領の第1学年「光と音」で、反射とともに光の屈折を学びます。',
+      body: [
+        ['h2', '小さな実験'],
+        ['p', '2つのことをやってみます。まず、水を入れる前と後で硬貨がどう見えるかを見て、次に、水の中の鉛筆をななめ上から見ます。'],
+        ['h3', '1. かくれた硬貨がまた見える'],
+        ['ol', [
+          '不透明なコップの底のまん中に、硬貨をテープではりつけます。コップを机の上に置きます。',
+          'コップから離れながら頭を低くして、コップのふちにさえぎられて硬貨がちょうど見えなくなる位置を探します。その位置で頭を動かさないようにします。',
+          '友だちがコップに水をゆっくり注ぎます。コップにさわらないように気をつけます。コップや頭が動くと、はじめの位置が変わってしまいます。水面のゆれがおさまってから片目で見て、硬貨がまた見えるかどうかをたしかめます。',
+        ]],
+        ['h3', '2. 水の中で折れ曲がって見える鉛筆'],
+        ['ol', [
+          '透明なコップに水を半分ほど入れ、鉛筆をななめに入れます。',
+          'コップの上のほうからななめに見下ろして、水面の近くで鉛筆がどう見えるかを見ます。',
+          '鉛筆の水の中の部分が実際より短く見えるかどうかも見ます。横から見ると、丸いコップがレンズのようにはたらいて鉛筆が太く見えることもありますが、これはコップの形によるもので、水面での屈折とは別に起きることです。',
+        ]],
+        ['note', '<strong>安全</strong>：割れやすいガラスのコップは机のまん中に置き、水をこぼしたらすぐにふいて、すべらないようにします。電気器具の近くではやりません。'],
+
+        ['h2', '何が起きたのか'],
+        ['p', '1つ目の実験では、水を入れる前は、硬貨から出た光がコップのふちにさえぎられて目に届きませんでした。水を入れると硬貨が見えたのは、硬貨から出た光が<strong>水と空気の境界面で曲がり</strong>、コップのふちをこえて目に入ったからです。これが<strong>光の屈折</strong>です。'],
+        ['p', '光が曲がるのは、物質によって光の速さがちがうからです。光は水の中ではおそくなり、空気中の約4分の3の速さで進みます。光が2つの物質の境界面にななめに当たると、片側から先に速さが変わって、進む向きが曲がります。境界面に垂直に入る光は、速さが変わるだけで向きは曲がりません。'],
+        ['p', '光が空気から水に入るときは、境界面に垂直に立てた線（法線）のほうへ曲がり、水から空気に出るときは、法線から離れるほうへ曲がります。ところが、わたしたちの目は光が曲がったことがわからず、光がまっすぐ来たかのように、その延長線の上に物体を見ます。そのため、硬貨は実際の位置より浮き上がって見え、水の中の鉛筆は水面で折れ曲がって見えます。'],
+        ['h3', 'プールが浅く見えるわけ'],
+        ['p', '同じわけで、水の底は上から見下ろすと実際より浅く見えます。ほぼ真上から見下ろすと、実際の深さの約4分の3の深さにあるように見えます。水が浅く見えても油断せず、深さがわからないときは入らないようにします。'],
+
+        ['h2', '光の屈折はどこで使われているか'],
+        ['ul', [
+          '<strong>めがねとカメラのレンズ</strong>：ガラスやプラスチックのレンズの曲がった面で光が曲がることを利用して、光を集めたり広げたりします。',
+          '<strong>プリズムと虹</strong>：光は色ごとに少しずつちがう大きさで曲がるので、白い光がいろいろな色に分かれます。くわしくは<a href="/ja/learn/dispersion/">光の分散</a>のページにあります。',
+          '<strong>水の中の魚をとるとき</strong>：水の中の魚は実際の位置とちがうところに見えるので、魚をとる動物や人は、見える位置と実際の位置のずれを考えに入れなければなりません。',
+        ]],
+
+        ['h2', 'ゲームの中では'],
+        ['p', 'A Driven（エイドリブン）の光のパズルPRISMには、屈折を計算するしくみはありません。光はマスにそってまっすぐ進み、鏡やハーフミラーのようなピースに出会うと、決まったきまりにしたがって向きが変わったり、2つに分かれたりします。'],
+        ['p', 'プリズムは、白い光が底面のほうから入ると色ごとに分けて出しますが、これはゲームが決めたきまりで分けているのであって、屈折を計算して出てくる結果ではありません。本物のプリズムで色が分かれる原因が屈折だということだけ知っておけば十分です。<a href="/ja/learn/dispersion/">光の分散</a>のページでプリズムについてもっと調べ、<a href="/ja/daily/">今日のパズル</a>も解いてみてください。'],
+      ],
+      check: [
+        {
+          q: 'コップの実験で、水を入れるとかくれていた硬貨が見えたのはなぜでしょう？',
+          a: '硬貨から出た光が水から空気に出るとき境界面で曲がり、コップのふちをこえて目に入ったからです。このように光が境界面で曲がることが屈折です。',
+        },
+        {
+          q: '光はなぜ水に入るときに曲がるのでしょう？',
+          a: '光の速さが物質によってちがうからです。光は水の中では空気中よりおそくなり、境界面にななめに入ると速さが変わって向きが曲がります。',
+        },
+        {
+          q: '光が水面に垂直に入ると曲がるでしょうか？',
+          a: '曲がりません。垂直に入る光は速さが変わるだけで、進む向きはそのままです。',
+        },
+      ],
+      differs: [
+        'ゲームには屈折がありません。光が水やガラスを通るときに速さが変わって曲がることを計算しません。',
+        'ゲームのプリズムは、白い光が底面のほうから入ると色ごとに分けて出しますが、屈折率のような物理量では計算せず、ゲームが決めたきまりで向きを決めます。',
+        '本物の光は、境界面に当たる角度によっていろいろな角度に曲がります。ゲームの光は4つの向きにしか進まないので、このような連続した角度は出てきません。',
+        'このページでは、曲がる向きとわけをことばで説明しました。どれだけ曲がるかを正確に計算する方法（スネルの法則）は扱っていません。',
+      ],
+    },
+
+    'zh-Hans': {
+      title: '光的折射',
+      seoTitle: '光的折射：为什么水杯里的硬币看起来浮起来了 | PRISM',
+      subtitle: '水杯和硬币实验 · 课本概念',
+      desc: '光进入水中时为什么会偏折？通过水杯里的硬币“浮起来”的实验和铅笔看起来被折断的实验认识光的折射，并简单说明游泳池为什么看起来比实际浅。',
+      definition: '光的折射是指光从一种物质斜射入另一种物质时（比如从空气射入水中），由于光在不同物质中的传播速度不同，在两种物质的分界面上传播方向发生偏折的现象。',
+      level: '小学高年级 · 初中',
+      minutes: '15 分钟',
+      materials: '一个不透明、杯底平的杯子（纸杯也可以），一枚硬币和胶带，水，一个透明的塑料杯（或玻璃杯），一支铅笔，一位帮忙的同学。',
+      curriculum: '对应初中物理八年级“光现象”中“光的折射”的内容，和光的反射在同一单元学习。',
+      body: [
+        ['h2', '一个小实验'],
+        ['p', '做两件事。先看看倒水前后硬币看起来有什么不同，再从斜上方看水中的铅笔。'],
+        ['h3', '1. 看不见的硬币又出现了'],
+        ['ol', [
+          '用胶带把硬币粘在不透明杯子的杯底正中间，把杯子放在桌上。',
+          '一边后退一边放低头，找到硬币刚好被杯口边缘挡住、看不见的位置。在这个位置保持头不动。',
+          '请同学慢慢往杯里倒水，小心不要碰到杯子。杯子或头一动，原来的位置就变了。等水面平静后用一只眼睛看，确认硬币是否又能看见。',
+        ]],
+        ['h3', '2. 在水中看起来被折断的铅笔'],
+        ['ol', [
+          '在透明杯子里倒入约半杯水，把铅笔斜着放进去。',
+          '从杯子上方斜着往下看，观察铅笔在水面附近看起来是什么样子。',
+          '再看看铅笔在水中的部分是否看起来比实际短。从侧面看时，圆形的杯子像透镜一样，可能使铅笔看起来变粗，这是杯子形状造成的，和水面的折射是两回事。',
+        ]],
+        ['note', '<strong>安全</strong>：容易碎的玻璃杯要放在桌子中间；水洒了要马上擦干，以免滑倒。不要在电器附近做实验。'],
+
+        ['h2', '发生了什么'],
+        ['p', '在第一个实验中，倒水之前，从硬币射来的光被杯口边缘挡住，到不了眼睛。倒水后能看见硬币，是因为从硬币射来的光<strong>在水和空气的分界面上发生偏折</strong>，越过杯口边缘进入了眼睛。这就是<strong>光的折射</strong>。'],
+        ['p', '光会偏折，是因为光在不同物质中的传播速度不同。光在水中会变慢，速度约为在空气中的四分之三。光斜射到两种物质的分界面上时，一侧先改变速度，传播方向就发生偏折。垂直射到分界面上的光只改变速度，方向不偏折。'],
+        ['p', '光从空气射入水中时，向分界面上所作的垂线（法线）偏折；从水中射入空气时，向远离法线的方向偏折。可是我们的眼睛并不知道光偏折了，会把物体看成在光直线射来的延长线上。所以硬币看起来比实际位置高，水中的铅笔在水面处看起来被折断了。'],
+        ['h3', '游泳池为什么看起来浅'],
+        ['p', '由于同样的原因，从上往下看，水底看起来比实际浅。几乎竖直往下看时，水底看起来大约在实际深度的四分之三处。水看起来浅也不能大意，不知道水有多深时不要下水。'],
+
+        ['h2', '光的折射用在哪里'],
+        ['ul', [
+          '<strong>眼镜和相机镜头</strong>：利用光在玻璃或塑料透镜的弯曲表面上发生偏折，把光会聚或发散。',
+          '<strong>三棱镜和彩虹</strong>：不同颜色的光偏折的程度略有不同，所以白光会分成多种颜色。详细内容见<a href="/zh-Hans/learn/dispersion/">光的色散</a>页面。',
+          '<strong>捉水中的鱼</strong>：水中的鱼看起来和实际位置不同，所以捉鱼的动物和人要考虑看到的位置和实际位置之间的差别。',
+        ]],
+
+        ['h2', '游戏里的样子'],
+        ['p', 'A Driven 开发的光线解谜游戏 PRISM 里没有计算折射的装置。光沿着格子直线前进，遇到镜子或半透镜这样的零件时，按照固定的规则改变方向或分成两束。'],
+        ['p', '三棱镜在白光从底边一侧射入时，会按颜色把光分开射出，但这是游戏规定的规则，不是计算折射得出的结果。只要知道真实三棱镜里颜色分开的原因是折射就可以了。到<a href="/zh-Hans/learn/dispersion/">光的色散</a>页面进一步了解三棱镜，也来解一解<a href="/zh-Hans/daily/">每日谜题</a>吧。'],
+      ],
+      check: [
+        {
+          q: '在水杯实验中，倒水后原来看不见的硬币为什么能看见了？',
+          a: '从硬币射来的光从水中射入空气时，在分界面上发生偏折，越过杯口边缘进入了眼睛。光在分界面上这样偏折，就是折射。',
+        },
+        {
+          q: '光进入水中时为什么会偏折？',
+          a: '因为光在不同物质中的传播速度不同。光在水中比在空气中慢，斜射到分界面上时速度改变，方向就发生偏折。',
+        },
+        {
+          q: '光垂直射到水面上会偏折吗？',
+          a: '不会。垂直射入的光只改变速度，传播方向不变。',
+        },
+      ],
+      differs: [
+        '游戏里没有折射。游戏不计算光穿过水或玻璃时速度改变、方向偏折的过程。',
+        '游戏里的三棱镜在白光从底边一侧射入时会按颜色分开射出，但不是用折射率这样的物理量计算的，而是按游戏规定的规则决定方向。',
+        '真实的光会随射到分界面的角度不同，偏折成各种角度。游戏里的光只沿四个方向前进，所以不会出现这种连续的角度。',
+        '本页用文字说明了光向哪边偏折以及原因，没有讲怎样精确计算偏折多少（斯涅尔定律）。',
+      ],
+    },
+
+    es: {
+      title: 'La refracción de la luz',
+      seoTitle: 'Refracción de la luz: por qué una moneda en un vaso parece subir | PRISM',
+      subtitle: 'Experimento con un vaso y una moneda · concepto de ciencias',
+      desc: '¿Por qué se desvía la luz al entrar en el agua? Con un experimento en el que una moneda escondida en un vaso parece subir y otro en el que un lápiz parece quebrado, comprobamos la refracción de la luz y explicamos de forma sencilla por qué una piscina parece menos profunda de lo que es.',
+      definition: 'La refracción de la luz es el fenómeno por el que la luz, al pasar de forma inclinada de un material a otro (por ejemplo, del aire al agua), cambia de dirección en la superficie de separación entre los dos materiales, porque la velocidad de la luz es distinta en cada material.',
+      level: '5.º y 6.º de primaria · ESO',
+      minutes: '15 minutos',
+      materials: 'Un vaso opaco de fondo plano (sirve un vaso de papel), una moneda y cinta adhesiva, agua, un vaso transparente de plástico (o de vidrio), un lápiz y un amigo o una amiga que te ayude.',
+      curriculum: 'Se relaciona con el currículo de la LOMLOE: en la ESO, la materia de Física y Química estudia la luz, y en ella se trata la refracción junto con la reflexión.',
+      body: [
+        ['h2', 'Un pequeño experimento'],
+        ['p', 'Vas a hacer dos cosas. Primero observa cómo se ve una moneda antes y después de echar agua, y después mira un lápiz dentro del agua desde arriba, de forma inclinada.'],
+        ['h3', '1. Una moneda escondida vuelve a verse'],
+        ['ol', [
+          'Pega con cinta una moneda en el centro del fondo del vaso opaco. Pon el vaso sobre la mesa.',
+          'Aléjate del vaso bajando la cabeza hasta encontrar el punto en el que el borde del vaso justo te tapa la moneda. Desde ese punto, no muevas la cabeza.',
+          'Tu amigo o amiga echa agua despacio en el vaso. Ten cuidado de no tocar el vaso: si el vaso o tu cabeza se mueven, el punto de partida cambia. Cuando el agua deje de moverse, mira con un solo ojo y comprueba si la moneda vuelve a verse.',
+        ]],
+        ['h3', '2. Un lápiz que parece quebrado en el agua'],
+        ['ol', [
+          'Llena el vaso transparente de agua hasta la mitad y mete el lápiz inclinado.',
+          'Mira el vaso desde arriba, de forma inclinada, y observa cómo se ve el lápiz cerca de la superficie del agua.',
+          'Fíjate también en si la parte del lápiz que está bajo el agua parece más corta de lo que es. Visto de lado, el vaso redondo actúa como una lente y puede hacer que el lápiz parezca más grueso, pero eso se debe a la forma del vaso y es algo distinto de la refracción en la superficie del agua.',
+        ]],
+        ['note', '<strong>Seguridad</strong>: pon el vaso de vidrio, que se rompe con facilidad, en el centro de la mesa, y si se derrama agua, sécala enseguida para que nadie resbale. No hagas el experimento cerca de aparatos eléctricos.'],
+
+        ['h2', 'Qué ha pasado'],
+        ['p', 'En el primer experimento, antes de echar agua, la luz que venía de la moneda chocaba con el borde del vaso y no llegaba a tu ojo. Al echar agua, la moneda se vio porque la luz que venía de ella <strong>se desvió en la superficie de separación entre el agua y el aire</strong>, pasó por encima del borde del vaso y entró en tu ojo. Esto es la <strong>refracción de la luz</strong>.'],
+        ['p', 'La luz se desvía porque su velocidad es distinta en cada material. En el agua, la luz va más despacio: avanza a unas tres cuartas partes de su velocidad en el aire. Cuando la luz llega de forma inclinada a la superficie de separación entre dos materiales, su velocidad cambia primero por un lado y su dirección se desvía. La luz que llega a la superficie de separación en perpendicular solo cambia de velocidad; su dirección no se desvía.'],
+        ['p', 'Cuando la luz pasa del aire al agua, se desvía acercándose a la línea perpendicular a la superficie de separación (la normal); cuando pasa del agua al aire, se desvía alejándose de la normal. Pero nuestros ojos no saben que la luz se ha desviado: vemos el objeto en la prolongación de la línea por la que llega la luz, como si hubiera venido en línea recta. Por eso la moneda parece estar más arriba de donde está en realidad, y el lápiz parece quebrado en la superficie del agua.'],
+        ['h3', 'Por qué una piscina parece menos profunda'],
+        ['p', 'Por la misma razón, el fondo del agua parece menos profundo de lo que es cuando lo miras desde arriba. Si miras casi en vertical, parece estar a unas tres cuartas partes de su profundidad real. Aunque el agua parezca poco profunda, no te confíes, y no entres si no sabes qué profundidad tiene.'],
+
+        ['h2', '¿Dónde se usa la refracción de la luz?'],
+        ['ul', [
+          '<strong>Gafas y objetivos de cámara</strong>: aprovechan que la luz se desvía en las superficies curvas de las lentes de vidrio o de plástico para concentrarla o esparcirla.',
+          '<strong>Prismas y arcoíris</strong>: la luz se desvía una cantidad un poco distinta según su color, así que la luz blanca se separa en muchos colores. Tienes más información en la página sobre <a href="/es/learn/dispersion/">la dispersión de la luz</a>.',
+          '<strong>Al pescar peces en el agua</strong>: un pez en el agua se ve en un lugar distinto de donde está en realidad, así que los animales y las personas que pescan tienen que tener en cuenta la diferencia entre el lugar donde se ve y el lugar real.',
+        ]],
+
+        ['h2', 'Una escena del juego'],
+        ['p', 'En el puzle de luz PRISM, de A Driven, no hay nada que calcule la refracción. La luz avanza en línea recta por las casillas y, cuando encuentra una pieza como un espejo o un espejo semitransparente, cambia de dirección o se divide en dos según una regla fija.'],
+        ['p', 'El prisma separa por colores la luz blanca que entra por el lado de la base, pero lo hace con una regla fijada por el juego, no como resultado de calcular la refracción. Basta con saber que, en un prisma real, la causa de que los colores se separen es la refracción. Descubre más sobre el prisma en la página sobre <a href="/es/learn/dispersion/">la dispersión de la luz</a> y prueba también el <a href="/es/daily/">puzle de luz del día</a>.'],
+      ],
+      check: [
+        {
+          q: 'En el experimento del vaso, ¿por qué se vio la moneda escondida al echar agua?',
+          a: 'Porque la luz que venía de la moneda, al pasar del agua al aire, se desvió en la superficie de separación, pasó por encima del borde del vaso y llegó al ojo. Este desvío de la luz en la superficie de separación es la refracción.',
+        },
+        {
+          q: '¿Por qué se desvía la luz al entrar en el agua?',
+          a: 'Porque la velocidad de la luz es distinta en cada material. En el agua la luz va más despacio que en el aire, y cuando llega de forma inclinada a la superficie de separación, su velocidad cambia y su dirección se desvía.',
+        },
+        {
+          q: 'Si la luz llega a la superficie del agua en perpendicular, ¿se desvía?',
+          a: 'No. La luz que entra en perpendicular solo cambia de velocidad; sigue avanzando en la misma dirección.',
+        },
+      ],
+      differs: [
+        'En el juego no hay refracción. No calcula cómo la luz cambia de velocidad y se desvía al atravesar el agua o el vidrio.',
+        'El prisma del juego separa por colores la luz blanca que entra por el lado de la base, pero no calcula magnitudes físicas como el índice de refracción: el juego fija las direcciones con su propia regla.',
+        'La luz real se desvía con muchos ángulos distintos según el ángulo con que llega a la superficie de separación. En el juego la luz solo avanza en cuatro direcciones, así que estos ángulos continuos no aparecen.',
+        'Esta página explica con palabras hacia dónde se desvía la luz y por qué. No trata cómo calcular con exactitud cuánto se desvía (la ley de Snell).',
+      ],
+    },
+
+    fr: {
+      title: 'La réfraction de la lumière',
+      seoTitle: 'Réfraction de la lumière : pourquoi une pièce au fond d’un verre semble remonter | PRISM',
+      subtitle: 'Expérience du verre et de la pièce de monnaie · notion de sciences',
+      desc: 'Pourquoi la lumière est-elle déviée en entrant dans l’eau ? Une expérience où une pièce cachée au fond d’un verre semble remonter et une autre où un crayon paraît cassé permettent d’observer la réfraction de la lumière et d’expliquer simplement pourquoi une piscine paraît moins profonde qu’elle ne l’est.',
+      definition: 'La réfraction de la lumière est le phénomène par lequel la lumière, lorsqu’elle passe en biais d’un milieu à un autre (par exemple de l’air à l’eau), change de direction à la surface de séparation entre les deux milieux, parce que la vitesse de la lumière n’est pas la même dans chaque milieu.',
+      level: 'CM2, 6e · collège',
+      minutes: '15 minutes',
+      materials: 'Un verre opaque à fond plat (un gobelet en carton convient), une pièce de monnaie et du ruban adhésif, de l’eau, un verre transparent en plastique (ou en verre), un crayon et un ami ou une amie pour vous aider.',
+      curriculum: 'En lien avec le programme de physique-chimie du cycle 4 (de la 5e à la 3e), thème « Des signaux pour observer et communiquer » (propagation de la lumière, modèle du rayon lumineux). La réfraction est étudiée de façon formelle en seconde.',
+      body: [
+        ['h2', 'Une petite expérience'],
+        ['p', 'Il y a deux parties. Regardez d’abord comment une pièce de monnaie apparaît avant et après avoir versé de l’eau, puis observez un crayon dans l’eau, en biais, par le dessus.'],
+        ['h3', '1. Une pièce cachée réapparaît'],
+        ['ol', [
+          'Collez une pièce de monnaie avec du ruban adhésif au centre du fond du verre opaque. Posez le verre sur la table.',
+          'Reculez en baissant la tête jusqu’à trouver la position où le bord du verre cache tout juste la pièce. À cet endroit, ne bougez plus la tête.',
+          'Votre ami ou amie verse lentement de l’eau dans le verre. Faites attention à ne pas toucher le verre : si le verre ou votre tête bouge, la position de départ change. Quand l’eau ne bouge plus, regardez avec un seul œil et vérifiez si la pièce réapparaît.',
+        ]],
+        ['h3', '2. Un crayon qui paraît cassé dans l’eau'],
+        ['ol', [
+          'Remplissez le verre transparent d’eau à moitié environ et plongez-y le crayon en biais.',
+          'Regardez le verre en biais, par le dessus, et observez l’aspect du crayon près de la surface de l’eau.',
+          'Regardez aussi si la partie du crayon qui est sous l’eau paraît plus courte qu’elle ne l’est. Vu de côté, le verre rond agit comme une lentille et peut faire paraître le crayon plus épais, mais cela vient de la forme du verre : c’est un effet distinct de la réfraction à la surface de l’eau.',
+        ]],
+        ['note', '<strong>Sécurité</strong> : posez le verre fragile au milieu de la table, et essuyez tout de suite l’eau renversée pour que personne ne glisse. Ne faites pas cette expérience près d’appareils électriques.'],
+
+        ['h2', 'Que s’est-il passé ?'],
+        ['p', 'Dans la première expérience, avant de verser l’eau, la lumière venant de la pièce était arrêtée par le bord du verre et n’atteignait pas votre œil. Si la pièce est apparue après avoir versé l’eau, c’est que la lumière venant de la pièce <strong>a été déviée à la surface de séparation entre l’eau et l’air</strong>, est passée au-dessus du bord du verre et est entrée dans votre œil. C’est la <strong>réfraction de la lumière</strong>.'],
+        ['p', 'La lumière est déviée parce que sa vitesse n’est pas la même dans tous les milieux. Dans l’eau, la lumière ralentit : elle avance à environ les trois quarts de sa vitesse dans l’air. Quand la lumière arrive en biais sur la surface de séparation entre deux milieux, sa vitesse change d’abord d’un côté, et sa direction de propagation est déviée. La lumière qui arrive perpendiculairement à la surface de séparation change seulement de vitesse ; sa direction n’est pas déviée.'],
+        ['p', 'Quand la lumière passe de l’air à l’eau, elle se rapproche de la droite perpendiculaire à la surface de séparation (la normale) ; quand elle passe de l’eau à l’air, elle s’écarte de la normale. Mais nos yeux ne savent pas que la lumière a été déviée : ils voient l’objet dans le prolongement de la direction d’où arrive la lumière, comme si elle était venue en ligne droite. C’est pourquoi la pièce paraît plus haute qu’elle ne l’est, et le crayon paraît cassé à la surface de l’eau.'],
+        ['h3', 'Pourquoi une piscine paraît moins profonde'],
+        ['p', 'Pour la même raison, le fond de l’eau paraît moins profond qu’il ne l’est quand on le regarde d’en haut. Quand on regarde presque à la verticale, il semble se trouver à environ les trois quarts de sa profondeur réelle. Même si l’eau paraît peu profonde, restez prudent, et n’entrez pas dans l’eau si vous ne connaissez pas sa profondeur.'],
+
+        ['h2', 'À quoi sert la réfraction de la lumière ?'],
+        ['ul', [
+          '<strong>Lunettes et objectifs d’appareil photo</strong> : la lumière est déviée par les faces courbes des lentilles en verre ou en plastique, ce qui permet de la concentrer ou de l’étaler.',
+          '<strong>Prismes et arcs-en-ciel</strong> : la lumière est déviée d’une quantité légèrement différente selon sa couleur, si bien que la lumière blanche se sépare en plusieurs couleurs. La page sur <a href="/fr/learn/dispersion/">la dispersion de la lumière</a> en dit plus.',
+          '<strong>Pour attraper des poissons dans l’eau</strong> : un poisson dans l’eau paraît se trouver à un autre endroit que sa position réelle, donc les animaux et les personnes qui pêchent doivent tenir compte de l’écart entre la position vue et la position réelle.',
+        ]],
+
+        ['h2', 'Une scène du jeu'],
+        ['p', 'Dans le puzzle de lumière PRISM, d’A Driven, rien ne calcule la réfraction. La lumière avance en ligne droite le long des cases et, lorsqu’elle rencontre une pièce comme un miroir ou un miroir semi-réfléchissant, elle change de direction ou se divise en deux selon une règle fixe.'],
+        ['p', 'Le prisme envoie la lumière blanche séparée par couleurs quand elle entre du côté de la base, mais c’est une règle fixée par le jeu, pas le résultat d’un calcul de réfraction. Il suffit de savoir que, dans un vrai prisme, c’est la réfraction qui sépare les couleurs. Découvrez-en plus sur le prisme dans la page sur <a href="/fr/learn/dispersion/">la dispersion de la lumière</a>, et essayez aussi le <a href="/fr/daily/">puzzle de lumière du jour</a>.'],
+      ],
+      check: [
+        {
+          q: 'Dans l’expérience du verre, pourquoi la pièce cachée est-elle apparue quand on a versé l’eau ?',
+          a: 'Parce que la lumière venant de la pièce, en passant de l’eau à l’air, a été déviée à la surface de séparation, est passée au-dessus du bord du verre et a atteint l’œil. Cette déviation de la lumière à la surface de séparation est la réfraction.',
+        },
+        {
+          q: 'Pourquoi la lumière est-elle déviée en entrant dans l’eau ?',
+          a: 'Parce que la vitesse de la lumière n’est pas la même dans tous les milieux. Dans l’eau, la lumière va moins vite que dans l’air, et quand elle arrive en biais sur la surface de séparation, sa vitesse change et sa direction est déviée.',
+        },
+        {
+          q: 'La lumière est-elle déviée si elle arrive perpendiculairement à la surface de l’eau ?',
+          a: 'Non. La lumière qui arrive perpendiculairement change seulement de vitesse ; elle continue dans la même direction.',
+        },
+      ],
+      differs: [
+        'Le jeu ne comporte pas de réfraction. Il ne calcule pas le changement de vitesse ni la déviation de la lumière qui traverse l’eau ou le verre.',
+        'Le prisme du jeu envoie la lumière blanche séparée par couleurs quand elle entre du côté de la base, mais il ne calcule pas de grandeur physique comme l’indice de réfraction : le jeu fixe les directions selon sa propre règle.',
+        'La lumière réelle est déviée selon toutes sortes d’angles, en fonction de l’angle sous lequel elle arrive sur la surface de séparation. Dans le jeu, la lumière n’avance que dans quatre directions, donc ces angles continus n’apparaissent jamais.',
+        'Cette page explique avec des mots dans quel sens la lumière est déviée et pourquoi. Elle ne traite pas du calcul exact de la déviation (loi de Snell-Descartes).',
+      ],
+    },
+
+    id: {
+      title: 'Pembiasan cahaya',
+      seoTitle: 'Pembiasan cahaya: mengapa koin di dalam gelas tampak terangkat | PRISM',
+      subtitle: 'Percobaan gelas dan koin · konsep pelajaran sains',
+      desc: 'Mengapa cahaya berbelok saat masuk ke air? Dengan percobaan koin di dalam gelas yang tampak terangkat dan percobaan pensil yang tampak patah, kita mengamati pembiasan cahaya dan menjelaskan dengan mudah mengapa kolam renang tampak lebih dangkal daripada sebenarnya.',
+      definition: 'Pembiasan cahaya adalah peristiwa ketika cahaya yang masuk secara miring dari satu zat ke zat lain (misalnya dari udara ke air) berubah arah di bidang batas kedua zat itu, karena kecepatan cahaya berbeda di setiap zat.',
+      level: 'Kelas 5–6 SD · SMP',
+      minutes: '15 menit',
+      materials: '1 gelas tidak tembus pandang yang dasarnya datar (gelas kertas juga bisa), 1 koin dan selotip, air, 1 gelas plastik bening (atau gelas kaca), 1 pensil, dan 1 teman yang membantu.',
+      curriculum: 'Berkaitan dengan Kurikulum Merdeka: dalam IPA SMP (fase D), materi cahaya membahas pembiasan bersama pemantulan.',
+      body: [
+        ['h2', 'Percobaan kecil'],
+        ['p', 'Kamu akan melakukan dua hal. Pertama, lihat bagaimana sebuah koin tampak sebelum dan sesudah air dituangkan. Kemudian, lihat pensil di dalam air secara miring dari atas.'],
+        ['h3', '1. Koin yang tersembunyi terlihat lagi'],
+        ['ol', [
+          'Tempelkan koin dengan selotip di tengah dasar gelas yang tidak tembus pandang. Letakkan gelas di atas meja.',
+          'Sambil menjauh dari gelas, turunkan kepalamu sampai menemukan posisi ketika koin baru saja tertutup oleh tepi gelas. Dari posisi itu, jangan gerakkan kepalamu.',
+          'Temanmu menuangkan air ke dalam gelas pelan-pelan. Hati-hati agar gelas tidak tersentuh: kalau gelas atau kepalamu bergerak, posisi awalnya berubah. Setelah riak air tenang, lihat dengan satu mata dan periksa apakah koin terlihat lagi.',
+        ]],
+        ['h3', '2. Pensil yang tampak patah di dalam air'],
+        ['ol', [
+          'Isi gelas bening dengan air sampai kira-kira setengahnya, lalu masukkan pensil secara miring.',
+          'Lihat gelas secara miring dari atas, dan amati bagaimana pensil terlihat di dekat permukaan air.',
+          'Perhatikan juga apakah bagian pensil yang ada di dalam air tampak lebih pendek daripada sebenarnya. Jika dilihat dari samping, gelas yang bulat bekerja seperti lensa sehingga pensil bisa tampak lebih tebal, tetapi itu akibat bentuk gelas dan terjadi terpisah dari pembiasan di permukaan air.',
+        ]],
+        ['note', '<strong>Keselamatan</strong>: letakkan gelas kaca yang mudah pecah di tengah meja, dan jika air tumpah, segera lap supaya tidak ada yang terpeleset. Jangan lakukan percobaan ini di dekat alat listrik.'],
+
+        ['h2', 'Apa yang terjadi?'],
+        ['p', 'Pada percobaan pertama, sebelum air dituangkan, cahaya dari koin terhalang tepi gelas dan tidak sampai ke matamu. Koin terlihat setelah air dituangkan karena cahaya dari koin <strong>berbelok di bidang batas antara air dan udara</strong>, melewati bagian atas tepi gelas, lalu masuk ke matamu. Inilah <strong>pembiasan cahaya</strong>.'],
+        ['p', 'Cahaya berbelok karena kecepatan cahaya berbeda di setiap zat. Di dalam air, cahaya melambat dan bergerak dengan kecepatan kira-kira tiga perempat kecepatannya di udara. Ketika cahaya mengenai bidang batas dua zat secara miring, kecepatannya berubah lebih dulu di satu sisi sehingga arah rambatnya berbelok. Cahaya yang masuk tegak lurus terhadap bidang batas hanya berubah kecepatannya; arahnya tidak berbelok.'],
+        ['p', 'Ketika cahaya masuk dari udara ke air, cahaya berbelok mendekati garis yang tegak lurus terhadap bidang batas (garis normal); ketika keluar dari air ke udara, cahaya berbelok menjauhi garis normal. Namun, mata kita tidak tahu bahwa cahaya telah berbelok: kita melihat benda pada perpanjangan garis datangnya cahaya, seolah-olah cahaya datang lurus. Karena itu, koin tampak lebih tinggi daripada letak sebenarnya, dan pensil di dalam air tampak patah di permukaan air.'],
+        ['h3', 'Mengapa kolam renang tampak dangkal'],
+        ['p', 'Karena alasan yang sama, dasar air tampak lebih dangkal daripada sebenarnya jika dilihat dari atas. Jika dilihat hampir tegak lurus dari atas, dasar itu tampak berada pada kira-kira tiga perempat kedalaman sebenarnya. Meskipun air tampak dangkal, jangan lengah, dan jangan masuk ke air jika kamu tidak tahu seberapa dalam air itu.'],
+
+        ['h2', 'Di mana pembiasan cahaya digunakan?'],
+        ['ul', [
+          '<strong>Kacamata dan lensa kamera</strong>: memanfaatkan cahaya yang berbelok di permukaan lengkung lensa kaca atau plastik untuk mengumpulkan atau menyebarkan cahaya.',
+          '<strong>Prisma dan pelangi</strong>: setiap warna cahaya berbelok dengan besar yang sedikit berbeda, sehingga cahaya putih terurai menjadi banyak warna. Penjelasan lengkapnya ada di halaman <a href="/id/learn/dispersion/">dispersi cahaya</a>.',
+          '<strong>Saat menangkap ikan di dalam air</strong>: ikan di dalam air terlihat di tempat yang berbeda dari letak sebenarnya, sehingga hewan dan orang yang menangkap ikan harus memperhitungkan selisih antara tempat yang terlihat dan tempat yang sebenarnya.',
+        ]],
+
+        ['h2', 'Adegan dalam game'],
+        ['p', 'Dalam PRISM, puzzle cahaya dari A Driven, tidak ada perangkat yang menghitung pembiasan. Cahaya bergerak lurus mengikuti petak, dan ketika bertemu kepingan seperti cermin atau cermin setengah tembus, cahaya berubah arah atau terbagi dua menurut aturan yang sudah ditetapkan.'],
+        ['p', 'Prisma menguraikan cahaya putih yang masuk dari sisi alasnya menurut warna, tetapi itu dilakukan dengan aturan yang ditetapkan game, bukan hasil perhitungan pembiasan. Cukup ingat bahwa pada prisma sungguhan, penyebab warna-warna terurai adalah pembiasan. Pelajari prisma lebih lanjut di halaman <a href="/id/learn/dispersion/">dispersi cahaya</a>, dan coba juga <a href="/id/daily/">puzzle cahaya hari ini</a>.'],
+      ],
+      check: [
+        {
+          q: 'Pada percobaan gelas, mengapa koin yang tersembunyi terlihat setelah air dituangkan?',
+          a: 'Karena cahaya dari koin, saat keluar dari air ke udara, berbelok di bidang batas, melewati bagian atas tepi gelas, lalu masuk ke mata. Pembelokan cahaya di bidang batas seperti ini adalah pembiasan.',
+        },
+        {
+          q: 'Mengapa cahaya berbelok saat masuk ke air?',
+          a: 'Karena kecepatan cahaya berbeda di setiap zat. Di dalam air cahaya lebih lambat daripada di udara, dan ketika cahaya mengenai bidang batas secara miring, kecepatannya berubah sehingga arahnya berbelok.',
+        },
+        {
+          q: 'Jika cahaya masuk tegak lurus ke permukaan air, apakah cahaya berbelok?',
+          a: 'Tidak. Cahaya yang masuk tegak lurus hanya berubah kecepatannya; arah rambatnya tetap sama.',
+        },
+      ],
+      differs: [
+        'Dalam game tidak ada pembiasan. Game tidak menghitung perubahan kecepatan dan pembelokan cahaya saat melewati air atau kaca.',
+        'Prisma dalam game menguraikan cahaya putih yang masuk dari sisi alasnya menurut warna, tetapi tidak menghitung besaran fisika seperti indeks bias: game menentukan arahnya dengan aturannya sendiri.',
+        'Cahaya sungguhan berbelok dengan berbagai sudut, tergantung sudut datangnya pada bidang batas. Dalam game cahaya hanya bergerak ke empat arah, jadi sudut-sudut yang berkesinambungan seperti itu tidak muncul.',
+        'Halaman ini menjelaskan dengan kata-kata ke arah mana cahaya berbelok dan mengapa. Cara menghitung dengan tepat seberapa besar cahaya berbelok (hukum Snellius) tidak dibahas.',
+      ],
+    },
+
+    de: {
+      title: 'Die Brechung des Lichts',
+      seoTitle: 'Lichtbrechung: Warum eine Münze im Becher zu schweben scheint | PRISM',
+      subtitle: 'Versuch mit Becher und Münze · Schulstoff Naturwissenschaften',
+      desc: 'Warum wird Licht abgelenkt, wenn es ins Wasser eintritt? Mit einem Versuch, bei dem eine versteckte Münze im Becher nach oben zu rücken scheint, und einem, bei dem ein Stift geknickt aussieht, beobachten wir die Brechung des Lichts und erklären einfach, warum ein Schwimmbecken flacher aussieht, als es ist.',
+      definition: 'Die Brechung des Lichts ist die Erscheinung, dass Licht, das schräg von einem Stoff in einen anderen übergeht (zum Beispiel von Luft in Wasser), an der Grenzfläche zwischen den beiden Stoffen seine Richtung ändert, weil die Lichtgeschwindigkeit in jedem Stoff verschieden ist.',
+      level: 'Klasse 5–6 · Sekundarstufe I',
+      minutes: '15 Minuten',
+      materials: 'Ein undurchsichtiger Becher mit flachem Boden (ein Pappbecher geht auch), eine Münze und Klebeband, Wasser, ein durchsichtiger Plastikbecher (oder ein Glas), ein Stift und ein Freund oder eine Freundin, die dir hilft.',
+      curriculum: 'Passt zum Physikunterricht der Sekundarstufe I: Im Themenbereich Optik wird die Brechung des Lichts zusammen mit der Reflexion behandelt. Wann genau, ist je nach Bundesland unterschiedlich geregelt.',
+      body: [
+        ['h2', 'Ein kleiner Versuch'],
+        ['p', 'Du machst zwei Dinge. Zuerst schaust du, wie eine Münze vor und nach dem Eingießen von Wasser aussieht, und danach betrachtest du einen Stift im Wasser schräg von oben.'],
+        ['h3', '1. Eine versteckte Münze taucht wieder auf'],
+        ['ol', [
+          'Klebe eine Münze mit Klebeband in die Mitte des Bodens des undurchsichtigen Bechers. Stelle den Becher auf den Tisch.',
+          'Geh vom Becher weg und senke dabei den Kopf, bis du die Stelle findest, an der der Becherrand die Münze gerade verdeckt. Bewege von dort aus den Kopf nicht mehr.',
+          'Dein Freund oder deine Freundin gießt langsam Wasser in den Becher. Pass auf, dass niemand den Becher berührt: Wenn sich der Becher oder dein Kopf bewegt, ändert sich die Ausgangsstelle. Wenn sich das Wasser beruhigt hat, schau mit einem Auge und prüfe, ob die Münze wieder zu sehen ist.',
+        ]],
+        ['h3', '2. Ein Stift, der im Wasser geknickt aussieht'],
+        ['ol', [
+          'Fülle den durchsichtigen Becher etwa zur Hälfte mit Wasser und stelle den Stift schräg hinein.',
+          'Schau schräg von oben in den Becher und beobachte, wie der Stift nahe der Wasseroberfläche aussieht.',
+          'Achte auch darauf, ob der Teil des Stifts unter Wasser kürzer aussieht, als er ist. Von der Seite gesehen wirkt der runde Becher wie eine Linse und kann den Stift dicker aussehen lassen. Das liegt an der Form des Bechers und ist etwas anderes als die Brechung an der Wasseroberfläche.',
+        ]],
+        ['note', '<strong>Sicherheit</strong>: Stelle ein zerbrechliches Glas in die Mitte des Tisches, und wische verschüttetes Wasser sofort auf, damit niemand ausrutscht. Mach den Versuch nicht in der Nähe von Elektrogeräten.'],
+
+        ['h2', 'Was ist passiert?'],
+        ['p', 'Im ersten Versuch wurde das Licht von der Münze vor dem Eingießen vom Becherrand aufgehalten und kam nicht in dein Auge. Dass die Münze nach dem Eingießen zu sehen war, liegt daran, dass das Licht von der Münze <strong>an der Grenzfläche zwischen Wasser und Luft abgeknickt</strong> ist, über den Becherrand hinweg kam und in dein Auge fiel. Das ist die <strong>Brechung des Lichts</strong>.'],
+        ['p', 'Licht wird abgelenkt, weil seine Geschwindigkeit in jedem Stoff verschieden ist. Im Wasser wird Licht langsamer und bewegt sich mit etwa drei Vierteln seiner Geschwindigkeit in Luft. Trifft Licht schräg auf die Grenzfläche zwischen zwei Stoffen, ändert sich seine Geschwindigkeit zuerst auf einer Seite, und seine Ausbreitungsrichtung knickt ab. Licht, das senkrecht auf die Grenzfläche trifft, ändert nur seine Geschwindigkeit; seine Richtung knickt nicht ab.'],
+        ['p', 'Geht Licht von Luft in Wasser über, wird es zur senkrechten Linie auf der Grenzfläche (dem Lot) hin gebrochen; geht es von Wasser in Luft über, wird es vom Lot weg gebrochen. Unsere Augen wissen aber nicht, dass das Licht abgeknickt ist: Wir sehen den Gegenstand in der Verlängerung der Richtung, aus der das Licht kommt, als wäre es geradlinig gekommen. Darum sieht die Münze höher aus, als sie wirklich liegt, und der Stift im Wasser sieht an der Wasseroberfläche geknickt aus.'],
+        ['h3', 'Warum ein Schwimmbecken flacher aussieht'],
+        ['p', 'Aus demselben Grund sieht der Boden unter Wasser von oben flacher aus, als er ist. Schaut man fast senkrecht hinunter, scheint er in etwa drei Vierteln der wirklichen Tiefe zu liegen. Auch wenn das Wasser flach aussieht, sei vorsichtig, und geh nicht hinein, wenn du nicht weißt, wie tief es ist.'],
+
+        ['h2', 'Wo wird die Brechung des Lichts genutzt?'],
+        ['ul', [
+          '<strong>Brillen und Kameraobjektive</strong>: Sie nutzen, dass Licht an den gewölbten Flächen von Linsen aus Glas oder Kunststoff abgeknickt wird, um Licht zu sammeln oder zu zerstreuen.',
+          '<strong>Prismen und Regenbogen</strong>: Licht wird je nach Farbe etwas unterschiedlich stark gebrochen, deshalb wird weißes Licht in viele Farben zerlegt. Mehr dazu steht auf der Seite <a href="/de/learn/dispersion/">Dispersion des Lichts</a>.',
+          '<strong>Beim Fangen von Fischen im Wasser</strong>: Ein Fisch im Wasser ist an einer anderen Stelle zu sehen, als er wirklich ist. Tiere und Menschen, die Fische fangen, müssen den Unterschied zwischen der gesehenen und der wirklichen Stelle berücksichtigen.',
+        ]],
+
+        ['h2', 'Eine Szene aus dem Spiel'],
+        ['p', 'Im Lichtpuzzle PRISM von A Driven gibt es nichts, was die Brechung berechnet. Das Licht läuft geradeaus an den Feldern entlang, und wenn es auf ein Teil wie einen Spiegel oder einen halbdurchlässigen Spiegel trifft, ändert es nach einer festen Regel die Richtung oder teilt sich in zwei.'],
+        ['p', 'Das Prisma zerlegt weißes Licht, das von der Grundseite her eintritt, nach Farben, aber das geschieht nach einer Regel, die das Spiel festlegt, nicht als Ergebnis einer Brechungsrechnung. Es genügt zu wissen, dass bei einem echten Prisma die Brechung der Grund dafür ist, dass sich die Farben trennen. Mehr über das Prisma erfährst du auf der Seite <a href="/de/learn/dispersion/">Dispersion des Lichts</a>, und probier auch das <a href="/de/daily/">Lichtpuzzle des Tages</a>.'],
+      ],
+      check: [
+        {
+          q: 'Warum war im Becher-Versuch die versteckte Münze zu sehen, als Wasser eingegossen wurde?',
+          a: 'Weil das Licht von der Münze beim Übergang vom Wasser in die Luft an der Grenzfläche abgeknickt ist, über den Becherrand hinweg kam und ins Auge fiel. Dieses Abknicken des Lichts an der Grenzfläche ist die Brechung.',
+        },
+        {
+          q: 'Warum wird Licht abgelenkt, wenn es ins Wasser eintritt?',
+          a: 'Weil die Lichtgeschwindigkeit in jedem Stoff verschieden ist. Im Wasser ist Licht langsamer als in Luft, und wenn es schräg auf die Grenzfläche trifft, ändert sich seine Geschwindigkeit und seine Richtung knickt ab.',
+        },
+        {
+          q: 'Wird Licht abgelenkt, wenn es senkrecht auf die Wasseroberfläche trifft?',
+          a: 'Nein. Licht, das senkrecht eintritt, ändert nur seine Geschwindigkeit; es läuft in derselben Richtung weiter.',
+        },
+      ],
+      differs: [
+        'Im Spiel gibt es keine Brechung. Es berechnet nicht, wie Licht beim Durchgang durch Wasser oder Glas seine Geschwindigkeit ändert und abknickt.',
+        'Das Prisma im Spiel zerlegt weißes Licht, das von der Grundseite her eintritt, nach Farben, berechnet dabei aber keine physikalischen Größen wie die Brechzahl: Das Spiel legt die Richtungen nach seiner eigenen Regel fest.',
+        'Echtes Licht wird je nach dem Winkel, unter dem es auf die Grenzfläche trifft, unter ganz verschiedenen Winkeln gebrochen. Im Spiel läuft das Licht nur in vier Richtungen, deshalb kommen solche stufenlosen Winkel nicht vor.',
+        'Diese Seite erklärt in Worten, in welche Richtung Licht abknickt und warum. Wie man genau berechnet, wie stark es abknickt (Brechungsgesetz von Snellius), wird nicht behandelt.',
+      ],
+    },
+
+    'pt-BR': {
+      title: 'A refração da luz',
+      seoTitle: 'Refração da luz: por que uma moeda no copo parece subir | PRISM',
+      subtitle: 'Experimento com um copo e uma moeda · conceito de ciências',
+      desc: 'Por que a luz se desvia ao entrar na água? Com um experimento em que uma moeda escondida num copo parece subir e outro em que um lápis parece quebrado, observamos a refração da luz e explicamos de forma simples por que uma piscina parece mais rasa do que é.',
+      definition: 'A refração da luz é o fenômeno em que a luz, ao passar de forma inclinada de um material para outro (por exemplo, do ar para a água), muda de direção na superfície de separação entre os dois materiais, porque a velocidade da luz é diferente em cada material.',
+      level: '5º ano ao 9º ano do Ensino Fundamental',
+      minutes: '15 minutos',
+      materials: 'Um copo opaco de fundo plano (pode ser um copo de papel), uma moeda e fita adesiva, água, um copo transparente de plástico (ou de vidro), um lápis e um amigo ou uma amiga para ajudar.',
+      curriculum: 'Relaciona-se com a BNCC: em Ciências, nos anos finais do Ensino Fundamental, estuda-se a luz, e a refração aparece junto com a reflexão.',
+      body: [
+        ['h2', 'Um pequeno experimento'],
+        ['p', 'Você vai fazer duas coisas. Primeiro, observe como uma moeda aparece antes e depois de colocar água; depois, olhe um lápis dentro da água, de cima e de forma inclinada.'],
+        ['h3', '1. Uma moeda escondida volta a aparecer'],
+        ['ol', [
+          'Prenda uma moeda com fita adesiva no centro do fundo do copo opaco. Coloque o copo sobre a mesa.',
+          'Afaste-se do copo abaixando a cabeça até encontrar o ponto em que a borda do copo acaba de esconder a moeda. A partir desse ponto, não mexa a cabeça.',
+          'Seu amigo ou sua amiga coloca água no copo devagar. Tome cuidado para não encostar no copo: se o copo ou a sua cabeça se mexerem, o ponto inicial muda. Quando a água parar de balançar, olhe com um olho só e veja se a moeda volta a aparecer.',
+        ]],
+        ['h3', '2. Um lápis que parece quebrado na água'],
+        ['ol', [
+          'Encha o copo transparente com água até mais ou menos a metade e coloque o lápis inclinado dentro dele.',
+          'Olhe o copo de cima, de forma inclinada, e observe como o lápis aparece perto da superfície da água.',
+          'Veja também se a parte do lápis que está debaixo da água parece mais curta do que é. Visto de lado, o copo redondo funciona como uma lente e pode fazer o lápis parecer mais grosso, mas isso vem do formato do copo e é diferente da refração na superfície da água.',
+        ]],
+        ['note', '<strong>Segurança</strong>: coloque o copo de vidro, que quebra com facilidade, no meio da mesa, e se a água derramar, enxugue na hora para ninguém escorregar. Não faça o experimento perto de aparelhos elétricos.'],
+
+        ['h2', 'O que aconteceu?'],
+        ['p', 'No primeiro experimento, antes de colocar água, a luz que vinha da moeda era barrada pela borda do copo e não chegava ao seu olho. A moeda apareceu depois que a água foi colocada porque a luz que vinha dela <strong>se desviou na superfície de separação entre a água e o ar</strong>, passou por cima da borda do copo e entrou no seu olho. Isso é a <strong>refração da luz</strong>.'],
+        ['p', 'A luz se desvia porque sua velocidade é diferente em cada material. Na água, a luz fica mais lenta e avança a cerca de três quartos da sua velocidade no ar. Quando a luz chega de forma inclinada à superfície de separação entre dois materiais, sua velocidade muda primeiro de um lado, e sua direção se desvia. A luz que chega perpendicularmente à superfície de separação só muda de velocidade; sua direção não se desvia.'],
+        ['p', 'Quando a luz passa do ar para a água, ela se desvia aproximando-se da linha perpendicular à superfície de separação (a reta normal); quando passa da água para o ar, desvia-se afastando-se da normal. Mas nossos olhos não sabem que a luz se desviou: vemos o objeto no prolongamento da direção de onde a luz chega, como se ela tivesse vindo em linha reta. Por isso a moeda parece estar mais alta do que realmente está, e o lápis dentro da água parece quebrado na superfície.'],
+        ['h3', 'Por que uma piscina parece mais rasa'],
+        ['p', 'Pelo mesmo motivo, o fundo da água parece mais raso do que é quando visto de cima. Olhando quase na vertical, ele parece estar a cerca de três quartos da profundidade real. Mesmo que a água pareça rasa, não se descuide, e não entre se não souber qual é a profundidade.'],
+
+        ['h2', 'Onde a refração da luz é usada?'],
+        ['ul', [
+          '<strong>Óculos e lentes de câmera</strong>: aproveitam o desvio da luz nas superfícies curvas das lentes de vidro ou de plástico para concentrar ou espalhar a luz.',
+          '<strong>Prismas e arco-íris</strong>: a luz se desvia uma quantidade um pouco diferente conforme a cor, então a luz branca se separa em muitas cores. Há mais detalhes na página sobre <a href="/pt-BR/learn/dispersion/">a dispersão da luz</a>.',
+          '<strong>Ao pegar peixes na água</strong>: um peixe na água aparece num lugar diferente de onde realmente está, então os animais e as pessoas que pescam precisam levar em conta a diferença entre o lugar onde o peixe aparece e o lugar real.',
+        ]],
+
+        ['h2', 'Uma cena do jogo'],
+        ['p', 'No quebra-cabeça de luz PRISM, da A Driven, nada calcula a refração. A luz avança em linha reta pelas casas e, quando encontra uma peça como um espelho ou um espelho semitransparente, muda de direção ou se divide em duas segundo uma regra fixa.'],
+        ['p', 'O prisma separa por cores a luz branca que entra pelo lado da base, mas faz isso com uma regra definida pelo jogo, e não como resultado de um cálculo de refração. Basta saber que, num prisma de verdade, a causa da separação das cores é a refração. Saiba mais sobre o prisma na página sobre <a href="/pt-BR/learn/dispersion/">a dispersão da luz</a> e experimente também o <a href="/pt-BR/daily/">quebra-cabeça de luz do dia</a>.'],
+      ],
+      check: [
+        {
+          q: 'No experimento do copo, por que a moeda escondida apareceu quando a água foi colocada?',
+          a: 'Porque a luz que vinha da moeda, ao passar da água para o ar, se desviou na superfície de separação, passou por cima da borda do copo e chegou ao olho. Esse desvio da luz na superfície de separação é a refração.',
+        },
+        {
+          q: 'Por que a luz se desvia ao entrar na água?',
+          a: 'Porque a velocidade da luz é diferente em cada material. Na água a luz é mais lenta do que no ar, e quando chega de forma inclinada à superfície de separação, sua velocidade muda e sua direção se desvia.',
+        },
+        {
+          q: 'Se a luz chega perpendicularmente à superfície da água, ela se desvia?',
+          a: 'Não. A luz que entra perpendicularmente só muda de velocidade; continua avançando na mesma direção.',
+        },
+      ],
+      differs: [
+        'No jogo não há refração. Ele não calcula como a luz muda de velocidade e se desvia ao atravessar a água ou o vidro.',
+        'O prisma do jogo separa por cores a luz branca que entra pelo lado da base, mas não calcula grandezas físicas como o índice de refração: o jogo define as direções com sua própria regra.',
+        'A luz real se desvia em muitos ângulos diferentes, conforme o ângulo com que chega à superfície de separação. No jogo a luz só avança em quatro direções, então esses ângulos contínuos não aparecem.',
+        'Esta página explica com palavras para onde a luz se desvia e por quê. Não trata de como calcular exatamente quanto ela se desvia (a lei de Snell).',
       ],
     },
   },

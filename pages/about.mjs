@@ -7,6 +7,7 @@
  * 스크린 리더가 카드 글 전체를 링크 이름으로 읽는다).
  *
  * 2026-12-03: 스페인어·프랑스어를 더했다. 프랑스어는 「연락처 :」처럼 쌍점 앞에 줄바꿈 없는 공백을 둔다.
+ * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 세 언어는 쌍점 앞에 공백을 두지 않는다.
  */
 
 import { ORIGIN, ORG, COMPANY, LANGS, UI, EMAIL, FAMILY, esc, homeOf, aboutPath, familyName, familyNameLang, familyHref } from '../site.mjs';
@@ -81,6 +82,39 @@ const T = {
     contactH: 'Contact',
     contact: 'Questions sur PRISM',
   },
+  id: {
+    title: 'A Driven',
+    sub: 'Perusahaan di balik PRISM',
+    desc: 'A Driven Inc. adalah perusahaan yang membuat PRISM, game puzzle cahaya. Berikut layanan yang dibuat dan dikelola oleh A Driven.',
+    intro: 'A Driven Inc. adalah perusahaan Korea yang membuat PRISM. Berikut layanan yang dibuat dan dikelola oleh A Driven. Pilih sebuah nama untuk membuka situs layanan tersebut.',
+    servicesH: 'Layanan dari A Driven',
+    prismDesc: 'Game puzzle cahaya dan materi untuk belajar tentang cahaya',
+    current: 'Kamu ada di sini',
+    contactH: 'Kontak',
+    contact: 'Pertanyaan tentang PRISM',
+  },
+  de: {
+    title: 'A Driven',
+    sub: 'Das Unternehmen hinter PRISM',
+    desc: 'A Driven Inc. ist das Unternehmen, das PRISM entwickelt, das Lichtpuzzlespiel. Hier stellen wir die Dienste vor, die A Driven entwickelt und betreibt.',
+    intro: 'A Driven Inc. ist das koreanische Unternehmen, das PRISM entwickelt. Hier sind die Dienste, die A Driven entwickelt und betreibt. Wähle einen Namen, um zur Website des jeweiligen Dienstes zu gelangen.',
+    servicesH: 'Dienste von A Driven',
+    prismDesc: 'Ein Lichtpuzzlespiel und Lernmaterial über Licht',
+    current: 'Du bist hier',
+    contactH: 'Kontakt',
+    contact: 'Fragen zu PRISM',
+  },
+  'pt-BR': {
+    title: 'A Driven',
+    sub: 'A empresa por trás do PRISM',
+    desc: 'A Driven Inc. é a empresa que faz o PRISM, o jogo de quebra-cabeça de luz. Aqui apresentamos os serviços que a A Driven cria e mantém.',
+    intro: 'A Driven Inc. é a empresa coreana que faz o PRISM. Estes são os serviços que a A Driven cria e mantém. Escolha um nome para ir ao site desse serviço.',
+    servicesH: 'Serviços da A Driven',
+    prismDesc: 'Um jogo de quebra-cabeça de luz e material para aprender sobre a luz',
+    current: 'Você está aqui',
+    contactH: 'Contato',
+    contact: 'Perguntas sobre o PRISM',
+  },
 };
 
 export function aboutPages() {
@@ -133,9 +167,9 @@ export function aboutPages() {
             hasCertification: COMPANY.certs.map((c) => ({
               '@type': 'Certification',
               name: c.en,
-              ...(c.id
+              ...(c.certNo
                 ? {
-                    certificationIdentification: c.id,
+                    certificationIdentification: c.certNo,
                     issuedBy: { '@type': 'Organization', name: c.issuer.en, alternateName: c.issuer.ko },
                     validFrom: c.validFrom,
                     expires: c.expires,

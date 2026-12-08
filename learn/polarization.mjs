@@ -32,6 +32,9 @@
  * - 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 스페인(LOMLOE 초등·ESO)·프랑스(cycle 3·4, seconde)에서도
  *   편광을 직접 다루는 내용을 확인하지 못해 「심화」로 썼다. 게임이 두 언어를 지원하지 않아 원리 카드는 영어판(en-ch7),
  *   원리 그림은 polarization-es/-fr.svg.
+ * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다.
+ *   교육과정은 인도네시아 Kurikulum Merdeka(SD는 IPAS 과목이라 IPAS로 썼다), 독일 Lehrplan, 브라질 BNCC에서도 편광을 직접 다루는 내용을 확인하지 못해
+ *   「심화」로 썼다. 원리 카드는 영어판(en-ch7), 원리 그림은 polarization-id/-de/-pt-BR.svg.
  */
 export default {
   slug: 'polarization',
@@ -39,7 +42,7 @@ export default {
   chapter: 7,
   date: '2026-12-02',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   worksheet: null,
   text: {
     ko: {
@@ -470,6 +473,222 @@ export default {
         'Un vrai polariseur peut être tourné en biais et ne laisser passer qu’une partie de la lumière, mais les polariseurs du jeu n’ont que deux positions, verticale et horizontale.',
         'En réalité, une lumière non polarisée ressort à peu près deux fois moins lumineuse après un polariseur. Dans le jeu, la lumière garde sa luminosité en passant.',
         'Dans le jeu, des rayures identiques laissent tout passer et des rayures croisées bloquent tout. En réalité, si l’on glisse un polariseur incliné entre deux polariseurs croisés, la lumière passe de nouveau, mais ce cas n’existe pas dans le jeu.',
+      ],
+    },
+
+    id: {
+      title: 'Polarisasi',
+      seoTitle: 'Polarisasi cahaya: cara kerja kacamata hitam polarisasi | PRISM',
+      subtitle: 'PRISM, bab 7: “Polarize”',
+      desc: 'Bagaimana kacamata hitam polarisasi mengurangi silau pantulan dari air? Kenali polarisasi, yang hanya meloloskan cahaya yang bergetar ke satu arah, lewat percobaan memutar dua kacamata yang ditumpuk, layar ponsel, dan bab 7 puzzle cahaya PRISM.',
+      definition: 'Polarisasi adalah keadaan cahaya yang bergetar hanya ke satu arah. Cahaya matahari bergetar ke segala arah, tetapi polarisator hanya meloloskan cahaya yang bergetar ke satu arah sehingga cahaya itu terpolarisasi.',
+      level: 'Kelas 5–6 SD sampai SMP',
+      minutes: '15 menit',
+      materials: 'Kacamata hitam polarisasi (dua lensa, atau dua kacamata), layar ponsel atau komputer, gelas berisi air atau nampan, dan lampu yang terang.',
+      curriculum: 'Kami belum menemukan capaian pembelajaran yang membahas polarisasi secara langsung dalam Kurikulum Merdeka, baik di IPAS SD fase C maupun di IPA SMP fase D (cahaya). Jadi, kamu bisa memakai halaman ini sebagai kegiatan pengayaan. Sebaiknya baca dulu halaman tentang pemantulan cahaya yang menjadi dasarnya.',
+      body: [
+        ['h2', 'Percobaan kecil'],
+        ['p', 'Dengan kacamata hitam polarisasi, kamu bisa melihat sendiri ke arah mana cahaya bergetar. Kamu cukup butuh dua lensa polarisasi (dua kacamata hitam, atau satu kacamata dan sepotong lembar polarisasi) dan layar ponsel. Dengan kacamata hitam biasa yang bukan polarisasi, percobaan ini tidak berhasil.'],
+        ['ol', [
+          'Letakkan satu lensa di depan lampu yang terang lalu lihat lampu melaluinya. Lampu tampak sedikit lebih redup.',
+          'Tumpuk kedua lensa, lihat lampu yang sama, dan putar salah satunya pelan-pelan. Saat diputar, cahaya menjadi lebih terang lalu lebih redup, dan posisi paling gelap berada 90° dari posisi paling terang. Dalam satu putaran penuh, hal ini terjadi dua kali.',
+          'Sekarang lihat layar ponsel atau komputer melalui satu lensa saja. Jika lensa diputar pelan-pelan, mungkin ada posisi saat layar menjadi gelap atau menghilang. Ini bergantung pada jenis layar dan lensa, jadi kalau tidak terlihat, putar ponsel antara posisi mendatar dan tegak.',
+          'Lihat pantulan lampu di nampan berisi air atau di lantai yang licin dari sudut yang rendah dan miring, lalu putar lensanya. Kalau dilihat tepat dari atas, hasilnya kurang terlihat. Perhatikan apakah ada posisi saat pantulan itu menjadi paling redup.',
+        ]],
+        ['note', '<strong>Keselamatan</strong>: jangan melihat Matahari melalui lensa. Lensa polarisasi juga tidak melindungi matamu jika melihat Matahari secara langsung. Jangan menatap lampu terang terlalu lama, cukup sebentar-sebentar saja. Hati-hati agar gelas tidak pecah.'],
+
+        ['h2', 'Apa yang terjadi?'],
+        ['p', 'Cahaya merambat sambil bergetar tegak lurus terhadap arah rambatnya. Cahaya matahari atau cahaya bola lampu adalah campuran cahaya yang bergetar ke segala arah. <strong>Polarisator</strong> punya arah lolos yang tetap dan hanya meloloskan cahaya yang bergetar ke arah itu. Cahaya yang sudah disaring sehingga hanya bergetar ke satu arah disebut <strong>cahaya terpolarisasi</strong>. Saat cahaya yang tidak terpolarisasi melewati polarisator, kecerahannya berkurang kira-kira menjadi setengahnya.'],
+        ['p', 'Saat lensa kedua diputar, jika arah kedua lensa sama, cahaya lewat begitu saja; jika arahnya berbeda 90°, cahaya yang keluar dari lensa pertama hampir seluruhnya terhalang di lensa kedua. Dua polarisator bersilangan yang menghalangi cahaya adalah gambaran paling dasar dari polarisasi. Menariknya, jika di antara dua polarisator yang bersilangan itu kamu selipkan satu lagi yang dimiringkan sekitar 45°, sebagian cahaya yang tadi terhalang bisa lewat lagi (kamu bisa mencobanya kalau punya tiga lensa).'],
+        ['img', {
+          src: '/img/learn/polarization-id.svg',
+          alt: 'Gambar: Di kiri, cahaya bergetar ke segala arah. Setelah melewati polarisator tegak, yang tersisa hanya cahaya yang bergetar naik-turun. Cahaya itu hampir tidak bisa menembus polarisator mendatar, jadi dua polarisator yang bersilangan tampak gelap.',
+          w: 640,
+          h: 310,
+        }],
+        ['h3', 'Bagaimana kacamata hitam polarisasi mengurangi silau?'],
+        ['p', 'Cahaya yang dipantulkan permukaan licin, seperti air atau jalan yang basah, banyak mengandung cahaya yang bergetar sejajar dengan permukaan itu. Kacamata hitam polarisasi dibuat untuk menghalangi arah tersebut, sehingga silau dari pantulan berkurang dan sebagian besar cahaya lainnya tetap lewat. Karena itu kacamata ini banyak dipakai untuk memancing, mengemudi, dan bermain ski. Ini juga peristiwa <a href="/id/learn/reflection/">pemantulan</a>, sama seperti yang terjadi pada cermin.'],
+
+        ['h2', 'Di mana polarisasi dipakai?'],
+        ['ul', [
+          '<strong>Layar kristal cair (LCD)</strong>: pada banyak layar ponsel dan komputer, kristal cair mengubah arah getar cahaya di antara dua polarisator untuk mengatur kecerahan.',
+          '<strong>Kacamata bioskop 3D</strong>: setiap mata memakai polarisator yang berbeda, sehingga gambar yang masuk ke tiap mata juga berbeda.',
+          '<strong>Filter polarisasi kamera</strong>: dipasang di depan lensa untuk mengurangi pantulan dari air dan kaca serta membuat langit tampak lebih pekat di foto.',
+        ]],
+
+        ['h2', 'Satu adegan dalam game'],
+        ['p', 'Di bab 7 puzzle cahaya PRISM buatan A Driven, muncul <strong>polarisator</strong>. Di dalam game, yang tampil dalam bahasa Inggris, bab ini bernama “Polarize” (memolarisasi). Polarisator punya dua posisi, bergaris tegak dan bergaris mendatar, dan berganti posisi saat diketuk. Sumber cahaya yang badannya bergaris memancarkan cahaya yang sejak awal bergetar ke satu arah saja. Polarisator hanya meloloskan cahaya yang bergetar searah dengan garis-garisnya, dan cahaya yang bertemu garis yang bersilangan lenyap di situ. Cermin dan cermin setengah tembus tidak mengubah arah getar cahaya. Dalam adegan di kartu prinsip, cahaya biru dari sumber cahaya bergaris terhalang oleh polarisator bergaris mendatar sehingga kristal padam; ketika polarisator diputar menjadi bergaris tegak, cahaya lewat dan kristal menyala.'],
+        ['img', {
+          src: '/img/optics/en-ch7.webp',
+          alt: 'Kartu prinsip bab 7 PRISM, “Polarize” (dalam bahasa Inggris, seperti di dalam game). Di papan kiri, sebelum diketuk, sumber cahaya bergaris tegak memancarkan cahaya biru, tetapi polarisator bergaris mendatar menghalanginya sehingga kristal biru tetap padam. Di papan kanan, setelah diketuk, polarisator sudah berputar menjadi bergaris tegak, cahaya biru lewat, dan kristal biru menyala. Di bawahnya ada penjelasan tentang polarisasi yang sebenarnya dan aturan game.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Papan-papan bab 7 memakai polarisator bersama <a href="/id/learn/reflection/">cermin</a> dan <a href="/id/learn/beam-splitter/">cermin setengah tembus</a>. Semua papan bab 7 punya sumber cahaya bergaris, dan di banyak papan kamu harus membagi berkas cahaya lalu melewatkan tiap cabangnya melalui polarisator dengan garis yang cocok agar kristal menyala. Di kelas, sebelum mengetuk apa pun, minta siswa mengatakan dulu: “Di polarisator mana cahaya ini akan terhalang sekarang?” Papan bab 7 juga muncul sebagai puzzle “sulit” di <a href="/id/daily/">puzzle cahaya hari ini</a>.'],
+        ['note', 'Game ini tidak meniru polarisasi sepenuhnya. Polarisator sungguhan juga bisa dipakai saat diputar miring, tetapi polarisator di dalam game hanya punya dua posisi. Selain itu, di dalam game kecerahan cahaya tetap sama saat lewat.'],
+      ],
+      check: [
+        {
+          q: 'Jika dua lensa polarisasi ditumpuk lalu salah satunya diputar, mengapa ada posisi saat semuanya menjadi gelap?',
+          a: 'Jika arah kedua lensa sama, cahaya lewat. Tetapi jika berbeda 90°, cahaya yang keluar dari lensa pertama hanya bergetar ke satu arah, sedangkan lensa kedua hanya meloloskan cahaya yang bergetar tegak lurus terhadap arah itu.',
+        },
+        {
+          q: 'Mengapa kacamata hitam polarisasi mengurangi silau pantulan dari air?',
+          a: 'Karena cahaya yang dipantulkan permukaan licin banyak mengandung cahaya yang bergetar sejajar dengan permukaan itu, dan kacamata menghalangi cahaya yang bergetar ke arah tersebut.',
+        },
+        {
+          q: 'Di bab 7 PRISM, apa yang harus dilakukan agar cahaya yang terhalang polarisator bergaris mendatar bisa lewat?',
+          a: 'Ketuk polarisator untuk memutarnya sampai garis-garisnya sama dengan garis pada sumber cahaya. Jika garisnya sama, cahaya lewat.',
+        },
+      ],
+      differs: [
+        'Polarisator sungguhan bisa diputar miring dan hanya meloloskan sebagian cahaya, tetapi polarisator di dalam game hanya punya dua posisi, tegak dan mendatar.',
+        'Dalam kenyataan, cahaya yang tidak terpolarisasi keluar dengan kecerahan kira-kira setengahnya setelah melewati polarisator. Di dalam game, kecerahan cahaya tetap sama saat lewat.',
+        'Di dalam game, garis yang sama meloloskan semuanya dan garis yang bersilangan menghalangi semuanya. Dalam kenyataan, jika satu polarisator diselipkan miring di antara dua polarisator yang bersilangan, cahaya bisa lewat lagi, tetapi kasus seperti ini tidak ada di dalam game.',
+      ],
+    },
+
+    de: {
+      title: 'Polarisation',
+      seoTitle: 'Polarisation des Lichts: So funktionieren polarisierende Sonnenbrillen | PRISM',
+      subtitle: 'PRISM, Kapitel 7: „Polarize“',
+      desc: 'Wie dämpfen polarisierende Sonnenbrillen die Spiegelungen auf dem Wasser? Lerne die Polarisation kennen, die nur Licht durchlässt, das in eine Richtung schwingt – mit einem Experiment mit zwei übereinandergelegten, gedrehten Brillen, einem Handybildschirm und Kapitel 7 des Lichtpuzzles PRISM.',
+      definition: 'Polarisation ist der Zustand von Licht, das nur in einer Richtung schwingt. Sonnenlicht schwingt in alle Richtungen, aber ein Polarisator lässt nur Licht durch, das in einer Richtung schwingt, und polarisiert es so.',
+      level: 'Klasse 5 bis 9',
+      minutes: '15 Minuten',
+      materials: 'Eine polarisierende Sonnenbrille (zwei Gläser oder zwei Brillen), ein Handy- oder Computerbildschirm, ein Glas Wasser oder ein Tablett und eine helle Lampe.',
+      curriculum: 'In den deutschen Lehrplänen, die sich je nach Bundesland unterscheiden, haben wir weder im Sachunterricht der Grundschule noch im Physikunterricht der Sekundarstufe I (Optik) einen Inhalt gefunden, der die Polarisation direkt behandelt. Du kannst diese Seite deshalb als Vertiefung nutzen. Es hilft, vorher die Seite zur Reflexion des Lichts zu lesen, die die Grundlage dafür ist.',
+      body: [
+        ['h2', 'Ein kleines Experiment'],
+        ['p', 'Mit einer polarisierenden Sonnenbrille kannst du mit eigenen Augen sehen, in welche Richtung Licht schwingt. Du brauchst nur zwei Polarisationsgläser (zwei Sonnenbrillen oder eine Brille und ein Stück Polarisationsfolie) und einen Handybildschirm. Mit einer gewöhnlichen, nicht polarisierenden Sonnenbrille funktioniert das Experiment nicht.'],
+        ['ol', [
+          'Halte ein Glas vor eine helle Lampe und schau hindurch. Die Lampe sieht etwas dunkler aus.',
+          'Lege die beiden Gläser übereinander, schau auf dieselbe Lampe und drehe eines davon langsam. Beim Drehen wird das Licht heller und dann dunkler, und die dunkelste Stellung liegt 90° von der hellsten entfernt. Bei einer vollen Umdrehung passiert das zweimal.',
+          'Schau jetzt durch nur ein Glas auf einen Handy- oder Computerbildschirm. Wenn du das Glas langsam drehst, kann es eine Stellung geben, in der der Bildschirm dunkel wird oder verschwindet. Das hängt vom Bildschirm und vom Glas ab. Wenn du nichts siehst, drehe das Handy zwischen Quer- und Hochformat.',
+          'Schau von schräg unten, in flachem Winkel, auf die Spiegelung der Lampe in einem Tablett mit Wasser oder auf einem glatten Boden und drehe dabei das Glas. Wenn du genau von oben schaust, klappt es schlecht. Achte darauf, ob es eine Stellung gibt, in der die Spiegelung am schwächsten wird.',
+        ]],
+        ['note', '<strong>Sicherheit</strong>: Schau niemals durch die Gläser in die Sonne. Auch Polarisationsgläser schützen dich nicht, wenn du direkt in die Sonne schaust. Schau auch nicht lange in eine helle Lampe, sondern immer nur kurz. Pass auf, dass das Glas nicht zerbricht.'],
+
+        ['h2', 'Was ist passiert?'],
+        ['p', 'Licht breitet sich aus und schwingt dabei senkrecht zu seiner Ausbreitungsrichtung. Sonnenlicht oder das Licht einer Glühbirne ist eine Mischung aus Licht, das in alle Richtungen schwingt. Ein <strong>Polarisator</strong> hat eine feste Durchlassrichtung und lässt nur Licht durch, das in dieser Richtung schwingt. Licht, das so gefiltert wurde, dass es nur noch in einer Richtung schwingt, heißt <strong>polarisiertes Licht</strong>. Wenn unpolarisiertes Licht durch einen Polarisator geht, sinkt seine Helligkeit ungefähr auf die Hälfte.'],
+        ['p', 'Wenn du das zweite Glas drehst, geht das Licht ungehindert durch, solange beide Gläser die gleiche Richtung haben; stehen sie um 90° versetzt, wird das Licht, das aus dem ersten Glas kommt, im zweiten fast vollständig aufgehalten. Dass zwei gekreuzte Polarisatoren das Licht sperren, ist das grundlegendste Bild der Polarisation. Seltsamerweise kommt ein Teil des gesperrten Lichts wieder durch, wenn du zwischen die beiden gekreuzten Polarisatoren einen dritten schiebst, der um etwa 45° geneigt ist (das kannst du ausprobieren, wenn du drei Gläser hast).'],
+        ['img', {
+          src: '/img/learn/polarization-de.svg',
+          alt: 'Abbildung: Links schwingt das Licht in alle Richtungen. Nach einem senkrechten Polarisator bleibt nur Licht übrig, das auf und ab schwingt. Dieses Licht kommt durch einen waagerechten Polarisator fast nicht hindurch, deshalb sehen zwei gekreuzte Polarisatoren dunkel aus.',
+          w: 640,
+          h: 310,
+        }],
+        ['h3', 'Wie dämpfen polarisierende Sonnenbrillen die Blendung?'],
+        ['p', 'Licht, das von einer glatten Fläche wie Wasser oder einer nassen Straße reflektiert wird, enthält viel Licht, das parallel zu dieser Fläche schwingt. Polarisierende Sonnenbrillen sind so gebaut, dass sie diese Richtung sperren. Sie dämpfen also die blendenden Spiegelungen und lassen einen großen Teil des übrigen Lichts durch. Deshalb werden sie beim Angeln, Autofahren und Skifahren viel benutzt. Auch das ist eine <a href="/de/learn/reflection/">Reflexion</a>, wie sie an einem Spiegel geschieht.'],
+
+        ['h2', 'Wo wird Polarisation genutzt?'],
+        ['ul', [
+          '<strong>Flüssigkristallbildschirme (LCD)</strong>: In vielen Handy- und Computerbildschirmen ändern Flüssigkristalle zwischen zwei Polarisatoren die Schwingungsrichtung des Lichts und regeln so die Helligkeit.',
+          '<strong>3D-Kinobrillen</strong>: Vor jedem Auge sitzt ein anderer Polarisator, sodass jedes Auge ein anderes Bild bekommt.',
+          '<strong>Polarisationsfilter für Kameras</strong>: Sie werden vor das Objektiv gesetzt, um Spiegelungen auf Wasser und Glas zu verringern und den Himmel auf dem Foto kräftiger wirken zu lassen.',
+        ]],
+
+        ['h2', 'Eine Szene aus dem Spiel'],
+        ['p', 'In Kapitel 7 des Lichtpuzzles PRISM von A Driven kommt der <strong>Polarisator</strong> dazu. Im Spiel, das auf Englisch angezeigt wird, heißt dieses Kapitel „Polarize“ (polarisieren). Der Polarisator hat zwei Stellungen, senkrechte und waagerechte Streifen, und wechselt beim Antippen zwischen ihnen. Eine Lichtquelle mit Streifen auf ihrem Gehäuse sendet von Anfang an Licht aus, das nur in einer Richtung schwingt. Der Polarisator lässt nur Licht durch, das in derselben Richtung wie seine Streifen schwingt; Licht, das auf gekreuzte Streifen trifft, verschwindet dort. Spiegel und halbdurchlässige Spiegel ändern die Schwingungsrichtung des Lichts nicht. In der Szene auf der Prinzipkarte wird das blaue Licht einer gestreiften Lichtquelle von einem Polarisator mit waagerechten Streifen aufgehalten, und der Kristall bleibt dunkel; dreht man den Polarisator auf senkrechte Streifen, geht das Licht durch und der Kristall leuchtet auf.'],
+        ['img', {
+          src: '/img/optics/en-ch7.webp',
+          alt: 'Prinzipkarte zu Kapitel 7 von PRISM, „Polarize“ (auf Englisch, wie im Spiel). Auf dem linken Spielfeld, vor dem Antippen, sendet eine Lichtquelle mit senkrechten Streifen blaues Licht aus, aber ein Polarisator mit waagerechten Streifen hält es auf, und der blaue Kristall bleibt dunkel. Auf dem rechten Spielfeld, nach dem Antippen, ist der Polarisator auf senkrechte Streifen gedreht, das blaue Licht geht durch und der blaue Kristall leuchtet. Darunter steht eine Erklärung zur echten Polarisation und zur Spielregel.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Die Spielfelder in Kapitel 7 verwenden Polarisatoren zusammen mit <a href="/de/learn/reflection/">Spiegeln</a> und <a href="/de/learn/beam-splitter/">halbdurchlässigen Spiegeln</a>. Alle Spielfelder in Kapitel 7 haben eine gestreifte Lichtquelle, und auf vielen musst du den Lichtstrahl teilen und jeden Zweig durch einen Polarisator mit passenden Streifen schicken, damit der Kristall leuchtet. Lass die Klasse im Unterricht vor dem ersten Antippen zuerst sagen: „An welchem Polarisator wird dieses Licht jetzt aufgehalten?“ Spielfelder aus Kapitel 7 kommen auch als „schweres“ Puzzle bei den <a href="/de/daily/">Lichtpuzzles des Tages</a> vor.'],
+        ['note', 'Das Spiel bildet die Polarisation nicht vollständig nach. Ein echter Polarisator funktioniert auch schräg gedreht, aber die Polarisatoren im Spiel haben nur zwei Stellungen. Außerdem behält das Licht im Spiel seine Helligkeit, wenn es durchgeht.'],
+      ],
+      check: [
+        {
+          q: 'Warum gibt es Stellungen, in denen es dunkel wird, wenn du zwei Polarisationsgläser übereinanderlegst und eines drehst?',
+          a: 'Haben beide Gläser die gleiche Richtung, geht das Licht durch. Stehen sie aber um 90° versetzt, schwingt das Licht aus dem ersten Glas nur in einer Richtung, und das zweite Glas lässt nur Licht durch, das senkrecht dazu schwingt.',
+        },
+        {
+          q: 'Warum dämpfen polarisierende Sonnenbrillen die Spiegelungen auf dem Wasser?',
+          a: 'Weil Licht, das von einer glatten Fläche reflektiert wird, viel Licht enthält, das parallel zu dieser Fläche schwingt, und die Brille Licht sperrt, das in dieser Richtung schwingt.',
+        },
+        {
+          q: 'Was musst du in Kapitel 7 von PRISM tun, damit Licht durchkommt, das ein Polarisator mit waagerechten Streifen aufhält?',
+          a: 'Den Polarisator antippen und so drehen, dass seine Streifen mit den Streifen der Lichtquelle übereinstimmen. Wenn die Streifen übereinstimmen, geht das Licht durch.',
+        },
+      ],
+      differs: [
+        'Einen echten Polarisator kann man schräg drehen, sodass er nur einen Teil des Lichts durchlässt, aber die Polarisatoren im Spiel haben nur zwei Stellungen, senkrecht und waagerecht.',
+        'In Wirklichkeit kommt unpolarisiertes Licht nach einem Polarisator nur noch mit ungefähr halber Helligkeit heraus. Im Spiel behält das Licht seine Helligkeit, wenn es durchgeht.',
+        'Im Spiel lassen gleiche Streifen alles durch und gekreuzte Streifen sperren alles. In Wirklichkeit kommt das Licht wieder durch, wenn man einen schräg gestellten Polarisator zwischen zwei gekreuzte schiebt, aber diesen Fall gibt es im Spiel nicht.',
+      ],
+    },
+
+    'pt-BR': {
+      title: 'Polarização',
+      seoTitle: 'Polarização da luz: como funcionam os óculos de sol polarizados | PRISM',
+      subtitle: 'PRISM, capítulo 7: “Polarize”',
+      desc: 'Como os óculos de sol polarizados reduzem o reflexo ofuscante da água? Conheça a polarização, que deixa passar só a luz que vibra em uma direção, com um experimento de girar dois óculos sobrepostos, a tela do celular e o capítulo 7 do quebra-cabeça de luz PRISM.',
+      definition: 'Polarização é o estado da luz que vibra em uma só direção. A luz do sol vibra em todas as direções, mas um polarizador só deixa passar a luz que vibra em uma direção e, assim, polariza a luz.',
+      level: 'Do 5.º ano aos anos finais do Ensino Fundamental',
+      minutes: '15 minutos',
+      materials: 'Óculos de sol polarizados (duas lentes, ou dois óculos), a tela de um celular ou de um computador, um copo com água ou uma bandeja e uma lâmpada forte.',
+      curriculum: 'Não encontramos na BNCC, nem em Ciências dos anos iniciais nem dos anos finais do Ensino Fundamental, uma habilidade que trate diretamente da polarização. Por isso, você pode usar esta página como atividade de aprofundamento. Ajuda ler antes a página sobre a reflexão da luz, que é a base.',
+      body: [
+        ['h2', 'Um pequeno experimento'],
+        ['p', 'Com óculos de sol polarizados, você pode ver com os próprios olhos em que direção a luz vibra. Basta ter duas lentes polarizadas (dois óculos de sol, ou um óculos e um pedaço de película polarizadora) e a tela de um celular. Com óculos de sol comuns, que não são polarizados, o experimento não funciona.'],
+        ['ol', [
+          'Coloque uma lente na frente de uma lâmpada forte e olhe através dela. A lâmpada parece um pouco mais escura.',
+          'Sobreponha as duas lentes, olhe para a mesma lâmpada e gire uma delas devagar. Ao girar, a luz fica mais clara e depois mais escura, e a posição mais escura fica a 90° da mais clara. Em uma volta completa, isso acontece duas vezes.',
+          'Agora olhe para a tela de um celular ou de um computador através de uma lente só. Se você girar a lente devagar, pode haver uma posição em que a tela escurece ou some. Isso depende da tela e da lente; se não aparecer, gire o celular entre a posição horizontal e a vertical.',
+          'Olhe o reflexo da lâmpada em uma bandeja com água ou em um piso liso de um ângulo baixo, de lado, e gire a lente. Olhando bem de cima, não funciona direito. Veja se há uma posição em que o reflexo fica mais fraco.',
+        ]],
+        ['note', '<strong>Segurança</strong>: não olhe para o Sol através das lentes. As lentes polarizadas também não protegem quando você olha diretamente para o Sol. Não fique olhando muito tempo para uma lâmpada forte, só por um instante de cada vez. Tome cuidado para o copo não quebrar.'],
+
+        ['h2', 'O que aconteceu?'],
+        ['p', 'A luz avança vibrando na direção perpendicular à direção em que se propaga. A luz do sol ou de uma lâmpada é uma mistura de luz que vibra em todas as direções. Um <strong>polarizador</strong> tem uma direção de passagem fixa e só deixa passar a luz que vibra nessa direção. A luz filtrada para vibrar em uma só direção se chama <strong>luz polarizada</strong>. Quando a luz não polarizada atravessa um polarizador, o brilho cai mais ou menos pela metade.'],
+        ['p', 'Ao girar a segunda lente, se as duas lentes têm a mesma direção, a luz passa direto; se estão a 90°, a luz que saiu da primeira lente fica quase toda bloqueada na segunda. Dois polarizadores cruzados bloqueando a luz é a imagem mais básica da polarização. Curiosamente, se você colocar um terceiro polarizador inclinado uns 45° entre os dois cruzados, parte da luz bloqueada volta a passar (dá para testar se você tiver três lentes).'],
+        ['img', {
+          src: '/img/learn/polarization-pt-BR.svg',
+          alt: 'Figura: À esquerda, a luz vibra em todas as direções. Depois de um polarizador vertical, só resta a luz que vibra de cima para baixo. Essa luz quase não consegue atravessar um polarizador horizontal, por isso dois polarizadores cruzados parecem escuros.',
+          w: 640,
+          h: 310,
+        }],
+        ['h3', 'Como os óculos de sol polarizados reduzem o ofuscamento?'],
+        ['p', 'A luz refletida em uma superfície lisa, como a água ou uma estrada molhada, tem muita luz que vibra na direção paralela a essa superfície. Os óculos de sol polarizados são feitos para bloquear essa direção, então reduzem o reflexo ofuscante e deixam passar boa parte do resto da luz. Por isso são muito usados para pescar, dirigir e esquiar. Isso também é um caso de <a href="/pt-BR/learn/reflection/">reflexão</a>, o mesmo que acontece em um espelho.'],
+
+        ['h2', 'Onde a polarização é usada?'],
+        ['ul', [
+          '<strong>Telas de cristal líquido (LCD)</strong>: em muitas telas de celulares e computadores, o cristal líquido muda a direção de vibração da luz entre dois polarizadores para regular o brilho.',
+          '<strong>Óculos de cinema 3D</strong>: cada olho tem um polarizador diferente, então cada olho recebe uma imagem diferente.',
+          '<strong>Filtros polarizadores de câmera</strong>: colocados na frente da objetiva, reduzem os reflexos da água e do vidro e deixam o céu mais intenso na foto.',
+        ]],
+
+        ['h2', 'Uma cena do jogo'],
+        ['p', 'No capítulo 7 do quebra-cabeça de luz PRISM, da A Driven, aparece o <strong>polarizador</strong>. No jogo, que aparece em inglês, esse capítulo se chama “Polarize” (polarizar). O polarizador tem duas posições, listras verticais e listras horizontais, e troca de uma para a outra quando você toca nele. Uma fonte de luz com listras desenhadas no corpo emite desde o início luz que vibra em uma só direção. O polarizador só deixa passar a luz que vibra na mesma direção das suas listras, e a luz que chega a listras cruzadas desaparece ali. Os espelhos e os espelhos semitransparentes não mudam a direção de vibração da luz. Na cena do cartão do princípio, a luz azul de uma fonte com listras é bloqueada por um polarizador de listras horizontais e o cristal fica apagado; ao girar o polarizador para listras verticais, a luz passa e o cristal acende.'],
+        ['img', {
+          src: '/img/optics/en-ch7.webp',
+          alt: 'Cartão do princípio do capítulo 7 de PRISM, “Polarize” (em inglês, como aparece no jogo). No tabuleiro da esquerda, antes do toque, uma fonte de luz com listras verticais emite luz azul, mas um polarizador de listras horizontais a bloqueia e o cristal azul continua apagado. No tabuleiro da direita, depois do toque, o polarizador girou para listras verticais, a luz azul passa e o cristal azul acende. Embaixo há uma explicação da polarização real e da regra do jogo.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Os tabuleiros do capítulo 7 usam os polarizadores junto com <a href="/pt-BR/learn/reflection/">espelhos</a> e <a href="/pt-BR/learn/beam-splitter/">espelhos semitransparentes</a>. Todos os tabuleiros do capítulo 7 têm uma fonte de luz com listras, e em muitos é preciso dividir o feixe e fazer cada ramo passar por um polarizador com as listras certas para o cristal acender. Na aula, antes de tocar em qualquer coisa, peça que digam primeiro: “Em qual polarizador esta luz vai ser bloqueada agora?” Os tabuleiros do capítulo 7 também aparecem como quebra-cabeça “difícil” nos <a href="/pt-BR/daily/">quebra-cabeças de luz do dia</a>.'],
+        ['note', 'O jogo não reproduz a polarização por completo. Um polarizador de verdade também funciona girado em ângulo, mas os polarizadores do jogo só têm duas posições. Além disso, no jogo a luz mantém o brilho ao passar.'],
+      ],
+      check: [
+        {
+          q: 'Se você sobrepõe duas lentes polarizadas e gira uma delas, por que há posições em que tudo escurece?',
+          a: 'Se as duas lentes têm a mesma direção, a luz passa. Mas, se estão a 90°, a luz que sai da primeira lente vibra em uma só direção, e a segunda lente só deixa passar a luz que vibra na direção perpendicular a essa.',
+        },
+        {
+          q: 'Por que os óculos de sol polarizados reduzem o reflexo ofuscante da água?',
+          a: 'Porque a luz refletida em uma superfície lisa tem muita luz que vibra na direção paralela a essa superfície, e os óculos bloqueiam a luz que vibra nessa direção.',
+        },
+        {
+          q: 'No capítulo 7 de PRISM, o que é preciso fazer para passar a luz que um polarizador de listras horizontais está bloqueando?',
+          a: 'Tocar no polarizador para girá-lo até que as listras dele fiquem iguais às listras da fonte de luz. Quando as listras são iguais, a luz passa.',
+        },
+      ],
+      differs: [
+        'Um polarizador de verdade pode ser girado em ângulo e deixar passar só parte da luz, mas os polarizadores do jogo só têm duas posições, vertical e horizontal.',
+        'Na realidade, a luz não polarizada sai com mais ou menos metade do brilho depois de um polarizador. No jogo, a luz mantém o brilho ao passar.',
+        'No jogo, listras iguais deixam passar tudo e listras cruzadas bloqueiam tudo. Na realidade, se você colocar um polarizador inclinado entre dois cruzados, a luz volta a passar, mas esse caso não existe no jogo.',
       ],
     },
   },

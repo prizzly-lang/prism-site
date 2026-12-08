@@ -42,6 +42,9 @@
  *   `dispersion-prism-es/fr.svg`). 교육과정은 스페인 LOMLOE(초등 5~6학년 Conocimiento del Medio,
  *   ESO Física y Química)와 프랑스(cycle 3·4, 분산은 seconde 「Ondes et signaux」)에 이어 심화로 썼다.
  *   게임은 영어로 뜨므로 챕터 이름은 화면 이름 「Disperse」에 뜻을 붙였다.
+ * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 구조·그림 위치는 es/fr과 같고(`dispersion-prism-<lang>.svg`,
+ *   alt = learn-diagrams.mjs의 desc), 교육과정은 Kurikulum Merdeka(IPA SD fase C·SMP fase D), 독일은 주마다 다르다고 밝힌
+ *   Sachunterricht·Physik Sek. I Optik, 브라질은 BNCC Ciências(anos iniciais/finais)에 「이어진다」 수준으로만 썼다(BNCC 코드는 넣지 않음).
  */
 export default {
   slug: 'dispersion',
@@ -49,7 +52,7 @@ export default {
   chapter: 3,
   date: '2026-11-21',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   worksheet: null,
   text: {
     ko: {
@@ -482,6 +485,219 @@ export default {
         'Dans le jeu, la lumière blanche ne se sépare que lorsqu’elle entre du côté de la base. Un prisme réel sépare les couleurs quelle que soit la face d’entrée, et si l’angle d’entrée change, l’angle des couleurs change aussi.',
         'Dans le jeu, les faisceaux séparés ne sortent que dans des directions fixes (tout droit, à gauche ou à droite). En réalité, ils peuvent sortir sous n’importe quel angle.',
         'Dans un prisme réel, la bande de couleurs ne part pas d’un seul point : les couleurs sont légèrement décalées, et leur luminosité varie d’une couleur à l’autre. Le jeu ne représente pas la luminosité.',
+      ],
+    },
+
+    id: {
+      title: 'Dispersi cahaya',
+      seoTitle: 'Dispersi cahaya: bagaimana prisma menguraikan cahaya putih menjadi warna-warni | PRISM',
+      subtitle: 'PRISM, bab 3 “Disperse” (menyebar)',
+      desc: 'Mengapa cahaya terurai menjadi warna-warna saat melewati prisma: percobaan dengan senter dan prisma kaca, pelangi, percobaan prisma Newton, dan bab 3 puzzle cahaya PRISM.',
+      definition: 'Dispersi cahaya adalah peristiwa terurainya cahaya putih menjadi beberapa warna saat melewati benda seperti prisma, karena di dalam suatu bahan besar pembelokan (pembiasan) cahaya berbeda-beda menurut panjang gelombangnya (warnanya).',
+      level: 'SD kelas 5–6 · SMP (pengayaan)',
+      minutes: '10 menit',
+      materials: 'Senter, prisma kaca yang bersudut runcing (kalau tidak ada, wadah bening berbentuk segitiga yang diisi air), selembar kertas putih, dan ruangan gelap.',
+      curriculum: 'Dalam Kurikulum Merdeka di Indonesia, cahaya dipelajari dalam IPA (IPAS) SD fase C (kelas 5–6) dan IPA SMP fase D (kelas 7–9), termasuk sifat-sifat cahaya seperti merambat lurus, dipantulkan, dan dibiaskan. Halaman ini berkaitan dengan materi cahaya tersebut dan sedikit melampauinya sebagai pengayaan: halaman ini menjelaskan mengapa setiap warna dibelokkan dengan besar yang berbeda. Dasarnya, perambatan dan pemantulan cahaya, dipelajari lebih dulu; pembiasan dipelajari di SMP.',
+      body: [
+        ['h2', 'Percobaan kecil'],
+        ['p', 'Di ruangan gelap, sorotkan cahaya senter ke selembar kertas putih. Cahayanya tampak putih. Sekarang berdirikan prisma kaca yang bersudut runcing di jalur cahaya (kalau tidak ada, wadah bening berbentuk segitiga yang diisi air juga bisa). Perhatikan bagaimana cahaya di kertas berubah.'],
+        ['ol', [
+          'Baringkan senter di atas meja sehingga cahayanya mengenai kertas putih. Pastikan kamu melihat satu berkas cahaya putih.',
+          'Berdirikan prisma di tengah jalur cahaya. Atur agar cahaya masuk secara miring melalui salah satu sisi prisma.',
+          'Putar prisma perlahan-lahan. Perhatikan urutan warna pada pita cahaya yang muncul di kertas. Kalau warnanya pucat dan sulit terlihat, buat ruangan lebih gelap.',
+        ]],
+        ['note', '<strong>Keselamatan</strong>: tepi kaca tajam, jadi hati-hati agar tanganmu tidak tergores. Jangan arahkan cahaya, atau cahaya yang dipantulkan kaca, langsung ke mata orang. Jangan gunakan laser pointer.'],
+
+        ['h2', 'Apa yang terjadi?'],
+        ['p', 'Cahaya putih sebenarnya adalah campuran cahaya dari banyak warna. Banyak panjang gelombang, dari merah sampai ungu, berkumpul dan tampak putih. Di dalam kaca, cahaya merambat lebih lambat daripada di udara dan arahnya berbelok, tetapi besar pembelokan setiap warna sedikit berbeda. Karena itu, walaupun cahaya masuk dengan sudut yang sama, setiap warna keluar ke arah yang berbeda, dan muncul pita warna di kertas.'],
+        ['p', 'Kaca membelokkan cahaya ungu dan biru lebih banyak daripada cahaya merah. Karena itu, pada pita warna, ungu dan biru keluar dengan pembelokan besar, dan merah paling sedikit dibelokkan. Urutan warnanya adalah merah, jingga, kuning, hijau, biru, nila, dan ungu.'],
+        ['img', {
+          src: '/img/learn/dispersion-prism-id.svg',
+          alt: 'Gambar: Seberkas cahaya putih masuk melalui sisi kiri prisma kaca berbentuk segitiga, dibiaskan di dalam kaca, lalu saat keluar melalui sisi kanan menyebar menjadi pita berbagai warna. Merah paling sedikit dibiaskan dan keluar paling atas; ungu paling banyak dibiaskan dan keluar paling bawah, ke arah alas prisma.',
+          w: 640,
+          h: 340,
+        }],
+        ['h3', 'Pelangi dari tetes air'],
+        ['p', 'Saat hujan turun atau baru saja reda, jika kamu membelakangi matahari dan memandang tetes-tetes air di udara, kamu bisa melihat pelangi. Setiap tetes air membiaskan dan memantulkan cahaya seperti prisma kecil sehingga warnanya terurai. Tetes air yang tak terhitung jumlahnya melakukan hal itu bersama-sama.'],
+
+        ['h2', 'Percobaan prisma Newton'],
+        ['p', 'Pada akhir abad ke-17, Isaac Newton memasukkan cahaya matahari ke ruangan gelap melalui lubang kecil dan melewatkannya melalui prisma. Pita warna muncul di dinding. Lalu ia memilih satu warna saja dari pita itu dan melewatkannya melalui prisma kedua. Warna itu tidak terurai lagi. Terakhir, ia mengumpulkan kembali pita warna itu ke satu titik dan mendapatkan cahaya putih lagi.'],
+        ['p', 'Percobaan ini menunjukkan bahwa cahaya putih adalah gabungan dari banyak warna. Sebelumnya, banyak orang mengira prisma “membuat” warna. Hasil Newton dihimpun dalam bukunya <em>Opticks</em> (Optika) yang terbit pada tahun 1704.'],
+
+        ['h2', 'Untuk apa dispersi digunakan?'],
+        ['ul', [
+          '<strong>Spektroskop</strong>: menguraikan cahaya menurut warnanya untuk mengetahui cahaya apa saja yang terkandung di dalamnya. Para astronom menguraikan cahaya bintang dengan cara yang sama, mencari warna yang hilang, lalu mengetahui bahan penyusun bintang.',
+          '<strong>Lensa kamera</strong>: titik fokus setiap warna sedikit berbeda, sehingga kadang muncul pinggiran berwarna di tepi foto. Lensa yang baik menggabungkan beberapa jenis kaca untuk mengurangi perbedaan itu.',
+          '<strong>Komunikasi serat optik</strong>: setiap warna (panjang gelombang) merambat dengan kecepatan yang sedikit berbeda, dan ini membuat sinyal melebar. Perbedaan ini diperhitungkan saat merancangnya.',
+        ]],
+        ['p', 'Di halaman <a href="/id/learn/reflection/">pemantulan cahaya</a> dan <a href="/id/learn/beam-splitter/">cermin setengah tembus</a>, kita hanya membahas arah cahaya. Dispersi menambahkan satu hal: cahaya yang sama pun bisa berubah arah menurut warnanya.'],
+
+        ['h2', 'Adegan dalam game'],
+        ['p', 'Puzzle cahaya PRISM buatan A Driven memperkenalkan prisma di bab 3, “Disperse” (menyebar). Prisma berbentuk segitiga, dan arah yang ditunjuk puncaknya sudah ditentukan di setiap level. Jika diketuk, puncaknya berputar ke salah satu dari empat arah.'],
+        ['p', 'Jika cahaya putih masuk ke prisma <strong>dari sisi alasnya</strong>, cahaya itu terurai menjadi tiga berkas. Merah terus lurus ke arah semula, hijau berbelok ke kiri, dan biru berbelok ke kanan. Cahaya putih yang masuk melalui sisi lain prisma tidak terurai dan keluar sebagai satu berkas. Cahaya yang sudah berwarna, misalnya cahaya merah saja, juga tidak terurai dan keluar sebagai satu berkas.'],
+        ['p', 'Di level-level bab 3, kamu harus memutar prisma dengan tepat dan memilih sisi tempat cahaya masuk agar ketiga warna sampai ke kristal tujuannya. Kalau setiap warna harus menyalakan kristal yang berbeda, kuncinya adalah melalui sisi mana dan dari arah mana cahaya putih dimasukkan. Di <a href="/id/daily/">puzzle cahaya hari ini</a> juga sering muncul level dengan prisma. Di kelas, sebelum menyelesaikan level, minta siswa menggambar dulu “ke mana masing-masing dari tiga berkas cahaya putih ini akan sampai?”.'],
+      ],
+      check: [
+        {
+          q: 'Saat cahaya putih melewati prisma, warna apa yang paling banyak dibelokkan dan warna apa yang paling sedikit dibelokkan?',
+          a: 'Ungu dan biru paling banyak dibelokkan, dan merah paling sedikit. Ini karena indeks bias kaca sedikit lebih besar untuk cahaya dengan panjang gelombang yang lebih pendek.',
+        },
+        {
+          q: 'Apa yang terjadi jika prisma disinari cahaya yang hanya berwarna merah?',
+          a: 'Cahaya itu tidak terurai menjadi pita warna, tetapi keluar sebagai satu berkas, walaupun kaca sedikit membelokkannya. Dispersi membentuk pita warna dari cahaya putih yang merupakan campuran banyak warna. Di PRISM pun, cahaya yang sudah berwarna tidak terurai.',
+        },
+        {
+          q: 'Bagaimana pelangi terbentuk? Di mana prinsip yang sama dengan percobaan prisma?',
+          a: 'Saat hujan turun atau baru saja reda, cahaya matahari dibiaskan dan dipantulkan di dalam tetes-tetes air di udara, dan setiap warna keluar ke arah yang berbeda sehingga terlihat sebagai pita warna. Setiap tetes air menguraikan warna seperti prisma kecil.',
+        },
+      ],
+      differs: [
+        'Pada kaca sungguhan, dispersi berlangsung halus dan bersambung: semua panjang gelombang, dari merah sampai ungu, dibelokkan sedikit berbeda. Prisma dalam game hanya menguraikan cahaya menjadi tiga berkas: merah, hijau, dan biru.',
+        'Dalam game, cahaya putih hanya terurai jika masuk dari sisi alas. Prisma sungguhan menguraikan warna dari sisi mana pun cahaya masuk, dan jika sudut masuknya berubah, sudut warna-warna yang terurai juga berubah.',
+        'Dalam game, berkas yang terurai hanya keluar ke arah yang sudah ditentukan (lurus, kiri, atau kanan). Dalam kenyataan, berkas itu bisa keluar dengan sudut berapa pun.',
+        'Pada prisma sungguhan, pita warna tidak berawal dari satu titik, melainkan warnanya sedikit bergeser satu sama lain, dan kecerahannya juga berbeda-beda untuk setiap warna. Game tidak memperhitungkan kecerahan.',
+      ],
+    },
+
+    de: {
+      title: 'Die Dispersion des Lichts',
+      seoTitle: 'Dispersion des Lichts: Wie ein Prisma weißes Licht in Farben zerlegt | PRISM',
+      subtitle: 'PRISM, Kapitel 3 „Disperse“ (zerstreuen)',
+      desc: 'Warum sich Licht in Farben aufspaltet, wenn es durch ein Prisma geht: ein Versuch mit Taschenlampe und Glasprisma, der Regenbogen, Newtons Prismenversuch und Kapitel 3 des Lichtpuzzles PRISM.',
+      definition: 'Die Dispersion des Lichts ist die Erscheinung, dass weißes Licht beim Durchgang durch einen Körper wie ein Prisma in mehrere Farben zerlegt wird, weil Licht in einem Stoff je nach Wellenlänge (Farbe) unterschiedlich stark abgelenkt (gebrochen) wird.',
+      level: 'Klasse 5 bis 6 · Sekundarstufe I (Vertiefung)',
+      minutes: '10 Minuten',
+      materials: 'Eine Taschenlampe, ein Glasprisma mit spitzer Kante (wenn du keins hast, ein dreieckiger durchsichtiger Behälter mit Wasser), ein Blatt weißes Papier und ein dunkler Raum.',
+      curriculum: 'In Deutschland regelt jedes Bundesland seine Lehrpläne selbst, die Inhalte unterscheiden sich daher. In der Grundschule kommt Licht meist im Sachunterricht vor (Lichtquellen, Licht und Schatten), in der Sekundarstufe I dann im Physikunterricht im Bereich Optik (Ausbreitung des Lichts, Reflexion, Brechung, Farben). Diese Seite steht in Verbindung mit diesen Optik-Inhalten und geht als Vertiefung etwas darüber hinaus: Sie erklärt, warum jede Farbe unterschiedlich stark abgelenkt wird. Die Grundlagen, Ausbreitung und Reflexion des Lichts, kommen vorher; die Brechung in der Sekundarstufe I.',
+      body: [
+        ['h2', 'Ein kleiner Versuch'],
+        ['p', 'Leuchte in einem dunklen Raum mit einer Taschenlampe auf ein Blatt weißes Papier. Das Licht sieht weiß aus. Stelle jetzt ein Glasprisma mit spitzer Kante aufrecht in den Lichtweg (wenn du keins hast, geht auch ein dreieckiger durchsichtiger Behälter mit Wasser). Beobachte, wie sich das Licht auf dem Papier verändert.'],
+        ['ol', [
+          'Lege die Taschenlampe so auf den Tisch, dass ihr Licht auf das weiße Papier fällt. Prüfe, dass du einen einzigen weißen Lichtfleck siehst.',
+          'Stelle das Prisma aufrecht mitten in den Lichtstrahl. Lass das Licht schräg durch eine seiner Flächen eintreten.',
+          'Drehe das Prisma langsam. Achte auf die Reihenfolge der Farben in dem Lichtband, das auf dem Papier entsteht. Wenn die Farben so blass sind, dass man sie kaum sieht, mach den Raum noch dunkler.',
+        ]],
+        ['note', '<strong>Sicherheit</strong>: Die Kanten des Glases sind scharf, pass auf, dass du dich nicht schneidest. Leuchte niemandem direkt in die Augen, auch nicht mit dem Licht, das vom Glas zurückgeworfen wird. Benutze keinen Laserpointer.'],
+
+        ['h2', 'Was ist passiert?'],
+        ['p', 'Weißes Licht ist in Wirklichkeit eine Mischung aus Licht vieler Farben. Viele Wellenlängen von Rot bis Violett kommen zusammen und sehen weiß aus. Im Glas ist das Licht langsamer als in Luft und ändert seine Richtung, aber jede Farbe wird ein bisschen unterschiedlich stark abgelenkt. Deshalb verlässt jede Farbe das Prisma in einer anderen Richtung, auch wenn das Licht unter demselben Winkel eintritt, und auf dem Papier entsteht ein Farbband.'],
+        ['p', 'Glas lenkt violettes und blaues Licht stärker ab als rotes. Im Farbband werden Violett und Blau daher stark abgelenkt, Rot am wenigsten. Die Reihenfolge der Farben ist: Rot, Orange, Gelb, Grün, Blau, Indigo und Violett.'],
+        ['img', {
+          src: '/img/learn/dispersion-prism-de.svg',
+          alt: 'Abbildung: Ein Strahl weißen Lichts tritt durch die linke Fläche eines dreieckigen Glasprismas ein, wird im Glas gebrochen und fächert sich beim Austritt aus der rechten Fläche zu einem Farbband auf. Rot wird am wenigsten gebrochen und tritt am weitesten oben aus; Violett wird am stärksten gebrochen und tritt am weitesten unten aus, zur Grundseite des Prismas hin.',
+          w: 640,
+          h: 340,
+        }],
+        ['h3', 'Der Regenbogen der Wassertropfen'],
+        ['p', 'Wenn es regnet oder gerade aufgehört hat zu regnen und du mit dem Rücken zur Sonne auf die Wassertropfen in der Luft schaust, kannst du einen Regenbogen sehen. Jeder Tropfen bricht und reflektiert das Licht wie ein kleines Prisma und zerlegt es in Farben. Unzählige Tropfen tun das gemeinsam.'],
+
+        ['h2', 'Newtons Prismenversuch'],
+        ['p', 'Im späten 17. Jahrhundert ließ Isaac Newton Sonnenlicht durch ein kleines Loch in einen dunklen Raum fallen und schickte es durch ein Prisma. An der Wand erschien ein Farbband. Danach wählte er eine einzige Farbe aus dem Band aus und schickte sie durch ein zweites Prisma. Diese Farbe spaltete sich nicht weiter auf. Zum Schluss vereinigte er das Farbband wieder in einem Punkt und erhielt erneut weißes Licht.'],
+        ['p', 'Dieser Versuch zeigt, dass weißes Licht die Summe vieler Farben ist. Vorher glaubten viele, das Prisma „erzeuge“ die Farben. Newtons Ergebnisse sind in seinem Buch <em>Opticks</em> (Optik) zusammengefasst, das 1704 erschien.'],
+
+        ['h2', 'Wofür wird Dispersion genutzt?'],
+        ['ul', [
+          '<strong>Spektroskope</strong>: Sie fächern Licht nach Farben auf, um herauszufinden, welches Licht darin enthalten ist. Astronominnen und Astronomen fächern so das Licht von Sternen auf, suchen nach fehlenden Farben und erfahren daraus, woraus die Sterne bestehen.',
+          '<strong>Kameraobjektive</strong>: Jede Farbe hat einen etwas anderen Brennpunkt, deshalb entstehen am Bildrand manchmal farbige Säume. Gute Objektive kombinieren mehrere Glassorten, um diesen Unterschied zu verringern.',
+          '<strong>Glasfaser-Kommunikation</strong>: Jede Farbe (Wellenlänge) ist ein wenig unterschiedlich schnell, und das lässt das Signal auseinanderlaufen. Beim Entwurf wird dieser Unterschied berücksichtigt.',
+        ]],
+        ['p', 'Auf den Seiten über <a href="/de/learn/reflection/">die Reflexion des Lichts</a> und <a href="/de/learn/beam-splitter/">den halbdurchlässigen Spiegel</a> ging es nur um die Richtung des Lichts. Die Dispersion fügt hinzu, dass dasselbe Licht je nach Farbe seine Richtung unterschiedlich ändern kann.'],
+
+        ['h2', 'Eine Szene aus dem Spiel'],
+        ['p', 'Das Lichtpuzzle PRISM von A Driven führt das Prisma in Kapitel 3, „Disperse“ (zerstreuen), ein. Das Prisma ist dreieckig, und die Richtung, in die seine Spitze zeigt, ist in jedem Level vorgegeben. Tippst du darauf, dreht sich die Spitze in eine von vier Richtungen.'],
+        ['p', 'Tritt weißes Licht <strong>von der Grundseite her</strong> in das Prisma ein, teilt es sich in drei Strahlen. Rot geht geradeaus weiter in die alte Richtung, Grün biegt nach links ab und Blau nach rechts. Weißes Licht, das durch eine andere Fläche des Prismas eintritt, teilt sich nicht und kommt als ein einziger Strahl heraus. Licht, das schon eine Farbe hat, zum Beispiel nur rotes Licht, teilt sich ebenfalls nicht und kommt als ein einziger Strahl heraus.'],
+        ['p', 'In den Levels von Kapitel 3 musst du das Prisma richtig drehen und die Fläche wählen, durch die das Licht eintritt, damit alle drei Farben ihre Zielkristalle erreichen. Wenn jede Farbe einen anderen Kristall einschalten muss, kommt es darauf an, durch welche Fläche und aus welcher Richtung du das weiße Licht hineinschickst. Im <a href="/de/daily/">Lichtpuzzle des Tages</a> gibt es oft Levels mit Prismen. Lass im Unterricht vor dem Lösen zuerst zeichnen: „Wo kommt jeder der drei Strahlen dieses weißen Lichts an?“'],
+      ],
+      check: [
+        {
+          q: 'Welche Farbe wird beim Durchgang von weißem Licht durch ein Prisma am stärksten abgelenkt und welche am schwächsten?',
+          a: 'Violett und Blau werden am stärksten abgelenkt, Rot am schwächsten. Das liegt daran, dass die Brechzahl von Glas für Licht mit kürzerer Wellenlänge etwas größer ist.',
+        },
+        {
+          q: 'Was passiert, wenn du ein Prisma mit Licht beleuchtest, das nur rot ist?',
+          a: 'Es fächert sich nicht zu einem Farbband auf, sondern kommt als ein einziger Strahl heraus, auch wenn das Glas es etwas ablenkt. Die Dispersion erzeugt ein Farbband aus weißem Licht, das eine Mischung vieler Farben ist. Auch in PRISM teilt sich Licht, das schon eine Farbe hat, nicht.',
+        },
+        {
+          q: 'Wie entsteht ein Regenbogen? Wo steckt darin dasselbe Prinzip wie beim Prismenversuch?',
+          a: 'Wenn es regnet oder gerade aufgehört hat, wird das Sonnenlicht in den Wassertropfen in der Luft gebrochen und reflektiert, und jede Farbe verlässt den Tropfen in einer anderen Richtung, sodass wir ein Farbband sehen. Jeder Tropfen zerlegt die Farben wie ein kleines Prisma.',
+        },
+      ],
+      differs: [
+        'In echtem Glas ist die Dispersion sanft und lückenlos: Alle Wellenlängen von Rot bis Violett werden ein wenig unterschiedlich abgelenkt. Das Prisma im Spiel teilt das Licht nur in drei Strahlen: Rot, Grün und Blau.',
+        'Im Spiel teilt sich weißes Licht nur, wenn es von der Grundseite her eintritt. Ein echtes Prisma zerlegt die Farben, egal durch welche Fläche das Licht eintritt, und wenn sich der Eintrittswinkel ändert, ändern sich auch die Winkel der Farben.',
+        'Im Spiel kommen die geteilten Strahlen nur in festen Richtungen heraus (geradeaus, links oder rechts). In Wirklichkeit können sie unter jedem beliebigen Winkel austreten.',
+        'Bei einem echten Prisma beginnt das Farbband nicht in einem einzigen Punkt, sondern die Farben sind etwas gegeneinander verschoben, und auch die Helligkeit ist von Farbe zu Farbe verschieden. Das Spiel berücksichtigt keine Helligkeit.',
+      ],
+    },
+
+    'pt-BR': {
+      title: 'A dispersão da luz',
+      seoTitle: 'Dispersão da luz: como um prisma decompõe a luz branca em cores | PRISM',
+      subtitle: 'PRISM, capítulo 3 “Disperse” (dispersar)',
+      desc: 'Por que a luz se separa em cores ao atravessar um prisma: um experimento com lanterna e prisma de vidro, o arco-íris, o experimento do prisma de Newton e o capítulo 3 do quebra-cabeça de luz PRISM.',
+      definition: 'A dispersão da luz é o fenômeno em que a luz branca se separa em várias cores ao atravessar um objeto como um prisma, porque, dentro de um material, a luz é desviada (refratada) mais ou menos conforme seu comprimento de onda (sua cor).',
+      level: '5º ano · anos finais do Ensino Fundamental (aprofundamento)',
+      minutes: '10 minutos',
+      materials: 'Uma lanterna, um prisma de vidro com uma aresta pontuda (se não tiver, um recipiente transparente triangular cheio de água), uma folha de papel branco e um cômodo escuro.',
+      curriculum: 'No Brasil, a Base Nacional Comum Curricular (BNCC) trata da luz em Ciências do Ensino Fundamental: nos anos iniciais, com a propagação da luz e a interação da luz com os materiais, e nos anos finais, com a luz, as cores e os fenômenos ópticos. Esta página se relaciona com esses conteúdos sobre a luz e vai um pouco além, como aprofundamento: explica por que cada cor é desviada de um jeito diferente. A base, a propagação e a reflexão da luz, vem antes; a refração, nos anos finais.',
+      body: [
+        ['h2', 'Um pequeno experimento'],
+        ['p', 'Em um cômodo escuro, ilumine uma folha de papel branco com uma lanterna. A luz parece branca. Agora coloque em pé um prisma de vidro com uma aresta pontuda no caminho da luz (se não tiver, um recipiente transparente triangular cheio de água também serve). Observe como a luz muda no papel.'],
+        ['ol', [
+          'Deite a lanterna sobre a mesa de modo que a luz chegue ao papel branco. Confira que você vê uma única mancha de luz branca.',
+          'Coloque o prisma em pé no meio do feixe. Faça a luz entrar inclinada por uma das faces.',
+          'Gire o prisma devagar. Observe a ordem das cores da faixa de luz que aparece no papel. Se as cores estiverem tão fracas que quase não dá para ver, deixe o cômodo mais escuro.',
+        ]],
+        ['note', '<strong>Segurança</strong>: as arestas do vidro são afiadas, então tome cuidado para não se cortar. Não aponte a luz, nem a luz refletida pelo vidro, diretamente para os olhos de ninguém. Não use apontador laser.'],
+
+        ['h2', 'O que aconteceu?'],
+        ['p', 'A luz branca é, na verdade, uma mistura de luzes de muitas cores. Muitos comprimentos de onda, do vermelho ao violeta, se juntam e parecem brancos. Dentro do vidro, a luz fica mais lenta do que no ar e muda de direção, mas cada cor é desviada numa quantidade um pouco diferente. Por isso, mesmo que a luz entre com o mesmo ângulo, cada cor sai numa direção diferente, e aparece uma faixa de cores no papel.'],
+        ['p', 'O vidro desvia a luz violeta e azul mais do que a vermelha. Por isso, na faixa, o violeta e o azul saem muito desviados e o vermelho é o que menos se desvia. A ordem das cores é: vermelho, laranja, amarelo, verde, azul, anil e violeta.'],
+        ['img', {
+          src: '/img/learn/dispersion-prism-pt-BR.svg',
+          alt: 'Figura: Um raio de luz branca entra pela face esquerda de um prisma triangular de vidro, é desviado dentro do vidro e, ao sair pela face direita, se abre em uma faixa de cores. O vermelho é o que menos se desvia e sai mais acima; o violeta é o que mais se desvia e sai mais abaixo, em direção à base do prisma.',
+          w: 640,
+          h: 340,
+        }],
+        ['h3', 'O arco-íris das gotas de água'],
+        ['p', 'Enquanto chove ou logo depois da chuva, se você ficar de costas para o sol e olhar para as gotas de água no ar, poderá ver um arco-íris. Cada gota funciona como um pequeno prisma: refrata e reflete a luz e separa suas cores. Incontáveis gotas fazem isso ao mesmo tempo.'],
+
+        ['h2', 'O experimento do prisma de Newton'],
+        ['p', 'No final do século XVII, Isaac Newton deixou a luz do sol entrar em um quarto escuro por um pequeno furo e a fez passar por um prisma. Uma faixa de cores apareceu na parede. Depois, ele escolheu uma única cor da faixa e a fez passar por um segundo prisma. Essa cor não se separou mais. Por fim, ele reuniu de novo a faixa de cores em um ponto e obteve outra vez luz branca.'],
+        ['p', 'Esse experimento mostra que a luz branca é a soma de muitas cores. Antes, muita gente achava que o prisma “fabricava” as cores. Os resultados de Newton foram reunidos em seu livro <em>Opticks</em> (Óptica), publicado em 1704.'],
+
+        ['h2', 'Para que serve a dispersão?'],
+        ['ul', [
+          '<strong>Espectroscópios</strong>: abrem a luz por cores para descobrir que luzes ela contém. Os astrônomos abrem do mesmo jeito a luz das estrelas, procuram as cores que faltam e descobrem do que as estrelas são feitas.',
+          '<strong>Lentes de câmera</strong>: cada cor tem um foco um pouco diferente, e às vezes aparecem bordas coloridas nas extremidades da foto. Boas lentes combinam vários tipos de vidro para reduzir essa diferença.',
+          '<strong>Comunicação por fibra óptica</strong>: cada cor (comprimento de onda) viaja a uma velocidade um pouco diferente, e isso faz o sinal se espalhar. Quem projeta esses sistemas leva essa diferença em conta.',
+        ]],
+        ['p', 'Nas páginas sobre <a href="/pt-BR/learn/reflection/">a reflexão da luz</a> e <a href="/pt-BR/learn/beam-splitter/">o espelho semitransparente</a>, tratamos só da direção da luz. A dispersão acrescenta algo: a mesma luz pode mudar de direção conforme a cor.'],
+
+        ['h2', 'Uma cena do jogo'],
+        ['p', 'O quebra-cabeça de luz PRISM, da A Driven, apresenta o prisma no capítulo 3, “Disperse” (dispersar). O prisma tem forma de triângulo, e a direção para onde aponta seu vértice é definida em cada fase. Ao tocar nele, o vértice gira para uma de quatro direções.'],
+        ['p', 'Se a luz branca entra no prisma <strong>pelo lado da base</strong>, ela se separa em três feixes. O vermelho segue reto na mesma direção, o verde vira à esquerda e o azul vira à direita. A luz branca que entra por outra face do prisma não se separa e sai como um único feixe. A luz que já tem cor, por exemplo uma luz só vermelha, também não se separa e sai como um único feixe.'],
+        ['p', 'Nas fases do capítulo 3, você precisa girar bem o prisma e escolher a face por onde a luz entra para que as três cores cheguem aos seus cristais. Quando cada cor precisa acender um cristal diferente, o segredo está em por qual face e de qual direção você faz a luz branca entrar. No <a href="/pt-BR/daily/">quebra-cabeça de luz do dia</a> aparecem muitas vezes fases com prismas. Em sala de aula, antes de resolver a fase, peça aos alunos que desenhem primeiro “aonde vai chegar cada um dos três feixes desta luz branca?”.'],
+      ],
+      check: [
+        {
+          q: 'Quando a luz branca atravessa um prisma, qual cor sai mais desviada e qual sai menos desviada?',
+          a: 'O violeta e o azul são os que mais se desviam, e o vermelho é o que menos se desvia. Isso acontece porque o índice de refração do vidro é um pouco maior quanto mais curto é o comprimento de onda da luz.',
+        },
+        {
+          q: 'O que acontece se você iluminar um prisma com uma luz que é só vermelha?',
+          a: 'Ela não se abre em uma faixa de cores: sai como um único feixe, embora o vidro a desvie um pouco. A dispersão forma uma faixa de cores a partir da luz branca, que é uma mistura de muitas cores. No PRISM, a luz que já tem cor também não se separa.',
+        },
+        {
+          q: 'Como se forma um arco-íris? Onde está o mesmo princípio do experimento com o prisma?',
+          a: 'Enquanto chove ou logo depois, a luz do sol é refratada e refletida dentro das gotas de água no ar, e cada cor sai numa direção diferente, por isso a vemos como uma faixa de cores. Cada gota separa as cores como um pequeno prisma.',
+        },
+      ],
+      differs: [
+        'No vidro real, a dispersão é suave e contínua: todos os comprimentos de onda, do vermelho ao violeta, são desviados de um jeito um pouco diferente. O prisma do jogo separa a luz só em três feixes: vermelho, verde e azul.',
+        'No jogo, a luz branca só se separa quando entra pelo lado da base. Um prisma real separa as cores seja qual for a face de entrada, e, se o ângulo de entrada muda, o ângulo das cores também muda.',
+        'No jogo, os feixes separados só saem em direções fixas (reto, à esquerda ou à direita). Na realidade, podem sair com qualquer ângulo.',
+        'Em um prisma real, a faixa de cores não começa em um único ponto: as cores ficam um pouco deslocadas, e o brilho também muda de uma cor para outra. O jogo não representa o brilho.',
       ],
     },
   },

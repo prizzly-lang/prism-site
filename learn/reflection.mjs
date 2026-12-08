@@ -41,6 +41,9 @@
  *   프랑스 cycle 3·cycle 4·seconde(반사 법칙은 seconde 「Ondes et signaux」)에 「se relaciona con / en lien avec」로만 이었고,
  *   프랑스판 「중학교」 절 제목은 「Pour aller plus loin」으로 했다. 원리 카드는 게임이 두 언어를 지원하지 않아 영어 카드(en-ch1)를,
  *   반사 법칙 그림은 -es/-fr.svg를 쓴다.
+ * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 교육과정은 인도네시아 Kurikulum Merdeka(IPAS SD fase C, IPA SMP fase D),
+ *   독일 주별 Lehrplan(Sachunterricht, Sek. I Physik Optik), 브라질 BNCC(Ciências anos iniciais·finais, 성취 코드는 적지 않음)에 「berkaitan dengan /
+ *   im Zusammenhang / relaciona-se」로만 이었다. 「중학교」 절 제목은 「SMP / Sekundarstufe I / Anos finais」. 원리 카드는 영어 카드(en-ch1), 그림은 -id/-de/-pt-BR.svg.
  */
 export default {
   slug: 'reflection',
@@ -48,7 +51,7 @@ export default {
   chapter: 1,
   date: '2026-11-17',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   worksheet: 'path-of-light',
   text: {
     ko: {
@@ -503,6 +506,234 @@ export default {
         'Un miroir de maison est une plaque de verre recouverte au dos d’une fine couche de métal, elle-même peinte : une seule face sert de miroir. Les miroirs du jeu réfléchissent la lumière des deux côtés.',
         'Un vrai miroir absorbe un peu de lumière : la lumière réfléchie est un peu moins vive que la lumière qui arrive. Le jeu ne tient pas compte de l’intensité de la lumière, et les miroirs ne changent pas non plus sa couleur.',
         'En réalité, presque tous les objets réfléchissent la lumière, et les surfaces rugueuses la renvoient dans de nombreuses directions. Dans le jeu, les seules pièces qui réfléchissent la lumière sont les miroirs et les miroirs semi-réfléchissants du chapitre 2 ; les cristaux, les sources de lumière et les murs absorbent la lumière qui les atteint.',
+      ],
+    },
+
+    id: {
+      title: 'Pemantulan cahaya',
+      seoTitle: 'Pemantulan cahaya dan hukum pemantulan: sudut datang dan sudut pantul dengan gambar | PRISM',
+      subtitle: 'Mudah dipahami lewat percobaan dengan cermin tangan · PRISM bab 1 “Reflect” (memantulkan)',
+      desc: 'Apa itu pemantulan cahaya, dijelaskan lewat percobaan dengan cermin tangan dan senter agar mudah dipahami siswa SD, lalu dilanjutkan ke hukum pemantulan di SMP (sudut datang = sudut pantul) dan cermin di bab 1 puzzle cahaya PRISM.',
+      definition: 'Pemantulan cahaya adalah peristiwa ketika cahaya yang merambat mengenai permukaan benda seperti cermin, lalu berubah arah dan berbalik; pada permukaan yang licin, sudut datang dan sudut pantul sama besar.',
+      level: 'Kelas 5–6 SD · SMP',
+      minutes: '10 menit',
+      materials: 'Cermin tangan dan senter. Untuk kegiatan mengukur sudut: kertas, pensil, busur derajat, dan selembar karton tebal.',
+      curriculum: 'Berkaitan dengan Kurikulum Merdeka. Dalam IPAS SD fase C (kelas 5–6), siswa mempelajari cahaya dan sifat-sifatnya: cahaya merambat lurus, dapat dipantulkan, dan dapat dibiaskan. Di SD, kegiatannya terutama berupa pengamatan gejala-gejala tersebut; aturan tentang sudut belum dibahas. Dalam IPA SMP fase D, cahaya dipelajari lebih mendalam, dan di sanalah hukum pemantulan (sudut datang sama dengan sudut pantul) serta cara menggambarkan dengan sinar bagaimana kita melihat benda. Bagian “SMP: hukum pemantulan” di halaman ini sesuai dengan tingkat tersebut.',
+      body: [
+        ['h2', 'Percobaan kecil'],
+        ['p', 'Kamu hanya perlu satu cermin tangan dan satu senter. Hasilnya lebih jelas kalau ruangan sedikit digelapkan.'],
+        ['ol', [
+          'Letakkan cermin tangan mendatar di atas meja. Pegang senter miring dan arahkan ke tengah cermin. Cari <strong>titik cahaya terang</strong> yang muncul di langit-langit atau dinding.',
+          'Tegakkan senter sedikit demi sedikit, lalu miringkan lagi. Perhatikan ke arah mana titik cahaya bergerak.',
+          'Sekarang biarkan senter diam, lalu angkat sedikit ujung cermin yang dekat dengan senter dengan menyelipkan penghapus di bawahnya. Amati apa yang terjadi pada titik cahaya.',
+        ]],
+        ['note', '<strong>Keselamatan</strong>: jangan pernah mengarahkan cahaya senter atau cahaya yang dipantulkan cermin ke mata orang. Kalau senter dipegang hampir tegak, cahaya pantulnya kembali ke arah wajahmu, jadi jangan menjulurkan wajah di atas cermin. Jangan memakai cermin yang retak.'],
+
+        ['h2', 'Apa yang terjadi?'],
+        ['p', 'Cahaya merambat lurus. Cahaya yang mengenai cermin tidak bisa menembusnya, sehingga berubah arah dan berbalik. Inilah <strong>pemantulan cahaya</strong>. Titik cahaya di langit-langit adalah tempat cahaya pantul itu tiba. Kamu bisa membuktikannya dengan menutup cermin memakai tangan: titik cahayanya hilang.'],
+        ['p', 'Saat senter dimiringkan, titik cahaya bergerak. Kalau arah cahaya yang masuk ke cermin berubah, arah cahaya yang keluar dari cermin juga ikut berubah. Makin tegak senter, makin dekat titik cahaya ke tempat tepat di atas cermin; makin miring senter, makin jauh titik cahaya bergerak ke sisi yang berlawanan dengan senter.'],
+        ['p', 'Walaupun senter tetap diam, titik cahaya juga bergerak ketika hanya cermin yang dimiringkan. Kalau arah cermin diubah, tempat yang dituju cahaya pantul juga berubah. Itulah yang terjadi ketika kamu mengetuk cermin di dalam game.'],
+        ['p', 'Coba sorotkan senter ke selembar kertas putih sebagai ganti cermin. Tidak ada titik cahaya yang tajam di langit-langit. Jika diperbesar dengan mikroskop, permukaan kertas ternyata tidak rata, sehingga cahaya dipantulkan dan disebarkan ke banyak arah. Karena itu pula kita bisa melihat benda yang tidak memancarkan cahaya sendiri, seperti buku atau wajah: cahaya yang dipantulkan benda itu masuk ke mata kita. Karena cahaya itu tersebar ke segala arah, benda tersebut terlihat dari mana saja di dalam ruangan.'],
+
+        ['h2', 'SMP: hukum pemantulan'],
+        ['p', 'Garis yang tegak lurus permukaan cermin di titik tempat cahaya mengenai cermin disebut <strong>garis normal</strong>. Sudut antara cahaya yang datang ke cermin (sinar datang) dan garis normal disebut <strong>sudut datang</strong>, sedangkan sudut antara cahaya yang keluar dari cermin (sinar pantul) dan garis normal disebut <strong>sudut pantul</strong>.'],
+        ['p', '<strong>Hukum pemantulan</strong>: sudut datang selalu sama dengan sudut pantul. Selain itu, sinar datang, sinar pantul, dan garis normal terletak pada satu bidang datar. Bahkan pada permukaan kasar seperti kertas, hukum ini tetap berlaku di setiap bidang kecilnya yang tidak rata.'],
+        ['img', {
+          src: '/img/learn/reflection-law-id.svg',
+          alt: 'Gambar: Seberkas cahaya mengenai cermin datar secara miring lalu dipantulkan. Garis putus-putus yang tegak lurus cermin di titik jatuhnya cahaya adalah garis normal. Sudut antara sinar datang dan garis normal adalah sudut datang; sudut antara sinar pantul dan garis normal adalah sudut pantul. Kedua sudut itu sama besar.',
+          w: 640,
+          h: 340,
+        }],
+        ['ul', [
+          'Kedua sudut diukur dari <strong>garis normal</strong>, bukan dari permukaan cermin. Banyak yang keliru mengukurnya dari permukaan cermin.',
+          'Jika cahaya disorotkan tegak lurus ke cermin, sudut datangnya 0°. Sudut pantulnya juga 0°, sehingga cahaya kembali persis melalui jalan yang dilaluinya saat datang.',
+          'Jika cermin diputar sebesar suatu sudut, garis normal ikut berputar. Karena itu cahaya pantul berputar <strong>dua kali</strong> sudut itu. Inilah salah satu alasan titik cahaya bergerak jauh pada langkah 3 meskipun cermin hanya diangkat sedikit. Makin jauh langit-langit, makin jauh pula titik cahaya bergerak untuk sudut yang sama.',
+        ]],
+        ['p', '<strong>Mengukur di atas kertas.</strong> Tutup bagian depan senter dengan karton tebal dan sisakan celah sempit saja, sehingga terbentuk berkas cahaya yang tipis. Berdirikan cermin di atas kertas, tegak lurus terhadap kertas, lalu tarik garis dengan pensil di sepanjang sisi belakang cermin (sisi yang dilapisi perak). Sorotkan cahaya sehingga berkasnya menyusuri permukaan kertas dan mengenai cermin. Jiplak cahaya yang datang dan cahaya yang keluar dengan pensil, gambar garis normal, lalu ukur sudut datang dan sudut pantul dengan busur derajat. Hasilnya, kedua sudut hampir sama: selisihnya hanya beberapa derajat.'],
+
+        ['h2', 'Di dalam game'],
+        ['p', 'PRISM, puzzle cahaya buatan A Driven, dimulai dengan cermin di bab 1, “Reflect” (memantulkan). Papan di bab ini hanya berisi tiga jenis keping: sumber cahaya, cermin, dan kristal. Sumber cahaya menembakkan cahaya satu warna, merah, hijau, atau biru, ke satu arah. Kristal menyala ketika menerima cahaya dengan warnanya sendiri. Jika semua kristal menyala, papan itu selesai.'],
+        ['p', 'Setiap cermin diletakkan diagonal di dalam satu kotak petak. Jika cermin diketuk, cermin berputar 90° dan berganti antara bentuk “/” dan bentuk “\\”. Hanya dua posisi inilah yang dimiliki cermin. Cahaya hanya bergerak ke atas, bawah, kiri, atau kanan, sehingga selalu mengenai cermin dengan sudut 45° dan selalu berbelok 90°. Ke arah mana cahaya berbelok ditentukan oleh arah kemiringan cermin.'],
+        ['img', {
+          src: '/img/optics/en-ch1.webp',
+          alt: 'Kartu prinsip bab 1 PRISM, “Reflect” (memantulkan), dalam bahasa Inggris seperti yang tampil di game. Di bagian atas tertulis tujuan “Light every crystal to finish a level. Tap a piece to steer the beam.” (nyalakan semua kristal untuk menyelesaikan level; ketuk keping untuk mengarahkan cahaya). Pada papan “Before tap” (sebelum diketuk), cahaya biru dari sumber cahaya di kiri mengenai cermin berbentuk “\\” dan berbelok ke bawah, sehingga tidak sampai ke kristal di atas. Pada papan “After tap” (setelah diketuk), cermin berubah menjadi bentuk “/”, cahaya berbelok ke atas, dan kristal biru menyala. Di bawahnya ada penjelasan singkat tentang pemantulan dan aturan game.',
+          w: 680,
+          h: 1084,
+        }],
+        ['p', 'Menurut hukum pemantulan di SMP, sudut datang dan sudut pantul sama-sama 45°, sehingga sudut antara cahaya yang masuk dan cahaya yang keluar adalah 90°. Lalu, jika cermin berputar 90°, cahaya pantul berputar dua kali lipatnya, yaitu 180°. Pada kartu di atas, cahaya yang tadinya menuju ke bawah berbalik menuju ke atas dengan satu ketukan: itulah contohnya.'],
+        ['p', 'Di <a href="/play/">versi coba di browser</a>, kamu bisa langsung memainkan 14 papan bab 1 tanpa memasang aplikasi atau mendaftar (game-nya berbahasa Inggris). Di kelas, minta siswa mengatakan ke arah mana cahaya akan berbelok <em>sebelum</em> mengetuk. Ini melatih kemampuan memperkirakan arah cahaya pantul. Urutan pelajaran menit demi menit ada di <a href="/id/teach-reflection/">rencana pelajaran 20 menit</a>.'],
+      ],
+      check: [
+        {
+          q: 'Jika cahaya senter disorotkan tegak lurus ke permukaan cermin, ke mana cahaya pantulnya pergi?',
+          a: 'Cahaya kembali ke arah senter melalui jalan yang sama saat datang. Cahaya datang di sepanjang garis normal, jadi sudut datangnya 0°, dan sudut pantulnya juga 0°.',
+        },
+        {
+          q: 'Jika sudut datang 30°, berapa besar sudut pantulnya? Berapa besar sudut antara sinar datang dan sinar pantul?',
+          a: 'Sudut pantulnya 30°. Kedua sudut diukur di kedua sisi garis normal, jadi sudut antara kedua sinar adalah 30° + 30° = 60°.',
+        },
+        {
+          q: 'Di PRISM, cahaya yang bergerak ke kanan bertemu cermin berbentuk “/”. Ke arah mana cahaya itu pergi? Bagaimana jika cermin diketuk sekali?',
+          a: 'Cahaya berbelok ke atas. Jika diketuk sekali, cermin menjadi berbentuk “\\” dan cahaya berbelok ke bawah. Dalam kedua kasus, cahaya mengenai cermin dengan sudut 45°, sehingga berbelok 90°.',
+        },
+      ],
+      differs: [
+        'Cermin sungguhan memantulkan cahaya yang datang dari sudut berapa pun, selalu dengan sudut pantul yang sama dengan sudut datang. Cermin juga bisa diputar sedikit demi sedikit. Di dalam game, cahaya hanya bergerak ke atas, bawah, kiri, atau kanan, dan setiap ketukan membuat cermin berganti di antara dua posisi yang berselisih 90°, sehingga cahaya selalu berbelok tepat 90°.',
+        'Cermin di rumah adalah kaca yang bagian belakangnya dilapisi logam tipis lalu dicat, sehingga hanya satu sisi yang berfungsi sebagai cermin. Cermin di dalam game memantulkan cahaya dari kedua sisinya.',
+        'Cermin sungguhan menyerap sedikit cahaya, sehingga cahaya pantul sedikit lebih redup daripada cahaya yang datang. Game tidak memperhitungkan terang cahaya, dan cermin juga tidak mengubah warna cahaya.',
+        'Dalam kenyataan, hampir semua benda memantulkan cahaya, dan permukaan yang kasar menyebarkan pantulannya ke banyak arah. Di dalam game, keping yang memantulkan cahaya hanyalah cermin dan cermin setengah tembus di bab 2; kristal, sumber cahaya, dan dinding menyerap cahaya yang mengenainya.',
+      ],
+    },
+
+    de: {
+      title: 'Die Reflexion des Lichts',
+      seoTitle: 'Reflexion des Lichts und Reflexionsgesetz: Einfallswinkel und Reflexionswinkel mit Skizze | PRISM',
+      subtitle: 'Einfach verstehen mit einem Versuch mit dem Handspiegel · PRISM, Kapitel 1 „Reflect“ (reflektieren)',
+      desc: 'Was die Reflexion des Lichts ist, erklärt mit einem Versuch mit Handspiegel und Taschenlampe, den schon Grundschulkinder leicht verstehen, und von dort weiter zum Reflexionsgesetz der Sekundarstufe I (Einfallswinkel = Reflexionswinkel) und zu den Spiegeln in Kapitel 1 des Lichtpuzzles PRISM.',
+      definition: 'Die Reflexion des Lichts ist die Erscheinung, bei der Licht auf die Oberfläche eines Gegenstands wie eines Spiegels trifft, seine Richtung ändert und zurückgeworfen wird; an einer glatten Fläche sind Einfallswinkel und Reflexionswinkel gleich groß.',
+      level: 'Klasse 5–6 · Sekundarstufe I',
+      minutes: '10 Minuten',
+      materials: 'Ein Handspiegel und eine Taschenlampe. Für das Messen der Winkel: Papier, ein Bleistift, ein Geodreieck oder Winkelmesser und ein Stück dicke Pappe.',
+      curriculum: 'Steht im Zusammenhang mit den Lehrplänen der Länder; die genaue Einordnung ist je nach Bundesland verschieden. Im Sachunterricht der Grundschule beschäftigen sich die Kinder mit Licht und seinen Eigenschaften, etwa damit, dass sich Licht geradlinig ausbreitet und an Gegenständen zurückgeworfen wird. Dort geht es vor allem um das Beobachten dieser Erscheinungen; Regeln über Winkel kommen noch nicht vor. Im Physikunterricht der Sekundarstufe I wird im Bereich Optik das Licht genauer untersucht, und dort gehören das Reflexionsgesetz (Einfallswinkel gleich Reflexionswinkel) und die Darstellung mit Lichtstrahlen, wie wir Gegenstände sehen, hin. Diesem Niveau entspricht der Abschnitt „Sekundarstufe I: das Reflexionsgesetz“ auf dieser Seite.',
+      body: [
+        ['h2', 'Ein kleiner Versuch'],
+        ['p', 'Du brauchst nur einen Handspiegel und eine Taschenlampe. Es klappt besser, wenn du das Zimmer etwas abdunkelst.'],
+        ['ol', [
+          'Leg den Handspiegel flach auf den Tisch. Halte die Taschenlampe schräg und leuchte auf die Mitte des Spiegels. Such den <strong>hellen Lichtfleck</strong>, der an der Decke oder an einer Wand erscheint.',
+          'Stell die Taschenlampe nach und nach steiler und neige sie dann wieder. Beobachte, in welche Richtung der Lichtfleck wandert.',
+          'Halte die Taschenlampe jetzt still und heb den Rand des Spiegels, der zur Taschenlampe zeigt, ein wenig an, indem du einen Radiergummi darunterschiebst. Beobachte, was mit dem Lichtfleck passiert.',
+        ]],
+        ['note', '<strong>Sicherheit</strong>: Leuchte niemandem mit der Taschenlampe oder mit dem vom Spiegel zurückgeworfenen Licht in die Augen. Wenn du die Taschenlampe fast senkrecht hältst, kommt das reflektierte Licht zu deinem Gesicht zurück, also beug dich nicht über den Spiegel. Benutze keinen gesprungenen Spiegel.'],
+
+        ['h2', 'Was ist passiert?'],
+        ['p', 'Licht breitet sich geradlinig aus. Trifft es auf den Spiegel, kann es nicht hindurch, sondern ändert seine Richtung und wird zurückgeworfen. Das ist die <strong>Reflexion des Lichts</strong>. Der Fleck an der Decke ist die Stelle, an der das reflektierte Licht ankommt. Das kannst du prüfen, indem du den Spiegel mit der Hand abdeckst: Der Fleck verschwindet.'],
+        ['p', 'Als du die Taschenlampe geneigt hast, hat sich der Lichtfleck bewegt. Ändert sich die Richtung des Lichts, das auf den Spiegel fällt, ändert sich auch die Richtung des Lichts, das vom Spiegel kommt. Je steiler die Taschenlampe, desto näher rückt der Fleck an die Stelle genau über dem Spiegel; je flacher, desto weiter wandert er weg, auf die der Taschenlampe gegenüberliegende Seite.'],
+        ['p', 'Obwohl die Taschenlampe stillstand, hat sich der Fleck auch bewegt, als du nur den Spiegel geneigt hast. Ändert man die Ausrichtung des Spiegels, ändert sich auch, wohin das reflektierte Licht geht. Genau das passiert, wenn du im Spiel auf einen Spiegel tippst.'],
+        ['p', 'Leuchte statt auf den Spiegel einmal auf ein weißes Blatt Papier. An der Decke entsteht kein scharfer Fleck. Unter dem Mikroskop sieht man, dass die Oberfläche des Papiers voller Unebenheiten ist; sie wirft das Licht in viele Richtungen zurück. Deshalb können wir auch Dinge sehen, die selbst kein Licht aussenden, etwa ein Buch oder ein Gesicht: Das Licht, das sie zurückwerfen, gelangt in unsere Augen. Und weil dieses Licht in alle Richtungen gestreut wird, siehst du den Gegenstand von jedem Platz im Zimmer aus.'],
+
+        ['h2', 'Sekundarstufe I: das Reflexionsgesetz'],
+        ['p', 'Die Gerade, die an der Stelle, an der das Licht auftrifft, senkrecht auf der Spiegelfläche steht, heißt <strong>Lot</strong> (Einfallslot). Der Winkel zwischen dem Licht, das auf den Spiegel fällt (einfallender Strahl), und dem Lot ist der <strong>Einfallswinkel</strong>; der Winkel zwischen dem Licht, das vom Spiegel kommt (reflektierter Strahl), und dem Lot ist der <strong>Reflexionswinkel</strong>.'],
+        ['p', '<strong>Reflexionsgesetz</strong>: Einfallswinkel und Reflexionswinkel sind immer gleich groß. Außerdem liegen einfallender Strahl, reflektierter Strahl und Lot in einer Ebene. Selbst an einer rauen Oberfläche wie Papier gilt dieses Gesetz für jede der winzigen Teilflächen.'],
+        ['img', {
+          src: '/img/learn/reflection-law-de.svg',
+          alt: 'Abbildung: Ein Lichtstrahl trifft schräg auf einen ebenen Spiegel und wird reflektiert. Die gestrichelte Linie, die dort, wo das Licht auftrifft, senkrecht auf dem Spiegel steht, ist das Lot. Der Winkel zwischen dem einfallenden Strahl und dem Lot ist der Einfallswinkel; der Winkel zwischen dem reflektierten Strahl und dem Lot ist der Reflexionswinkel. Die beiden Winkel sind gleich groß.',
+          w: 640,
+          h: 340,
+        }],
+        ['ul', [
+          'Beide Winkel werden vom <strong>Lot</strong> aus gemessen, nicht von der Spiegelfläche. Sie von der Spiegelfläche aus zu messen, ist ein sehr häufiger Fehler.',
+          'Leuchtest du senkrecht auf den Spiegel, beträgt der Einfallswinkel 0°. Der Reflexionswinkel ist ebenfalls 0°, das Licht läuft also genau auf dem Weg zurück, auf dem es gekommen ist.',
+          'Drehst du den Spiegel um einen bestimmten Winkel, dreht sich das Lot mit. Deshalb dreht sich das reflektierte Licht um das <strong>Doppelte</strong> dieses Winkels. Das ist einer der Gründe, warum sich der Lichtfleck in Schritt 3 so weit bewegt hat, obwohl der Spiegel nur ein wenig angehoben wurde. Außerdem gilt: Je weiter die Decke entfernt ist, desto weiter wandert der Fleck beim gleichen Winkel.',
+        ]],
+        ['p', '<strong>Auf dem Papier nachmessen.</strong> Deck die Vorderseite der Taschenlampe mit dicker Pappe ab und lass nur einen schmalen Schlitz frei: So entsteht ein dünnes Lichtbündel. Stell den Spiegel senkrecht auf ein Blatt Papier und zieh mit dem Bleistift eine Linie an seiner Rückseite (der verspiegelten Seite) entlang. Leuchte so, dass das Lichtbündel über das Papier streift und auf den Spiegel trifft. Zeichne das ankommende und das zurückgeworfene Licht mit dem Bleistift nach, zeichne das Lot ein und miss Einfallswinkel und Reflexionswinkel mit dem Winkelmesser. Du wirst sehen, dass beide fast gleich groß sind: Der Unterschied beträgt nur wenige Grad.'],
+
+        ['h2', 'Im Spiel'],
+        ['p', 'PRISM, das Lichtpuzzle von A Driven, beginnt in Kapitel 1, „Reflect“ (reflektieren), mit Spiegeln. Auf den Spielfeldern dieses Kapitels gibt es nur drei Arten von Teilen: Lichtquellen, Spiegel und Kristalle. Eine Lichtquelle sendet in eine Richtung einen Lichtstrahl in einer Farbe aus: Rot, Grün oder Blau. Ein Kristall leuchtet auf, wenn er Licht seiner eigenen Farbe empfängt. Wenn alle Kristalle leuchten, ist das Spielfeld gelöst.'],
+        ['p', 'Jeder Spiegel steht diagonal in einem Feld des Rasters. Tippst du ihn an, dreht er sich um 90° und wechselt zwischen der Form „/“ und der Form „\\“. Das sind seine einzigen beiden Stellungen. Das Licht läuft nur nach oben, unten, links oder rechts, trifft also immer unter 45° auf den Spiegel und wird immer um 90° abgelenkt. In welche Richtung, hängt davon ab, wie der Spiegel geneigt ist.'],
+        ['img', {
+          src: '/img/optics/en-ch1.webp',
+          alt: 'Prinzipkarte zu Kapitel 1, „Reflect“ (reflektieren), von PRISM (auf Englisch, wie im Spiel). Oben steht das Ziel „Light every crystal to finish a level. Tap a piece to steer the beam.“ (Bring alle Kristalle zum Leuchten, um ein Level zu beenden; tippe ein Teil an, um den Strahl zu lenken). Auf dem Spielfeld „Before tap“ (vor dem Tippen) trifft der blaue Strahl einer Lichtquelle links auf einen Spiegel in Form von „\\“ und wird nach unten abgelenkt, sodass er den Kristall oben verfehlt. Auf dem Spielfeld „After tap“ (nach dem Tippen) hat der Spiegel die Form „/“, der Strahl wird nach oben abgelenkt und der blaue Kristall leuchtet. Darunter stehen eine kurze Erklärung der Reflexion und die Spielregel.',
+          w: 680,
+          h: 1084,
+        }],
+        ['p', 'Nach dem Reflexionsgesetz der Sekundarstufe I sind Einfallswinkel und Reflexionswinkel beide 45°, also liegen zwischen dem ankommenden und dem abgehenden Licht 90°. Und dreht sich der Spiegel um 90°, dreht sich das reflektierte Licht um das Doppelte, um 180°. Auf der Karte oben läuft das Licht, das nach unten ging, nach einem einzigen Tippen nach oben: Das ist ein Beispiel dafür.'],
+        ['p', 'In der <a href="/play/">Probeversion im Browser</a> kannst du die 14 Spielfelder von Kapitel 1 sofort spielen, ohne etwas zu installieren oder dich zu registrieren (das Spiel ist auf Englisch). Lass im Unterricht die Schülerinnen und Schüler <em>vor</em> dem Tippen sagen, in welche Richtung das Licht abgelenkt wird. So üben sie, die Richtung des reflektierten Lichts vorherzusagen. Den Ablauf der Stunde Minute für Minute findest du im <a href="/de/teach-reflection/">20-Minuten-Unterrichtsentwurf</a>.'],
+      ],
+      check: [
+        {
+          q: 'Du leuchtest mit der Taschenlampe senkrecht auf die Spiegelfläche. Wohin geht das reflektierte Licht?',
+          a: 'Es kommt auf demselben Weg zur Taschenlampe zurück. Das Licht kommt entlang des Lots an, also ist der Einfallswinkel 0°, und der Reflexionswinkel ist ebenfalls 0°.',
+        },
+        {
+          q: 'Der Einfallswinkel beträgt 30°. Wie groß ist der Reflexionswinkel? Und wie groß ist der Winkel zwischen einfallendem und reflektiertem Strahl?',
+          a: 'Der Reflexionswinkel beträgt 30°. Beide Winkel werden auf den zwei Seiten des Lots gemessen, also beträgt der Winkel zwischen den beiden Strahlen 30° + 30° = 60°.',
+        },
+        {
+          q: 'In PRISM trifft ein Strahl, der nach rechts läuft, auf einen Spiegel in Form von „/“. Wohin geht er? Und wenn du den Spiegel einmal antippst?',
+          a: 'Er wird nach oben abgelenkt. Nach einmal Tippen hat der Spiegel die Form „\\“ und das Licht wird nach unten abgelenkt. In beiden Fällen trifft das Licht unter 45° auf den Spiegel und wird deshalb um 90° abgelenkt.',
+        },
+      ],
+      differs: [
+        'Ein echter Spiegel reflektiert Licht, das unter einem beliebigen Winkel ankommt, immer so, dass der Reflexionswinkel gleich dem Einfallswinkel ist. Außerdem kann man ihn nach und nach ein Stück weiterdrehen. Im Spiel läuft das Licht nur nach oben, unten, links oder rechts, und jedes Tippen lässt den Spiegel zwischen zwei Stellungen wechseln, die 90° auseinanderliegen; das Licht wird also immer genau um 90° abgelenkt.',
+        'Ein Spiegel im Haushalt ist eine Glasscheibe, die hinten mit einer dünnen Metallschicht überzogen und darüber lackiert ist; nur eine Seite wirkt als Spiegel. Die Spiegel im Spiel reflektieren das Licht auf beiden Seiten.',
+        'Ein echter Spiegel schluckt (absorbiert) ein wenig Licht, deshalb ist das reflektierte Licht etwas schwächer als das ankommende. Das Spiel berücksichtigt die Helligkeit des Lichts nicht, und die Spiegel ändern auch seine Farbe nicht.',
+        'In Wirklichkeit reflektieren fast alle Gegenstände Licht, und raue Oberflächen streuen es in viele Richtungen. Im Spiel reflektieren nur die Spiegel und die halbdurchlässigen Spiegel aus Kapitel 2 das Licht; Kristalle, Lichtquellen und Wände schlucken das Licht, das auf sie trifft.',
+      ],
+    },
+
+    'pt-BR': {
+      title: 'A reflexão da luz',
+      seoTitle: 'Reflexão da luz e lei da reflexão: ângulo de incidência e ângulo de reflexão com desenho | PRISM',
+      subtitle: 'Entenda fácil com um experimento com espelho de mão · PRISM, capítulo 1 “Reflect” (refletir)',
+      desc: 'O que é a reflexão da luz, explicada com um experimento com espelho de mão e lanterna para que qualquer aluno dos anos iniciais entenda, e como chegar daí à lei da reflexão dos anos finais (ângulo de incidência = ângulo de reflexão) e aos espelhos do capítulo 1 do quebra-cabeça de luz PRISM.',
+      definition: 'A reflexão da luz é o fenômeno em que a luz que se propaga atinge a superfície de um objeto, como um espelho, muda de direção e volta; em uma superfície lisa, o ângulo de incidência e o ângulo de reflexão são iguais.',
+      level: '5º e 6º ano · anos finais do Ensino Fundamental',
+      minutes: '10 minutos',
+      materials: 'Um espelho de mão e uma lanterna. Para a atividade de medir ângulos: papel, lápis, transferidor e um pedaço de papelão grosso.',
+      curriculum: 'Relaciona-se com a BNCC. Nos anos iniciais do Ensino Fundamental, a área de Ciências trata da luz e de seus efeitos: a luz se propaga em linha reta e é refletida por superfícies como os espelhos. Nos anos iniciais o trabalho é sobretudo de observação desses fenômenos; regras sobre ângulos ainda não aparecem. Nos anos finais do Ensino Fundamental, Ciências retoma a luz com mais detalhe, e é aí que se encaixam a lei da reflexão (o ângulo de incidência é igual ao ângulo de reflexão) e o uso de raios para representar como vemos os objetos. A parte “Anos finais: a lei da reflexão” desta página corresponde a esse nível.',
+      body: [
+        ['h2', 'Um pequeno experimento'],
+        ['p', 'Você só precisa de um espelho de mão e uma lanterna. Fica mais fácil de ver se o cômodo estiver um pouco escuro.'],
+        ['ol', [
+          'Deite o espelho de mão sobre a mesa. Segure a lanterna inclinada e ilumine o centro do espelho. Procure o <strong>ponto de luz brilhante</strong> que aparece no teto ou em uma parede.',
+          'Vá deixando a lanterna cada vez mais em pé e depois incline-a de novo. Observe para que lado o ponto de luz se move.',
+          'Agora deixe a lanterna parada e levante um pouco a borda do espelho que fica do lado da lanterna, colocando uma borracha embaixo dela. Observe o que acontece com o ponto de luz.',
+        ]],
+        ['note', '<strong>Segurança</strong>: nunca aponte a luz da lanterna nem a luz refletida pelo espelho para os olhos de alguém. Se você deixar a lanterna quase em pé, a luz refletida volta para o seu rosto, então não se debruce sobre o espelho. Não use um espelho trincado.'],
+
+        ['h2', 'O que aconteceu?'],
+        ['p', 'A luz se propaga em linha reta. Quando bate no espelho, não consegue atravessá-lo, então muda de direção e volta. Isso é a <strong>reflexão da luz</strong>. O ponto no teto é o lugar aonde chega a luz refletida. Você pode conferir tapando o espelho com a mão: o ponto desaparece.'],
+        ['p', 'Quando você inclinou a lanterna, o ponto de luz se moveu. Se a direção da luz que entra no espelho muda, a direção da luz que sai dele também muda. Quanto mais em pé fica a lanterna, mais o ponto se aproxima do lugar bem acima do espelho; quanto mais inclinada, mais ele se afasta para o lado oposto ao da lanterna.'],
+        ['p', 'Mesmo com a lanterna parada, o ponto também se moveu quando você inclinou só o espelho. Se você muda a posição do espelho, muda também o lugar aonde vai a luz refletida. É exatamente isso que acontece quando você toca em um espelho no jogo.'],
+        ['p', 'Experimente iluminar uma folha de papel branco no lugar do espelho. Não aparece nenhum ponto nítido no teto. Vista ao microscópio, a superfície do papel é cheia de irregularidades e espalha a luz refletida em muitas direções. É por isso também que conseguimos ver objetos que não produzem luz própria, como um livro ou um rosto: a luz que eles refletem entra nos nossos olhos. E como essa luz se espalha em todas as direções, você vê o objeto de qualquer lugar do cômodo.'],
+
+        ['h2', 'Anos finais: a lei da reflexão'],
+        ['p', 'A reta perpendicular à superfície do espelho no ponto onde a luz chega se chama <strong>reta normal</strong>. O ângulo entre a luz que chega ao espelho (raio incidente) e a reta normal é o <strong>ângulo de incidência</strong>, e o ângulo entre a luz que sai do espelho (raio refletido) e a reta normal é o <strong>ângulo de reflexão</strong>.'],
+        ['p', '<strong>Lei da reflexão</strong>: o ângulo de incidência e o ângulo de reflexão são sempre iguais. Além disso, o raio incidente, o raio refletido e a reta normal estão em um mesmo plano. Mesmo em uma superfície áspera como o papel, cada uma das suas minúsculas faces obedece a essa lei.'],
+        ['img', {
+          src: '/img/learn/reflection-law-pt-BR.svg',
+          alt: 'Figura: Um raio de luz chega inclinado a um espelho plano e é refletido. A linha tracejada perpendicular ao espelho, no ponto onde a luz chega, é a reta normal. O ângulo entre o raio incidente e a reta normal é o ângulo de incidência; o ângulo entre o raio refletido e a reta normal é o ângulo de reflexão. Os dois ângulos são iguais.',
+          w: 640,
+          h: 340,
+        }],
+        ['ul', [
+          'Os dois ângulos são medidos a partir da <strong>reta normal</strong>, e não da superfície do espelho. Medir a partir do espelho é um erro muito comum.',
+          'Se você ilumina o espelho na perpendicular, o ângulo de incidência é 0°. O ângulo de reflexão também é 0°, então a luz volta exatamente pelo mesmo caminho por onde veio.',
+          'Se você gira o espelho de um certo ângulo, a reta normal gira junto. Por isso a luz refletida gira o <strong>dobro</strong> desse ângulo. Esse é um dos motivos pelos quais, no passo 3, o ponto de luz se moveu tanto quando o espelho foi levantado só um pouco. Além disso, quanto mais longe está o teto, mais o ponto se desloca para o mesmo ângulo.',
+        ]],
+        ['p', '<strong>Meça no papel.</strong> Cubra a frente da lanterna com papelão grosso, deixando só uma fenda estreita: assim você obtém um feixe de luz fino. Coloque o espelho em pé sobre uma folha, perpendicular ao papel, e trace com o lápis uma linha ao longo da face de trás dele (a face prateada). Ilumine de modo que o feixe passe rente ao papel e chegue ao espelho. Contorne com o lápis a luz que entra e a que sai, desenhe a reta normal e meça com o transferidor o ângulo de incidência e o de reflexão. Você vai ver que os dois são quase iguais: a diferença é de poucos graus.'],
+
+        ['h2', 'No jogo'],
+        ['p', 'PRISM, o quebra-cabeça de luz da A Driven, começa com espelhos no capítulo 1, “Reflect” (refletir). Os tabuleiros deste capítulo têm só três tipos de peça: fontes de luz, espelhos e cristais. Uma fonte de luz lança em uma direção um raio de uma cor: vermelho, verde ou azul. Um cristal acende quando recebe luz da sua própria cor. Quando todos os cristais estão acesos, o tabuleiro está resolvido.'],
+        ['p', 'Cada espelho fica na diagonal dentro de uma casa da grade. Se você toca nele, ele gira 90° e alterna entre a forma “/” e a forma “\\”. Essas são as suas duas únicas posições. A luz só anda para cima, para baixo, para a esquerda ou para a direita, então sempre chega ao espelho a 45° e sempre gira 90°. Para que lado ela gira depende da inclinação do espelho.'],
+        ['img', {
+          src: '/img/optics/en-ch1.webp',
+          alt: 'Cartão do princípio do capítulo 1, “Reflect” (refletir), de PRISM (em inglês, como aparece no jogo). No alto está o objetivo “Light every crystal to finish a level. Tap a piece to steer the beam.” (acenda todos os cristais para terminar uma fase; toque em uma peça para guiar o raio). No tabuleiro “Before tap” (antes de tocar), o raio azul de uma fonte de luz à esquerda bate em um espelho em forma de “\\” e gira para baixo, sem chegar ao cristal de cima. No tabuleiro “After tap” (depois de tocar), o espelho passou a ter a forma “/”, o raio gira para cima e o cristal azul acende. Embaixo há uma breve explicação da reflexão e a regra do jogo.',
+          w: 680,
+          h: 1084,
+        }],
+        ['p', 'Pela lei da reflexão dos anos finais, o ângulo de incidência e o de reflexão medem os dois 45°, então entre a luz que entra e a que sai há 90°. E se o espelho gira 90°, a luz refletida gira o dobro, 180°. No cartão acima, a luz que ia para baixo passa a ir para cima com um único toque: é um exemplo disso.'],
+        ['p', 'Na <a href="/play/">versão de teste para o navegador</a>, você pode resolver na hora os 14 tabuleiros do capítulo 1 sem instalar nada nem se cadastrar (o jogo está em inglês). Na aula, peça aos alunos que digam para que lado a luz vai girar <em>antes</em> de tocar. Assim eles praticam prever a direção da luz refletida. A sequência da aula, minuto a minuto, está no <a href="/pt-BR/teach-reflection/">plano de aula de 20 minutos</a>.'],
+      ],
+      check: [
+        {
+          q: 'Se você ilumina um espelho com a lanterna na perpendicular à superfície, para onde vai a luz refletida?',
+          a: 'Ela volta para a lanterna pelo mesmo caminho por onde veio. A luz chega ao longo da reta normal, então o ângulo de incidência é 0°, e o ângulo de reflexão também é 0°.',
+        },
+        {
+          q: 'Se o ângulo de incidência é 30°, quanto mede o ângulo de reflexão? E o ângulo entre o raio incidente e o raio refletido?',
+          a: 'O ângulo de reflexão mede 30°. Os dois ângulos são medidos um de cada lado da reta normal, então o ângulo entre os dois raios é 30° + 30° = 60°.',
+        },
+        {
+          q: 'No PRISM, um raio que vai para a direita encontra um espelho em forma de “/”. Para onde ele vai? E se você tocar no espelho uma vez?',
+          a: 'Ele gira para cima. Se você tocar uma vez, o espelho passa a ter a forma “\\” e a luz gira para baixo. Nos dois casos a luz chega ao espelho a 45°, então gira 90°.',
+        },
+      ],
+      differs: [
+        'Um espelho de verdade reflete a luz que chega com qualquer ângulo, sempre com o ângulo de reflexão igual ao de incidência. Além disso, dá para girar o espelho pouco a pouco. No jogo, a luz só anda para cima, para baixo, para a esquerda ou para a direita, e cada toque faz o espelho alternar entre duas posições separadas por 90°, então a luz sempre gira exatamente 90°.',
+        'Os espelhos de casa são um vidro com uma fina camada de metal atrás, coberta de tinta, então só uma face funciona como espelho. Os espelhos do jogo refletem a luz pelos dois lados.',
+        'Um espelho de verdade absorve um pouco de luz, então a luz refletida é um pouco mais fraca do que a que chegou. O jogo não leva em conta o brilho da luz, e os espelhos também não mudam a cor dela.',
+        'Na realidade, quase todos os objetos refletem a luz, e as superfícies ásperas a espalham em muitas direções. No jogo, as únicas peças que refletem a luz são os espelhos e os espelhos semitransparentes do capítulo 2; os cristais, as fontes de luz e as paredes absorvem a luz que chega até eles.',
       ],
     },
   },

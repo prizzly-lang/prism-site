@@ -12,6 +12,7 @@
  *   4. em dash      U+2014가 없는지. 본문, JSON-LD, 속성(alt·aria-label·title·meta content)까지,
  *                    HTML 개체(&mdash; &#8212;)도 풀어서 본다
  *   5. 금지어        가격(₩, $숫자, 「가격」, 「price」, 숫자에 붙은 「원」), 「계정」, 영어 「…account」
+ *                    2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다(BANNED에 그 셋의 금지어).
  *   6. 정답지·이용 허락  정답지는 noindex이고 어느 sitemap에도 없다. 학습지는 화면 글자와
  *                    JSON-LD 둘 다에 CC BY-NC 4.0을 밝힌다
  *   7. 쪽 넘침       .sheet는 297mm에 overflow:hidden이라 넘치면 쪽이 늘지 않고 **잘린다**. 그래서
@@ -85,6 +86,11 @@ const BANNED = {
   // es·fr(2026-12-03): 가격·통화, 「계정」 뜻의 cuenta/compte. 「darse cuenta」「tenir compte」 같은 관용구는 걸리지 않게 앞말로 좁힌다.
   es: [/\bprecios?\b/i, /€|\$\s?\d|₩/, /\b(?:una|tu|su|mi|crear|nueva|sin)\s+cuentas?\b/i, /\bcuentas? de usuario\b/i],
   fr: [/\bprix\b/i, /€|\$\s?\d|₩/, /\b(?:un|votre|mon|créer|nouveau|sans)\s+comptes?\b/i, /\bcomptes? utilisateur\b/i],
+  // id·de·pt-BR(2026-12-08): 가격·통화, 「계정」 뜻의 akun/Konto/conta. 독일어 「auf Konto」, 포르투갈어 「levar em conta」「faz de conta」
+  // 「por conta」「uma conta」(셈)「sem conta」(셀 수 없이) 같은 말은 걸리지 않게 앞말로 좁힌다. ç 뒤는 \b가 안 먹어 lookahead로 끝을 본다.
+  id: [/\bharga\b/i, /€|\$\s?\d|₩|\bRp\.?\s?\d|\brupiah\b/i, /\bakun\b/i],
+  de: [/\bPreis(?:e|en)?\b/i, /€|\$\s?\d|₩|\bEuro\b/i, /\b(?:ein|einem|einen|dein|deinem|deinen|Ihr|Ihrem|Ihren|mein|meinem|meinen|neues|kostenloses|ohne)\s+Konto\b/i, /(?:Benutzer|Nutzer|Kunden)konto|\bKonto\s+(?:anlegen|erstellen|eröffnen)/i],
+  'pt-BR': [/\bpreços?(?!\p{L})/iu, /€|\$\s?\d|₩/, /\b(?:criar|crie|abrir|abra|nova|sua|minha|tua)\s+(?:uma\s+)?conta\b/i, /\bcontas? de usuário/i],
 };
 
 const coverage = JSON.parse(readFileSync(resolve(HERE, 'fonts/coverage.json'), 'utf8')).hangul;

@@ -20,6 +20,8 @@
  * 판 그림은 <img>가 아니라 SVG를 본문에 그대로 넣는다. 그래야 판 가장자리 글자가
  * 사이트 글꼴(Prism Sans)을 쓰고, 기호 설명의 아이콘을 같은 그림에서 잘라 쓸 수 있다.
  * 스크린 리더에는 판마다 role="img"와 이름을 준다(그림 속 글자 대신 무엇을 하는 판인지).
+ *
+ * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. CC deed는 id·de·pt(브라질 포르투갈어도 pt).
  */
 
 import { readFileSync, existsSync } from 'node:fs';
@@ -83,6 +85,21 @@ const LIST = {
     desc: 'Fiches gratuites à imprimer, faites à partir des plateaux de PRISM, le jeu de puzzles de lumière : réflexion, miroirs semi-réfléchissants, prismes et synthèse des couleurs, à résoudre au crayon. Conçues pour une impression en noir et blanc, avec un corrigé à part.',
     lead: 'Des fiches A4 à imprimer pour la classe ou la maison. Elles se résolvent en noir et blanc, et chacune a un corrigé à part pour l’enseignant.',
   },
+  id: {
+    title: 'Lembar kerja optika untuk dicetak',
+    desc: 'Kumpulan lembar kerja gratis untuk dicetak yang dibuat dari papan PRISM, gim teka-teki cahaya: pemantulan, cermin setengah tembus, prisma, dan pencampuran cahaya berwarna, untuk dikerjakan dengan pensil. Dirancang untuk dicetak hitam-putih, dengan lembar jawaban terpisah.',
+    lead: 'Lembar kerja A4 untuk dicetak dan dipakai di kelas atau di rumah. Tetap bisa dikerjakan walau dicetak hitam-putih, dan masing-masing punya lembar jawaban terpisah untuk guru.',
+  },
+  de: {
+    title: 'Arbeitsblätter zur Optik zum Ausdrucken',
+    desc: 'Kostenlose Arbeitsblätter zum Ausdrucken, gemacht aus Spielfeldern von PRISM, dem Lichträtselspiel: Reflexion, halbdurchlässige Spiegel, Prismen und additive Farbmischung, zum Lösen mit dem Bleistift. Für den Schwarz-Weiß-Druck gedacht, mit separatem Lösungsblatt.',
+    lead: 'A4-Arbeitsblätter zum Ausdrucken für den Unterricht oder zu Hause. Sie lassen sich auch in Schwarz-Weiß lösen, und zu jedem gibt es ein separates Lösungsblatt für Lehrkräfte.',
+  },
+  'pt-BR': {
+    title: 'Atividades de óptica para imprimir',
+    desc: 'Atividades gratuitas para imprimir, feitas com tabuleiros do PRISM, o jogo de quebra-cabeças de luz: reflexão, espelhos semitransparentes, prismas e mistura de luzes coloridas, para resolver a lápis. Pensadas para impressão em preto e branco, com gabarito separado.',
+    lead: 'Atividades em A4 para imprimir e usar na sala de aula ou em casa. Dá para resolver mesmo impressas em preto e branco, e cada uma tem um gabarito separado para o professor.',
+  },
 };
 /*
   이용 허락: CC BY-NC 4.0(사용자 결정 2026-11-10). 교사가 커뮤니티·클래스룸에 올려 나누는 것이
@@ -90,11 +107,11 @@ const LIST = {
 */
 const LICENSE = 'https://creativecommons.org/licenses/by-nc/4.0/';
 /** 라이선스 설명 페이지(deed)는 CC가 번역해 둔 언어로. 없는 언어는 영어. */
-const DEED = { ko: 'ko', ja: 'ja', 'zh-Hans': 'zh-hans', es: 'es', fr: 'fr' };
+const DEED = { ko: 'ko', ja: 'ja', 'zh-Hans': 'zh-hans', es: 'es', fr: 'fr', id: 'id', de: 'de', 'pt-BR': 'pt' };
 const licenseDeed = (l) => `${LICENSE}deed.${DEED[l] ?? 'en'}`;
 
 /** 학습지에 level이 없을 때 JSON-LD educationalLevel. */
-const LEVEL = { ko: '초등 5~6학년, 중학교', en: 'Ages 10 to 14', ja: '小学校高学年・中学生', 'zh-Hans': '小学高年级 · 初中', es: '10 a 14 años', fr: '10 à 14 ans' };
+const LEVEL = { ko: '초등 5~6학년, 중학교', en: 'Ages 10 to 14', ja: '小学校高学年・中学生', 'zh-Hans': '小学高年级 · 初中', es: '10 a 14 años', fr: '10 à 14 ans', id: '10–14 tahun', de: '10 bis 14 Jahre', 'pt-BR': '10 a 14 anos' };
 
 export function worksheetPages(HERE) {
   const out = [];
