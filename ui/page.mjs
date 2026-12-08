@@ -84,7 +84,9 @@ ${Object.keys(alternates).filter((l) => l !== lang).map((l) => `    <meta proper
     <link rel="preload" href="${BODY_FONT[lang] ?? '/fonts/sans-400.woff2'}" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/fonts/fonts.css" />
     <link rel="stylesheet" href="/site.css" />
-${(o.extraCss ?? []).map((c) => `    <link rel="stylesheet" href="/${c}.css" />\n`).join('')}    <link rel="icon" href="/icon.svg" type="image/svg+xml" />${o.headExtra ?? ''}
+${(o.extraCss ?? []).map((c) => `    <link rel="stylesheet" href="/${c}.css" />\n`).join('')}    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />${o.headExtra ?? ''}
     <script type="application/ld+json">
 ${JSON.stringify(graphOf(ld), null, 2)}
     </script>
