@@ -45,11 +45,10 @@ import { storeLinks, disclosure } from './ui/content.mjs';
 const HERE = dirname(fileURLToPath(import.meta.url));
 
 /** 스토어에 실제로 올라간 버전. JSON-LD가 이 값을 그대로 쓴다. 버전을 올릴 때 잊지 않도록 한 곳에 둔다. */
-const VERSION = '1.6';
+const VERSION = '1.7';
 /*
-  Android는 iOS보다 먼저 1.7이 나갔다(2026-12-07, iOS 1.7은 심사 중). JSON-LD의 softwareVersion은
-  값이 하나라 iOS(VERSION)를 따르고, llms.txt에는 둘을 따로 적는다. iOS 1.7이 출시되는 날 VERSION을
-  1.7로 올린다.
+  Android 1.7이 먼저 나갔고(2026-12-07) iOS 1.7은 2026-12-08에 출시했다. JSON-LD의 softwareVersion은
+  값이 하나라 iOS(VERSION)를 따르고, llms.txt에는 둘을 따로 적는다.
 */
 const ANDROID_VERSION = '1.7';
 
@@ -60,7 +59,7 @@ const ANDROID_VERSION = '1.7';
  * 고치지 않은 페이지까지 매번 「오늘 바뀜」이라고 하면 그 값을 믿지 않게 된다.
  * 문구를 고칠 때 이 날짜도 같이 고친다. 다른 페이지는 각자 자기 날짜를 갖는다.
  */
-const SITE_UPDATED = '2026-12-07';
+const SITE_UPDATED = '2026-12-08';
 
 /*
   영상은 앱 UI가 그대로 찍혀 있어 **언어별**이다. 1.6(종이와 잉크)부터는 네 언어
