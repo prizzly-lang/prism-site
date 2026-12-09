@@ -1,5 +1,5 @@
 /**
- * 개념 페이지 11 「평면거울의 상」(`/learn/plane-mirror/`)의 한·영 문구. 게임에 챕터가 없는 교과 개념의 넷째 페이지다
+ * 개념 페이지 11 「평면거울의 상」(`/learn/plane-mirror/`)의 한·영·일·중(간체)·스·프·id·de·pt-BR 문구. 게임에 챕터가 없는 교과 개념의 넷째 페이지다
  * (OPTICS-SITE.md 3절). 틀은 다른 개념 페이지와 같고 `chapter: null`이다. 2026-12-09 작성.
  *
  * ## 게임과 닿는 곳 (prism 저장소 `src/engine/beam.ts`, 반사 페이지와 같은 내용)
@@ -19,6 +19,9 @@
  * - `WORKSHEETS.md` 4절 표: 한국 중 [9과10-01](반사 법칙) 다음에 「평면거울의 상은 [9과10-02]」. 이 페이지는 거기까지만 쓴다.
  *   NGSS·영국 칸은 평면거울의 상 행이 없어 쓰지 않았다(KS3 Light waves는 반사 법칙 행에 있다).
  *
+ * - 2026-12-09: 사용자 지적(「언어 확장했으니 다국어로」)으로 ja·zh-Hans·es·fr·id·de·pt-BR을 같은 날 더했다(번역 에이전트 3개, 다른 에이전트 검수).
+ *   교육과정은 모든 언어에서 한국 [9과10-02]임을 밝히고 각국 학년·단원은 쓰지 않았다. 구급차 글자는 「영어권」으로 한정했다.
+ *
  * ## 쓰지 않은 것
  * - 가격, 스토어 배지, 「계정」, 게임이 거울 속 상을 다룬다는 말, 오목·볼록 거울의 상, 실상·허상 계산, 광선 작도 공식.
  */
@@ -28,7 +31,7 @@ export default {
   chapter: null,
   date: '2026-12-09',
   updated: '2026-12-09',
-  langs: ['ko', 'en'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
   worksheet: null,
   text: {
     ko: {
@@ -137,7 +140,7 @@ export default {
         ['h2', 'What happened'],
         ['p', 'A mirror sends light back by the law of <a href="/learn/reflection/">reflection</a>. Light leaves a point on coin A in all directions, and some of it hits the mirror and is reflected with the angle of reflection equal to the angle of incidence, then enters your eye. Your eyes and brain trace light back along a straight line from the direction it arrives, so the reflected light all seems to come from a single point behind the mirror. If you extend the reflected rays backwards behind the mirror, they really do meet at one point, and that point is where the <strong>image</strong> appears.'],
         ['p', 'That point is as far behind the mirror as coin A is in front of it. That is why, in experiment 1, coin B lined up with the image at the same distance from the line. The image is also the same size and upright. No light actually comes from behind the mirror, so if you held a sheet of paper at that spot, no image would form on it. An image like this is called a <strong>virtual image</strong>.'],
-        ['p', 'The writing looks reversed because a mirror flips the direction pointing into and out of the mirror. The side facing the mirror shows up in the mirror as a side facing you, as if the paper had been turned around, so the writing looks reversed left to right. Held this way, up and down stay the same. The backwards “AMBULANCE” on the front of an ambulance is written so that a driver ahead can read it correctly in the rear-view mirror.'],
+        ['p', 'The writing looks reversed because a mirror flips the direction pointing into and out of the mirror. The side facing the mirror shows up in the mirror as a side facing you, as if the paper had been turned around, so the writing looks reversed left to right. Held this way, up and down stay the same. In English-speaking countries, the backwards “AMBULANCE” on the front of an ambulance is written so that a driver ahead can read it correctly in the rear-view mirror.'],
         ['h3', 'A common mix-up'],
         ['p', 'People often say a mirror swaps left and right but not up and down. More exactly, it swaps front and back, along the line perpendicular to the mirror. If you raise your right hand, the image raises the hand on the same side as yours. But the image looks like a person facing you, and we read it as that person’s left hand, not their right. That is why we say left and right are swapped.'],
 
@@ -177,6 +180,881 @@ export default {
         'Mirrors in the game reflect light from both sides. A household mirror is glass with a metal coating on the back, so only one side works as a mirror.',
         'This page covers plane mirrors only. It does not cover images in concave or convex mirrors, or the calculation of image size.',
       ],
+    },
+
+    "ja": {
+      "title": "平面鏡の像",
+      "seoTitle": "平面鏡の像：鏡にうつる姿はどこにあり、なぜ左右が逆に見えるの？ | PRISM",
+      "subtitle": "透明なガラス板と文字の実験 · 教科の概念",
+      "desc": "平面鏡にうつった姿は、鏡の向こうのどこにあるように見えるのでしょう？透明なガラス板と硬貨で像の位置をはかり、文字が鏡の中で逆に見えるわけや、救急車の前の裏返しの文字まで、わかりやすく説明します。",
+      "definition": "平面鏡の像は、物体が鏡の前にある距離と同じ距離だけ鏡の向こうにあるように見える姿で、物体と同じ大きさで、まっすぐ立って見えます。鏡で反射した光が目に入るとき、その光が鏡の向こうの1点から来たように見えるために生じる像です。",
+      "level": "中学生以上（小学校高学年も可）",
+      "minutes": "25分",
+      "materials": "透明なガラス板かアクリル板（小さな写真立てのガラスか透明なアクリル板。ふちはテープで包みます）1枚、同じ硬貨2枚、ものさし、紙、えんぴつ、手鏡、大きな文字を書いた紙、大人1人（ガラス板は大人があつかいます）。",
+      "curriculum": "韓国の中学校の理科（「光と波」）では、光の反射の法則を学び、その法則で平面鏡に像ができるわけを説明します（[9과10-02]）。これは韓国の教育課程についての記述で、日本の学年や単元とは異なる場合があります。",
+      "body": [
+        [
+          "h2",
+          "小さな実験"
+        ],
+        [
+          "p",
+          "透明なガラス板は、鏡のように前にある物をうつしながら、向こう側も見せてくれます。この性質を使うと、鏡の中の姿がどこにあるように見えるかを、自分ではかることができます。"
+        ],
+        [
+          "h3",
+          "1. 鏡の中の硬貨の位置をはかる"
+        ],
+        [
+          "ol",
+          [
+            "紙の真ん中にものさしで直線を1本ひき、その線の上にガラス板をまっすぐ縦に立てます。大人がたおれないように持つか、クリップやねんどで支えます。ふちをテープで包んだものを使います。",
+            "ガラス板の手前（線の片側）に硬貨Aを置き、線から硬貨までの距離をはかります。たとえば6 cmです。",
+            "硬貨Aのほうを明るく、ガラス板の向こう側を暗くします。ガラス板の前から硬貨Aを見ます。ガラスの中に硬貨の像が見え、像はガラスの向こう側にあるように見えます。",
+            "ガラス板の向こう側に同じ硬貨Bを置きます。ガラスごしに、硬貨Bが硬貨Aの像とほぼ重なって見える位置をさがします。頭を左右に少し動かしても2つの硬貨が重なって見えれば、正しい位置です。",
+            "線から硬貨Bまでの距離をはかります。6 cmにとても近い値になります。"
+          ]
+        ],
+        [
+          "note",
+          "<strong>安全</strong>：ガラス板は割れたり、ふちがするどかったりすることがあります。大人があつかい、ふちをテープで包んだものを使います。アクリル板を使うとより安全です。割れたガラスにはさわらず、大人に知らせます。"
+        ],
+        [
+          "h3",
+          "2. 文字はなぜ逆に見えるのか"
+        ],
+        [
+          "ol",
+          [
+            "紙に大きな文字で「AMBULANCE」か名前を書きます。",
+            "壁や机に鏡を立てます。紙を頭のよこで、文字の面を鏡に向けて持ち、鏡の中を見ます。鏡の中の文字が裏返しに見えます。",
+            "鏡の中の文字をよく見ます。こう持ったとき、文字が左右だけ入れかわっているのか、上下もひっくり返っているのかをたしかめます。上下はそのままです。"
+          ]
+        ],
+        [
+          "h2",
+          "何が起きたのか"
+        ],
+        [
+          "p",
+          "鏡は<a href=\"/ja/learn/reflection/\">光の反射</a>の法則で光を返します。硬貨Aの1点から四方八方に出た光のうち、一部が鏡に当たり、それぞれ入射角と反射角が等しくなるように反射して目に入ります。目と脳は、光が来た方向をまっすぐ逆にたどって見るので、反射した光がすべて鏡の向こうの1点から来たように感じます。反射した光を鏡の向こうへ逆向きにのばしてみると、たしかに1点で交わり、その点が<strong>像</strong>の位置です。"
+        ],
+        [
+          "p",
+          "この点は、鏡の向こう側で、硬貨Aが鏡の前にある距離と同じだけはなれたところにあります。実験1で、硬貨Bが像と重なった位置が線から同じ距離だったのはこのためです。像は大きさも同じで、まっすぐ立っています。鏡の向こうから光が実際に出ているわけではないので、その位置に紙を置いても、像は紙にうつりません。このような像を<strong>虚像</strong>といいます。"
+        ],
+        [
+          "p",
+          "文字が逆に見えるのは、鏡が前後の向きを逆にするからです。鏡は、鏡に垂直な方向の前後だけを入れかえます。鏡に向けた文字の面は、鏡の中では自分のほうを向いた面として見えます。紙を前後にひっくり返して見るのと同じようになり、文字は左右が入れかわった形（鏡文字）になります。こう持った紙は、上下はそのままです。英語圏の救急車の前に左右を裏返して書かれている「AMBULANCE」は、前を走る車のバックミラーで見たときに、正しく読めるようにするためのものです。"
+        ],
+        [
+          "h3",
+          "よくある思いちがい"
+        ],
+        [
+          "p",
+          "鏡は左右を入れかえて上下は入れかえない、とよく言われますが、正確には、鏡に垂直な前後を入れかえます。右手を上げると、鏡の中の姿も自分と同じ側の手を上げます。ただ、鏡の中の姿はこちらを向いて立っている人のように見えるので、その人の右手ではなく左手を上げたように感じます。そのため、左右が入れかわったと言ってしまうのです。"
+        ],
+        [
+          "h2",
+          "身のまわりの例"
+        ],
+        [
+          "ul",
+          [
+            "<strong>洗面所や洋服店の鏡</strong>：全身を見るには、鏡が身長の半分の長さであれば足ります。鏡に近づいても遠ざかっても、見える範囲は同じです。",
+            "<strong>救急車の前の文字</strong>：前を走る車のバックミラーで正しく読めるよう、左右を裏返して書きます（英語圏のAMBULANCEなど）。",
+            "<strong>車のバックミラー</strong>：後ろから来る車の光が鏡で反射して、目に入ります。",
+            "<strong>潜望鏡</strong>：2枚の鏡で光を2回曲げて、じゃま物の向こうを見ます。"
+          ]
+        ],
+        [
+          "h2",
+          "ゲームの中では"
+        ],
+        [
+          "p",
+          "A Driven（エイドリブン）の光のパズルPRISMの第1章「反射」には、鏡があります。鏡は1マスに斜めに置かれていて、タップすると「/」と「\\」の形が入れかわります。光は上・下・左・右にしか進まないので、鏡にはいつも45度で当たり、90度曲がります。ゲームは光が通る道すじだけをえがきます。鏡にうつった像や、鏡の向こう側の姿は出てきません。"
+        ],
+        [
+          "p",
+          "ゲームで鏡が光を曲げるようすは<a href=\"/ja/learn/reflection/\">光の反射</a>のページに、像ができるわけはこのページの「何が起きたのか」にあります。<a href=\"/ja/daily/\">今日のパズル</a>では、鏡を自分で回してみられます。"
+        ]
+      ],
+      "check": [
+        {
+          "q": "平面鏡の前6 cmに物体があるとき、像はどこにあるように見えるでしょう？",
+          "a": "鏡の向こう6 cmのところにあるように見えます。像は、物体と同じ距離だけ鏡の向こうにあり、大きさも同じです。"
+        },
+        {
+          "q": "平面鏡の像はなぜ虚像というのでしょう？",
+          "a": "像があるように見える鏡の向こうの1点から、光が実際に出ているわけではなく、反射した光を逆向きにのばしたときに交わる点だからです。そのため、その位置に紙やスクリーンを置いても、像はうつりません。"
+        },
+        {
+          "q": "救急車の前の文字は、なぜ左右が裏返しに書かれているのでしょう？",
+          "a": "前を走る車の運転手がバックミラーで見たとき、鏡がもう一度裏返して、文字が正しく読めるようにするためです。"
+        },
+        {
+          "q": "全身がうつるには、鏡はどれだけの長さが必要でしょう？",
+          "a": "身長の半分の長さがあれば足ります。ただし、鏡の上のはしは目と頭の上の真ん中以上、下のはしは目と足先の真ん中以下になるように取りつけます。"
+        }
+      ],
+      "differs": [
+        "ゲームには鏡の中の像は出てきません。ゲームは光が通る道すじだけをえがき、鏡の向こうにあるように見える姿はえがきません。",
+        "ゲームの鏡は1マスに斜めに置かれ、光は4つの向きにだけ進むので、いつも90度曲がります。平面鏡では、どんな角度で来た光も、入射角と反射角が等しくなるように反射します。",
+        "ゲームの鏡は、表と裏の両面で光を反射します。家で使う鏡は、ガラスの裏に金属をつけてあり、片側の面だけでうつします。",
+        "このページでは平面鏡だけをあつかいます。凹面鏡や凸面鏡の像、像の大きさを求める計算はあつかいませんでした。"
+      ]
+    },
+
+    "zh-Hans": {
+      "title": "平面镜成像",
+      "seoTitle": "平面镜成像：镜子里的像在哪里，为什么看起来左右相反 | PRISM",
+      "subtitle": "透明玻璃板和文字实验 · 课本概念",
+      "desc": "平面镜里的像看起来在镜子后面的什么位置？用透明玻璃板和硬币量一量像的位置，再弄明白为什么字在镜子里会反过来，以及救护车前面那些反着写的字，讲得简单易懂。",
+      "definition": "平面镜成的像，看起来在镜子后面，与镜子的距离和物体到镜子的距离相等，大小与物体相同，是正立的。镜子反射的光进入眼睛时，这些光看起来像是从镜子后面的一点发出来的，于是形成了像。",
+      "level": "初中生及以上（小学高年级也可以）",
+      "minutes": "25 分钟",
+      "materials": "透明玻璃板或亚克力板（小相框的玻璃或透明亚克力板，边缘用胶带包好）1 块、相同的硬币 2 枚、尺子、纸、铅笔、手持小镜子、写有大字的纸、1 位大人（玻璃板由大人来拿）。",
+      "curriculum": "韩国初中科学（“光与波”）学习光的反射定律，并用它解释平面镜为什么成像（[9과10-02]）。这是韩国课程的说明，你所在国家的年级和单元可能不同。",
+      "body": [
+        [
+          "h2",
+          "一个小实验"
+        ],
+        [
+          "p",
+          "透明玻璃板既能像镜子一样映出前面的东西，又能让人看到它后面。利用这个特点，就可以亲手量出镜子里的像看起来在什么位置。"
+        ],
+        [
+          "h3",
+          "1. 量一量镜子里硬币的位置"
+        ],
+        [
+          "ol",
+          [
+            "用尺子在纸的正中间画一条直线，把玻璃板竖直立在这条线上。让大人扶住玻璃板别倒，或者用夹子、橡皮泥撑住。要用边缘包了胶带的玻璃板。",
+            "在玻璃板前面（线的一侧）放硬币 A，量出线到硬币的距离，比如 6 cm。",
+            "把硬币 A 这一侧弄亮，把玻璃板后面弄暗。在玻璃板前面看硬币 A，玻璃里能看到硬币的像，像看起来在玻璃的后面。",
+            "在玻璃板后面放相同的硬币 B。透过玻璃，找到硬币 B 和硬币 A 的像几乎重合的位置。头向左右稍微移动，两枚硬币仍然保持重合，就是找对位置了。",
+            "量出线到硬币 B 的距离，结果会和 6 cm 非常接近。"
+          ]
+        ],
+        [
+          "note",
+          "<strong>安全</strong>：玻璃板可能会碎，边缘也可能很锋利。要由大人来拿，并且要用边缘包了胶带的。用亚克力板会更安全。不要碰碎玻璃，要告诉大人。"
+        ],
+        [
+          "h3",
+          "2. 字为什么看起来是反的"
+        ],
+        [
+          "ol",
+          [
+            "在纸上用大字写“AMBULANCE”或你的名字。",
+            "把镜子立在墙边或桌上。把纸举在头的一侧，字的一面朝向镜子，看镜子里面。镜子里的字看起来是反的。",
+            "仔细看镜子里的字，确认这样举着时，字只是左右互换，还是上下也颠倒了。上下是没有变的。"
+          ]
+        ],
+        [
+          "h2",
+          "发生了什么"
+        ],
+        [
+          "p",
+          "镜子按照<a href=\"/zh-Hans/learn/reflection/\">光的反射</a>定律把光反射回来。硬币 A 上的一点向四面八方发出光，其中一部分射到镜子上，每一束都按入射角等于反射角的规律反射，进入眼睛。眼睛和大脑总是把光沿来的方向反过来笔直地延伸去看，所以觉得反射出来的光都是从镜子后面的一点发出的。把反射光反向延长到镜子后面，它们确实相交于一点，这一点就是<strong>像</strong>的位置。"
+        ],
+        [
+          "p",
+          "这一点在镜子后面，到镜子的距离和硬币 A 到镜子的距离相等。这就是为什么在实验 1 里，硬币 B 与像重合的位置，到线的距离也是一样的。像的大小也相同，并且是正立的。镜子后面并没有光真的发出来，所以把纸放在那个位置，纸上也不会出现像。这样的像叫做<strong>虚像</strong>。"
+        ],
+        [
+          "p",
+          "字看起来是反的，是因为镜子把前后方向颠倒了。镜子只把垂直于镜面方向上的前后互换。朝向镜子的那一面，在镜子里看起来是朝向我们的一面。这就像把纸前后翻转过来看，字变成左右互换的样子（镜像文字），而且这样举着的纸，上下是不变的。英语国家的救护车前面反着写的“AMBULANCE”，是为了让前面的司机从后视镜里看时，字能被正确读出来。"
+        ],
+        [
+          "h3",
+          "常见的误会"
+        ],
+        [
+          "p",
+          "人们常说镜子把左右互换而不换上下，准确地说，镜子换的是垂直于镜面的前后。举起右手时，镜子里的像举起的是和我们同一侧的手。只是镜中的像看起来像一个面对我们站着的人，所以我们会觉得他举的是左手，而不是右手。因此才会说左右换了。"
+        ],
+        [
+          "h2",
+          "生活中的例子"
+        ],
+        [
+          "ul",
+          [
+            "<strong>洗手间和服装店的镜子</strong>：要看到全身，镜子有身高的一半长就够了。离镜子近一点或远一点，看到的范围都一样。",
+            "<strong>救护车前面的字</strong>：左右反着写，让前面的车从后视镜里看时能正确读出来（英语国家的 AMBULANCE 等）。",
+            "<strong>汽车后视镜</strong>：后面来的车的光被镜子反射，进入眼睛。",
+            "<strong>潜望镜</strong>：用两块镜子把光折两次，看到障碍物的另一边。"
+          ]
+        ],
+        [
+          "h2",
+          "游戏里的样子"
+        ],
+        [
+          "p",
+          "A Driven 开发的光线解谜游戏 PRISM 第 1 章“反射”里有镜子。镜子斜着放在一个格子里，点一下就会在“/”和“\\”两种形状之间切换。光只朝上、下、左、右前进，所以总是以 45 度射到镜子上，并转过 90 度。游戏只画出光走过的路线，不会出现镜子里的像，也不会出现镜子后面的样子。"
+        ],
+        [
+          "p",
+          "游戏里镜子怎样使光转弯，可以在<a href=\"/zh-Hans/learn/reflection/\">光的反射</a>页面看到；像为什么会形成，在本页的“发生了什么”里。在<a href=\"/zh-Hans/daily/\">每日谜题</a>里，你可以亲手转动镜子试一试。"
+        ]
+      ],
+      "check": [
+        {
+          "q": "物体在平面镜前 6 cm 处，它的像看起来在哪里？",
+          "a": "看起来在镜子后面 6 cm 处。像到镜子的距离和物体到镜子的距离相等，大小也相同。"
+        },
+        {
+          "q": "平面镜成的像为什么叫虚像？",
+          "a": "因为像看起来所在的镜子后面那一点，并没有光真的发出来，它只是反射光反向延长后相交的点。所以把纸或光屏放在那个位置，也接不到像。"
+        },
+        {
+          "q": "救护车前面的字为什么写成左右相反的？",
+          "a": "前面车里的司机从后视镜里看时，镜子会再颠倒一次，这样字就能被正确读出来。"
+        },
+        {
+          "q": "要照到全身，镜子至少要多长？",
+          "a": "有身高的一半长就够了。但镜子的上端要在眼睛和头顶的中点或更高处，下端要在眼睛和脚尖的中点或更低处。"
+        }
+      ],
+      "differs": [
+        "游戏里不会出现镜子里的像。游戏只画出光走过的路线，不画镜子后面看起来有的样子。",
+        "游戏里的镜子斜放在一个格子里，光只朝四个方向前进，所以总是转过 90 度。平面镜则不论光从什么角度射来，都按入射角等于反射角反射。",
+        "游戏里的镜子正反两面都能反射光。家里用的镜子是在玻璃背面镀了金属，只有一面能成像。",
+        "本页只讲平面镜，没有讲凹面镜和凸面镜成的像，也没有讲求像大小的计算。"
+      ]
+    },
+
+    "es": {
+      "title": "La imagen en un espejo plano",
+      "seoTitle": "Imagen en un espejo plano: dónde está el reflejo y por qué se ve la escritura al revés | PRISM",
+      "subtitle": "Experimento con una lámina de vidrio transparente y con letras · concepto de ciencias",
+      "desc": "¿Dónde parece estar tu reflejo en un espejo plano? Con una lámina de vidrio transparente y dos monedas puedes medir dónde está la imagen, y descubrir por qué la escritura se ve invertida en el espejo y por qué en las ambulancias hay letras al revés. Explicado de forma sencilla.",
+      "definition": "La imagen en un espejo plano parece estar detrás del espejo, a la misma distancia a la que el objeto está delante, y tiene el mismo tamaño que el objeto y está derecha. Se forma porque la luz reflejada en el espejo llega a tus ojos como si viniera de un único punto situado detrás del espejo.",
+      "level": "Desde secundaria (los últimos cursos de primaria también pueden probarlo)",
+      "minutes": "25 minutos",
+      "materials": "Una lámina de vidrio o de acrílico transparente (el cristal de un marco pequeño o una lámina de acrílico transparente, con los bordes cubiertos con cinta adhesiva), dos monedas iguales, una regla, una hoja de papel, un lápiz, un espejo de mano, una hoja con letras grandes y una persona adulta (el vidrio lo maneja la persona adulta).",
+      "curriculum": "El currículo de Corea del Sur, en la ciencia de secundaria («Luz y ondas»), enseña la ley de la reflexión y la usa para explicar por qué un espejo plano forma una imagen ([9과10-02]). Esto describe el currículo coreano; en tu país puede variar.",
+      "body": [
+        [
+          "h2",
+          "Un pequeño experimento"
+        ],
+        [
+          "p",
+          "Una lámina de vidrio transparente refleja lo que tiene delante como un espejo, y además permite ver lo que hay al otro lado. Eso te permite medir dónde parece estar la imagen."
+        ],
+        [
+          "h3",
+          "1. Medir dónde está la imagen de la moneda"
+        ],
+        [
+          "ol",
+          [
+            "Con la regla, traza una línea recta por el centro de la hoja y coloca la lámina de pie, bien vertical, sobre la línea. Una persona adulta la sujeta para que no se caiga, o la apoyas con clips o plastilina. Usa una lámina con los bordes cubiertos con cinta.",
+            "Pon la moneda A delante de la lámina, en un lado de la línea, y mide la distancia de la línea a la moneda. Por ejemplo, 6 cm.",
+            "Ilumina bien el lado de la moneda A y deja en penumbra la zona detrás de la lámina. Mira la moneda A desde delante. Verás la imagen de la moneda en el vidrio, y parece estar detrás del vidrio.",
+            "Pon la moneda B, igual que la A, detrás de la lámina. Mira a través del vidrio y busca el lugar en el que la moneda B coincide con la imagen de la moneda A. Si mueves un poco la cabeza a izquierda y derecha y las dos monedas siguen coincidiendo, ese es el sitio correcto.",
+            "Mide la distancia de la línea a la moneda B. Te saldrá muy cerca de 6 cm."
+          ]
+        ],
+        [
+          "note",
+          "<strong>Seguridad</strong>: el vidrio puede romperse y sus bordes pueden cortar. Lo maneja una persona adulta y se usa una lámina con los bordes cubiertos con cinta. Una lámina de acrílico es más segura. No toques el vidrio roto: avisa a una persona adulta."
+        ],
+        [
+          "h3",
+          "2. ¿Por qué se ve la escritura al revés?"
+        ],
+        [
+          "ol",
+          [
+            "Escribe con letras grandes «AMBULANCIA» o tu nombre en una hoja de papel. (Las ambulancias de los países de habla inglesa llevan «AMBULANCE»; en español se escribe «AMBULANCIA».)",
+            "Coloca un espejo de pie sobre una pared o una mesa. Sostén la hoja junto a tu cabeza, con la escritura mirando al espejo, y mira en el espejo. La escritura se ve invertida.",
+            "Fíjate bien en la escritura en el espejo. Comprueba si solo está cambiada de izquierda a derecha o si además está boca abajo. Sostenida de esta manera, arriba y abajo se quedan igual."
+          ]
+        ],
+        [
+          "h2",
+          "Qué ha pasado"
+        ],
+        [
+          "p",
+          "Un espejo devuelve la luz según la ley de la <a href=\"/es/learn/reflection/\">reflexión de la luz</a>. La luz sale en todas direcciones de un punto de la moneda A, y una parte llega al espejo y se refleja con el ángulo de reflexión igual al ángulo de incidencia, y entra en tus ojos. Tus ojos y tu cerebro siguen la luz hacia atrás en línea recta, en la dirección de la que llega, así que toda la luz reflejada parece venir de un único punto detrás del espejo. Si prolongas hacia atrás los rayos reflejados, detrás del espejo, de verdad se cruzan en un punto, y ese punto es donde aparece la <strong>imagen</strong>."
+        ],
+        [
+          "p",
+          "Ese punto está detrás del espejo a la misma distancia a la que la moneda A está delante. Por eso, en el experimento 1, la moneda B coincidía con la imagen a la misma distancia de la línea. La imagen también tiene el mismo tamaño y está derecha. De detrás del espejo no sale luz de verdad, así que si pusieras una hoja de papel en ese punto, no se formaría ninguna imagen en ella. Una imagen así se llama <strong>imagen virtual</strong>."
+        ],
+        [
+          "p",
+          "La escritura se ve invertida porque un espejo invierte la dirección que apunta hacia el espejo y desde el espejo. El lado que mira al espejo aparece en el espejo como un lado que te mira a ti, como si hubieras dado la vuelta al papel, y por eso la escritura se ve cambiada de izquierda a derecha. Sostenido así, el papel conserva el arriba y el abajo. En los países de habla inglesa, el «AMBULANCE» escrito al revés en la parte delantera de una ambulancia está así para que el conductor que va delante lo lea bien en el retrovisor."
+        ],
+        [
+          "h3",
+          "Una confusión frecuente"
+        ],
+        [
+          "p",
+          "Se suele decir que un espejo cambia la izquierda por la derecha pero no lo de arriba por lo de abajo. Con más exactitud, cambia delante por detrás, en la dirección perpendicular al espejo. Si levantas la mano derecha, la imagen levanta la mano del mismo lado que la tuya. Pero la imagen parece una persona que está de frente a ti, y la interpretamos como su mano izquierda, no su derecha. Por eso decimos que izquierda y derecha están cambiadas."
+        ],
+        [
+          "h2",
+          "Dónde se ve"
+        ],
+        [
+          "ul",
+          [
+            "<strong>Espejos del baño y de las tiendas de ropa</strong>: para verte de cuerpo entero basta un espejo de la mitad de tu altura. Acercarte o alejarte no cambia lo que puedes ver.",
+            "<strong>Letras en las ambulancias</strong>: escritas al revés para que se lean bien en el retrovisor del coche de delante.",
+            "<strong>Retrovisores de los coches</strong>: la luz de los coches que vienen detrás se refleja en el espejo y entra en tus ojos.",
+            "<strong>Periscopios</strong>: dos espejos desvían la luz dos veces para que puedas ver por encima de un obstáculo."
+          ]
+        ],
+        [
+          "h2",
+          "Una escena del juego"
+        ],
+        [
+          "p",
+          "PRISM, el puzle de luz de A Driven, tiene espejos en el capítulo 1, «Reflexión». Cada espejo está en diagonal dentro de una casilla, y al tocarlo cambia entre la forma «/» y la forma «\\». Los rayos solo avanzan hacia arriba, abajo, izquierda o derecha, así que siempre llegan a un espejo con un ángulo de 45 grados y giran un ángulo recto. El juego dibuja solo el camino de la luz. Nunca muestra una imagen dentro de un espejo ni nada que parezca estar detrás de él."
+        ],
+        [
+          "p",
+          "Cómo giran los espejos los rayos en el juego está en la página sobre <a href=\"/es/learn/reflection/\">la reflexión de la luz</a>, por qué se forma una imagen está en «Qué ha pasado» de esta página, y puedes girar los espejos tú mismo en el <a href=\"/es/daily/\">puzle de luz del día</a>."
+        ]
+      ],
+      "check": [
+        {
+          "q": "Un objeto está a 6 cm delante de un espejo plano. ¿Dónde parece estar su imagen?",
+          "a": "A unos 6 cm detrás del espejo. La imagen está detrás del espejo a la misma distancia a la que el objeto está delante, y tiene el mismo tamaño."
+        },
+        {
+          "q": "¿Por qué se llama virtual a la imagen de un espejo plano?",
+          "a": "Porque del punto situado detrás del espejo, donde parece estar la imagen, no sale luz de verdad. Es solo el punto donde se cruzan los rayos reflejados al prolongarlos hacia atrás. Por eso, si pones un papel o una pantalla allí, no aparece ninguna imagen."
+        },
+        {
+          "q": "¿Por qué está escrita al revés la palabra de la parte delantera de una ambulancia?",
+          "a": "Porque un espejo invierte delante y detrás, y en el retrovisor del coche de delante la escritura se lee en el sentido correcto."
+        },
+        {
+          "q": "¿Qué longitud debe tener un espejo para mostrar todo tu cuerpo?",
+          "a": "Basta con la mitad de tu altura, siempre que su borde superior esté a la altura del punto medio entre tus ojos y la parte alta de tu cabeza, o por encima, y su borde inferior a la altura del punto medio entre tus ojos y tus pies, o por debajo."
+        }
+      ],
+      "differs": [
+        "El juego nunca muestra una imagen dentro de un espejo. Dibuja solo el camino de la luz, no lo que parece estar detrás del espejo.",
+        "Los espejos del juego están en diagonal dentro de una casilla y los rayos solo avanzan en cuatro direcciones, así que siempre giran exactamente 90 grados. Un espejo plano refleja la luz que llega con cualquier ángulo, con el ángulo de reflexión igual al ángulo de incidencia.",
+        "Los espejos del juego reflejan la luz por las dos caras. Un espejo de casa es un vidrio con una capa de metal por detrás, así que solo una cara funciona como espejo.",
+        "Esta página trata solo de los espejos planos. No trata las imágenes en espejos cóncavos o convexos ni el cálculo del tamaño de la imagen."
+      ]
+    },
+
+    "fr": {
+      "title": "L’image dans un miroir plan",
+      "seoTitle": "Image dans un miroir plan : où est le reflet et pourquoi l’écriture paraît inversée | PRISM",
+      "subtitle": "Expérience avec une vitre transparente et des lettres · notion de sciences",
+      "desc": "Où semble se trouver votre reflet dans un miroir plan ? Avec une vitre transparente et deux pièces de monnaie, mesurez la position de l’image, puis découvrez pourquoi l’écriture paraît inversée dans un miroir et pourquoi les ambulances portent des lettres à l’envers. Expliqué simplement.",
+      "definition": "L’image dans un miroir plan semble se trouver derrière le miroir, à la même distance que celle de l’objet devant le miroir ; elle a la même taille que l’objet et elle est droite. Elle se forme parce que la lumière réfléchie par le miroir arrive dans l’œil comme si elle venait d’un seul point situé derrière le miroir.",
+      "level": "À partir du collège (la fin de l’école primaire peut essayer)",
+      "minutes": "25 minutes",
+      "materials": "Une plaque de verre ou d’acrylique transparent (la vitre d’un petit cadre ou une plaque d’acrylique transparente, dont les bords sont recouverts de ruban adhésif), deux pièces de monnaie identiques, une règle, une feuille de papier, un crayon, un miroir à main, une feuille avec de grandes lettres et un adulte (c’est l’adulte qui manipule le verre).",
+      "curriculum": "Le programme de sciences du collège en Corée du Sud (« Lumière et ondes ») enseigne la loi de la réflexion et l’utilise pour expliquer pourquoi un miroir plan forme une image ([9과10-02]). Cela décrit le programme coréen ; dans votre pays, cela peut varier.",
+      "body": [
+        [
+          "h2",
+          "Une petite expérience"
+        ],
+        [
+          "p",
+          "Une vitre transparente reflète ce qui est devant elle comme un miroir, et on peut aussi voir à travers elle ce qui se trouve de l’autre côté. Cela permet de mesurer où l’image semble se trouver."
+        ],
+        [
+          "h3",
+          "1. Mesurer où est l’image de la pièce"
+        ],
+        [
+          "ol",
+          [
+            "Avec la règle, tracez une ligne droite au milieu de la feuille et dressez la vitre bien droite sur cette ligne. Un adulte la tient pour qu’elle ne tombe pas, ou vous la calez avec des trombones ou de la pâte à modeler. Utilisez une vitre dont les bords sont recouverts de ruban adhésif.",
+            "Posez la pièce A devant la vitre, d’un côté de la ligne, et mesurez la distance entre la ligne et la pièce. Par exemple, 6 cm.",
+            "Éclairez bien le côté de la pièce A et laissez la zone derrière la vitre dans la pénombre. Regardez la pièce A de face. Vous voyez l’image de la pièce dans le verre, et elle semble se trouver derrière le verre.",
+            "Posez la pièce B, identique à la pièce A, derrière la vitre. Regardez à travers le verre et cherchez l’endroit où la pièce B coïncide avec l’image de la pièce A. Si vous bougez un peu la tête à gauche et à droite et que les deux pièces restent alignées, c’est le bon endroit.",
+            "Mesurez la distance entre la ligne et la pièce B. Vous trouvez une valeur très proche de 6 cm."
+          ]
+        ],
+        [
+          "note",
+          "<strong>Sécurité</strong> : le verre peut se casser et ses bords peuvent être coupants. Un adulte le manipule, et on utilise une vitre dont les bords sont recouverts de ruban adhésif. Une plaque d’acrylique est plus sûre. Ne touchez pas le verre cassé : prévenez un adulte."
+        ],
+        [
+          "h3",
+          "2. Pourquoi l’écriture paraît-elle inversée ?"
+        ],
+        [
+          "ol",
+          [
+            "Écrivez « AMBULANCE » ou votre prénom en grandes lettres sur une feuille de papier.",
+            "Dressez un miroir contre un mur ou sur une table. Tenez la feuille à côté de votre tête, l’écriture tournée vers le miroir, et regardez dans le miroir. L’écriture paraît inversée.",
+            "Observez bien l’écriture dans le miroir. Vérifiez si elle est seulement échangée de gauche à droite ou si elle est aussi à l’envers de haut en bas. Tenue ainsi, la feuille garde le haut et le bas."
+          ]
+        ],
+        [
+          "h2",
+          "Ce qui s’est passé"
+        ],
+        [
+          "p",
+          "Un miroir renvoie la lumière selon la loi de la <a href=\"/fr/learn/reflection/\">réflexion de la lumière</a>. La lumière part dans toutes les directions d’un point de la pièce A ; une partie atteint le miroir et se réfléchit avec un angle de réflexion égal à l’angle d’incidence, puis entre dans votre œil. Votre œil et votre cerveau prolongent la lumière en ligne droite vers l’arrière, dans la direction d’où elle arrive, si bien que toute la lumière réfléchie semble venir d’un seul point derrière le miroir. Si vous prolongez les rayons réfléchis vers l’arrière, derrière le miroir, ils se croisent vraiment en un point, et c’est là qu’apparaît l’<strong>image</strong>."
+        ],
+        [
+          "p",
+          "Ce point est derrière le miroir à la même distance que celle de la pièce A devant le miroir. C’est pourquoi, dans l’expérience 1, la pièce B coïncidait avec l’image à la même distance de la ligne. L’image a aussi la même taille et elle est droite. Aucune lumière ne vient réellement de derrière le miroir : si vous teniez une feuille de papier à cet endroit, aucune image ne s’y formerait. Une telle image s’appelle une <strong>image virtuelle</strong>."
+        ],
+        [
+          "p",
+          "L’écriture paraît inversée parce qu’un miroir inverse la direction qui va vers le miroir et en vient. Le côté tourné vers le miroir apparaît dans le miroir comme un côté tourné vers vous, comme si on avait retourné la feuille, et l’écriture paraît donc échangée de gauche à droite. Tenue ainsi, la feuille garde le haut et le bas. Dans les pays anglophones, le mot « AMBULANCE » écrit à l’envers sur l’avant d’une ambulance l’est pour que le conducteur qui la précède puisse le lire à l’endroit dans son rétroviseur."
+        ],
+        [
+          "h3",
+          "Une confusion fréquente"
+        ],
+        [
+          "p",
+          "On dit souvent qu’un miroir échange la gauche et la droite mais pas le haut et le bas. Plus exactement, il échange l’avant et l’arrière, selon la direction perpendiculaire au miroir. Si vous levez la main droite, l’image lève la main du même côté que la vôtre. Mais l’image ressemble à une personne qui vous fait face, et nous y voyons sa main gauche, pas sa main droite. C’est pourquoi on dit que la gauche et la droite sont échangées."
+        ],
+        [
+          "h2",
+          "Où le voit-on ?"
+        ],
+        [
+          "ul",
+          [
+            "<strong>Miroirs de salle de bains et de magasins de vêtements</strong> : pour vous voir en entier, un miroir de la moitié de votre taille suffit. Vous approcher ou vous éloigner ne change pas ce que vous pouvez voir.",
+            "<strong>Lettres sur les ambulances</strong> : écrites à l’envers pour se lire à l’endroit dans le rétroviseur de la voiture qui précède.",
+            "<strong>Rétroviseurs de voiture</strong> : la lumière des voitures qui arrivent derrière se réfléchit sur le miroir et entre dans vos yeux.",
+            "<strong>Périscopes</strong> : deux miroirs dévient la lumière deux fois pour que vous puissiez voir par-dessus un obstacle."
+          ]
+        ],
+        [
+          "h2",
+          "Une scène du jeu"
+        ],
+        [
+          "p",
+          "PRISM, le puzzle de lumière d’A Driven, a des miroirs dans le chapitre 1, « Réflexion ». Chaque miroir est placé en diagonale dans une case, et un appui le fait passer de la forme « / » à la forme « \\ ». Les faisceaux avancent seulement vers le haut, le bas, la gauche ou la droite : ils arrivent donc toujours sur un miroir avec un angle de 45 degrés et tournent d’un angle droit. Le jeu dessine seulement le chemin de la lumière. Il ne montre jamais d’image dans un miroir ni rien qui semble se trouver derrière."
+        ],
+        [
+          "p",
+          "La façon dont les miroirs font tourner les faisceaux dans le jeu est expliquée sur la page <a href=\"/fr/learn/reflection/\">la réflexion de la lumière</a>, pourquoi une image se forme est expliqué dans « Ce qui s’est passé » sur cette page, et vous pouvez faire tourner les miroirs vous-même dans le <a href=\"/fr/daily/\">puzzle de lumière du jour</a>."
+        ]
+      ],
+      "check": [
+        {
+          "q": "Un objet est à 6 cm devant un miroir plan. Où semble se trouver son image ?",
+          "a": "À environ 6 cm derrière le miroir. L’image est derrière le miroir à la même distance que celle de l’objet devant le miroir, et elle a la même taille."
+        },
+        {
+          "q": "Pourquoi dit-on que l’image dans un miroir plan est virtuelle ?",
+          "a": "Parce qu’aucune lumière ne vient réellement du point situé derrière le miroir où l’image semble se trouver. C’est seulement le point où les rayons réfléchis se croisent quand on les prolonge vers l’arrière. Si on place une feuille ou un écran à cet endroit, aucune image n’apparaît."
+        },
+        {
+          "q": "Pourquoi le mot écrit sur l’avant d’une ambulance est-il écrit à l’envers ?",
+          "a": "Parce qu’un miroir inverse l’avant et l’arrière : dans le rétroviseur de la voiture qui précède, l’écriture se lit dans le bon sens."
+        },
+        {
+          "q": "Quelle longueur doit avoir un miroir pour montrer tout votre corps ?",
+          "a": "La moitié de votre taille suffit, à condition que son bord supérieur soit au niveau du point milieu entre vos yeux et le haut de votre tête, ou plus haut, et son bord inférieur au niveau du point milieu entre vos yeux et vos pieds, ou plus bas."
+        }
+      ],
+      "differs": [
+        "Le jeu ne montre jamais d’image dans un miroir. Il dessine seulement le chemin de la lumière, pas ce qui semble se trouver derrière le miroir.",
+        "Les miroirs du jeu sont en diagonale dans une case et les faisceaux n’avancent que dans quatre directions, si bien qu’ils tournent toujours d’exactement 90 degrés. Un miroir plan réfléchit la lumière arrivant sous n’importe quel angle, avec un angle de réflexion égal à l’angle d’incidence.",
+        "Les miroirs du jeu réfléchissent la lumière des deux côtés. Un miroir domestique est une vitre avec une couche de métal derrière, si bien qu’un seul côté fait office de miroir.",
+        "Cette page ne traite que des miroirs plans. Elle ne traite pas les images dans les miroirs concaves ou convexes, ni le calcul de la taille de l’image."
+      ]
+    },
+
+    "id": {
+      "title": "Bayangan pada cermin datar",
+      "seoTitle": "Bayangan pada cermin datar: di mana letak bayangan dan mengapa tulisan terbalik | PRISM",
+      "subtitle": "Percobaan kaca bening dan tulisan · konsep pelajaran sains",
+      "desc": "Di mana bayangan kita tampak berada pada cermin datar? Dengan sekeping kaca bening dan dua koin, kita mengukur letak bayangan, lalu mencari tahu mengapa tulisan tampak terbalik di cermin dan mengapa huruf di depan ambulans ditulis terbalik. Dijelaskan dengan mudah.",
+      "definition": "Bayangan pada cermin datar tampak berada di belakang cermin dengan jarak yang sama seperti jarak benda di depan cermin. Ukurannya sama dengan bendanya dan tegak. Bayangan ini terbentuk karena cahaya yang dipantulkan cermin masuk ke mata seolah-olah datang dari satu titik di belakang cermin.",
+      "level": "SMP ke atas (siswa SD kelas atas juga bisa mencoba)",
+      "minutes": "25 menit",
+      "materials": "Sekeping kaca bening atau akrilik bening (kaca dari bingkai foto kecil atau lembaran akrilik bening, tepinya dibungkus selotip), dua koin yang sama, penggaris, selembar kertas, pensil, cermin tangan, selembar kertas bertulisan besar, dan 1 orang dewasa (kaca ditangani oleh orang dewasa).",
+      "curriculum": "Dalam kurikulum sains SMP di Korea (“Cahaya dan gelombang”), siswa mempelajari hukum pemantulan dan memakainya untuk menjelaskan mengapa cermin datar membentuk bayangan ([9과10-02]).",
+      "body": [
+        [
+          "h2",
+          "Percobaan kecil"
+        ],
+        [
+          "p",
+          "Kaca bening memantulkan benda di depannya seperti cermin, tetapi kita juga bisa melihat tembus ke sisi belakangnya. Dengan sifat ini, kita bisa mengukur sendiri di mana bayangan tampak berada."
+        ],
+        [
+          "h3",
+          "1. Mengukur letak bayangan koin"
+        ],
+        [
+          "ol",
+          [
+            "Buat satu garis lurus di tengah kertas dengan penggaris, lalu berdirikan kaca tegak lurus di atas garis itu. Orang dewasa memegangi kaca agar tidak roboh, atau mengganjalnya dengan klip atau plastisin. Pakai kaca yang tepinya sudah dibungkus selotip.",
+            "Letakkan koin A di depan kaca, di satu sisi garis, lalu ukur jarak dari garis ke koin. Misalnya 6 cm.",
+            "Buat sisi koin A terang dan area di belakang kaca agak gelap. Lihat koin A dari depan. Di dalam kaca tampak bayangan koin, dan bayangan itu terlihat berada di belakang kaca.",
+            "Letakkan koin B yang sama di belakang kaca. Lihat melalui kaca dan cari posisi saat koin B tampak berimpit dengan bayangan koin A. Jika kepalamu digeser sedikit ke kiri dan kanan dan kedua koin tetap tampak berimpit, posisi itu sudah tepat.",
+            "Ukur jarak dari garis ke koin B. Hasilnya sangat dekat dengan 6 cm."
+          ]
+        ],
+        [
+          "note",
+          "<strong>Keselamatan</strong>: kaca bisa pecah dan tepinya bisa tajam. Orang dewasa yang menanganinya, dan pakailah kaca yang tepinya sudah dibungkus selotip. Lembaran akrilik lebih aman. Jangan sentuh pecahan kaca; beri tahu orang dewasa."
+        ],
+        [
+          "h3",
+          "2. Mengapa tulisan tampak terbalik?"
+        ],
+        [
+          "ol",
+          [
+            "Tulis “AMBULANS” atau namamu dengan huruf besar di selembar kertas.",
+            "Tegakkan cermin di dinding atau di atas meja. Pegang kertas di samping kepalamu dengan sisi tulisan menghadap cermin, lalu lihat ke cermin. Tulisan tampak terbalik.",
+            "Perhatikan tulisan di cermin dengan saksama. Periksa apakah tulisan hanya bertukar kiri dan kanan, atau juga terbalik atas bawah. Dengan cara memegang seperti ini, atas dan bawah tetap sama."
+          ]
+        ],
+        [
+          "h2",
+          "Apa yang terjadi?"
+        ],
+        [
+          "p",
+          "Cermin memantulkan cahaya menurut hukum <a href=\"/id/learn/reflection/\">pemantulan cahaya</a>. Dari satu titik pada koin A, cahaya menyebar ke segala arah. Sebagian mengenai cermin dan dipantulkan dengan sudut pantul yang sama dengan sudut datang, lalu masuk ke mata. Mata dan otak kita menelusuri cahaya secara lurus ke arah asalnya, sehingga semua cahaya pantul itu terasa datang dari satu titik di belakang cermin. Jika sinar pantul diperpanjang ke belakang cermin, sinar-sinar itu memang bertemu di satu titik, dan titik itulah letak <strong>bayangan</strong>."
+        ],
+        [
+          "p",
+          "Titik ini berada di belakang cermin, sejauh koin A berada di depan cermin. Itulah sebabnya pada percobaan 1, koin B yang berimpit dengan bayangan berada pada jarak yang sama dari garis. Bayangan juga berukuran sama dan tegak. Tidak ada cahaya yang benar-benar keluar dari balik cermin, jadi jika kertas diletakkan di titik itu, bayangan tidak terbentuk di kertas. Bayangan seperti ini disebut <strong>bayangan maya</strong>."
+        ],
+        [
+          "p",
+          "Tulisan tampak terbalik karena cermin membalik arah depan dan belakang, yaitu arah yang tegak lurus terhadap cermin. Sisi kertas yang menghadap cermin tampak di cermin sebagai sisi yang menghadap kita, seperti kertas yang dibalik, sehingga tulisan tampak bertukar kiri dan kanan (tulisan cermin). Dengan cara memegang seperti ini, atas dan bawah tetap sama. Di negara berbahasa Inggris, tulisan “AMBULANCE” di bagian depan ambulans ditulis terbalik kiri dan kanan agar bisa dibaca dengan benar lewat kaca spion kendaraan di depannya."
+        ],
+        [
+          "h3",
+          "Salah kaprah yang umum"
+        ],
+        [
+          "p",
+          "Orang sering mengatakan cermin menukar kiri dan kanan tetapi tidak menukar atas dan bawah. Lebih tepatnya, cermin menukar depan dan belakang, sepanjang garis yang tegak lurus terhadap cermin. Jika kamu mengangkat tangan kananmu, bayangan mengangkat tangan di sisi yang sama dengan sisimu. Hanya saja bayangan tampak seperti orang yang berdiri menghadap kita, dan kita menganggapnya mengangkat tangan kiri, bukan tangan kanannya. Karena itu kita bilang kiri dan kanan tertukar."
+        ],
+        [
+          "h2",
+          "Di mana kita melihatnya?"
+        ],
+        [
+          "ul",
+          [
+            "<strong>Cermin kamar mandi dan toko pakaian</strong>: untuk melihat seluruh tubuh, cermin setinggi setengah tinggi badan sudah cukup. Berdiri lebih dekat atau lebih jauh tidak mengubah bagian yang bisa kita lihat.",
+            "<strong>Tulisan di depan ambulans</strong>: ditulis terbalik agar terbaca benar di kaca spion kendaraan di depannya.",
+            "<strong>Kaca spion mobil</strong>: cahaya dari kendaraan di belakang dipantulkan oleh cermin dan masuk ke mata kita.",
+            "<strong>Periskop</strong>: dua cermin membelokkan cahaya dua kali sehingga kita bisa melihat ke balik penghalang."
+          ]
+        ],
+        [
+          "h2",
+          "Adegan dalam game"
+        ],
+        [
+          "p",
+          "PRISM, puzzle cahaya dari A Driven, memiliki cermin di bab 1, “Reflect” (memantulkan). Setiap cermin diletakkan diagonal di dalam satu petak, dan jika diketuk, bentuknya berganti antara “/” dan “\\”. Cahaya hanya bergerak ke atas, bawah, kiri, atau kanan, sehingga selalu mengenai cermin dengan sudut 45 derajat dan berbelok 90 derajat. Game hanya menggambar jalur cahaya. Game tidak pernah menampilkan bayangan di dalam cermin atau sesuatu yang tampak berada di belakangnya."
+        ],
+        [
+          "p",
+          "Bagaimana cermin membelokkan cahaya dalam game ada di halaman <a href=\"/id/learn/reflection/\">pemantulan cahaya</a>, mengapa bayangan terbentuk ada di bagian “Apa yang terjadi?” pada halaman ini, dan kamu bisa memutar cermin sendiri di <a href=\"/id/daily/\">puzzle cahaya hari ini</a>."
+        ]
+      ],
+      "check": [
+        {
+          "q": "Sebuah benda berada 6 cm di depan cermin datar. Di mana bayangannya tampak berada?",
+          "a": "Sekitar 6 cm di belakang cermin. Bayangan berada di belakang cermin sejauh benda berada di depannya, dan ukurannya sama."
+        },
+        {
+          "q": "Mengapa bayangan pada cermin datar disebut bayangan maya?",
+          "a": "Karena tidak ada cahaya yang benar-benar keluar dari titik di belakang cermin tempat bayangan itu tampak berada. Titik itu hanyalah tempat bertemunya sinar pantul jika diperpanjang ke belakang. Jadi kertas atau layar yang diletakkan di sana tidak menampilkan bayangan."
+        },
+        {
+          "q": "Mengapa tulisan di depan ambulans ditulis terbalik?",
+          "a": "Cermin membalik depan dan belakang, jadi di kaca spion kendaraan di depannya, tulisan itu terbaca dengan benar."
+        },
+        {
+          "q": "Berapa panjang cermin yang diperlukan agar seluruh tubuh terlihat?",
+          "a": "Setengah tinggi badan sudah cukup, asalkan tepi atas cermin berada di titik tengah antara mata dan puncak kepala atau lebih tinggi, dan tepi bawahnya berada di titik tengah antara mata dan ujung kaki atau lebih rendah."
+        }
+      ],
+      "differs": [
+        "Dalam game tidak ada bayangan di dalam cermin. Game hanya menggambar jalur cahaya, bukan sesuatu yang tampak berada di balik cermin.",
+        "Cermin dalam game diletakkan diagonal di satu petak dan cahaya hanya bergerak ke empat arah, jadi cahaya selalu berbelok tepat 90 derajat. Cermin datar memantulkan cahaya dari sudut mana pun dengan sudut pantul yang sama dengan sudut datang.",
+        "Cermin dalam game memantulkan cahaya dari kedua sisi. Cermin di rumah adalah kaca dengan lapisan logam di belakangnya, sehingga hanya satu sisi yang berfungsi sebagai cermin.",
+        "Halaman ini hanya membahas cermin datar. Bayangan pada cermin cekung atau cermin cembung dan perhitungan ukuran bayangan tidak dibahas."
+      ]
+    },
+
+    "de": {
+      "title": "Bilder im ebenen Spiegel",
+      "seoTitle": "Bild im ebenen Spiegel: Wo ist das Spiegelbild und warum steht Schrift verkehrt? | PRISM",
+      "subtitle": "Versuch mit einer Glasscheibe und Schrift · Schulstoff Naturwissenschaften",
+      "desc": "Wo scheint dein Spiegelbild in einem ebenen Spiegel zu sein? Mit einer klaren Glasscheibe und zwei Münzen misst du, wo das Bild liegt, und erfährst, warum Schrift im Spiegel verkehrt aussieht und warum auf Rettungswagen Schrift spiegelverkehrt steht. Einfach erklärt.",
+      "definition": "Das Bild in einem ebenen Spiegel scheint so weit hinter dem Spiegel zu liegen, wie der Gegenstand davor steht. Es ist genauso groß wie der Gegenstand und aufrecht. Es entsteht, weil das vom Spiegel zurückgeworfene Licht ins Auge fällt, als käme es aus einem einzigen Punkt hinter dem Spiegel.",
+      "level": "Ab Sekundarstufe I (ältere Grundschulkinder können es auch probieren)",
+      "minutes": "25 Minuten",
+      "materials": "Eine klare Glasscheibe oder Acrylglasscheibe (das Glas aus einem kleinen Bilderrahmen oder eine klare Acrylplatte, die Kanten mit Klebeband umwickelt), zwei gleiche Münzen, ein Lineal, ein Blatt Papier, ein Bleistift, ein Handspiegel, ein Blatt mit großer Schrift und ein Erwachsener (der Erwachsene übernimmt die Glasscheibe).",
+      "curriculum": "Im naturwissenschaftlichen Lehrplan der koreanischen Sekundarstufe I (Mittelstufe) („Licht und Wellen“) wird das Reflexionsgesetz behandelt und damit erklärt, warum ein ebener Spiegel ein Bild erzeugt ([9과10-02]). Das ist ein koreanischer Lehrplanbezug; wie das Thema in deinem Land geregelt ist, kann abweichen.",
+      "body": [
+        [
+          "h2",
+          "Ein kleiner Versuch"
+        ],
+        [
+          "p",
+          "Eine klare Glasscheibe spiegelt Dinge davor wie ein Spiegel, und du kannst gleichzeitig hindurch auf die andere Seite sehen. Damit kannst du selbst messen, wo das Bild zu liegen scheint."
+        ],
+        [
+          "h3",
+          "1. Messen, wo das Bild der Münze liegt"
+        ],
+        [
+          "ol",
+          [
+            "Zieh mit dem Lineal eine gerade Linie mitten über das Papier und stell die Scheibe senkrecht auf diese Linie. Ein Erwachsener hält sie fest oder stützt sie mit Klammern oder Knete, damit sie nicht umfällt. Nimm eine Scheibe, deren Kanten mit Klebeband umwickelt sind.",
+            "Leg Münze A vor die Scheibe, auf eine Seite der Linie, und miss den Abstand von der Linie bis zur Münze. Zum Beispiel 6 cm.",
+            "Mach die Seite mit Münze A hell und den Bereich hinter der Scheibe dunkler. Schau von vorn auf Münze A. Im Glas siehst du ein Bild der Münze, und es scheint hinter dem Glas zu liegen.",
+            "Leg die gleiche Münze B hinter die Scheibe. Schau durch das Glas und such die Stelle, an der Münze B mit dem Bild von Münze A zusammenfällt. Wenn du den Kopf ein wenig nach links und rechts bewegst und die beiden Münzen weiterhin zusammenfallen, ist es die richtige Stelle.",
+            "Miss den Abstand von der Linie bis zu Münze B. Er liegt sehr nahe bei 6 cm."
+          ]
+        ],
+        [
+          "note",
+          "<strong>Sicherheit</strong>: Glas kann zerbrechen und die Kanten können scharf sein. Ein Erwachsener übernimmt die Scheibe, und du nimmst eine Scheibe, deren Kanten mit Klebeband umwickelt sind. Eine Acrylplatte ist sicherer. Fass zerbrochenes Glas nicht an; sag einem Erwachsenen Bescheid."
+        ],
+        [
+          "h3",
+          "2. Warum sieht Schrift verkehrt aus?"
+        ],
+        [
+          "ol",
+          [
+            "Schreib „KRANKENWAGEN“ oder deinen Namen in großen Buchstaben auf ein Blatt Papier.",
+            "Stell einen Spiegel an eine Wand oder auf einen Tisch. Halte das Papier neben deinen Kopf, die Schrift zum Spiegel gewandt, und schau in den Spiegel. Die Schrift sieht verkehrt aus.",
+            "Sieh dir die Schrift im Spiegel genau an. Prüfe, ob sie nur links und rechts vertauscht ist oder auch auf dem Kopf steht. So gehalten, bleiben oben und unten gleich."
+          ]
+        ],
+        [
+          "h2",
+          "Was ist passiert?"
+        ],
+        [
+          "p",
+          "Ein Spiegel wirft Licht nach dem Gesetz der <a href=\"/de/learn/reflection/\">Reflexion des Lichts</a> zurück. Von einem Punkt auf Münze A geht Licht in alle Richtungen aus. Ein Teil trifft den Spiegel und wird so zurückgeworfen, dass Reflexionswinkel und Einfallswinkel gleich sind, und fällt dann ins Auge. Augen und Gehirn verfolgen das Licht geradlinig in die Richtung zurück, aus der es kommt, deshalb scheint das ganze reflektierte Licht aus einem einzigen Punkt hinter dem Spiegel zu kommen. Verlängert man die reflektierten Strahlen hinter den Spiegel, treffen sie sich tatsächlich in einem Punkt, und dieser Punkt ist der Ort des <strong>Bildes</strong>."
+        ],
+        [
+          "p",
+          "Dieser Punkt liegt so weit hinter dem Spiegel, wie Münze A davor liegt. Deshalb lag im Versuch 1 Münze B, die mit dem Bild zusammenfiel, im gleichen Abstand von der Linie. Das Bild ist außerdem genauso groß und aufrecht. Hinter dem Spiegel kommt in Wirklichkeit kein Licht her. Hält man also ein Blatt Papier an diese Stelle, entsteht darauf kein Bild. Ein solches Bild heißt <strong>virtuelles Bild</strong>."
+        ],
+        [
+          "p",
+          "Die Schrift sieht verkehrt aus, weil ein Spiegel die Richtung vertauscht, die in den Spiegel hinein und aus ihm heraus zeigt, also vorn und hinten, senkrecht zum Spiegel. Die Seite, die zum Spiegel zeigt, erscheint im Spiegel als Seite, die zu dir zeigt, so als wäre das Papier umgedreht worden, und deshalb wirkt die Schrift links und rechts vertauscht (Spiegelschrift). So gehalten, bleiben oben und unten gleich. Auf englischsprachigen Rettungswagen steht „AMBULANCE“ vorn spiegelverkehrt: Die Schrift ist so geschrieben, dass der Fahrer davor sie im Rückspiegel richtig lesen kann."
+        ],
+        [
+          "h3",
+          "Ein verbreitetes Missverständnis"
+        ],
+        [
+          "p",
+          "Oft heißt es, ein Spiegel vertausche links und rechts, aber nicht oben und unten. Genauer gesagt vertauscht er vorn und hinten, entlang der Richtung senkrecht zum Spiegel. Wenn du die rechte Hand hebst, hebt das Spiegelbild die Hand auf derselben Seite wie du. Aber das Spiegelbild sieht aus wie eine Person, die dir gegenübersteht, und wir lesen es als deren linke Hand, nicht als deren rechte. Deshalb sagen wir, links und rechts seien vertauscht."
+        ],
+        [
+          "h2",
+          "Wo siehst du das?"
+        ],
+        [
+          "ul",
+          [
+            "<strong>Spiegel im Bad und im Bekleidungsgeschäft</strong>: Um den ganzen Körper zu sehen, reicht ein Spiegel von halber Körpergröße. Ob du näher oder weiter weg stehst, ändert nichts daran, was du siehst.",
+            "<strong>Schrift auf Rettungswagen</strong>: spiegelverkehrt geschrieben, damit sie im Rückspiegel des Autos davor richtig zu lesen ist.",
+            "<strong>Rückspiegel am Auto</strong>: Licht von den Fahrzeugen hinter dir wird am Spiegel zurückgeworfen und fällt in dein Auge.",
+            "<strong>Periskope</strong>: Zwei Spiegel lenken das Licht zweimal um, sodass man über ein Hindernis hinwegsehen kann."
+          ]
+        ],
+        [
+          "h2",
+          "Eine Szene aus dem Spiel"
+        ],
+        [
+          "p",
+          "Das Lichtpuzzle PRISM von A Driven hat in Kapitel 1, „Reflect“ (reflektieren), Spiegel. Jeder Spiegel liegt diagonal in einem Feld, und mit einem Tippen wechselt er zwischen der Form „/“ und der Form „\\“. Lichtstrahlen laufen nur nach oben, unten, links oder rechts, treffen den Spiegel also immer unter 45 Grad und werden um 90 Grad umgelenkt. Das Spiel zeichnet nur den Weg des Lichts. Es zeigt nie ein Bild im Spiegel oder etwas, das scheinbar dahinter liegt."
+        ],
+        [
+          "p",
+          "Wie die Spiegel im Spiel Lichtstrahlen umlenken, steht auf der Seite <a href=\"/de/learn/reflection/\">Reflexion des Lichts</a>, warum ein Bild entsteht, unter „Was ist passiert?“ auf dieser Seite, und im <a href=\"/de/daily/\">Lichtpuzzle des Tages</a> kannst du die Spiegel selbst drehen."
+        ]
+      ],
+      "check": [
+        {
+          "q": "Ein Gegenstand steht 6 cm vor einem ebenen Spiegel. Wo scheint sein Bild zu liegen?",
+          "a": "Etwa 6 cm hinter dem Spiegel. Das Bild liegt so weit hinter dem Spiegel, wie der Gegenstand davor steht, und ist genauso groß."
+        },
+        {
+          "q": "Warum nennt man das Bild im ebenen Spiegel ein virtuelles Bild?",
+          "a": "Weil von dem Punkt hinter dem Spiegel, an dem das Bild zu liegen scheint, in Wirklichkeit kein Licht ausgeht. Es ist nur der Punkt, an dem sich die reflektierten Strahlen treffen, wenn man sie nach hinten verlängert. Hält man dort Papier oder einen Schirm hin, zeigt sich kein Bild."
+        },
+        {
+          "q": "Warum steht die Schrift vorn auf einem Rettungswagen spiegelverkehrt?",
+          "a": "Ein Spiegel vertauscht vorn und hinten. Im Rückspiegel des Autos davor lässt sich die Schrift deshalb richtig lesen."
+        },
+        {
+          "q": "Wie lang muss ein Spiegel sein, damit man sich ganz sieht?",
+          "a": "Halbe Körpergröße reicht, solange seine Oberkante auf oder über der Mitte zwischen Augen und Scheitel liegt und seine Unterkante auf oder unter der Mitte zwischen Augen und Füßen."
+        }
+      ],
+      "differs": [
+        "Im Spiel gibt es kein Bild im Spiegel. Es zeichnet nur den Weg des Lichts, nicht das, was scheinbar hinter dem Spiegel liegt.",
+        "Spiegel im Spiel liegen diagonal in einem Feld, und Lichtstrahlen laufen nur in vier Richtungen, sie werden also immer genau um 90 Grad umgelenkt. Ein ebener Spiegel wirft Licht aus jedem Winkel so zurück, dass Reflexionswinkel und Einfallswinkel gleich sind.",
+        "Spiegel im Spiel werfen Licht von beiden Seiten zurück. Ein Spiegel zu Hause ist Glas mit einer Metallschicht auf der Rückseite, also spiegelt nur eine Seite.",
+        "Diese Seite behandelt nur ebene Spiegel. Bilder in Hohlspiegeln und Wölbspiegeln und die Berechnung der Bildgröße werden nicht behandelt."
+      ]
+    },
+
+    "pt-BR": {
+      "title": "Imagens em um espelho plano",
+      "seoTitle": "Imagem em espelho plano: onde está o reflexo e por que a escrita aparece invertida | PRISM",
+      "subtitle": "Experimento com uma placa de vidro transparente e escrita · conceito de ciências",
+      "desc": "Onde o seu reflexo parece estar em um espelho plano? Com uma placa de vidro transparente e duas moedas, meça onde fica a imagem e descubra por que a escrita aparece invertida no espelho e por que as ambulâncias têm letras ao contrário. Explicado de forma simples.",
+      "definition": "A imagem em um espelho plano parece estar atrás do espelho, à mesma distância que o objeto está na frente dele. Ela tem o mesmo tamanho do objeto e é direita. Ela se forma porque a luz refletida no espelho entra no olho como se viesse de um único ponto atrás do espelho.",
+      "level": "A partir dos anos finais do Ensino Fundamental (alunos mais velhos dos anos iniciais também podem tentar)",
+      "minutes": "25 minutos",
+      "materials": "Uma placa de vidro transparente ou de acrílico (o vidro de um porta-retrato pequeno ou uma placa de acrílico transparente, com as bordas envolvidas em fita adesiva), duas moedas iguais, uma régua, uma folha de papel, um lápis, um espelho de mão, uma folha com letras grandes e um adulto (o adulto manuseia o vidro).",
+      "curriculum": "No currículo de ciências do ensino fundamental da Coreia (“Luz e ondas”), estuda-se a lei da reflexão e usa-se essa lei para explicar por que um espelho plano forma uma imagem ([9과10-02]). Esta é uma referência ao currículo coreano; a forma como o tema aparece no seu currículo pode ser diferente.",
+      "body": [
+        [
+          "h2",
+          "Um pequeno experimento"
+        ],
+        [
+          "p",
+          "Uma placa de vidro transparente reflete o que está na frente dela como um espelho, e ao mesmo tempo deixa você ver o outro lado. Com isso, você mesmo pode medir onde a imagem parece estar."
+        ],
+        [
+          "h3",
+          "1. Medir onde está a imagem da moeda"
+        ],
+        [
+          "ol",
+          [
+            "Trace com a régua uma linha reta no meio da folha e coloque a placa em pé, na vertical, sobre essa linha. Um adulto a segura firme ou a apoia com clipes ou massinha para ela não cair. Use uma placa com as bordas envolvidas em fita adesiva.",
+            "Coloque a moeda A na frente da placa, de um lado da linha, e meça a distância da linha até a moeda. Por exemplo, 6 cm.",
+            "Deixe o lado da moeda A bem iluminado e a área atrás da placa mais escura. Olhe a moeda A de frente. Dentro do vidro aparece uma imagem da moeda, e ela parece estar atrás do vidro.",
+            "Coloque a moeda B, igual à primeira, atrás da placa. Olhe através do vidro e procure o ponto em que a moeda B coincide com a imagem da moeda A. Se você mexer um pouco a cabeça para a esquerda e para a direita e as duas moedas continuarem coincidindo, esse é o ponto certo.",
+            "Meça a distância da linha até a moeda B. O resultado fica muito perto de 6 cm."
+          ]
+        ],
+        [
+          "note",
+          "<strong>Segurança</strong>: o vidro pode quebrar e as bordas podem ser afiadas. Um adulto o manuseia, e você usa uma placa com as bordas envolvidas em fita adesiva. Uma placa de acrílico é mais segura. Não toque em vidro quebrado; avise um adulto."
+        ],
+        [
+          "h3",
+          "2. Por que a escrita parece invertida?"
+        ],
+        [
+          "ol",
+          [
+            "Escreva “AMBULÂNCIA” ou o seu nome com letras grandes numa folha de papel.",
+            "Apoie um espelho na parede ou sobre a mesa. Segure o papel ao lado da cabeça, com a escrita virada para o espelho, e olhe no espelho. A escrita parece invertida.",
+            "Observe com atenção a escrita no espelho. Verifique se ela só trocou de esquerda para direita ou se também ficou de cabeça para baixo. Segurando o papel assim, o em cima e o embaixo continuam iguais."
+          ]
+        ],
+        [
+          "h2",
+          "O que aconteceu?"
+        ],
+        [
+          "p",
+          "Um espelho devolve a luz de acordo com a lei da <a href=\"/pt-BR/learn/reflection/\">reflexão da luz</a>. De um ponto da moeda A, a luz sai em todas as direções. Uma parte atinge o espelho e é refletida com o ângulo de reflexão igual ao ângulo de incidência, e então entra no olho. Nossos olhos e nosso cérebro seguem a luz em linha reta de volta para a direção de onde ela chega, por isso toda a luz refletida parece vir de um único ponto atrás do espelho. Se você prolongar os raios refletidos para trás do espelho, eles realmente se encontram num ponto, e esse ponto é onde aparece a <strong>imagem</strong>."
+        ],
+        [
+          "p",
+          "Esse ponto está atrás do espelho, à mesma distância que a moeda A está na frente dele. É por isso que, no experimento 1, a moeda B que coincidiu com a imagem ficou à mesma distância da linha. A imagem também tem o mesmo tamanho e é direita. Na verdade, não sai luz nenhuma de trás do espelho, então, se você puser uma folha de papel nesse ponto, nenhuma imagem se forma nela. Uma imagem assim se chama <strong>imagem virtual</strong>."
+        ],
+        [
+          "p",
+          "A escrita parece invertida porque o espelho troca o sentido que aponta para dentro e para fora dele, isto é, a frente e o fundo, na direção perpendicular ao espelho. O lado do papel virado para o espelho aparece no espelho como um lado virado para você, como se o papel tivesse sido girado, e por isso a escrita parece trocada entre esquerda e direita (escrita em espelho). Segurando o papel assim, o em cima e o embaixo continuam iguais. Em países de língua inglesa, a palavra “AMBULANCE” na frente de uma ambulância é escrita invertida. A escrita é feita assim para que o motorista do carro da frente consiga lê-la direito no retrovisor."
+        ],
+        [
+          "h3",
+          "Uma confusão comum"
+        ],
+        [
+          "p",
+          "Muita gente diz que o espelho troca a esquerda e a direita, mas não o em cima e o embaixo. Mais exatamente, ele troca a frente e o fundo, ao longo da direção perpendicular ao espelho. Se você levanta a mão direita, a imagem levanta a mão do mesmo lado que a sua. Só que a imagem parece uma pessoa de frente para você, e a gente a interpreta como se levantasse a mão esquerda dela, não a direita. É por isso que dizemos que esquerda e direita foram trocadas."
+        ],
+        [
+          "h2",
+          "Onde vemos isso?"
+        ],
+        [
+          "ul",
+          [
+            "<strong>Espelhos de banheiro e de loja de roupas</strong>: para ver o corpo inteiro, basta um espelho com metade da sua altura. Ficar mais perto ou mais longe não muda o que você enxerga.",
+            "<strong>Letras na frente das ambulâncias</strong>: escritas invertidas para serem lidas corretamente no retrovisor do carro da frente.",
+            "<strong>Retrovisores de carro</strong>: a luz dos veículos que vêm atrás é refletida no espelho e entra nos seus olhos.",
+            "<strong>Periscópios</strong>: dois espelhos desviam a luz duas vezes, e assim dá para ver por cima de um obstáculo."
+          ]
+        ],
+        [
+          "h2",
+          "Uma cena do jogo"
+        ],
+        [
+          "p",
+          "O quebra-cabeça de luz PRISM, da A Driven, tem espelhos no capítulo 1, “Reflect” (refletir). Cada espelho fica na diagonal dentro de uma casa e, quando você toca nele, ele alterna entre a forma “/” e a forma “\\”. Os feixes de luz só andam para cima, para baixo, para a esquerda ou para a direita, então sempre atingem o espelho a 45 graus e viram 90 graus. O jogo desenha apenas o caminho da luz. Ele nunca mostra uma imagem dentro do espelho nem algo que pareça estar atrás dele."
+        ],
+        [
+          "p",
+          "Como os espelhos desviam os feixes no jogo está na página sobre <a href=\"/pt-BR/learn/reflection/\">a reflexão da luz</a>, por que uma imagem se forma está em “O que aconteceu?” nesta página, e você pode girar os espelhos você mesmo no <a href=\"/pt-BR/daily/\">quebra-cabeça de luz do dia</a>."
+        ]
+      ],
+      "check": [
+        {
+          "q": "Um objeto está a 6 cm na frente de um espelho plano. Onde a imagem dele parece estar?",
+          "a": "A cerca de 6 cm atrás do espelho. A imagem está atrás do espelho à mesma distância que o objeto está na frente, e tem o mesmo tamanho."
+        },
+        {
+          "q": "Por que a imagem em um espelho plano é chamada de imagem virtual?",
+          "a": "Porque nenhuma luz realmente sai do ponto atrás do espelho onde a imagem parece estar. Ele é apenas o ponto em que os raios refletidos se encontram quando prolongados para trás. Por isso, um papel ou um anteparo colocado ali não mostra imagem."
+        },
+        {
+          "q": "Por que a palavra na frente de uma ambulância é escrita invertida?",
+          "a": "O espelho troca a frente e o fundo, então, no retrovisor do carro da frente, a escrita pode ser lida do jeito certo."
+        },
+        {
+          "q": "Qual deve ser o comprimento de um espelho para mostrar o corpo inteiro?",
+          "a": "Metade da sua altura basta, desde que a borda de cima fique no ponto médio entre os olhos e o topo da cabeça ou acima dele, e a borda de baixo no ponto médio entre os olhos e os pés ou abaixo dele."
+        }
+      ],
+      "differs": [
+        "No jogo, não há imagem dentro do espelho. Ele desenha apenas o caminho da luz, não o que parece estar atrás do espelho.",
+        "Os espelhos do jogo ficam na diagonal dentro de uma casa e os feixes só andam em quatro direções, então sempre viram exatamente 90 graus. Um espelho plano reflete a luz que chega de qualquer ângulo com o ângulo de reflexão igual ao ângulo de incidência.",
+        "Os espelhos do jogo refletem a luz pelos dois lados. Um espelho de casa é um vidro com uma camada de metal atrás, então só um lado funciona como espelho.",
+        "Esta página trata apenas de espelhos planos. Não tratamos das imagens em espelhos côncavos ou convexos nem do cálculo do tamanho da imagem."
+      ]
     },
   },
 };
