@@ -69,6 +69,30 @@ const ANDROID_VERSION = '1.7';
  */
 const SITE_UPDATED = '2026-12-09';
 
+/** 홈 맨 아래 「평가 남기기」 한 줄. 앞 글 + App Store 평가 직행 링크 + Google Play 링크. */
+const REVIEW_LINE = {
+  ko: ['PRISM이 마음에 드셨다면 평가를 남겨 주세요.', 'App Store에서 평가하기', 'Google Play에서 평가하기'],
+  en: ['If you enjoy PRISM, a rating helps a lot.', 'Rate on the App Store', 'Rate on Google Play'],
+  ja: ['PRISM を気に入っていただけたら、評価をお寄せください。', 'App Store で評価する', 'Google Play で評価する'],
+  'zh-Hans': ['如果你喜欢 PRISM，欢迎留下评价。', '在 App Store 评分', '在 Google Play 评分'],
+  'zh-Hant': ['如果你喜歡 PRISM，歡迎留下評價。', '在 App Store 評分', '在 Google Play 評分'],
+  es: ['Si te gusta PRISM, una valoración nos ayuda mucho.', 'Valorar en App Store', 'Valorar en Google Play'],
+  fr: ['Si PRISM vous plaît, une note nous aide beaucoup.', 'Noter sur l’App Store', 'Noter sur Google Play'],
+  id: ['Jika kamu suka PRISM, beri kami penilaian ya.', 'Beri nilai di App Store', 'Beri nilai di Google Play'],
+  de: ['Wenn dir PRISM gefällt, freuen wir uns über eine Bewertung.', 'Im App Store bewerten', 'Bei Google Play bewerten'],
+  'pt-BR': ['Se você gosta de PRISM, deixe uma avaliação.', 'Avaliar na App Store', 'Avaliar no Google Play'],
+  vi: ['Nếu bạn thích PRISM, hãy để lại đánh giá nhé.', 'Đánh giá trên App Store', 'Đánh giá trên Google Play'],
+  it: ['Se ti piace PRISM, lascia una valutazione.', 'Valuta su App Store', 'Valuta su Google Play'],
+  tr: ['PRISM’i beğendiysen bir değerlendirme bırakırsan çok sevinirim.', 'App Store’da değerlendir', 'Google Play’de değerlendir'],
+  th: ['ถ้าชอบ PRISM ช่วยให้คะแนนได้ไหม', 'ให้คะแนนบน App Store', 'ให้คะแนนบน Google Play'],
+  ru: ['Если вам нравится PRISM, оставьте, пожалуйста, оценку.', 'Оценить в App Store', 'Оценить в Google Play'],
+};
+const reviewLine = (lang) => {
+  const [a, b, c] = REVIEW_LINE[lang] || REVIEW_LINE.en;
+  return `<p class="closer__review">${esc(a)} <a href="${esc(APPSTORE)}?action=write-review" rel="noopener">${esc(b)}</a> · <a href="${esc(PLAYSTORE)}" rel="noopener">${esc(c)}</a></p>`;
+};
+
+
 /*
   영상은 앱 UI가 그대로 찍혀 있어 **언어별**이다. 1.6(종이와 잉크)부터는 네 언어
   모두 iOS 시뮬레이터에서 앱을 실제로 돌려 녹화한다(prism 저장소 docs/PREVIEW.md의
@@ -1468,6 +1492,7 @@ ${t.a11yMore.map((f) => `          <li>${esc(f)}</li>`).join('\n')}
       <section class="closer">
         <p class="closer__line">${esc(t.tagline)}</p>
         ${storeLinks(lang, 'store-links--lg', 'home-end')}
+        ${reviewLine(lang)}
         ${updatedLine(lang, SITE_UPDATED)}
       </section>`,
   });

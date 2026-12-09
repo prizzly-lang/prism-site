@@ -1125,6 +1125,11 @@
     line-height: 1.3;
     color: var(--ink);
   }
+  .closer__review {
+    margin-top: var(--s-2);
+    font-size: var(--t-small);
+    color: var(--ink-soft, var(--ink));
+  }
 
   /* ── 바닥글 ─────────────────────────────────────────────── */
   .site-footer {
