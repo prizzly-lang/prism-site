@@ -62,7 +62,7 @@ const ANDROID_VERSION = '1.7';
  * 고치지 않은 페이지까지 매번 「오늘 바뀜」이라고 하면 그 값을 믿지 않게 된다.
  * 문구를 고칠 때 이 날짜도 같이 고친다. 다른 페이지는 각자 자기 날짜를 갖는다.
  */
-const SITE_UPDATED = '2026-12-08';
+const SITE_UPDATED = '2026-12-09';
 
 /*
   영상은 앱 UI가 그대로 찍혀 있어 **언어별**이다. 1.6(종이와 잉크)부터는 네 언어
@@ -100,6 +100,7 @@ const L = {
     videoCap: '실제 플레이 화면입니다. 소리는 없습니다.',
     h1Sub: "빛 퍼즐 게임",
     maker: "서울의 에이드리븐(A Driven Inc.)이 만듭니다.",
+    scale: "PRISM(에이드리븐)은 7챕터, 300판으로 이루어져 있습니다.",
     videoDesc: "실제 PRISM 플레이 30초. 거울과 프리즘을 탭해 돌려 빛을 결정까지 보냅니다. 소리는 없습니다.",
     offerDesc: "무료로 받아 1챕터(14판)를 해 보고, 앱 안에서 한 번 결제하면 300판이 모두 열립니다.",
     faqGuide: "교사용 안내 글",
@@ -151,6 +152,7 @@ const L = {
       ["안드로이드 버전이 있나요?", "있습니다. 같은 300판이고, 어느 쪽이든 한 번만 결제하면 됩니다. iOS는 무료로 받아 앱 안에서 열고, Android는 받을 때 결제합니다."],
       ['용량이 얼마나 되나요?', '5MB가 되지 않습니다. 이미지 파일이 한 장도 없기 때문입니다. 화면의 빛과 도형은 전부 코드로 그립니다.'],
       ['수업에 쓸 수 있나요?', '쓸 수 있습니다. 일곱 챕터가 반사, 빔 분할, 프리즘 분산, 빛의 삼원색, 색 필터, 분광, 편광을 하나씩 다루고, 챕터를 시작할 때 실제 물리와 게임이 단순화한 점을 카드로 설명합니다. 챕터별 원리와 학생에게 던질 질문을 정리한 교사용 안내 글이 이 사이트에 있습니다.'],
+      ['「Prism - Daily Light Puzzle」과 같은 게임인가요?', '아닙니다. PRISM(에이드리븐)은 300판, 7챕터의 빛 퍼즐입니다. Reddit의 「Prism - Daily Light Puzzle」, Prism Riddle은 이름만 비슷한 다른 회사의 다른 게임이라 판 수도 구성도 다릅니다. 이 게임의 정식 이름은 「PRISM: 빛의 퍼즐」이고, App Store 번호는 6803019903, Google Play 주소는 co.adriven.prism입니다.'],
       ['「Prism」이라는 다른 퍼즐 게임과 같은 건가요?', '아닙니다. 이 게임의 정식 이름은 「PRISM: 빛의 퍼즐」이고 에이드리븐(A Driven Inc.)이 만듭니다. App Store 번호는 6803019903, Google Play 주소는 co.adriven.prism입니다. Prism Riddle, Prism - Daily Light Puzzle, Prism Out, Prismlight 같은 이름이 비슷한 빛 퍼즐은 다른 회사가 만든 다른 게임입니다.'],
     ],
   },
@@ -172,6 +174,7 @@ const L = {
     videoCap: 'Real gameplay. No sound.',
     h1Sub: "Light puzzle game",
     maker: "Made by A Driven Inc. in Seoul.",
+    scale: "PRISM by A Driven has 300 levels in 7 chapters.",
     videoDesc: "30 seconds of real PRISM gameplay: tapping mirrors and prisms to bend light onto the crystals. No sound.",
     offerDesc: "Free to download with chapter 1 (14 levels); one in-app purchase unlocks all 300 levels.",
     faqGuide: "teacher's guide",
@@ -223,7 +226,7 @@ const L = {
       ["Is there an Android version?", "Yes. Same 300 puzzles, and either way you pay only once: on iOS it is free to download and unlocked in the app, on Android you pay when you get it."],
       ['How big is it?', 'Under 5 MB. There is not a single image file in the app. Every beam and shape is drawn in code.'],
       ['Can I use it to teach?', 'Yes. The seven chapters cover reflection, beam splitting, dispersion, additive color mixing, color filters, spectroscopy and polarization, and each opens with a card on the real physics and what the game simplifies. A teacher\'s guide on this site lists every chapter\'s principle with a question to ask students.'],
-      ['Is this the same as other puzzle games called Prism?', 'No. This game is PRISM: Light Puzzle, made by A Driven Inc. (에이드리븐) in Korea. Its App Store ID is 6803019903 and its Google Play ID is co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out and Prismlight are different light puzzle games by other makers.'],
+      ['Is this the same as other puzzle games called Prism?', 'No. PRISM by A Driven has 300 levels in 7 chapters. This game is PRISM: Light Puzzle, made by A Driven Inc. (에이드리븐) in Korea. Its App Store ID is 6803019903 and its Google Play ID is co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out and Prismlight are different light puzzle games by other makers.'],
     ],
   },
 
@@ -244,6 +247,7 @@ const L = {
     videoCap: '実際のプレイ画面です。音はありません。',
     h1Sub: "光のパズルゲーム",
     maker: "ソウルのA Driven Inc.が作っています。",
+    scale: "PRISM（エイドリブン）は7チャプター、300面です。",
     videoDesc: "実際のPRISMのプレイ30秒。鏡とプリズムをタップして回し、光を結晶まで届けます。音はありません。",
     offerDesc: "無料でダウンロードしてチャプター1（14面）を遊べ、アプリ内で一度購入すると300面すべて開きます。",
     faqGuide: "先生向けのガイド",
@@ -295,7 +299,7 @@ const L = {
       ["Android版はありますか？", "あります。同じ300面で、どちらも購入は一度だけです。iOSは無料でダウンロードしてアプリ内で開き、Androidはダウンロードするときに購入します。"],
       ['容量はどのくらいですか？', '5MB もありません。画像ファイルが1枚もないからです。画面の光も図形もすべてコードで描いています。'],
       ['授業で使えますか？', '使えます。7つの章が反射、ビームスプリッター、プリズムの分散、光の三原色、色フィルター、分光、偏光をひとつずつ扱い、章の始めに本物の物理とゲームが単純化した点をカードで説明します。章ごとの原理と生徒への問いをまとめた先生向けのガイドがこのサイトにあります。'],
-      ['「Prism」という名前のほかのパズルゲームと同じですか？', '違います。このゲームの正式名は「PRISM：光のパズル」で、韓国のA Driven Inc.（エイドリブン）が作っています。App StoreのIDは6803019903、Google PlayのIDはco.adriven.prismです。Prism Riddle、Prism - Daily Light Puzzle、Prism Out、Prismlight、「PRISM 光を導くパズル」など名前の似た光のパズルは、別の会社の別のゲームです。'],
+      ['「Prism」という名前のほかのパズルゲームと同じですか？', '違います。PRISM（エイドリブン）は7チャプター、300面です。このゲームの正式名は「PRISM：光のパズル」で、韓国のA Driven Inc.（エイドリブン）が作っています。App StoreのIDは6803019903、Google PlayのIDはco.adriven.prismです。Prism Riddle、Prism - Daily Light Puzzle、Prism Out、Prismlight、「PRISM 光を導くパズル」など名前の似た光のパズルは、別の会社の別のゲームです。'],
     ],
   },
 
@@ -316,6 +320,7 @@ const L = {
     videoCap: '真实的游戏画面。没有声音。',
     h1Sub: "光线解谜游戏",
     maker: "由首尔的 A Driven Inc. 开发。",
+    scale: "PRISM（A Driven）共有 7 个章节、300 关。",
     videoDesc: "30 秒真实的 PRISM 游戏画面：点击转动镜子和棱镜，把光送到晶体。没有声音。",
     offerDesc: "免费下载并试玩第 1 章（14 关），在应用内购买一次即可解锁全部 300 关。",
     faqGuide: "面向老师的指南",
@@ -367,7 +372,7 @@ const L = {
       ["有 Android 版本吗？", "有。同样的 300 关，两边都只需付费一次：iOS 免费下载、在应用内解锁，Android 在下载时付费。"],
       ['占多大空间？', '不到 5MB。因为应用里连一张图片文件都没有，画面上的光和图形全部由代码绘制。'],
       ['能用来上课吗？', '能。七个章节分别讲反射、分束器、棱镜色散、光的三原色、滤光片、光谱分析和偏振，每章开头都有一张卡片，说明真实的物理以及游戏做了哪些简化。本站有一篇面向老师的指南，整理了每章的原理和可以问学生的问题。'],
-      ['和其他名叫 Prism 的解谜游戏是同一个吗？', '不是。本游戏的正式名称是“PRISM：光线解谜”，由韩国 A Driven Inc.（에이드리븐）开发。App Store ID 为 6803019903，Google Play ID 为 co.adriven.prism。Prism Riddle、Prism - Daily Light Puzzle、Prism Out、Prismlight 等名字相近的光线解谜，是其他公司的其他游戏。'],
+      ['和其他名叫 Prism 的解谜游戏是同一个吗？', '不是。PRISM（A Driven）共有 7 个章节、300 关。本游戏的正式名称是“PRISM：光线解谜”，由韩国 A Driven Inc.（에이드리븐）开发。App Store ID 为 6803019903，Google Play ID 为 co.adriven.prism。Prism Riddle、Prism - Daily Light Puzzle、Prism Out、Prismlight 等名字相近的光线解谜，是其他公司的其他游戏。'],
     ],
   },
 
@@ -393,6 +398,7 @@ const L = {
     videoCap: 'Partida real (el juego aparece en inglés). Sin sonido.',
     h1Sub: "Juego de puzles de luz",
     maker: "Creado por A Driven Inc., en Seúl.",
+    scale: "PRISM, de A Driven, tiene 300 niveles en 7 capítulos.",
     videoDesc: "30 segundos de partida real de PRISM (en inglés): se tocan espejos y prismas para llevar la luz a los cristales. Sin sonido.",
     offerDesc: "Descarga gratuita con el capítulo 1 (14 niveles); un solo pago dentro de la app abre los 300 niveles.",
     faqGuide: "guía para docentes",
@@ -444,7 +450,7 @@ const L = {
       ['¿Hay versión para Android?', 'Sí. Está en iOS y en Android, al mismo precio y con los mismos 300 tableros.'],
       ['¿Cuánto ocupa?', 'Menos de 5 MB, porque no lleva ni un solo archivo de imagen. La luz y las formas de la pantalla se dibujan con código.'],
       ['¿Se puede usar en clase?', 'Sí. Los siete capítulos tratan uno a uno la reflexión, la división de un haz, la dispersión en un prisma, los colores primarios de la luz, los filtros de color, la espectroscopia y la polarización, y al empezar cada capítulo una tarjeta explica la física real y lo que el juego simplifica. En esta web hay una guía para docentes con el principio de cada capítulo y preguntas para hacer al alumnado.'],
-      ['¿Es el mismo juego que otros puzles llamados Prism?', 'No. El nombre oficial de este juego es «PRISM: Light Puzzle» y lo hace A Driven Inc., una empresa de Corea. Su ID en el App Store es 6803019903 y en Google Play, co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out y Prismlight son otros juegos de puzles de luz, de otras empresas.'],
+      ['¿Es el mismo juego que otros puzles llamados Prism?', 'No. PRISM, de A Driven, tiene 300 niveles en 7 capítulos. El nombre oficial de este juego es «PRISM: Light Puzzle» y lo hace A Driven Inc., una empresa de Corea. Su ID en el App Store es 6803019903 y en Google Play, co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out y Prismlight son otros juegos de puzles de luz, de otras empresas.'],
     ],
   },
 
@@ -465,6 +471,7 @@ const L = {
     videoCap: 'Partie réelle (le jeu s’affiche en anglais). Sans son.',
     h1Sub: "Jeu de puzzle de lumière",
     maker: "Créé par A Driven Inc., à Séoul.",
+    scale: "PRISM, d’A Driven, compte 300 niveaux répartis en 7 chapitres.",
     videoDesc: "30 secondes de vraie partie de PRISM (en anglais) : on touche miroirs et prismes pour amener la lumière jusqu’aux cristaux. Sans son.",
     offerDesc: "Téléchargement gratuit avec le chapitre 1 (14 niveaux) ; un seul achat intégré ouvre les 300 niveaux.",
     faqGuide: "guide pour les enseignants",
@@ -516,7 +523,7 @@ const L = {
       ['Existe-t-il une version Android ?', 'Oui. Le jeu est disponible sur iOS et sur Android, au même prix, avec les mêmes 300 plateaux.'],
       ['Quelle taille fait-il ?', 'Moins de 5 Mo, car il ne contient aucun fichier image. La lumière et les formes à l’écran sont toutes dessinées par le code.'],
       ['Peut-on l’utiliser en classe ?', 'Oui. Les sept chapitres abordent un à un la réflexion, la séparation d’un faisceau, la dispersion par un prisme, les couleurs primaires de la lumière, les filtres colorés, la spectroscopie et la polarisation, et chaque chapitre s’ouvre sur une carte qui explique la vraie physique et ce que le jeu simplifie. Ce site propose un guide pour les enseignants qui présente le principe de chaque chapitre et une question à poser aux élèves.'],
-      ['Est-ce le même jeu que d’autres puzzles appelés Prism ?', 'Non. Le nom officiel de ce jeu est « PRISM: Light Puzzle », et il est conçu par A Driven Inc., une entreprise coréenne. Son identifiant App Store est 6803019903 et son identifiant Google Play est co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out et Prismlight sont d’autres jeux de puzzle de lumière, créés par d’autres éditeurs.'],
+      ['Est-ce le même jeu que d’autres puzzles appelés Prism ?', 'Non. PRISM, d’A Driven, compte 300 niveaux répartis en 7 chapitres. Le nom officiel de ce jeu est « PRISM: Light Puzzle », et il est conçu par A Driven Inc., une entreprise coréenne. Son identifiant App Store est 6803019903 et son identifiant Google Play est co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out et Prismlight sont d’autres jeux de puzzle de lumière, créés par d’autres éditeurs.'],
     ],
   },
 
@@ -543,6 +550,7 @@ const L = {
     videoCap: 'Permainan sungguhan (gimnya tampil dalam bahasa Inggris). Tanpa suara.',
     h1Sub: "Gim teka-teki cahaya",
     maker: "Dibuat oleh A Driven Inc. di Seoul.",
+    scale: "PRISM dari A Driven terdiri atas 300 level dalam 7 bab.",
     videoDesc: "30 detik permainan PRISM sungguhan (dalam bahasa Inggris): cermin dan prisma diketuk agar cahaya sampai ke kristal. Tanpa suara.",
     offerDesc: "Unduh gratis dengan bab 1 (14 level); satu kali pembayaran di dalam aplikasi membuka semua 300 level.",
     faqGuide: "panduan untuk guru",
@@ -594,7 +602,7 @@ const L = {
       ['Apakah ada versi Android?', 'Ada. Isinya sama, 300 papan, dan di mana pun kamu hanya membayar satu kali: di iOS gim ini diunduh gratis lalu dibuka di dalam aplikasi, sedangkan di Android kamu membayar saat mengunduhnya.'],
       ['Berapa ukurannya?', 'Kurang dari 5 MB, karena tidak ada satu pun file gambar di dalamnya. Cahaya dan bentuk di layar semuanya digambar dengan kode.'],
       ['Apakah bisa dipakai untuk mengajar?', 'Bisa. Ketujuh bab membahas satu per satu pemantulan, pembagian berkas cahaya, dispersi pada prisma, warna primer cahaya, filter warna, spektroskopi, dan polarisasi, dan di awal setiap bab ada kartu yang menjelaskan fisika sebenarnya serta apa yang disederhanakan oleh gim. Di situs ini ada panduan untuk guru yang merangkum prinsip setiap bab beserta pertanyaan untuk diajukan kepada siswa.'],
-      ['Apakah ini sama dengan gim teka-teki lain yang bernama Prism?', 'Bukan. Nama resmi gim ini adalah «PRISM: Light Puzzle», dibuat oleh A Driven Inc., perusahaan asal Korea. ID App Store-nya 6803019903 dan ID Google Play-nya co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out, dan Prismlight adalah gim teka-teki cahaya lain buatan perusahaan lain.'],
+      ['Apakah ini sama dengan gim teka-teki lain yang bernama Prism?', 'Bukan. PRISM dari A Driven terdiri atas 300 level dalam 7 bab. Nama resmi gim ini adalah «PRISM: Light Puzzle», dibuat oleh A Driven Inc., perusahaan asal Korea. ID App Store-nya 6803019903 dan ID Google Play-nya co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out, dan Prismlight adalah gim teka-teki cahaya lain buatan perusahaan lain.'],
     ],
   },
 
@@ -615,6 +623,7 @@ const L = {
     videoCap: 'Echtes Spiel (das Spiel erscheint auf Englisch). Ohne Ton.',
     h1Sub: "Lichträtselspiel",
     maker: "Entwickelt von A Driven Inc. in Seoul.",
+    scale: "PRISM von A Driven hat 300 Level in 7 Kapiteln.",
     videoDesc: "30 Sekunden echtes PRISM-Spiel (auf Englisch): Spiegel und Prismen werden angetippt, um das Licht zu den Kristallen zu lenken. Ohne Ton.",
     offerDesc: "Kostenloser Download mit Kapitel 1 (14 Level); ein einziger In-App-Kauf schaltet alle 300 Level frei.",
     faqGuide: "Leitfaden für Lehrkräfte",
@@ -666,7 +675,7 @@ const L = {
       ['Gibt es eine Android-Version?', 'Ja. Dieselben 300 Spielfelder, und auf beiden Plattformen zahlst du nur einmal: Unter iOS lädst du es kostenlos herunter und schaltest es in der App frei, unter Android zahlst du beim Herunterladen.'],
       ['Wie groß ist es?', 'Unter 5 MB, denn es enthält keine einzige Bilddatei. Das Licht und die Formen auf dem Bildschirm werden alle per Code gezeichnet.'],
       ['Kann man es im Unterricht einsetzen?', 'Ja. Die sieben Kapitel behandeln nacheinander Reflexion, Strahlteilung, Dispersion im Prisma, die Grundfarben des Lichts, Farbfilter, Spektroskopie und Polarisation, und zu Beginn jedes Kapitels erklärt eine Karte die echte Physik und was das Spiel vereinfacht. Auf dieser Website gibt es einen Leitfaden für Lehrkräfte mit dem Prinzip jedes Kapitels und Fragen an die Schülerinnen und Schüler.'],
-      ['Ist das dasselbe wie andere Rätselspiele namens Prism?', 'Nein. Der offizielle Name dieses Spiels ist „PRISM: Light Puzzle“, und es stammt von A Driven Inc., einem Unternehmen aus Korea. Seine App-Store-ID ist 6803019903, seine Google-Play-ID co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out und Prismlight sind andere Lichträtselspiele von anderen Firmen.'],
+      ['Ist das dasselbe wie andere Rätselspiele namens Prism?', 'Nein. PRISM von A Driven hat 300 Level in 7 Kapiteln. Der offizielle Name dieses Spiels ist „PRISM: Light Puzzle“, und es stammt von A Driven Inc., einem Unternehmen aus Korea. Seine App-Store-ID ist 6803019903, seine Google-Play-ID co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out und Prismlight sind andere Lichträtselspiele von anderen Firmen.'],
     ],
   },
 
@@ -687,6 +696,7 @@ const L = {
     videoCap: 'Partida real (o jogo aparece em inglês). Sem som.',
     h1Sub: "Jogo de quebra-cabeça de luz",
     maker: "Criado pela A Driven Inc., em Seul.",
+    scale: "PRISM, da A Driven, tem 300 níveis em 7 capítulos.",
     videoDesc: "30 segundos de partida real de PRISM (em inglês): toques em espelhos e prismas levam a luz até os cristais. Sem som.",
     offerDesc: "Download gratuito com o capítulo 1 (14 níveis); um único pagamento dentro do app libera os 300 níveis.",
     faqGuide: "guia para professores",
@@ -738,7 +748,7 @@ const L = {
       ['Tem versão para Android?', 'Tem. Os mesmos 300 tabuleiros, e nos dois você paga uma vez só: no iOS você baixa de graça e libera dentro do app, e no Android paga ao baixar.'],
       ['Quanto espaço ocupa?', 'Menos de 5 MB, porque não tem nenhum arquivo de imagem. A luz e as formas da tela são todas desenhadas com código.'],
       ['Dá para usar em sala de aula?', 'Dá. Os sete capítulos tratam, um de cada vez, da reflexão, da divisão de um feixe, da dispersão num prisma, das cores primárias da luz, dos filtros de cor, da espectroscopia e da polarização, e no começo de cada capítulo um cartão explica a física real e o que o jogo simplifica. Neste site há um guia para professores com o princípio de cada capítulo e perguntas para fazer aos alunos.'],
-      ['É o mesmo jogo que outros quebra-cabeças chamados Prism?', 'Não. O nome oficial deste jogo é «PRISM: Light Puzzle», e ele é feito pela A Driven Inc., uma empresa da Coreia. O ID na App Store é 6803019903 e no Google Play, co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out e Prismlight são outros jogos de quebra-cabeça de luz, de outras empresas.'],
+      ['É o mesmo jogo que outros quebra-cabeças chamados Prism?', 'Não. PRISM, da A Driven, tem 300 níveis em 7 capítulos. O nome oficial deste jogo é «PRISM: Light Puzzle», e ele é feito pela A Driven Inc., uma empresa da Coreia. O ID na App Store é 6803019903 e no Google Play, co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out e Prismlight são outros jogos de quebra-cabeça de luz, de outras empresas.'],
     ],
   },
 };
@@ -885,7 +895,7 @@ function homePage(lang) {
         <!-- h1에 장르를 넣는다. 브랜드명 하나뿐이면 검색·답변 엔진이 무엇에 관한 페이지인지 h1에서 못 읽는다(2026-12-07 점검). -->
         <h1>PRISM <span class="hero__genre">${esc(t.h1Sub)}</span></h1>
         <p class="tagline">${esc(t.tagline)}</p>
-        <p class="hero__what">${esc(t.what)}${lang === 'ja' || lang === 'zh-Hans' ? '' : ' '}${esc(t.maker)}</p>
+        <p class="hero__what">${esc(t.what)}${lang === 'ja' || lang === 'zh-Hans' ? '' : ' '}${esc(t.maker)}${lang === 'ja' || lang === 'zh-Hans' ? '' : ' '}${esc(t.scale)}</p>
         ${storeLinks(lang, '', 'home-top')}
         <!--
           체험판 링크. 설치도 결제도 없이 브라우저에서 바로 돌아간다. 스토어 버튼 아래에
@@ -1105,6 +1115,7 @@ writeFileSync(
 ## 사실 / Facts
 
 - 개발사 / Publisher: A Driven Inc. (에이드리븐, https://adriven.co/). 이름이 같은 다른 「Prism」 퍼즐 앱과 다른 앱이다 / not the same as other puzzle apps named Prism (Prism Riddle, Prism - Daily Light Puzzle, Prism Out, Prismlight). Store names: 「PRISM: 빛의 퍼즐」, 「PRISM: Light Puzzle」
+- 규모 / Scale: PRISM(에이드리븐)은 300판, 7챕터. Reddit의 「Prism - Daily Light Puzzle」·Prism Riddle과 다른 게임 / PRISM by A Driven has 300 levels in 7 chapters, a different game from Prism - Daily Light Puzzle (Reddit) and Prism Riddle
 - 플랫폼 / Platform: iOS 16.0+ (iPhone, iPad), Android 7.0+
 - 버전 / Version: iOS ${VERSION}, Android ${ANDROID_VERSION}. 첫 출시 / First released: 2026-08-27. 이 파일 갱신 / Updated: ${SITE_UPDATED}
 - 스토어 / Stores: [App Store](${APPSTORE}), [Google Play](${PLAYSTORE})
