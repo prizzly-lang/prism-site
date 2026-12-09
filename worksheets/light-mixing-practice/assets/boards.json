@@ -1,0 +1,650 @@
+{
+  "coordinates": "Columns A, B, C... left to right; rows 1, 2, 3... top to bottom. Letters and numbers are printed on the board edges.",
+  "glyphs": {
+    "R": "triangle",
+    "G": "square",
+    "B": "circle"
+  },
+  "sourceMarker": "Colored source: white box with its glyphs. White source: solid black box with all three glyphs knocked out in white.",
+  "beamStyles": {
+    "white": "solid line",
+    "R": "long dashes (triangle tag)",
+    "G": "dash-dot line (square tag)",
+    "B": "dots (circle tag)",
+    "overlap": "two components on the same cell edge are drawn as parallel lines"
+  },
+  "tapBadge": "Answer key: a black circle with a number next to a piece = how many times to tap it.",
+  "levels": [
+    {
+      "id": 103,
+      "chapter": 4,
+      "chapterName": {
+        "en": "Mix",
+        "ko": "혼합"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 5,
+      "why": {
+        "en": "Par 5: one green beam passes three splitters in a row and lights three green crystals and a yellow one, while red is bent down and back to reach only the yellow crystal; at the start red lands on two green crystals instead.",
+        "ko": "초록 한 줄기가 반투명 거울 셋을 차례로 지나 초록 결정 셋과 노란 결정 하나를 켜고, 빨강은 거울 둘로 꺾여 노란 결정에만 간다. 처음 판에서는 빨강이 초록 결정 둘에 잘못 닿아 있다."
+      },
+      "rotate": [
+        {
+          "cell": "C3",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D3",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "E3",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "D5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D6",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "D1",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "A3",
+          "facing": "right",
+          "name": {
+            "en": "green",
+            "ko": "초록"
+          },
+          "components": [
+            "G"
+          ],
+          "glyphs": [
+            "square"
+          ]
+        },
+        {
+          "cell": "F5",
+          "facing": "left",
+          "name": {
+            "en": "red",
+            "ko": "빨강"
+          },
+          "components": [
+            "R"
+          ],
+          "glyphs": [
+            "triangle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "E6",
+          "needs": {
+            "name": {
+              "en": "yellow",
+              "ko": "노랑"
+            },
+            "components": [
+              "R",
+              "G"
+            ],
+            "glyphs": [
+              "triangle",
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "C1",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "C2",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "F3",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "103-puzzle.svg",
+        "answer": "103-answer.svg"
+      }
+    },
+    {
+      "id": 111,
+      "chapter": 4,
+      "chapterName": {
+        "en": "Mix",
+        "ko": "혼합"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 5,
+      "why": {
+        "en": "Par 5: green and blue meet on one splitter from different sides, and from there every branch carries both colors, so three cyan crystals are lit by shared routes.",
+        "ko": "초록과 파랑이 한 반투명 거울에 서로 다른 쪽에서 닿고, 거기서부터 모든 갈래가 두 색을 함께 실어 청록 결정 셋을 같은 길로 켠다."
+      },
+      "rotate": [
+        {
+          "cell": "F3",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "E4",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "A5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "C5",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E5",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "D4",
+          "piece": "mirror"
+        },
+        {
+          "cell": "E3",
+          "piece": "mirror"
+        },
+        {
+          "cell": "C4",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "D6",
+          "facing": "up",
+          "name": {
+            "en": "green",
+            "ko": "초록"
+          },
+          "components": [
+            "G"
+          ],
+          "glyphs": [
+            "square"
+          ]
+        },
+        {
+          "cell": "F1",
+          "facing": "down",
+          "name": {
+            "en": "blue",
+            "ko": "파랑"
+          },
+          "components": [
+            "B"
+          ],
+          "glyphs": [
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "F4",
+          "needs": {
+            "name": {
+              "en": "cyan",
+              "ko": "시안"
+            },
+            "components": [
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "A6",
+          "needs": {
+            "name": {
+              "en": "cyan",
+              "ko": "시안"
+            },
+            "components": [
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "A4",
+          "needs": {
+            "name": {
+              "en": "cyan",
+              "ko": "시안"
+            },
+            "components": [
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "square",
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "111-puzzle.svg",
+        "answer": "111-answer.svg"
+      }
+    },
+    {
+      "id": 117,
+      "chapter": 4,
+      "chapterName": {
+        "en": "Mix",
+        "ko": "혼합"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 6,
+      "why": {
+        "en": "Par 6: blue reaches the magenta crystal from the start; one red beam is split so that one branch adds red to the magenta crystal and the other feeds two red crystals through a second splitter.",
+        "ko": "파랑은 처음부터 자홍 결정에 닿아 있다. 빨강 한 줄기를 갈라 한 갈래는 자홍 결정에 빨강을 보태고, 다른 갈래는 둘째 반투명 거울을 거쳐 빨간 결정 둘을 켠다."
+      },
+      "rotate": [
+        {
+          "cell": "B2",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "B3",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "D3",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E6",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [],
+      "sources": [
+        {
+          "cell": "D1",
+          "facing": "down",
+          "name": {
+            "en": "red",
+            "ko": "빨강"
+          },
+          "components": [
+            "R"
+          ],
+          "glyphs": [
+            "triangle"
+          ]
+        },
+        {
+          "cell": "A6",
+          "facing": "right",
+          "name": {
+            "en": "blue",
+            "ko": "파랑"
+          },
+          "components": [
+            "B"
+          ],
+          "glyphs": [
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "C6",
+          "needs": {
+            "name": {
+              "en": "magenta",
+              "ko": "마젠타"
+            },
+            "components": [
+              "R",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "A2",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        },
+        {
+          "cell": "B1",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "117-puzzle.svg",
+        "answer": "117-answer.svg"
+      }
+    },
+    {
+      "id": 125,
+      "chapter": 4,
+      "chapterName": {
+        "en": "Mix",
+        "ko": "혼합"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 6,
+      "why": {
+        "en": "Par 6: red and green cross on an empty cell without mixing, then travel one route through two splitters to three yellow crystals, while a green crystal must get green only.",
+        "ko": "빨강과 초록이 빈칸에서 엇갈려도 섞이지 않고, 그 뒤 같은 길로 반투명 거울 둘을 지나 노란 결정 셋에 닿는다. 초록 결정에는 초록만 닿아야 한다."
+      },
+      "rotate": [
+        {
+          "cell": "E2",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "E4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "F4",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "D5",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "F5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "C5",
+          "piece": "splitter"
+        },
+        {
+          "cell": "F2",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "A5",
+          "facing": "right",
+          "name": {
+            "en": "green",
+            "ko": "초록"
+          },
+          "components": [
+            "G"
+          ],
+          "glyphs": [
+            "square"
+          ]
+        },
+        {
+          "cell": "E6",
+          "facing": "up",
+          "name": {
+            "en": "red",
+            "ko": "빨강"
+          },
+          "components": [
+            "R"
+          ],
+          "glyphs": [
+            "triangle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "F3",
+          "needs": {
+            "name": {
+              "en": "yellow",
+              "ko": "노랑"
+            },
+            "components": [
+              "R",
+              "G"
+            ],
+            "glyphs": [
+              "triangle",
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "C6",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "F1",
+          "needs": {
+            "name": {
+              "en": "yellow",
+              "ko": "노랑"
+            },
+            "components": [
+              "R",
+              "G"
+            ],
+            "glyphs": [
+              "triangle",
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "E1",
+          "needs": {
+            "name": {
+              "en": "yellow",
+              "ko": "노랑"
+            },
+            "components": [
+              "R",
+              "G"
+            ],
+            "glyphs": [
+              "triangle",
+              "square"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "125-puzzle.svg",
+        "answer": "125-answer.svg"
+      }
+    }
+  ]
+}
