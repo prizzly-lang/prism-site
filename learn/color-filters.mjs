@@ -29,6 +29,7 @@
  *   교육과정은 일본 中1「光と音」(빛이 여러 색으로 나뉨)의 발전, 중국 八年级「光现象」의 빛의 분산(色散)·물체의 색에 이었다.
  * - 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 한국·NGSS·KS3 대신 스페인 LOMLOE(초등 3주기·ESO 물리화학)와 프랑스(cycle 4 물리화학, seconde 「Ondes et signaux」)에 「이어진다」 수준으로 잇고 심화 활동이라고 밝혔다. 게임이 두 언어를 지원하지 않아 원리 카드는 영어판(en-ch5.webp)을 쓰고, 원리 그림은 color-filter-es/fr.svg다.
  * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 교육과정은 인도네시아 Kurikulum Merdeka(IPA SD fase C·SMP fase D), 독일 Lehrplan(Sachunterricht·Sekundarstufe I 광학, 주마다 다름), 브라질 BNCC(Ciências 초·중)에 「이어진다」 수준으로만 잇고 BNCC 번호는 쓰지 않았다. 게임이 세 언어를 지원하지 않아 원리 카드는 영어판(en-ch5.webp), 원리 그림은 color-filter-id/de/pt-BR.svg. 셀로판지는 id 「kertas mika」, de 「Farbfolie」로 옮겼다.
+ * - 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다.
  */
 export default {
   slug: 'color-filters',
@@ -36,7 +37,7 @@ export default {
   chapter: 5,
   date: '2026-11-28',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   worksheet: null,
   text: {
     ko: {
@@ -701,6 +702,228 @@ export default {
         'No jogo a luz não tem brilho: as cores só estão acesas ou apagadas. Na realidade, a intensidade da luz diminui toda vez que ela atravessa um filtro.',
         'No jogo não há filtros amarelos nem ciano. Um filtro amarelo real deixa passar o vermelho e o verde ao mesmo tempo.',
         'Um filtro real não deixa passar uma única cor, mas uma faixa de comprimentos de onda bem larga. O jogo simplifica isso em três cores: vermelho, verde e azul.',
+      ],
+    },
+
+    vi: {
+      title: 'Kính lọc màu',
+      seoTitle: 'Kính lọc màu hoạt động thế nào: thí nghiệm với giấy bóng kính đỏ | PRISM',
+      subtitle: 'PRISM, chương 5 “Filtering” (lọc màu)',
+      desc: 'Vì sao nhìn qua giấy bóng kính đỏ thì cả thế giới ngả sang màu đỏ? Thí nghiệm với đèn pin và giấy bóng kính cho thấy kính lọc màu loại bỏ ánh sáng ra sao, vì sao chồng nhiều lớp thì tối đi, và chương 5 của trò chơi giải đố ánh sáng PRISM dùng chúng thế nào.',
+      definition: 'Kính lọc màu là vật liệu trong suốt chỉ cho ánh sáng cùng màu với nó đi qua và hấp thụ phần lớn phần còn lại, nên ánh sáng trắng đi qua kính lọc đỏ thì ra màu đỏ, còn ánh sáng xanh dương không đi qua được kính lọc đỏ.',
+      level: 'từ tiểu học lớp trên đến THCS',
+      minutes: '10 phút',
+      materials: 'Một chiếc đèn pin LED ánh sáng trắng, giấy bóng kính màu đỏ, xanh lá và xanh dương (nếu có thêm màu vàng và xanh lơ thì càng tốt), dây thun, một bức tường trắng hoặc tờ giấy trắng, vài đồ vật có màu (cốc đỏ, lá xanh) và một căn phòng tối.',
+      curriculum: 'Trong Chương trình Giáo dục phổ thông 2018 của Việt Nam, ánh sáng được học ở môn Khoa học (tiểu học) và môn Khoa học tự nhiên (THCS, chủ đề ánh sáng). Trang này liên quan đến nội dung ấy nhưng không bám sát một yêu cầu cần đạt nào, nên có thể dùng như hoạt động mở rộng về màu sắc: màu của một vật phụ thuộc vào việc nó hấp thụ và phản xạ những màu ánh sáng nào.',
+      body: [
+        ['h2', 'Một thí nghiệm nhỏ'],
+        ['p', 'Che phía trước chiếc đèn pin trắng bằng giấy bóng kính đỏ, cố định bằng dây thun rồi chiếu vào bức tường trắng trong phòng tối. Đèn pin phát ra ánh sáng trắng, nhưng vệt sáng trên tường lại màu đỏ. Hãy đổi giấy bóng kính để thử các bước dưới đây.'],
+        ['ol', [
+          'Chiếu đèn pin qua một lớp giấy bóng kính đỏ và nhìn vệt sáng. Thử cả giấy bóng kính xanh lá và xanh dương.',
+          'Che đèn pin bằng giấy bóng kính đỏ, rồi đặt thêm một lớp giấy bóng kính xanh lá lên trên và chiếu. So sánh độ sáng của vệt sáng với khi chỉ có một lớp. Giấy bóng kính không hoàn hảo nên có thể không tối hẳn, nhưng rõ ràng tối đi.',
+          'Tắt đèn pin và bật sáng căn phòng. Đặt giấy bóng kính đỏ trước mắt rồi nhìn một vật màu đỏ và một vật màu xanh lá. Hãy nói vật nào trông sáng hơn và vật nào trông tối hơn.',
+          '(Làm thêm) Nếu có giấy bóng kính màu vàng và xanh lơ, hãy chồng chúng lại và chiếu lên tường. Bạn sẽ thấy một màu gần với xanh lá.',
+        ]],
+        ['note', '<strong>An toàn</strong>: không chiếu đèn pin thẳng vào mắt ai. Không dùng bút laser. Hãy dùng đèn pin LED ít nóng để giấy bóng kính không bị nóng lên.'],
+
+        ['h2', 'Điều gì đã xảy ra?'],
+        ['p', 'Ánh sáng trắng là hỗn hợp của ánh sáng nhiều màu (ở trang <a href="/vi/learn/dispersion/">sự tán sắc ánh sáng</a>, lăng kính đã tách các màu ấy ra). Giấy bóng kính đỏ <strong>cho ánh sáng đỏ đi qua và hấp thụ các màu còn lại</strong>, nên chỉ có màu đỏ tới được tường. Giấy bóng kính không tạo ra màu đỏ. Nó chỉ loại bỏ phần còn lại.'],
+        ['img', {
+          src: '/img/learn/color-filter-vi.svg',
+          alt: 'Hình minh họa: Phía trên: ánh sáng trắng đi qua kính lọc đỏ và chỉ có ánh sáng đỏ đi ra. Phía dưới: ánh sáng xanh dương bị kính lọc đỏ hấp thụ và không đi qua được.',
+          w: 640,
+          h: 310,
+        }],
+        ['p', 'Chồng thêm giấy bóng kính xanh lá lên trên làm vệt sáng tối đi cũng vì lý do đó. Ánh sáng đã đi qua giấy bóng kính đỏ gần như toàn là ánh sáng đỏ, mà giấy bóng kính xanh lá hấp thụ ánh sáng đỏ. Mỗi lớp thêm vào chỉ có thể lấy bớt ánh sáng đi chứ không bao giờ thêm vào, nên càng nhiều kính lọc thì kết quả càng tối. Giấy bóng kính vàng cho đỏ và xanh lá đi qua, còn giấy bóng kính xanh lơ cho xanh lá và xanh dương đi qua, nên khi chồng chúng lại chỉ còn xanh lá, màu duy nhất mà cả hai đều cho đi qua.'],
+        ['p', 'Đây là chiều ngược lại với <a href="/vi/learn/light-mixing/">trộn ánh sáng màu</a>. Trộn thì cộng thêm màu và sáng lên, còn lọc thì bớt đi màu và tối đi. Kiểu trộn bằng cách lấy bớt ánh sáng đi được gọi là trộn trừ. Màu vẽ và mực in cũng tối đi khi trộn vì lý do tương tự.'],
+        ['h3', 'Màu của một vật có phải là ý tưởng tương tự không?'],
+        ['p', 'Ở bước thứ ba, vật màu đỏ trông sáng qua giấy bóng kính đỏ còn vật màu xanh lá trông tối. Vật màu đỏ phản xạ tốt ánh sáng đỏ, còn vật màu xanh lá phản xạ rất ít ánh sáng đỏ. Màu của một vật cũng đến từ việc nó phản xạ những màu ánh sáng nào và hấp thụ những màu nào.'],
+
+        ['h2', 'Kính lọc được dùng ở đâu?'],
+        ['ul', [
+          '<strong>Chụp ảnh và làm phim</strong>: kính lọc màu gắn trên ống kính làm thay đổi không khí bức ảnh hoặc loại bớt một màu không mong muốn.',
+          '<strong>Ánh sáng sân khấu</strong>: một tấm màng màu đặt trước đèn trắng tạo ra ánh sáng đỏ hoặc xanh dương.',
+          '<strong>Đèn giao thông</strong>: nắp màu chỉ cho một màu trong ánh sáng của bóng đèn đi ra.',
+        ]],
+
+        ['h2', 'Một cảnh trong trò chơi'],
+        ['p', 'Trong trò chơi giải đố ánh sáng PRISM, các mảnh kính lọc màu xuất hiện lần đầu ở chương 5 “Filtering” (lọc màu). Kính lọc không làm lệch ánh sáng. Nó cho ánh sáng đi thẳng qua nhưng <strong>chỉ giữ lại màu của chính nó</strong>. Ánh sáng trắng đi qua kính lọc đỏ thành ánh sáng đỏ, còn ánh sáng xanh dương tới kính lọc đỏ thì không còn gì, nên tia sáng kết thúc ngay tại đó. Trò chơi có kính lọc đỏ, xanh lá và xanh dương.'],
+        ['img', {
+          src: '/img/optics/en-ch5.webp',
+          alt: 'Thẻ nguyên lý của chương 5 PRISM, “Filtering” (lọc màu), chữ trên thẻ bằng tiếng Anh như trong trò chơi. Ở bàn chơi bên trái, trước khi chạm, ánh sáng trắng từ nguồn sáng bên trái bị một chiếc gương làm lệch xuống dưới, tránh xa kính lọc đỏ và tinh thể đỏ. Ở bàn chơi bên phải, sau khi chạm, chiếc gương đã xoay và ánh sáng trắng đi lên qua kính lọc đỏ, chỉ còn lại màu đỏ, và tinh thể đỏ sáng lên. Bên dưới là phần giải thích về lọc màu và luật chơi.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Giống như ở chương 4, tinh thể chỉ sáng khi màu sau khi cộng <strong>đúng bằng</strong> màu mục tiêu của nó. Ánh sáng trắng chiếu thẳng vào tinh thể đỏ có chứa đỏ, xanh lá và xanh dương, nên tinh thể vẫn tắt. Ánh sáng phải đi qua kính lọc đỏ trước để chỉ còn màu đỏ. Kính lọc là mảnh ngăn một màu không cho tới tinh thể không được nhận màu đó.'],
+        ['p', 'Thẻ nguyên lý chỉ cho thấy một kính lọc, nhưng mọi bàn chơi ở chương 5 đều tách ánh sáng trắng thành các màu bằng <a href="/vi/learn/dispersion/">lăng kính</a>, chia tia bằng <a href="/vi/learn/beam-splitter/">gương bán mờ (bộ tách tia)</a> và dùng kính lọc để gửi đúng những màu cần thiết tới từng tinh thể. Kính lọc cũng xuất hiện ở chương 6, và bạn có thể gặp chúng trong <a href="/vi/daily/">câu đố mỗi ngày</a>. Trên lớp, trước khi chạm vào bất cứ thứ gì, hãy hỏi học sinh: sau khi một tia đi qua kính lọc thì còn lại màu gì, và nếu không còn gì thì tia kết thúc ở đâu?'],
+      ],
+      check: [
+        {
+          q: 'Khi ánh sáng trắng chiếu vào kính lọc đỏ thì ra ánh sáng gì, còn ánh sáng xanh dương thì sao?',
+          a: 'Ánh sáng trắng đi ra thành màu đỏ, vì chỉ còn lại phần màu đỏ. Ánh sáng xanh dương bị kính lọc đỏ hấp thụ nên gần như không có gì đi ra.',
+        },
+        {
+          q: 'Vì sao chồng thêm nhiều kính lọc màu thì ánh sáng tối đi?',
+          a: 'Kính lọc chỉ hấp thụ những màu không phải màu của nó và không bao giờ tạo thêm ánh sáng mới. Mỗi lớp thêm vào chỉ có thể làm giảm ánh sáng đi qua.',
+        },
+        {
+          q: 'Trong PRISM, nếu ánh sáng trắng chiếu thẳng vào tinh thể đỏ thì nó có sáng không? Nó cần gì?',
+          a: 'Không. Ánh sáng trắng có cả đỏ, xanh lá và xanh dương, khác với màu đỏ mục tiêu. Ánh sáng phải đi qua kính lọc đỏ trước để chỉ còn lại màu đỏ.',
+        },
+      ],
+      differs: [
+        'Kính lọc trong trò chơi là đỏ, xanh lá hoặc xanh dương, giữ lại hoàn toàn màu của mình và loại bỏ hết phần còn lại. Kính lọc thật cũng hấp thụ một chút màu của chính nó nên làm màu đó hơi tối đi, và để lọt một ít các màu khác.',
+        'Ánh sáng trong trò chơi không có độ sáng, chỉ có các màu bật hoặc tắt. Ngoài đời, ánh sáng yếu đi mỗi lần đi qua một kính lọc.',
+        'Trò chơi không có kính lọc vàng hay xanh lơ. Một kính lọc vàng thật cho cả đỏ và xanh lá cùng đi qua.',
+        'Kính lọc thật cho một dải bước sóng khá rộng đi qua chứ không phải đúng một màu. Trò chơi đơn giản hóa điều này thành đỏ, xanh lá và xanh dương.',
+      ],
+    },
+
+    it: {
+      title: 'I filtri colorati',
+      seoTitle: 'Come funzionano i filtri colorati: un esperimento con il cellophane rosso | PRISM',
+      subtitle: 'PRISM, capitolo 5 “Filtering” (filtrare)',
+      desc: 'Perché guardando attraverso il cellophane rosso il mondo sembra rosso? Un esperimento con torcia e cellophane mostra come un filtro colorato toglie luce, perché sovrapporre i filtri scurisce e come il capitolo 5 del puzzle di luce PRISM li usa.',
+      definition: 'Un filtro colorato è un materiale trasparente che lascia passare solo la luce del proprio colore e ne assorbe per lo più il resto, perciò la luce bianca che attraversa un filtro rosso esce rossa, mentre la luce blu non riesce a passare attraverso un filtro rosso.',
+      level: 'dalla scuola primaria (classi alte) alla secondaria di primo grado',
+      minutes: '10 minuti',
+      materials: 'Una torcia LED a luce bianca, cellophane rosso, verde e blu (e anche giallo e ciano, se li hai), elastici, una parete bianca o un foglio di carta bianco, alcuni oggetti colorati (una tazza rossa, una foglia verde) e una stanza buia.',
+      curriculum: 'In Italia le Indicazioni nazionali trattano la luce in scienze, nella scuola primaria e nella scuola secondaria di primo grado. Questa pagina si collega a quei contenuti ma non segue un obiettivo preciso, quindi si può usare come attività di approfondimento sui colori: il colore di un oggetto dipende da quali colori di luce assorbe e quali riflette.',
+      body: [
+        ['h2', 'Un piccolo esperimento'],
+        ['p', 'Copri la parte anteriore di una torcia bianca con cellophane rosso, fissalo con un elastico e punta la torcia su una parete bianca in una stanza buia. La torcia emette luce bianca, ma la macchia sulla parete è rossa. Cambia il cellophane per provare i passaggi qui sotto.'],
+        ['ol', [
+          'Illumina la parete attraverso uno strato di cellophane rosso e guarda la macchia. Prova anche con cellophane verde e blu.',
+          'Copri la torcia con cellophane rosso e aggiungi sopra uno strato di cellophane verde, poi accendi. Confronta la luminosità della macchia con quella ottenuta con un solo strato. Il cellophane non è perfetto, quindi può non diventare completamente buio, ma è chiaramente più scuro.',
+          'Spegni la torcia e illumina la stanza. Tieni il cellophane rosso davanti all’occhio e guarda un oggetto rosso e uno verde. Di’ quale sembra più luminoso e quale più scuro.',
+          '(In più) Se hai cellophane giallo e ciano, sovrapponili e illumina la parete. Vedrai un colore vicino al verde.',
+        ]],
+        ['note', '<strong>Sicurezza</strong>: non puntare la luce della torcia negli occhi di nessuno. Non usare puntatori laser. Usa una torcia LED che non scaldi, così il cellophane non si surriscalda.'],
+
+        ['h2', 'Che cosa è successo?'],
+        ['p', 'La luce bianca è una miscela di luci di molti colori (nella pagina sulla <a href="/it/learn/dispersion/">dispersione della luce</a> un prisma li separava). Il cellophane rosso <strong>lascia passare il rosso e assorbe gli altri colori</strong>, perciò sulla parete arriva solo il rosso. Il cellophane non ha prodotto il rosso. Ha eliminato il resto.'],
+        ['img', {
+          src: '/img/learn/color-filter-it.svg',
+          alt: 'Figura: In alto: la luce bianca attraversa un filtro rosso e ne esce solo luce rossa. In basso: la luce blu viene assorbita dal filtro rosso e non passa.',
+          w: 640,
+          h: 310,
+        }],
+        ['p', 'Sovrapporre sopra del cellophane verde scurisce la macchia per lo stesso motivo. La luce che ha attraversato il cellophane rosso è quasi tutta rossa, e il cellophane verde assorbe il rosso. Ogni strato in più può solo togliere luce, mai aggiungerla, quindi più filtri significano un risultato più scuro. Il cellophane giallo lascia passare rosso e verde, e quello ciano lascia passare verde e blu, perciò sovrapponendoli resta solo il verde, l’unico colore che entrambi lasciano passare.'],
+        ['p', 'È la direzione opposta rispetto alla <a href="/it/learn/light-mixing/">miscela delle luci colorate</a>. Miscelare somma colori e schiarisce, filtrare toglie colori e scurisce. La miscela che toglie luce si chiama miscela sottrattiva. I colori a tempera e l’inchiostro delle stampanti si scuriscono quando li mescoli per un motivo dello stesso tipo.'],
+        ['h3', 'Il colore di un oggetto segue un’idea simile?'],
+        ['p', 'Nel terzo passaggio, un oggetto rosso sembra luminoso attraverso il cellophane rosso e un oggetto verde sembra scuro. L’oggetto rosso riflette bene la luce rossa, mentre quello verde riflette poca luce rossa. Anche il colore di un oggetto deriva da quali colori di luce riflette e da quali assorbe.'],
+
+        ['h2', 'Dove si usano i filtri?'],
+        ['ul', [
+          '<strong>Fotografia e cinema</strong>: un filtro colorato sull’obiettivo cambia l’atmosfera o elimina un colore indesiderato.',
+          '<strong>Illuminazione di scena</strong>: un foglio di pellicola colorata davanti a una lampada bianca produce luce rossa o blu.',
+          '<strong>Semafori</strong>: una copertura colorata lascia uscire un solo colore della luce della lampada.',
+        ]],
+
+        ['h2', 'Una scena del gioco'],
+        ['p', 'Nel puzzle di luce PRISM, i pezzi filtro compaiono per la prima volta nel capitolo 5 “Filtering” (filtrare). Un filtro non piega la luce. La lascia passare dritta ma <strong>tiene solo il colore del filtro stesso</strong>. La luce bianca che attraversa un filtro rosso diventa rossa, e la luce blu che arriva a un filtro rosso non ha più niente da dare, quindi il raggio finisce lì. Il gioco ha filtri rossi, verdi e blu.'],
+        ['img', {
+          src: '/img/optics/en-ch5.webp',
+          alt: 'Scheda del principio del capitolo 5 di PRISM, “Filtering” (filtrare), con il testo in inglese, come appare nel gioco. Nel campo di gioco a sinistra, prima di toccare, la luce bianca della sorgente di luce di sinistra viene deviata verso il basso da uno specchio, lontano dal filtro rosso e dal cristallo rosso. Nel campo di gioco a destra, dopo il tocco, lo specchio è girato e la luce bianca sale attraverso il filtro rosso, lasciando solo il rosso, e il cristallo rosso si accende. Sotto ci sono una spiegazione del filtrare e la regola del gioco.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Come nel capitolo 4, un cristallo si accende solo quando il colore sommato è <strong>esattamente uguale</strong> al suo colore obiettivo. La luce bianca che colpisce direttamente un cristallo rosso contiene rosso, verde e blu, perciò il cristallo resta spento. La luce deve prima attraversare un filtro rosso, che lascia solo il rosso. Un filtro è il pezzo che impedisce a un colore di arrivare a un cristallo che non deve riceverlo.'],
+        ['p', 'La scheda del principio mostra un solo filtro, ma in ogni campo di gioco del capitolo 5 si separa la luce bianca nei colori con un <a href="/it/learn/dispersion/">prisma</a>, si dividono i raggi con uno <a href="/it/learn/beam-splitter/">specchio semiriflettente (divisore di fascio)</a> e si usano i filtri per mandare a ogni cristallo solo i colori giusti. I filtri compaiono anche nel capitolo 6, e li puoi incontrare nell’<a href="/it/daily/">enigma del giorno</a>. In classe, prima di toccare qualsiasi cosa, chiedi agli alunni che colore resta dopo che un raggio passa un filtro e dove finisce il raggio se non resta niente.'],
+      ],
+      check: [
+        {
+          q: 'Che cosa esce quando la luce bianca colpisce un filtro rosso, e che cosa succede alla luce blu?',
+          a: 'La luce bianca esce rossa, perché resta solo la parte rossa. La luce blu viene assorbita dal filtro rosso, quindi non esce quasi nulla.',
+        },
+        {
+          q: 'Perché sovrapporre più filtri colorati rende la luce più scura?',
+          a: 'Un filtro assorbe solo i colori che non sono i suoi e non crea mai nuova luce. Ogni strato in più può solo ridurre la luce che passa.',
+        },
+        {
+          q: 'In PRISM, un cristallo rosso si accende se la luce bianca lo colpisce direttamente? Di che cosa ha bisogno?',
+          a: 'No. La luce bianca ha insieme rosso, verde e blu, che è diverso dal rosso obiettivo. La luce deve prima attraversare un filtro rosso, in modo che resti solo il rosso.',
+        },
+      ],
+      differs: [
+        'I filtri del gioco sono rossi, verdi o blu, e tengono intero il proprio colore eliminando del tutto il resto. I filtri reali assorbono un po’ anche il proprio colore, che quindi si attenua leggermente, e lasciano passare un po’ degli altri colori.',
+        'La luce nel gioco non ha luminosità, solo colori accesi o spenti. Nella realtà la luce si indebolisce a ogni filtro che attraversa.',
+        'Il gioco non ha filtri gialli o ciano. Un filtro giallo reale lascia passare insieme rosso e verde.',
+        'Un filtro reale lascia passare un intervallo piuttosto ampio di lunghezze d’onda, non un colore esatto. Il gioco lo semplifica in rosso, verde e blu.',
+      ],
+    },
+
+    tr: {
+      title: 'Renk filtreleri',
+      seoTitle: 'Renk filtreleri nasıl çalışır: kırmızı selofanla bir deney | PRISM',
+      subtitle: 'PRISM, 5. bölüm “Filtering” (süzmek)',
+      desc: 'Kırmızı selofandan bakınca dünya neden kırmızı görünür? Bir el feneri ve selofan deneyi, renk filtresinin ışığı nasıl ayıkladığını, filtreleri üst üste koyunca neden daha karanlık olduğunu ve PRISM ışık bulmacasının 5. bölümünün onları nasıl kullandığını gösteriyor.',
+      definition: 'Renk filtresi, ışıktan yalnızca kendi rengindeki kısmı geçiren ve geri kalanının çoğunu soğuran şeffaf bir malzemedir; bu yüzden beyaz ışık kırmızı filtreden geçince kırmızı çıkar, mavi ışık ise kırmızı filtreden geçemez.',
+      level: 'ilkokul üst sınıflardan ortaokula',
+      minutes: '10 dakika',
+      materials: 'Beyaz ışıklı bir LED el feneri, kırmızı, yeşil ve mavi selofan (varsa sarı ve camgöbeği de), lastik, beyaz bir duvar ya da beyaz kâğıt, birkaç renkli nesne (kırmızı bir bardak, yeşil bir yaprak) ve karanlık bir oda.',
+      curriculum: 'Türkiye’de MEB Fen Bilimleri Dersi Öğretim Programı’nda ışık, ilkokul ve ortaokul fen bilimlerinde işlenir. Bu sayfa o içeriklerle ilgilidir ama belirli bir kazanıma tam oturmaz; bu yüzden renkler üzerine ek bir etkinlik olarak kullanılabilir: bir nesnenin rengi, hangi renkteki ışığı soğurup hangisini yansıttığına bağlıdır.',
+      body: [
+        ['h2', 'Küçük bir deney'],
+        ['p', 'Beyaz bir el fenerinin önünü kırmızı selofanla kapat, lastikle sabitle ve karanlık bir odada beyaz bir duvara tut. El feneri beyaz ışık verir ama duvardaki leke kırmızıdır. Aşağıdaki adımları denemek için selofanı değiştir.'],
+        ['ol', [
+          'El fenerini tek kat kırmızı selofandan geçirerek tut ve lekeye bak. Yeşil ve mavi selofanla da dene.',
+          'El fenerini kırmızı selofanla kapat, üstüne bir kat yeşil selofan daha koy ve ışığı tut. Lekenin ne kadar parlak olduğuna bak ve tek katla karşılaştır. Selofan kusursuz değildir; bu yüzden tamamen kararmayabilir ama belirgin biçimde sönükleşir.',
+          'El fenerini kapat ve odayı aydınlat. Kırmızı selofanı gözünün önüne tut ve kırmızı bir nesneye ve yeşil bir nesneye bak. Hangisinin daha parlak, hangisinin daha koyu göründüğünü söyle.',
+          '(Ekstra) Sarı ve camgöbeği selofanın varsa ikisini üst üste koy ve ışığı beyaz duvara tut. Yeşile yakın bir renk görürsün.',
+        ]],
+        ['note', '<strong>Güvenlik</strong>: el feneri ışığını kimsenin gözüne doğrultma. Lazer işaretleyici kullanma. Selofan ısınmasın diye az ısınan bir LED el feneri kullan.'],
+
+        ['h2', 'Ne oldu?'],
+        ['p', 'Beyaz ışık birçok renkteki ışığın karışımıdır (<a href="/tr/learn/dispersion/">ışığın dispersiyonu</a> sayfasında bir prizma bu renkleri ayırmıştı). Kırmızı selofan <strong>kırmızıyı geçirir, diğer renkleri soğurur</strong>; bu yüzden duvara yalnızca kırmızı ulaşır. Selofan kırmızıyı üretmedi. Geri kalanını ayıkladı.'],
+        ['img', {
+          src: '/img/learn/color-filter-tr.svg',
+          alt: 'Şekil: Üstte: beyaz ışık kırmızı bir filtreden geçiyor ve yalnızca kırmızı ışık çıkıyor. Altta: mavi ışık kırmızı filtre tarafından soğuruluyor ve geçemiyor.',
+          w: 640,
+          h: 310,
+        }],
+        ['p', 'Üstüne yeşil selofan koymak da lekeyi aynı nedenle koyulaştırır. Kırmızı selofandan geçen ışık neredeyse tamamen kırmızıdır ve yeşil selofan kırmızıyı soğurur. Eklenen her kat ışığı yalnızca azaltabilir, asla artıramaz; bu yüzden filtre sayısı arttıkça sonuç koyulaşır. Sarı selofan kırmızıyı ve yeşili, camgöbeği selofan ise yeşili ve maviyi geçirir; bu yüzden üst üste konunca yalnızca ikisinin de geçirdiği tek renk olan yeşil kalır.'],
+        ['p', 'Bu, <a href="/tr/learn/light-mixing/">renkli ışıkları karıştırmanın</a> tersi yöndür. Karıştırmak renk ekler ve parlaklaştırır, filtrelemek ise renk çıkarır ve koyulaştırır. Işığı çıkararak yapılan karışıma çıkarmalı karışım denir. Boya ve yazıcı mürekkebi de benzer bir nedenle karıştırdıkça koyulaşır.'],
+        ['h3', 'Bir nesnenin rengi de benzer bir fikir mi?'],
+        ['p', 'Üçüncü adımda kırmızı bir nesne kırmızı selofandan parlak, yeşil bir nesne ise koyu görünür. Kırmızı nesne kırmızı ışığı iyi yansıtır, yeşil nesne ise çok az kırmızı ışık yansıtır. Bir nesnenin rengi de hangi renkteki ışığı yansıttığından ve hangisini soğurduğundan gelir.'],
+
+        ['h2', 'Filtreler nerelerde kullanılır?'],
+        ['ul', [
+          '<strong>Fotoğraf ve film</strong>: merceğe takılan renkli bir filtre havayı değiştirir ya da istenmeyen bir rengi keser.',
+          '<strong>Sahne aydınlatması</strong>: beyaz bir lambanın önüne konan renkli bir film kırmızı ya da mavi ışık üretir.',
+          '<strong>Trafik lambaları</strong>: renkli bir kapak, lambanın ışığından yalnızca tek bir rengi dışarı çıkarır.',
+        ]],
+
+        ['h2', 'Oyundan bir sahne'],
+        ['p', 'PRISM ışık bulmacasında filtre parçaları ilk kez 5. bölüm “Filtering” (süzmek) bölümünde karşına çıkar. Filtre ışığı kırmaz. Işığı düz geçirir ama <strong>yalnızca filtrenin kendi rengini tutar</strong>. Kırmızı filtreden geçen beyaz ışık kırmızı olur, kırmızı filtreye ulaşan mavi ışıktan ise geriye bir şey kalmaz; bu yüzden ışın tam orada biter. Oyunda kırmızı, yeşil ve mavi filtreler vardır.'],
+        ['img', {
+          src: '/img/optics/en-ch5.webp',
+          alt: 'PRISM 5. bölümün, “Filtering” (süzme) ilke kartı; yazılar oyundaki gibi İngilizce. Soldaki tahtada, dokunmadan önce, soldaki ışık kaynağından çıkan beyaz ışık bir ayna tarafından aşağıya saptırılıyor ve kırmızı filtreden ile kırmızı kristalden uzaklaşıyor. Sağdaki tahtada, dokunduktan sonra ayna dönmüş ve beyaz ışık kırmızı filtreden yukarı geçerek yalnızca kırmızı kalıyor, kırmızı kristal yanıyor. Altta süzmenin açıklaması ve oyun kuralı var.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', '4. bölümde olduğu gibi bir kristal ancak toplanan renk hedef rengiyle <strong>tam olarak aynı</strong> olduğunda yanar. Kırmızı bir kristale doğrudan çarpan beyaz ışık kırmızı, yeşil ve mavi içerir; bu yüzden kristal sönük kalır. Işığın önce kırmızı bir filtreden geçmesi gerekir; böylece yalnızca kırmızı kalır. Filtre, bir rengin o rengi almaması gereken bir kristale ulaşmasını engelleyen parçadır.'],
+        ['p', 'İlke kartı tek bir filtre gösteriyor ama 5. bölümün her tahtasında beyaz ışığı bir <a href="/tr/learn/dispersion/">prizma</a> ile renklerine ayırır, ışınları bir <a href="/tr/learn/beam-splitter/">yarı geçirgen ayna (ışın bölücü)</a> ile bölersin ve her kristale yalnızca doğru renkleri göndermek için filtreleri kullanırsın. Filtreler 6. bölümde de var ve onlarla <a href="/tr/daily/">günün bulmacası</a>nda da karşılaşabilirsin. Sınıfta, herhangi bir şeye dokunmadan önce öğrencilere şunu sor: bir ışın filtreden geçince hangi renk kalır ve hiçbir şey kalmazsa ışın nerede biter?'],
+      ],
+      check: [
+        {
+          q: 'Beyaz ışık kırmızı bir filtreye çarpınca ne çıkar, mavi ışığa ne olur?',
+          a: 'Beyaz ışık kırmızı çıkar, çünkü yalnızca kırmızı kısım kalır. Mavi ışık kırmızı filtre tarafından soğurulur; bu yüzden neredeyse hiçbir şey çıkmaz.',
+        },
+        {
+          q: 'Daha fazla renk filtresi üst üste koymak ışığı neden daha karanlık yapar?',
+          a: 'Bir filtre yalnızca kendi rengi olmayan renkleri soğurur ve asla yeni ışık üretmez. Eklenen her kat, geçen ışığı yalnızca azaltabilir.',
+        },
+        {
+          q: 'PRISM’de kırmızı bir kristale doğrudan beyaz ışık çarparsa yanar mı? Neye ihtiyacı var?',
+          a: 'Hayır. Beyaz ışık kırmızı, yeşil ve maviyi birlikte taşır; bu, hedef olan kırmızıdan farklıdır. Işığın önce kırmızı bir filtreden geçmesi gerekir ki yalnızca kırmızı kalsın.',
+        },
+      ],
+      differs: [
+        'Oyundaki filtreler kırmızı, yeşil ya da mavidir; kendi renklerini tamamen korur, geri kalanı tamamen ortadan kaldırır. Gerçek filtreler kendi renklerini de biraz soğurur, bu yüzden onu hafifçe sönükleştirir ve diğer renklerden biraz geçirir.',
+        'Oyundaki ışığın parlaklığı yoktur, yalnızca açık ya da kapalı renkler vardır. Gerçekte ışık her filtreden geçişte zayıflar.',
+        'Oyunda sarı ya da camgöbeği filtre yoktur. Gerçek bir sarı filtre kırmızıyı ve yeşili birlikte geçirir.',
+        'Gerçek bir filtre tam olarak tek bir rengi değil, oldukça geniş bir dalga boyu aralığını geçirir. Oyun bunu kırmızı, yeşil ve maviye sadeleştirir.',
       ],
     },
   },

@@ -34,6 +34,7 @@
  *   교육과정은 ko처럼 「직접 다루는 단원은 확인하지 못함, 발전(拓展)」으로 쓰고 일본 中1「光と音」·중국 八年级「光的色散」을 바탕으로만 들었다.
  * - 2026-12-03: 스페인어·프랑스어를 더했다. 교육과정은 스페인 LOMLOE(초등 3주기 흰빛의 분해, ESO 물리화학의 빛)와 프랑스 seconde 「Ondes et signaux」(분산, 방출 스펙트럼)에 「이어진다」 수준으로 잇고 심화 활동이라고 밝혔다. 게임이 두 언어를 지원하지 않아 원리 카드는 영어판(en-ch6.webp)을 쓰고, 원리 그림은 spectrum-es/fr.svg다.
  * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 교육과정은 es·fr처럼 「직접 다루는 기준은 확인하지 못함, 심화」로 쓰고 인도네시아 Kurikulum Merdeka(IPA SD fase C·SMP fase D), 독일 Lehrplan(Sachunterricht·Sekundarstufe I 광학, 주마다 다름), 브라질 BNCC(Ciências 초·중)에 「이어진다」 수준으로만 이었다. BNCC 번호는 쓰지 않았다. 원리 카드는 영어판(en-ch6.webp), 원리 그림은 spectrum-id/de/pt-BR.svg. 형광등은 id 「lampu neon」(인도네시아 일상어), de 「Leuchtstoffröhre」, pt-BR 「lâmpada fluorescente」.
+ * - 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다.
  */
 export default {
   slug: 'spectroscopy',
@@ -41,7 +42,7 @@ export default {
   chapter: 6,
   date: '2026-11-30',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   worksheet: null,
   text: {
     ko: {
@@ -697,6 +698,225 @@ export default {
         'O prisma do jogo só separa a luz em três raios: vermelho, verde e azul. Um espectro real é uma faixa de inúmeras cores em sequência.',
         'No jogo as cores só estão acesas ou apagadas; nada mede a intensidade delas. Um espectroscópio real mede a intensidade de cada cor e a representa num gráfico.',
         'Um espectroscópio real começa estreitando a luz com uma fenda fina. No jogo, a fonte de luz já emite desde o início um único raio fino.',
+      ],
+    },
+
+    vi: {
+      title: 'Quang phổ học',
+      seoTitle: 'Quang phổ học: ánh sáng cho biết các ngôi sao được tạo thành từ gì | PRISM',
+      subtitle: 'PRISM, chương 6 “Convergence” (hội tụ)',
+      desc: 'Các ngôi sao quá xa để đến thăm, vậy làm sao ta biết chúng được tạo thành từ gì? Thí nghiệm với đĩa CD cho thấy việc tách ánh sáng theo màu hé lộ các nguyên tố bên trong như thế nào, vì sao heli được tìm thấy ở Mặt Trời trước tiên, và chương 6 của trò chơi giải đố ánh sáng PRISM gắn kết mọi thứ ra sao.',
+      definition: 'Quang phổ học là cách tách ánh sáng thành các màu (bước sóng) của nó để xem có những màu nào và mỗi màu mạnh đến đâu. Mỗi nguyên tố phát ra hoặc hấp thụ những màu riêng của mình, nên tách ánh sáng của một ngôi sao cho thấy những nguyên tố nào có trong các lớp ngoài của nó.',
+      level: 'từ tiểu học lớp trên đến THCS',
+      minutes: '15 phút',
+      materials: 'Một đĩa CD hoặc DVD không dùng nữa (một mảnh do người lớn cắt sẵn), giấy đen, kéo, băng dính, vài loại đèn khác nhau (bóng đèn sợi đốt hoặc LED và một đèn huỳnh quang) và một căn phòng tối.',
+      curriculum: 'Trong Chương trình Giáo dục phổ thông 2018 của Việt Nam, ánh sáng được học ở môn Khoa học (tiểu học) và môn Khoa học tự nhiên (THCS, chủ đề ánh sáng). Chúng tôi chưa xác nhận được yêu cầu cần đạt nào nói trực tiếp về chủ đề này, nên trang này liên quan đến nội dung về ánh sáng ở mức chung và có thể dùng như hoạt động mở rộng. Nên đọc trước các trang về sự tán sắc ánh sáng và kính lọc màu.',
+      body: [
+        ['h2', 'Một thí nghiệm nhỏ'],
+        ['p', 'Mặt sáng bóng của đĩa CD có những rãnh cực kỳ nhỏ làm ánh sáng các màu đi theo những hướng khác nhau. Bạn có thể dùng nó thay cho lăng kính để tách ánh sáng thành các màu. Bạn chỉ cần một mảnh CD và vài chiếc đèn.'],
+        ['ol', [
+          'Cầm một mảnh CD với mặt sáng bóng hướng về phía một chiếc đèn và từ từ nghiêng nó gần mắt. Ở một góc nào đó, bạn có thể thấy một dải cầu vồng. Nếu chưa thấy, hãy xoay mảnh CD và đổi góc.',
+          'Cầm cạnh thẳng của hai tờ giấy đen cách nhau khoảng 1 milimét để tạo một khe hẹp, và che đèn sao cho ánh sáng chỉ lọt qua khe. Xếp khe thẳng hàng với các rãnh của CD (các đường tròn) sẽ giữ cho dải màu nét thay vì bị nhòe.',
+          'So sánh bóng đèn sợi đốt hoặc LED với đèn huỳnh quang. Bóng đèn sợi đốt và đèn LED trắng sẽ cho một dải màu gần như liền mạch. Hãy tìm những vạch sáng cách xa nhau nằm trên dải màu của đèn huỳnh quang. Vẽ lại dải màu của mỗi loại đèn khác nhau thế nào.',
+        ]],
+        ['note', '<strong>An toàn</strong>: tuyệt đối không nhìn Mặt Trời qua đĩa CD vì có thể làm hại mắt. Cũng đừng nhìn chằm chằm vào đèn sáng, chỉ liếc qua thôi. Không dùng bút laser. Người lớn nên cắt đĩa CD, phủ vải lên để các mảnh vụn không bắn ra. Mảnh CD có cạnh sắc, nên hãy cầm cẩn thận. Cũng phải cẩn thận với kéo khi cắt giấy. Hiệu ứng này phụ thuộc vào loại đèn, nên nếu không thấy, hãy đổi góc và khoảng cách.'],
+
+        ['h2', 'Điều gì đã xảy ra?'],
+        ['p', 'Ánh sáng trắng là hỗn hợp của các màu, và một dụng cụ như lăng kính hay đĩa CD tách chúng ra (như trang <a href="/vi/learn/dispersion/">sự tán sắc ánh sáng</a> đã cho thấy). Dải màu thu được gọi là <strong>quang phổ</strong>, và nghiên cứu quang phổ là quang phổ học.'],
+        ['p', 'Ánh sáng từ một vật rắn nóng, như dây tóc của bóng đèn sợi đốt, đi ra thành một dải liền mạch có đủ mọi màu. Ánh sáng từ một chất khí được kích thích bằng điện thì khác. Nguyên tử của mỗi nguyên tố chỉ phát ra <strong>những màu riêng của nó</strong>, nên quang phổ có các vạch sáng. Các vạch nằm ở những chỗ khác nhau với mỗi nguyên tố, như một dấu vân tay. Đèn huỳnh quang còn có lớp phủ phát sáng trong một dải màu rộng, nên các vạch của khí thủy ngân nằm chồng trên một dải liền. Vì vậy vị trí của các vạch cho biết nguyên tố nào đang phát ra ánh sáng.'],
+        ['img', {
+          src: '/img/learn/spectrum-vi.svg',
+          alt: 'Hình minh họa: Dải phía trên là quang phổ liên tục của ánh sáng trắng, chạy liền mạch từ màu tím gần 400 nm đến màu đỏ gần 700 nm. Dải phía dưới là ánh sáng từ khí hiđro: trên nền đen chỉ có các vạch sáng ở 410, 434, 486 và 656 nm. Mỗi nguyên tố có các vạch ở những vị trí riêng, như một dấu vân tay.',
+          w: 640,
+          h: 320,
+        }],
+        ['h3', 'Làm sao ta biết bên trong một ngôi sao có gì?'],
+        ['p', 'Điều ngược lại cũng xảy ra: một nguyên tố có thể <strong>nuốt</strong> ánh sáng của chính những màu mà nó phát ra. Khi một dải ánh sáng liền mạch đi qua một chất khí lạnh hơn, các vạch tối sẽ thiếu vắng ở những màu mà chất khí đó đã nuốt. Tách ánh sáng Mặt Trời và bạn sẽ thấy nhiều vạch tối, do các nguyên tố ở bầu khí quyển ngoài của Mặt Trời đã lấy đi những màu ấy.'],
+        ['p', 'Đây là cách ta biết một ngôi sao được tạo thành từ gì mà không cần tới đó. Heli lần đầu xuất hiện như một vạch vàng lạ trong quang phổ của Mặt Trời trong một lần nhật thực năm 1868, trước khi có ai tìm thấy nó trên Trái Đất, và tên của nó bắt nguồn từ “helios”, từ tiếng Hy Lạp chỉ Mặt Trời. Nó được tìm thấy trên Trái Đất vào năm 1895.'],
+
+        ['h2', 'Quang phổ học được dùng ở đâu?'],
+        ['ul', [
+          '<strong>Thiên văn học</strong>: tách ánh sáng của các ngôi sao và các thiên hà xa xôi cho biết chúng chứa gì và nóng đến mức nào.',
+          '<strong>Pháp y và kiểm tra vật liệu</strong>: ngay cả một lượng vật liệu rất nhỏ cũng có thể được nhận biết qua những màu nó phát ra hoặc nuốt vào.',
+          '<strong>Pháo hoa</strong>: màu của ngọn lửa đến từ những màu do các nguyên tố được cho vào phát ra.',
+        ]],
+
+        ['h2', 'Một cảnh trong trò chơi'],
+        ['p', 'Chương 6 “Convergence” (hội tụ) của trò chơi giải đố ánh sáng PRISM <strong>không có mảnh mới</strong>. Nó nối chuỗi các mảnh bạn đã học cho đến giờ. Trong cảnh trên thẻ nguyên lý, ánh sáng trắng đi qua một lăng kính và tách thành đỏ, xanh lá và xanh dương, rồi một chiếc gương được xoay chỉ gửi ánh sáng xanh lá tới một tinh thể xanh lá.'],
+        ['img', {
+          src: '/img/optics/en-ch6.webp',
+          alt: 'Thẻ nguyên lý của chương 6 PRISM, “Convergence” (hội tụ), chữ trên thẻ bằng tiếng Anh như trong trò chơi. Ở bàn chơi bên trái, trước khi chạm, ánh sáng trắng từ nguồn sáng đi qua một lăng kính và tách thành các tia đỏ, xanh lá và xanh dương, còn tia xanh lá gặp một chiếc gương và bị lệch lên trên, tránh xa tinh thể xanh lá. Ở bàn chơi bên phải, sau khi chạm, chiếc gương đã xoay và tia xanh lá bị lệch xuống dưới nên tinh thể xanh lá sáng lên. Bên dưới là phần giải thích về các dụng cụ quang học thật và luật chơi.',
+          w: 680,
+          h: 1188,
+        }],
+        ['p', 'Một máy quang phổ thật thu hẹp ánh sáng, tách các màu bằng lăng kính và đo xem mỗi màu mạnh đến đâu. Bước duy nhất giống trong trò chơi là tách màu bằng lăng kính. Các bàn chơi ở chương 6 tách màu bằng <a href="/vi/learn/dispersion/">lăng kính</a>, chia tia bằng <a href="/vi/learn/beam-splitter/">gương bán mờ (bộ tách tia)</a> và dùng <a href="/vi/learn/color-filters/">kính lọc màu</a> để chặn các màu không mong muốn, để mỗi tinh thể chỉ nhận đúng những màu cần thiết. Câu đố “khó” của <a href="/vi/daily/">câu đố mỗi ngày</a> luân phiên qua các chương 5, 6 và 7, nên cứ vài ngày lại có một bàn chơi ở chương 6. Trên lớp, trước khi chạm vào bất cứ thứ gì, hãy hỏi học sinh màu nào phải đi tới đâu.'],
+        ['note', 'Trò chơi không phân tích quang phổ. Nó không có vạch tối và không có việc tìm nguyên tố. Đó là trò chơi giải đố về việc tìm đường đi cho các tia sáng bằng lăng kính, gương và kính lọc.'],
+      ],
+      check: [
+        {
+          q: 'Quang phổ của bóng đèn sợi đốt khác quang phổ của đèn huỳnh quang như thế nào?',
+          a: 'Bóng đèn sợi đốt cho một dải liền mạch có đủ mọi màu. Đèn huỳnh quang cho thấy các vạch sáng ở những màu nhất định, cách xa nhau, nằm trên một dải liền. Các vạch đến từ khí thủy ngân bên trong.',
+        },
+        {
+          q: 'Vì sao vị trí các vạch trong quang phổ cho ta biết có nguyên tố nào?',
+          a: 'Mỗi nguyên tố phát ra hoặc nuốt vào những màu riêng của nó, khác với mọi nguyên tố khác, nên các vạch nằm ở những vị trí khác nhau như một dấu vân tay.',
+        },
+        {
+          q: 'Trên thẻ nguyên lý chương 6 của PRISM, cần làm gì để thắp sáng tinh thể xanh lá?',
+          a: 'Trước hết lăng kính phải tách ánh sáng trắng, rồi chiếc gương phải được xoay để tia xanh lá chiếu vào tinh thể xanh lá.',
+        },
+      ],
+      differs: [
+        'Trò chơi không có thiết bị nào đọc quang phổ để tìm nguyên tố. Nó không hiện vạch tối hay vạch sáng nào.',
+        'Lăng kính trong trò chơi chỉ tách ánh sáng thành ba tia: đỏ, xanh lá và xanh dương. Quang phổ thật là một dải có vô số màu.',
+        'Trong trò chơi, một màu chỉ có bật hoặc tắt, và không có gì đo độ mạnh của nó. Một máy quang phổ thật đo độ mạnh của từng màu và vẽ nó lên đồ thị.',
+        'Một máy quang phổ thật trước hết thu hẹp ánh sáng bằng một khe mỏng. Nguồn sáng trong trò chơi bắt đầu đã là một tia mảnh duy nhất.',
+      ],
+    },
+
+    it: {
+      title: 'La spettroscopia',
+      seoTitle: 'Spettroscopia: come la luce rivela di cosa sono fatte le stelle | PRISM',
+      subtitle: 'PRISM, capitolo 6 “Convergence” (convergenza)',
+      desc: 'Le stelle sono troppo lontane per andarci: come facciamo a sapere di cosa sono fatte? Un esperimento con un CD mostra come separare la luce nei suoi colori riveli gli elementi al suo interno, perché l’elio è stato trovato prima nel Sole e come il capitolo 6 del puzzle di luce PRISM mette tutto insieme.',
+      definition: 'La spettroscopia è un modo di separare la luce nei suoi colori (lunghezze d’onda) per vedere quali colori ci sono e quanto sono intensi. Ogni elemento emette o assorbe i propri colori, quindi separare la luce di una stella mostra quali elementi ci sono negli strati esterni della stella.',
+      level: 'dalla scuola primaria (classi alte) alla secondaria di primo grado',
+      minutes: '15 minuti',
+      materials: 'Un CD o DVD che non usi più (un pezzo tagliato in anticipo da un adulto), carta nera, forbici, nastro adesivo, alcune lampade diverse (una lampadina a incandescenza o LED e una luce fluorescente) e una stanza buia.',
+      curriculum: 'In Italia le Indicazioni nazionali trattano la luce in scienze, nella scuola primaria e nella scuola secondaria di primo grado. Non abbiamo trovato un obiettivo che parli direttamente di questo argomento, quindi questa pagina si collega ai contenuti sulla luce solo in generale e si può usare come attività di approfondimento. Conviene leggere prima le pagine sulla dispersione della luce e sui filtri colorati.',
+      body: [
+        ['h2', 'Un piccolo esperimento'],
+        ['p', 'Il lato lucido di un CD ha solchi finissimi che mandano la luce di colori diversi in direzioni diverse. Puoi usarlo al posto di un prisma per separare la luce nei colori. Ti servono solo un pezzo di CD e qualche lampada.'],
+        ['ol', [
+          'Tieni un pezzo di CD con il lato lucido rivolto verso una lampada e inclinalo lentamente vicino all’occhio. A un certo angolo puoi vedere una banda arcobaleno. Se non la vedi, gira il pezzo e cambia l’angolo.',
+          'Tieni i bordi dritti di due fogli di carta nera a circa 1 millimetro di distanza per fare una fenditura sottile, e copri la lampada in modo che la luce passi solo dalla fenditura. Allineare la fenditura ai solchi del CD (le tracce circolari) mantiene nitida la banda colorata invece di sfocarla.',
+          'Confronta una lampadina a incandescenza o LED con una luce fluorescente. La lampadina a incandescenza e quella LED bianca dovrebbero mostrare una banda di colori quasi continua. Cerca sulla banda della luce fluorescente delle righe luminose distanziate. Disegna come cambia la banda per ogni lampada.',
+        ]],
+        ['note', '<strong>Sicurezza</strong>: non guardare mai il Sole attraverso un CD, perché può danneggiare gli occhi. Non fissare nemmeno le lampade luminose, dai solo un’occhiata. Non usare puntatori laser. Il CD dovrebbe essere tagliato da un adulto, coprendolo con un panno perché non volino schegge. Il pezzo ha bordi affilati, quindi maneggialo con cura. Fai attenzione anche alle forbici per la carta. L’effetto dipende dalla lampada, quindi se non lo vedi cambia angolo e distanza.'],
+
+        ['h2', 'Che cosa è successo?'],
+        ['p', 'La luce bianca è una miscela di colori, e uno strumento come un prisma o un CD li separa (come mostrava la pagina sulla <a href="/it/learn/dispersion/">dispersione della luce</a>). La striscia di colori che ne esce si chiama <strong>spettro</strong>, e studiare gli spettri è la spettroscopia.'],
+        ['p', 'La luce di un solido caldo, come il filamento di una lampadina a incandescenza, esce come una banda continua con tutti i colori. La luce di un gas eccitato dall’elettricità è diversa. Gli atomi di ogni elemento emettono <strong>solo i propri colori particolari</strong>, quindi lo spettro mostra righe luminose. Le righe cadono in posti diversi per ogni elemento, come un’impronta digitale. Un tubo fluorescente ha inoltre un rivestimento che brilla in un ampio intervallo di colori, quindi le righe del suo gas di mercurio stanno sopra una banda continua. Quindi la posizione delle righe dice quale elemento sta emettendo la luce.'],
+        ['img', {
+          src: '/img/learn/spectrum-it.svg',
+          alt: 'Figura: La banda in alto è lo spettro continuo della luce bianca, che va senza interruzioni dal violetto vicino a 400 nm al rosso vicino a 700 nm. La banda in basso è la luce del gas idrogeno: su sfondo nero ci sono righe luminose solo a 410, 434, 486 e 656 nm. Ogni elemento ha righe in posizioni proprie, come un’impronta digitale.',
+          w: 640,
+          h: 320,
+        }],
+        ['h3', 'Come facciamo a sapere cosa c’è dentro una stella?'],
+        ['p', 'Succede anche il contrario: un elemento può <strong>inghiottire</strong> la luce degli stessi colori che emette. Quando una banda continua di luce attraversa un gas più freddo, mancano righe scure nei colori che quel gas ha inghiottito. Separa la luce del Sole e vedrai molte righe scure, lasciate dagli elementi dell’atmosfera esterna del Sole che hanno preso quei colori.'],
+        ['p', 'È così che possiamo dire di cosa è fatta una stella senza andarci. L’elio comparve per la prima volta come una riga gialla sconosciuta nello spettro del Sole durante un’eclissi nel 1868, prima che qualcuno lo trovasse sulla Terra, e il suo nome deriva da “helios”, la parola greca per il Sole. Fu trovato sulla Terra nel 1895.'],
+
+        ['h2', 'Dove si usa la spettroscopia?'],
+        ['ul', [
+          '<strong>Astronomia</strong>: separare la luce delle stelle e delle galassie lontane mostra cosa contengono e quanto sono calde.',
+          '<strong>Scienze forensi e analisi dei materiali</strong>: anche una piccolissima quantità di materiale si può identificare dai colori che emette o inghiotte.',
+          '<strong>Fuochi d’artificio</strong>: i colori delle fiamme vengono dai colori emessi dagli elementi inseriti.',
+        ]],
+
+        ['h2', 'Una scena del gioco'],
+        ['p', 'Il capitolo 6 “Convergence” (convergenza) del puzzle di luce PRISM <strong>non ha pezzi nuovi</strong>. Collega in catena i pezzi che hai imparato finora. Nella scena sulla scheda del principio, la luce bianca attraversa un prisma e si separa in rosso, verde e blu, e uno specchio girato manda solo la luce verde a un cristallo verde.'],
+        ['img', {
+          src: '/img/optics/en-ch6.webp',
+          alt: 'Scheda del principio del capitolo 6 di PRISM, “Convergence” (convergenza), con il testo in inglese, come appare nel gioco. Nel campo di gioco a sinistra, prima di toccare, la luce bianca della sorgente attraversa un prisma e si separa in raggi rosso, verde e blu, e il raggio verde colpisce uno specchio e viene deviato verso l’alto, lontano dal cristallo verde. Nel campo di gioco a destra, dopo il tocco, lo specchio è girato e il raggio verde viene deviato verso il basso, così il cristallo verde si accende. Sotto ci sono una spiegazione degli strumenti ottici reali e la regola del gioco.',
+          w: 680,
+          h: 1188,
+        }],
+        ['p', 'Uno spettrometro reale restringe la luce, separa i colori con un prisma e misura quanto è intenso ciascun colore. L’unico passaggio simile nel gioco è la separazione dei colori con un prisma. I campi di gioco del capitolo 6 separano i colori con un <a href="/it/learn/dispersion/">prisma</a>, dividono i raggi con uno <a href="/it/learn/beam-splitter/">specchio semiriflettente (divisore di fascio)</a> e usano <a href="/it/learn/color-filters/">filtri colorati</a> per bloccare i colori indesiderati, così che ogni cristallo riceva solo quelli giusti. L’enigma “difficile” dell’<a href="/it/daily/">enigma del giorno</a> ruota tra i capitoli 5, 6 e 7, quindi un campo di gioco del capitolo 6 arriva ogni pochi giorni. In classe, prima di toccare qualsiasi cosa, chiedi agli alunni quale colore deve andare dove.'],
+        ['note', 'Il gioco non fa analisi spettrale. Non ha righe scure né ricerca di elementi. È un puzzle sul trovare percorsi per i raggi con prismi, specchi e filtri.'],
+      ],
+      check: [
+        {
+          q: 'In che cosa lo spettro di una lampadina a incandescenza differisce da quello di una luce fluorescente?',
+          a: 'Una lampadina a incandescenza dà una banda continua con tutti i colori. Una luce fluorescente mostra righe luminose a certi colori, distanziate, sopra una banda continua. Le righe vengono dal gas di mercurio all’interno.',
+        },
+        {
+          q: 'Perché la posizione delle righe in uno spettro ci dice quale elemento c’è?',
+          a: 'Ogni elemento emette o inghiotte i propri colori particolari, diversi da quelli di ogni altro elemento, quindi le righe cadono in posti diversi come un’impronta digitale.',
+        },
+        {
+          q: 'Sulla scheda del principio del capitolo 6 di PRISM, che cosa è servito per accendere il cristallo verde?',
+          a: 'Prima il prisma ha dovuto separare la luce bianca, poi lo specchio ha dovuto essere girato in modo che il raggio verde colpisse il cristallo verde.',
+        },
+      ],
+      differs: [
+        'Il gioco non ha uno strumento che legga uno spettro per trovare un elemento. Non mostra righe scure o luminose.',
+        'Il prisma del gioco separa la luce in soli tre raggi: rosso, verde e blu. Uno spettro reale è una banda di innumerevoli colori.',
+        'Nel gioco un colore è solo acceso o spento, e niente misura quanto è intenso. Uno spettrometro reale misura l’intensità di ogni colore e la riporta in un grafico.',
+        'Uno spettrometro reale restringe prima la luce con una fenditura sottile. La sorgente di luce nel gioco parte già come un singolo raggio sottile.',
+      ],
+    },
+
+    tr: {
+      title: 'Tayf bilimi (spektroskopi)',
+      seoTitle: 'Spektroskopi: ışık yıldızların neden yapıldığını nasıl ortaya çıkarır | PRISM',
+      subtitle: 'PRISM, 6. bölüm “Convergence” (yakınsama)',
+      desc: 'Yıldızlar ziyaret edilemeyecek kadar uzakta; peki neden yapıldıklarını nasıl biliyoruz? Bir CD deneyi, ışığı renklerine ayırmanın içindeki elementleri nasıl ortaya çıkardığını, helyumun neden önce Güneş’te bulunduğunu ve PRISM ışık bulmacasının 6. bölümünün her şeyi nasıl bir araya getirdiğini gösteriyor.',
+      definition: 'Spektroskopi, ışığı renklerine (dalga boylarına) ayırarak hangi renklerin bulunduğunu ve ne kadar güçlü olduklarını görme yöntemidir. Her element kendi renklerini yayar ya da soğurur; bu yüzden yıldız ışığını ayırmak, yıldızın dış katmanlarında hangi elementlerin bulunduğunu gösterir.',
+      level: 'ilkokul üst sınıflardan ortaokula',
+      minutes: '15 dakika',
+      materials: 'Kullanılmayan bir CD ya da DVD (bir yetişkinin önceden kestiği bir parça), siyah kâğıt, makas, bant, birkaç farklı lamba (akkor ya da LED ampul ile bir floresan lamba) ve karanlık bir oda.',
+      curriculum: 'Türkiye’de MEB Fen Bilimleri Dersi Öğretim Programı’nda ışık, ilkokul ve ortaokul fen bilimlerinde işlenir. Bu konuyu doğrudan ele alan bir kazanım bulamadık; bu yüzden bu sayfa ışık konusuyla yalnızca genel olarak ilgilidir ve ek bir etkinlik olarak kullanılabilir. Önce ışığın dispersiyonu ve renk filtreleri sayfalarını okumak yardımcı olur.',
+      body: [
+        ['h2', 'Küçük bir deney'],
+        ['p', 'Bir CD’nin parlak yüzünde, farklı renkteki ışığı farklı yönlere gönderen son derece ince oluklar vardır. Işığı renklerine ayırmak için bunu prizma yerine kullanabilirsin. Tek ihtiyacın bir parça CD ve birkaç lamba.'],
+        ['ol', [
+          'Bir parça CD’yi parlak yüzü bir lambaya bakacak şekilde tut ve gözünün yakınında yavaşça eğ. Bir açıda gökkuşağı şeridi görebilirsin. Görmezsen parçayı çevir ve açıyı değiştir.',
+          'İki siyah kâğıdın düz kenarlarını yaklaşık 1 milimetre arayla tutarak ince bir yarık yap ve lambayı ışık yalnızca yarıktan gelecek şekilde kapat. Yarığı CD’nin olluklarıyla (daire biçimli izlerle) aynı hizaya getirmek renkli şeridi bulanık değil net tutar.',
+          'Akkor ya da LED ampulü bir floresan lambayla karşılaştır. Akkor ve beyaz LED ampul neredeyse kesintisiz bir renk şeridi göstermeli. Floresan lambanın şeridinin üstünde aralıklı parlak çizgiler ara. Şeridin her lamba için nasıl farklı olduğunu çiz.',
+        ]],
+        ['note', '<strong>Güvenlik</strong>: Güneş’e asla bir CD’den bakma; gözlerine zarar verebilir. Parlak lambalara da dik dik bakma, yalnızca göz at. Lazer işaretleyici kullanma. CD’yi bir yetişkin kessin ve parçalar fırlamasın diye bezle örtsün. Parçanın kenarları keskindir, dikkatli tut. Kâğıt için makası da dikkatli kullan. Etki lambaya bağlıdır; görmezsen açıyı ve mesafeyi değiştir.'],
+
+        ['h2', 'Ne oldu?'],
+        ['p', 'Beyaz ışık renklerin karışımıdır ve bir prizma ya da CD gibi bir araç bunları ayırır (<a href="/tr/learn/dispersion/">ışığın dispersiyonu</a> sayfasında gösterildiği gibi). Ortaya çıkan renk şeridine <strong>tayf</strong> (spektrum) denir ve tayfları incelemek spektroskopidir.'],
+        ['p', 'Akkor ampulün teli gibi sıcak bir katıdan gelen ışık, her rengin bulunduğu kesintisiz bir şerit olarak çıkar. Elektrikle uyarılmış bir gazdan gelen ışık ise farklıdır. Her elementin atomları <strong>yalnızca kendine özgü renkleri</strong> yayar; bu yüzden tayfta parlak çizgiler görülür. Çizgiler her element için farklı yerlere düşer, tıpkı bir parmak izi gibi. Floresan bir tüpte ayrıca geniş bir renk aralığında parlayan bir kaplama da vardır; bu yüzden cıva gazının çizgileri kesintisiz bir şeridin üstünde durur. Yani çizgilerin konumu, ışığı hangi elementin yaydığını söyler.'],
+        ['img', {
+          src: '/img/learn/spectrum-tr.svg',
+          alt: 'Şekil: Üstteki şerit, beyaz ışığın sürekli tayfıdır; 400 nm civarındaki mordan 700 nm civarındaki kırmızıya kesintisiz uzanır. Alttaki şerit hidrojen gazından gelen ışıktır: siyah arka planda yalnızca 410, 434, 486 ve 656 nm’de parlak çizgiler vardır. Her elementin çizgileri, tıpkı bir parmak izi gibi, kendine özgü yerlerdedir.',
+          w: 640,
+          h: 320,
+        }],
+        ['h3', 'Bir yıldızın içinde ne olduğunu nasıl biliriz?'],
+        ['p', 'Tersi de olur: bir element, yaydığı renklerin aynısındaki ışığı <strong>yutabilir</strong>. Kesintisiz bir ışık şeridi daha soğuk bir gazdan geçtiğinde, o gazın yuttuğu renklerde karanlık çizgiler eksik kalır. Güneş ışığını ayır; Güneş’in dış atmosferindeki elementlerin o renkleri almasıyla bırakılan çok sayıda karanlık çizgi görürsün.'],
+        ['p', 'Bir yıldıza gitmeden neden yapıldığını böyle anlarız. Helyum, Dünya’da kimse bulmadan önce, 1868’deki bir tutulma sırasında Güneş’in tayfında tanıdık olmayan bir sarı çizgi olarak ilk kez göründü ve adı, Yunancada Güneş anlamına gelen “helios” sözcüğünden gelir. Dünya’da 1895’te bulundu.'],
+
+        ['h2', 'Spektroskopi nerelerde kullanılır?'],
+        ['ul', [
+          '<strong>Astronomi</strong>: yıldızların ve uzak gökadaların ışığını ayırmak, neleri içerdiklerini ve ne kadar sıcak olduklarını gösterir.',
+          '<strong>Adli bilimler ve malzeme testi</strong>: çok küçük bir miktardaki malzeme bile yaydığı ya da yuttuğu renklerle tanımlanabilir.',
+          '<strong>Havai fişekler</strong>: alevlerin renkleri, içine konan elementlerin yaydığı renklerden gelir.',
+        ]],
+
+        ['h2', 'Oyundan bir sahne'],
+        ['p', 'PRISM ışık bulmacasının 6. bölümü “Convergence” (yakınsama) <strong>yeni bir parça getirmez</strong>. Şimdiye kadar öğrendiğin parçaları art arda zincirler. İlke kartındaki sahnede beyaz ışık bir prizmadan geçip kırmızı, yeşil ve maviye ayrılır ve çevrilmiş bir ayna yalnızca yeşil ışığı yeşil bir kristale gönderir.'],
+        ['img', {
+          src: '/img/optics/en-ch6.webp',
+          alt: 'PRISM 6. bölümün, “Convergence” (yakınsama) ilke kartı; yazılar oyundaki gibi İngilizce. Soldaki tahtada, dokunmadan önce, ışık kaynağından çıkan beyaz ışık bir prizmadan geçip kırmızı, yeşil ve mavi ışınlara ayrılıyor; yeşil ışın bir aynaya çarpıp yukarı kırılıyor ve yeşil kristalden uzaklaşıyor. Sağdaki tahtada, dokunduktan sonra ayna dönmüş ve yeşil ışın aşağı kırılıyor, böylece yeşil kristal yanıyor. Altta gerçek optik aletlerin açıklaması ve oyun kuralı var.',
+          w: 680,
+          h: 1188,
+        }],
+        ['p', 'Gerçek bir spektrometre ışığı daraltır, renkleri bir prizmayla ayırır ve her rengin ne kadar güçlü olduğunu ölçer. Oyundaki tek benzer adım, renkleri prizmayla ayırmaktır. 6. bölüm tahtaları renkleri bir <a href="/tr/learn/dispersion/">prizma</a> ile ayırır, ışınları bir <a href="/tr/learn/beam-splitter/">yarı geçirgen ayna (ışın bölücü)</a> ile böler ve her kristalin yalnızca doğru renkleri alması için istenmeyen renkleri engellemekte <a href="/tr/learn/color-filters/">renk filtrelerini</a> kullanır. <a href="/tr/daily/">Günün bulmacası</a>nın “zor” bulmacası 5., 6. ve 7. bölümler arasında dönüşümlü gelir; bu yüzden birkaç günde bir 6. bölüm tahtası çıkar. Sınıfta, herhangi bir şeye dokunmadan önce öğrencilere hangi rengin nereye gitmesi gerektiğini sor.'],
+        ['note', 'Oyun tayf analizi yapmaz. Karanlık çizgiler ve element bulma yoktur. Prizmalar, aynalar ve filtrelerle ışınlara yol bulmayı konu alan bir bulmacadır.'],
+      ],
+      check: [
+        {
+          q: 'Akkor ampulün tayfı floresan lambanınkinden nasıl farklıdır?',
+          a: 'Akkor ampul, her rengin bulunduğu kesintisiz bir şerit verir. Floresan lamba, kesintisiz bir şeridin üstünde belirli renklerde, aralıklı parlak çizgiler gösterir. Çizgiler içindeki cıva gazından gelir.',
+        },
+        {
+          q: 'Tayftaki çizgilerin konumu hangi elementin orada olduğunu neden söyler?',
+          a: 'Her element diğer her elementten farklı olan kendine özgü renkleri yayar ya da yutar; bu yüzden çizgiler tıpkı bir parmak izi gibi farklı yerlere düşer.',
+        },
+        {
+          q: 'PRISM 6. bölüm ilke kartında yeşil kristali yakmak için ne gerekti?',
+          a: 'Önce prizmanın beyaz ışığı ayırması, sonra da yeşil ışın yeşil kristale çarpsın diye aynanın çevrilmesi gerekti.',
+        },
+      ],
+      differs: [
+        'Oyunda bir element bulmak için tayfı okuyan bir araç yoktur. Karanlık ya da parlak çizgi göstermez.',
+        'Oyundaki prizma ışığı yalnızca üç ışına ayırır: kırmızı, yeşil ve mavi. Gerçek bir tayf, sayısız renkten oluşan bir şerittir.',
+        'Oyunda bir renk yalnızca açık ya da kapalıdır ve gücünü ölçen bir şey yoktur. Gerçek bir spektrometre her rengin gücünü ölçer ve grafik olarak çizer.',
+        'Gerçek bir spektrometre önce ışığı ince bir yarıkla daraltır. Oyundaki ışık kaynağı zaten tek bir ince ışın olarak başlar.',
       ],
     },
   },

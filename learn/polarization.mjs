@@ -35,6 +35,7 @@
  * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다.
  *   교육과정은 인도네시아 Kurikulum Merdeka(SD는 IPAS 과목이라 IPAS로 썼다), 독일 Lehrplan, 브라질 BNCC에서도 편광을 직접 다루는 내용을 확인하지 못해
  *   「심화」로 썼다. 원리 카드는 영어판(en-ch7), 원리 그림은 polarization-id/-de/-pt-BR.svg.
+ * - 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다.
  */
 export default {
   slug: 'polarization',
@@ -42,7 +43,7 @@ export default {
   chapter: 7,
   date: '2026-12-02',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   worksheet: null,
   text: {
     ko: {
@@ -689,6 +690,222 @@ export default {
         'Um polarizador de verdade pode ser girado em ângulo e deixar passar só parte da luz, mas os polarizadores do jogo só têm duas posições, vertical e horizontal.',
         'Na realidade, a luz não polarizada sai com mais ou menos metade do brilho depois de um polarizador. No jogo, a luz mantém o brilho ao passar.',
         'No jogo, listras iguais deixam passar tudo e listras cruzadas bloqueiam tudo. Na realidade, se você colocar um polarizador inclinado entre dois cruzados, a luz volta a passar, mas esse caso não existe no jogo.',
+      ],
+    },
+
+    vi: {
+      title: 'Sự phân cực của ánh sáng',
+      seoTitle: 'Sự phân cực của ánh sáng: kính râm phân cực hoạt động thế nào | PRISM',
+      subtitle: 'PRISM, chương 7 “Polarization” (phân cực)',
+      desc: 'Vì sao kính râm phân cực có thể giảm độ chói phản chiếu từ mặt nước? Thí nghiệm với kính râm, màn hình điện thoại và chương 7 của trò chơi giải đố ánh sáng PRISM cho thấy sự phân cực làm ánh sáng chỉ dao động theo một phương như thế nào.',
+      definition: 'Phân cực là hiện tượng ánh sáng chỉ dao động theo một phương. Ánh sáng Mặt Trời dao động theo mọi phương, nhưng kính phân cực chỉ cho đi qua ánh sáng dao động theo một phương, nên ánh sáng trở thành ánh sáng phân cực.',
+      level: 'từ tiểu học lớp trên đến THCS',
+      minutes: '15 phút',
+      materials: 'Kính râm phân cực (hai mắt kính hoặc hai chiếc kính), màn hình điện thoại hoặc máy tính, một cốc nước hoặc một khay nước, và một chiếc đèn sáng.',
+      curriculum: 'Trong Chương trình Giáo dục phổ thông 2018 của Việt Nam, ánh sáng được học ở môn Khoa học (tiểu học) và môn Khoa học tự nhiên (THCS, chủ đề ánh sáng). Chúng tôi chưa xác nhận được yêu cầu cần đạt nào nói trực tiếp về sự phân cực, nên trang này liên quan đến chủ đề ánh sáng ở mức chung và có thể dùng như hoạt động mở rộng. Nên đọc trang về phản xạ ánh sáng trước.',
+      body: [
+        ['h2', 'Một thí nghiệm nhỏ'],
+        ['p', 'Với kính râm phân cực, bạn có thể thấy ánh sáng dao động theo phương nào. Bạn cần hai mắt kính phân cực (hai chiếc kính râm, hoặc một chiếc kính và một mảnh màng phân cực) và một màn hình điện thoại. Kính râm sẫm màu thông thường không dùng được cho thí nghiệm này.'],
+        ['ol', [
+          'Nhìn một chiếc đèn sáng qua một mắt kính. Chiếc đèn trông tối đi một chút.',
+          'Chồng hai mắt kính lên nhau và nhìn cùng chiếc đèn đó trong khi từ từ xoay một mắt kính. Đèn sáng lên rồi tối đi, và chỗ tối nhất cách chỗ sáng nhất một phần tư vòng (90 độ). Trong một vòng xoay đầy đủ, điều này xảy ra hai lần.',
+          'Bây giờ nhìn màn hình điện thoại hoặc máy tính qua một mắt kính và từ từ xoay mắt kính. Ở một góc nào đó, màn hình có thể tối đi hoặc biến mất. Việc này tùy vào màn hình và mắt kính, nên nếu không thấy gì, hãy xoay điện thoại giữa chiều ngang và chiều dọc.',
+          'Nhìn hình phản chiếu của chiếc đèn trên khay nước hoặc sàn nhẵn từ một góc thấp, nghiêng, và xoay mắt kính. Nhìn thẳng từ trên xuống sẽ không hiệu quả. Hãy xem hình phản chiếu có mờ đi ở một góc nào đó không.',
+        ]],
+        ['note', '<strong>An toàn</strong>: tuyệt đối không nhìn Mặt Trời qua mắt kính. Kính phân cực không làm việc đó an toàn. Cũng đừng nhìn chằm chằm vào đèn sáng, chỉ liếc qua thôi. Cầm các mắt kính cẩn thận để không làm vỡ.'],
+
+        ['h2', 'Điều gì đã xảy ra?'],
+        ['p', 'Ánh sáng dao động vuông góc với phương truyền. Ánh sáng Mặt Trời và ánh sáng bóng đèn là hỗn hợp của ánh sáng dao động theo mọi phương. <strong>Kính phân cực</strong> có sẵn một phương và chỉ cho đi qua ánh sáng dao động dọc theo phương đó. Ánh sáng được lọc để chỉ dao động theo một phương gọi là ánh sáng <strong>phân cực</strong>. Ánh sáng không phân cực đi qua kính phân cực thì đi ra chỉ còn sáng bằng khoảng một nửa.'],
+        ['p', 'Khi bạn xoay mắt kính thứ hai, ánh sáng đi thẳng qua khi hai mắt kính hướng cùng một phía. Khi hai mắt kính lệch nhau 90 độ, ánh sáng ra khỏi mắt kính thứ nhất gần như bị mắt kính thứ hai chặn hết. Hai kính phân cực đặt vuông góc chặn ánh sáng là hình ảnh cơ bản nhất của sự phân cực. Thật kỳ lạ, nếu bạn xen một kính thứ ba vào giữa hai kính đang vuông góc, nghiêng khoảng 45 độ (bạn có thể thử nếu có ba mắt kính), một phần ánh sáng đã bị chặn lại đi qua được lần nữa.'],
+        ['img', {
+          src: '/img/learn/polarization-vi.svg',
+          alt: 'Hình minh họa: Bên trái, ánh sáng dao động theo mọi phương. Sau một kính phân cực thẳng đứng, chỉ còn ánh sáng dao động lên xuống. Gần như không có ánh sáng nào trong số đó đi qua được một kính phân cực nằm ngang, nên hai kính phân cực đặt vuông góc trông tối.',
+          w: 640,
+          h: 310,
+        }],
+        ['h3', 'Kính râm phân cực giảm độ chói như thế nào?'],
+        ['p', 'Ánh sáng phản xạ từ một bề mặt nhẵn như mặt nước hoặc mặt đường ướt chứa nhiều ánh sáng dao động song song với bề mặt đó. Kính râm phân cực được chế tạo để chặn phương này, nên chúng giảm độ chói phản xạ và giữ lại phần lớn ánh sáng khác. Đó là lý do chúng được ưa chuộng khi câu cá, lái xe và trượt tuyết. Đây cũng là loại <a href="/vi/learn/reflection/">phản xạ</a> xảy ra ở một chiếc gương.'],
+
+        ['h2', 'Sự phân cực được dùng ở đâu?'],
+        ['ul', [
+          '<strong>Màn hình LCD</strong>: tinh thể lỏng trong nhiều màn hình điện thoại và máy tính xoay phương dao động của ánh sáng giữa các kính phân cực để điều chỉnh độ sáng.',
+          '<strong>Kính xem phim 3D</strong>: một kính phân cực khác nhau đặt trước mỗi mắt gửi một hình ảnh khác nhau tới mỗi mắt.',
+          '<strong>Kính lọc phân cực của máy ảnh</strong>: đặt trước ống kính để giảm phản chiếu từ mặt nước và kính, và làm bầu trời đậm màu hơn.',
+        ]],
+
+        ['h2', 'Một cảnh trong trò chơi'],
+        ['p', 'Chương 7 “Polarization” (phân cực) của trò chơi giải đố ánh sáng PRISM do A Driven làm đưa vào <strong>kính phân cực</strong>. Nó có hai vị trí, sọc dọc và sọc ngang, và chạm vào sẽ chuyển qua lại giữa hai vị trí. Một nguồn sáng có sọc trên thân phát ra ánh sáng đã dao động theo một phương. Kính phân cực chỉ cho đi qua ánh sáng dao động cùng phương với sọc của nó, và ánh sáng gặp sọc vuông góc sẽ biến mất ở đó. Gương và gương bán mờ không làm đổi phương dao động. Trong cảnh trên thẻ nguyên lý, ánh sáng xanh dương từ một nguồn sáng có sọc bị kính phân cực ngang chặn lại nên tinh thể tối. Sau đó kính phân cực được xoay sang dọc, ánh sáng đi qua và tinh thể sáng lên.'],
+        ['img', {
+          src: '/img/optics/en-ch7.webp',
+          alt: 'Thẻ nguyên lý của chương 7 PRISM, “Polarization” (phân cực), chữ trên thẻ bằng tiếng Anh như trong trò chơi. Ở bàn chơi bên trái, trước khi chạm, một nguồn sáng có sọc dọc phát ra ánh sáng xanh dương, nhưng một kính phân cực ngang chặn nó lại và tinh thể xanh dương vẫn tối. Ở bàn chơi bên phải, sau khi chạm, kính phân cực đã xoay sang sọc dọc, ánh sáng xanh dương đi qua và tinh thể xanh dương sáng lên. Bên dưới là phần giải thích về sự phân cực thật và luật chơi.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Các bàn chơi ở chương 7 dùng kính phân cực cùng với <a href="/vi/learn/reflection/">gương</a> và <a href="/vi/learn/beam-splitter/">gương bán mờ (bộ tách tia)</a>. Mọi bàn chơi ở chương 7 đều có một nguồn sáng có sọc, và ở nhiều bàn bạn chia một tia rồi cho mỗi nhánh đi qua một kính phân cực có sọc phù hợp để thắp sáng một tinh thể. Trên lớp, trước khi chạm vào bất cứ thứ gì, hãy hỏi học sinh ánh sáng sẽ bị chặn ở đâu. Các bàn chơi ở chương 7 cũng xuất hiện làm câu đố “khó” trong <a href="/vi/daily/">câu đố mỗi ngày</a>.'],
+        ['note', 'Trò chơi không sao chép hoàn toàn sự phân cực. Kính phân cực thật cũng hoạt động ở góc nghiêng, nhưng kính phân cực trong trò chơi chỉ có hai vị trí. Ánh sáng cũng giữ nguyên độ sáng khi đi qua.'],
+      ],
+      check: [
+        {
+          q: 'Vì sao có những góc mà hai mắt kính phân cực chồng nhau bị tối khi ta xoay một mắt kính?',
+          a: 'Khi hai mắt kính hướng cùng một phía, ánh sáng đi qua. Khi hai mắt kính lệch nhau 90 độ, ánh sáng ra khỏi mắt kính thứ nhất chỉ dao động theo một phương, và mắt kính thứ hai chỉ cho đi qua ánh sáng dao động vuông góc với phương đó.',
+        },
+        {
+          q: 'Vì sao kính râm phân cực giảm độ chói phản xạ từ mặt nước?',
+          a: 'Ánh sáng phản xạ từ một bề mặt nhẵn có nhiều ánh sáng dao động song song với bề mặt đó, và kính râm chặn phương này.',
+        },
+        {
+          q: 'Trong chương 7 của PRISM, làm thế nào để cho ánh sáng đi qua một kính phân cực sọc ngang đang chặn nó?',
+          a: 'Chạm vào kính phân cực để xoay nó sao cho sọc của nó khớp với sọc trên nguồn sáng. Khi các sọc khớp nhau, ánh sáng đi qua.',
+        },
+      ],
+      differs: [
+        'Kính phân cực thật có thể xoay tới bất kỳ góc nào và cho một phần ánh sáng đi qua, nhưng kính phân cực trong trò chơi chỉ có hai vị trí, dọc và ngang.',
+        'Ánh sáng không phân cực thật đi qua kính phân cực thì chỉ còn sáng bằng khoảng một nửa. Trong trò chơi, ánh sáng giữ nguyên độ sáng khi đi qua.',
+        'Trong trò chơi, các sọc khớp nhau thì cho qua hết và các sọc vuông góc thì chặn hết. Ngoài đời, xen một kính phân cực thứ ba nghiêng vào giữa hai kính vuông góc thì ánh sáng lại đi qua được, và trò chơi không có trường hợp như vậy.',
+      ],
+    },
+
+    it: {
+      title: 'La polarizzazione della luce',
+      seoTitle: 'Polarizzazione della luce: come funzionano gli occhiali da sole polarizzati | PRISM',
+      subtitle: 'PRISM, capitolo 7 “Polarization” (polarizzazione)',
+      desc: 'Come fanno gli occhiali da sole polarizzati a ridurre l’abbagliamento riflesso dall’acqua? Un esperimento con gli occhiali, gli schermi dei telefoni e il capitolo 7 del puzzle di luce PRISM mostrano come la polarizzazione faccia oscillare la luce in una sola direzione.',
+      definition: 'La polarizzazione è la luce che oscilla in una sola direzione. La luce del Sole oscilla in ogni direzione, ma un polarizzatore lascia passare solo la luce che oscilla in un verso, e così la luce diventa polarizzata.',
+      level: 'dalla scuola primaria (classi alte) alla secondaria di primo grado',
+      minutes: '15 minuti',
+      materials: 'Occhiali da sole polarizzati (due lenti o due paia), lo schermo di un telefono o di un computer, un bicchiere d’acqua o un vassoio e una lampada luminosa.',
+      curriculum: 'In Italia le Indicazioni nazionali trattano la luce in scienze, nella scuola primaria e nella scuola secondaria di primo grado. Non abbiamo trovato un obiettivo che parli direttamente di polarizzazione, quindi questa pagina si collega al tema della luce solo in generale e si può usare come attività di approfondimento. Conviene leggere prima la pagina sulla riflessione della luce.',
+      body: [
+        ['h2', 'Un piccolo esperimento'],
+        ['p', 'Con gli occhiali da sole polarizzati puoi vedere in che direzione oscilla la luce. Ti servono due lenti polarizzate (due paia di occhiali da sole, oppure un paio e un pezzo di pellicola polarizzante) e lo schermo di un telefono. Gli occhiali da sole normali, solo scuri, non vanno bene per questo.'],
+        ['ol', [
+          'Guarda una lampada luminosa attraverso una lente. La lampada sembra un po’ più scura.',
+          'Sovrapponi due lenti e guarda la stessa lampada mentre ne giri lentamente una. Diventa più luminosa e poi più scura, e il punto più scuro si trova a un quarto di giro (90 gradi) dal punto più luminoso. In un giro completo succede due volte.',
+          'Ora guarda lo schermo di un telefono o di un computer attraverso una lente e girala lentamente. A un certo angolo lo schermo può diventare scuro o sparire. Dipende dallo schermo e dalla lente, quindi se non succede niente, ruota il telefono tra orizzontale e verticale.',
+          'Guarda il riflesso della lampada su un vassoio d’acqua o su un pavimento liscio da un angolo basso, obliquo, e gira la lente. Guardando dritto dall’alto non funziona bene. Controlla se il riflesso si attenua a un certo angolo.',
+        ]],
+        ['note', '<strong>Sicurezza</strong>: non guardare mai il Sole attraverso una lente. Le lenti polarizzate non lo rendono sicuro. Non fissare nemmeno le lampade luminose, dai solo un’occhiata. Maneggia il vetro con cura perché non si rompa.'],
+
+        ['h2', 'Che cosa è successo?'],
+        ['p', 'La luce oscilla perpendicolarmente alla direzione in cui si propaga. La luce del Sole e quella delle lampadine sono una miscela di luce che oscilla in ogni direzione. Un <strong>polarizzatore</strong> ha una direzione propria e lascia passare solo la luce che oscilla lungo di essa. La luce filtrata in modo da oscillare in una sola direzione si chiama <strong>polarizzata</strong>. La luce non polarizzata che attraversa un polarizzatore ne esce con circa la metà della luminosità.'],
+        ['p', 'Quando giri la seconda lente, la luce passa direttamente se le due lenti sono orientate nello stesso modo. Quando sono sfasate di 90 gradi, la luce uscita dalla prima lente viene quasi tutta bloccata dalla seconda. Due polarizzatori incrociati che bloccano la luce sono l’immagine più semplice della polarizzazione. Curiosamente, se inserisci un terzo polarizzatore tra i due incrociati, inclinato di circa 45 gradi (puoi provare se hai tre lenti), parte della luce bloccata passa di nuovo.'],
+        ['img', {
+          src: '/img/learn/polarization-it.svg',
+          alt: 'Figura: A sinistra, la luce oscilla in ogni direzione. Dopo un polarizzatore verticale resta solo la luce che oscilla su e giù. Quasi nessuna di quella luce riesce a passare attraverso un polarizzatore orizzontale, quindi due polarizzatori incrociati appaiono scuri.',
+          w: 640,
+          h: 310,
+        }],
+        ['h3', 'Come fanno gli occhiali polarizzati a ridurre l’abbagliamento?'],
+        ['p', 'La luce riflessa da una superficie liscia come l’acqua o una strada bagnata contiene molta luce che oscilla parallelamente a quella superficie. Gli occhiali da sole polarizzati sono fatti per bloccare quella direzione, quindi riducono l’abbagliamento riflesso e lasciano passare gran parte della luce restante. Per questo sono apprezzati per la pesca, la guida e lo sci. È lo stesso tipo di <a href="/it/learn/reflection/">riflessione</a> che avviene su uno specchio.'],
+
+        ['h2', 'Dove si usa la polarizzazione?'],
+        ['ul', [
+          '<strong>Schermi LCD</strong>: i cristalli liquidi di molti schermi di telefoni e computer ruotano la direzione di oscillazione della luce tra i polarizzatori per regolare la luminosità.',
+          '<strong>Occhiali per il cinema 3D</strong>: un polarizzatore diverso su ciascun occhio manda un’immagine diversa a ogni occhio.',
+          '<strong>Filtri polarizzatori per fotocamere</strong>: si mettono davanti all’obiettivo per ridurre i riflessi sull’acqua e sul vetro e scurire il cielo.',
+        ]],
+
+        ['h2', 'Una scena del gioco'],
+        ['p', 'Il capitolo 7 “Polarization” (polarizzazione) del puzzle di luce PRISM di A Driven introduce il <strong>polarizzatore</strong>. Ha due posizioni, strisce verticali e strisce orizzontali, e un tocco passa dall’una all’altra. Una sorgente di luce con strisce sul corpo emette luce che già oscilla in un verso. Un polarizzatore lascia passare solo la luce che oscilla nello stesso verso delle sue strisce, e la luce che incontra strisce incrociate scompare lì. Specchi e divisori di fascio non cambiano la direzione di oscillazione. Nella scena sulla scheda del principio, la luce blu di una sorgente a strisce viene bloccata da un polarizzatore orizzontale e il cristallo resta scuro. Poi il polarizzatore viene girato in verticale, la luce passa e il cristallo si accende.'],
+        ['img', {
+          src: '/img/optics/en-ch7.webp',
+          alt: 'Scheda del principio del capitolo 7 di PRISM, “Polarization” (polarizzazione), con il testo in inglese, come appare nel gioco. Nel campo di gioco a sinistra, prima di toccare, una sorgente di luce con strisce verticali manda luce blu, ma un polarizzatore orizzontale la blocca e il cristallo blu resta scuro. Nel campo di gioco a destra, dopo il tocco, il polarizzatore è passato alle strisce verticali, la luce blu passa e il cristallo blu si accende. Sotto ci sono una spiegazione della polarizzazione reale e la regola del gioco.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'I campi di gioco del capitolo 7 usano i polarizzatori insieme a <a href="/it/learn/reflection/">specchi</a> e <a href="/it/learn/beam-splitter/">specchi semiriflettenti (divisori di fascio)</a>. Ogni campo di gioco del capitolo 7 ha una sorgente di luce a strisce, e in molti campi si divide un raggio e si manda ogni ramo attraverso un polarizzatore con strisce corrispondenti per accendere un cristallo. In classe, prima di toccare qualsiasi cosa, chiedi agli alunni dove la luce verrà bloccata. I campi di gioco del capitolo 7 compaiono anche come enigma “difficile” nell’<a href="/it/daily/">enigma del giorno</a>.'],
+        ['note', 'Il gioco non copia del tutto la polarizzazione. Un polarizzatore reale funziona anche in obliquo, ma i polarizzatori del gioco hanno solo due posizioni. Inoltre la luce mantiene la propria luminosità quando passa.'],
+      ],
+      check: [
+        {
+          q: 'Perché ci sono angoli in cui due lenti polarizzate sovrapposte diventano scure quando se ne gira una?',
+          a: 'Quando le due lenti sono orientate nello stesso modo, la luce passa. Quando sono sfasate di 90 gradi, la luce della prima lente oscilla in una sola direzione, e la seconda lente lascia passare solo la luce che oscilla perpendicolarmente a quella.',
+        },
+        {
+          q: 'Perché gli occhiali da sole polarizzati riducono l’abbagliamento riflesso dall’acqua?',
+          a: 'La luce riflessa da una superficie liscia ha molta luce che oscilla parallelamente a quella superficie, e gli occhiali bloccano quella direzione.',
+        },
+        {
+          q: 'Nel capitolo 7 di PRISM, come fai a far passare la luce attraverso un polarizzatore a strisce orizzontali che la blocca?',
+          a: 'Tocca il polarizzatore per girarlo in modo che le sue strisce corrispondano alle strisce della sorgente di luce. Quando le strisce corrispondono, la luce passa.',
+        },
+      ],
+      differs: [
+        'Un polarizzatore reale si può girare a qualsiasi angolo e lascia passare parte della luce, ma i polarizzatori del gioco hanno solo due posizioni, verticale e orizzontale.',
+        'La luce reale non polarizzata esce da un polarizzatore con circa la metà della luminosità. Nel gioco la luce mantiene la propria luminosità quando passa.',
+        'Nel gioco, strisce corrispondenti lasciano passare tutto e strisce incrociate bloccano tutto. Nella realtà, inserendo un terzo polarizzatore inclinato tra due incrociati la luce passa di nuovo, e il gioco non ha un caso simile.',
+      ],
+    },
+
+    tr: {
+      title: 'Işığın kutuplanması',
+      seoTitle: 'Işığın kutuplanması: polarize güneş gözlükleri nasıl çalışır | PRISM',
+      subtitle: 'PRISM, 7. bölüm “Polarization” (kutuplanma)',
+      desc: 'Polarize güneş gözlükleri sudan yansıyan parlamayı nasıl azaltır? Bir güneş gözlüğü deneyi, telefon ekranları ve PRISM ışık bulmacasının 7. bölümü, kutuplanmanın ışığı tek bir yönde titreştirdiğini gösteriyor.',
+      definition: 'Kutuplanma, ışığın yalnızca tek bir yönde titreşmesidir. Güneş ışığı her yönde titreşir ama bir polarizör yalnızca tek yönde titreşen ışığı geçirir; böylece ışık kutuplanmış olur.',
+      level: 'ilkokul üst sınıflardan ortaokula',
+      minutes: '15 dakika',
+      materials: 'Polarize güneş gözlüğü (iki cam ya da iki gözlük), bir telefon ya da bilgisayar ekranı, bir bardak su ya da bir tepsi ve parlak bir lamba.',
+      curriculum: 'Türkiye’de MEB Fen Bilimleri Dersi Öğretim Programı’nda ışık, ilkokul ve ortaokul fen bilimlerinde işlenir. Doğrudan kutuplanmayı konu alan bir kazanım bulamadık; bu yüzden bu sayfa ışık konusuyla yalnızca genel olarak ilgilidir ve ek bir etkinlik olarak kullanılabilir. Önce ışığın yansıması sayfasını okumak yardımcı olur.',
+      body: [
+        ['h2', 'Küçük bir deney'],
+        ['p', 'Polarize güneş gözlüğüyle ışığın hangi yönde titreştiğini görebilirsin. İki polarize cama (iki güneş gözlüğü ya da bir gözlük ile bir parça polarize film) ve bir telefon ekranına ihtiyacın var. Sıradan koyu renkli güneş gözlükleri bunun için işe yaramaz.'],
+        ['ol', [
+          'Parlak bir lambaya tek bir camdan bak. Lamba biraz daha sönük görünür.',
+          'İki camı üst üste koy ve aynı lambaya bakarken birini yavaşça çevir. Önce parlaklaşır, sonra kararır; en karanlık konum, en parlak konumdan çeyrek tur (90 derece) uzaktadır. Tam bir turda bu iki kez olur.',
+          'Şimdi bir telefon ya da bilgisayar ekranına tek camdan bak ve camı yavaşça çevir. Bir açıda ekran kararabilir ya da kaybolabilir. Bu ekrana ve cama bağlıdır; bir şey olmazsa telefonu yatay ile dikey arasında çevir.',
+          'Lambanın bir tepsi sudaki ya da düz bir zemindeki yansımasına alçak, eğik bir açıdan bak ve camı çevir. Dik yukarıdan bakınca iyi çalışmaz. Yansımanın bir açıda sönükleşip sönükleşmediğine bak.',
+        ]],
+        ['note', '<strong>Güvenlik</strong>: Güneş’e asla bir camdan bakma. Polarize camlar bunu güvenli yapmaz. Parlak lambalara da dik dik bakma, yalnızca göz at. Camı kırılmasın diye dikkatli tut.'],
+
+        ['h2', 'Ne oldu?'],
+        ['p', 'Işık, ilerlediği yöne dik titreşir. Güneş ışığı ve ampul ışığı her yönde titreşen ışığın karışımıdır. Bir <strong>polarizör</strong>in kendine ait bir yönü vardır ve yalnızca o yönde titreşen ışığı geçirir. Tek bir yönde titreşecek şekilde süzülen ışığa <strong>kutuplanmış</strong> ışık denir. Kutuplanmamış ışık bir polarizörden geçince yaklaşık yarı parlaklıkta çıkar.'],
+        ['p', 'İkinci camı çevirdiğinde, iki cam aynı yöne baktığında ışık doğrudan geçer. İki cam arasında 90 derece fark olduğunda, birinci camdan çıkan ışığın neredeyse tamamı ikinci cam tarafından engellenir. Çapraz konumdaki polarizörlerin ışığı engellemesi, kutuplanmanın en temel görüntüsüdür. İlginç olarak, çapraz iki camın arasına yaklaşık 45 derecelik eğimle üçüncüyü sokarsan (üç camın varsa deneyebilirsin) engellenen ışığın bir kısmı yeniden geçer.'],
+        ['img', {
+          src: '/img/learn/polarization-tr.svg',
+          alt: 'Şekil: Solda ışık her yönde titreşiyor. Dikey bir polarizörden sonra yalnızca aşağı yukarı titreşen ışık kalıyor. Bu ışığın neredeyse hiçbiri yatay bir polarizörden geçemiyor; bu yüzden çapraz duran iki polarizör karanlık görünüyor.',
+          w: 640,
+          h: 310,
+        }],
+        ['h3', 'Polarize güneş gözlükleri parlamayı nasıl azaltır?'],
+        ['p', 'Su ya da ıslak yol gibi düzgün bir yüzeyden yansıyan ışık, o yüzeye paralel titreşen çok ışık içerir. Polarize güneş gözlükleri bu yönü engelleyecek şekilde yapılır; bu yüzden yansıyan parlamayı azaltır ve diğer ışığın büyük bölümünü bırakır. Balık tutarken, araba sürerken ve kayak yaparken sevilmelerinin nedeni budur. Bu, bir aynada olan <a href="/tr/learn/reflection/">yansıma</a> ile aynı türdendir.'],
+
+        ['h2', 'Kutuplanma nerelerde kullanılır?'],
+        ['ul', [
+          '<strong>LCD ekranlar</strong>: birçok telefon ve bilgisayar ekranındaki sıvı kristaller, parlaklığı ayarlamak için ışığın titreşim yönünü polarizörler arasında döndürür.',
+          '<strong>3D sinema gözlükleri</strong>: her gözün önündeki farklı bir polarizör, her göze farklı bir görüntü gönderir.',
+          '<strong>Kamera polarizör filtreleri</strong>: su ve camdan gelen yansımaları azaltmak ve gökyüzünü koyulaştırmak için merceğin önüne takılır.',
+        ]],
+
+        ['h2', 'Oyundan bir sahne'],
+        ['p', 'A Driven’ın ışık bulmacası PRISM’in 7. bölümü “Polarization” (kutuplanma), <strong>polarizörü</strong> getirir. İki konumu vardır, dikey çizgiler ve yatay çizgiler; dokunmak ikisi arasında geçiş yapar. Gövdesinde çizgiler olan bir ışık kaynağı, zaten tek yönde titreşen ışık yayar. Bir polarizör yalnızca kendi çizgileriyle aynı yönde titreşen ışığı geçirir; çapraz çizgilerle karşılaşan ışık orada kaybolur. Aynalar ve ışın bölücüler titreşim yönüne dokunmaz. İlke kartındaki sahnede çizgili bir kaynaktan çıkan mavi ışık yatay bir polarizör tarafından engellenir ve kristal karanlık kalır. Sonra polarizör dikeye çevrilir, ışık geçer ve kristal yanar.'],
+        ['img', {
+          src: '/img/optics/en-ch7.webp',
+          alt: 'PRISM 7. bölümün, “Polarization” (kutuplanma) ilke kartı; yazılar oyundaki gibi İngilizce. Soldaki tahtada, dokunmadan önce, dikey çizgili bir ışık kaynağı mavi ışık gönderiyor ama yatay bir polarizör onu engelliyor ve mavi kristal karanlık kalıyor. Sağdaki tahtada, dokunduktan sonra polarizör dikey çizgilere dönmüş, mavi ışık geçiyor ve mavi kristal yanıyor. Altta gerçek kutuplanmanın açıklaması ve oyun kuralı var.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', '7. bölüm tahtaları polarizörleri <a href="/tr/learn/reflection/">aynalar</a> ve <a href="/tr/learn/beam-splitter/">yarı geçirgen aynalar (ışın bölücüler)</a> ile birlikte kullanır. 7. bölümün her tahtasında çizgili bir ışık kaynağı vardır ve birçok tahtada bir ışını bölüp her kolu, bir kristali yakmak için çizgileri uyan bir polarizörden geçirirsin. Sınıfta, herhangi bir şeye dokunmadan önce öğrencilere ışığın nerede engelleneceğini sor. 7. bölüm tahtaları <a href="/tr/daily/">günün bulmacası</a>nda “zor” bulmaca olarak da çıkar.'],
+        ['note', 'Oyun kutuplanmayı tamamen kopyalamaz. Gerçek bir polarizör eğik açılarda da çalışır ama oyundaki polarizörlerin yalnızca iki konumu vardır. Işık da geçerken parlaklığını korur.'],
+      ],
+      check: [
+        {
+          q: 'Üst üste konan iki polarize camdan birini çevirirken neden kararan açılar vardır?',
+          a: 'İki cam aynı yöne baktığında ışık geçer. İki cam arasında 90 derece fark olduğunda, birinci camdan çıkan ışık yalnızca tek yönde titreşir ve ikinci cam yalnızca buna dik titreşen ışığı geçirir.',
+        },
+        {
+          q: 'Polarize güneş gözlükleri sudan yansıyan parlamayı neden azaltır?',
+          a: 'Düzgün bir yüzeyden yansıyan ışık, o yüzeye paralel titreşen çok ışık içerir ve gözlükler bu yönü engeller.',
+        },
+        {
+          q: 'PRISM 7. bölümde, ışığı engelleyen yatay çizgili bir polarizörden ışığı nasıl geçirirsin?',
+          a: 'Polarizöre dokunup çizgileri ışık kaynağındaki çizgilerle aynı olacak şekilde çevir. Çizgiler uyunca ışık geçer.',
+        },
+      ],
+      differs: [
+        'Gerçek bir polarizör herhangi bir açıya çevrilip ışığın bir kısmını geçirebilir ama oyundaki polarizörlerin yalnızca iki konumu vardır: dikey ve yatay.',
+        'Gerçek kutuplanmamış ışık bir polarizörden sonra yaklaşık yarı parlaklıkta çıkar. Oyunda ışık geçerken parlaklığını korur.',
+        'Oyunda uyan çizgiler her şeyi geçirir, çapraz çizgiler her şeyi engeller. Gerçekte, çapraz iki polarizörün arasına eğik üçüncüyü sokmak ışığı yeniden geçirir ve oyunda böyle bir durum yoktur.',
       ],
     },
   },

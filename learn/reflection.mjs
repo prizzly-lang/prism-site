@@ -44,6 +44,7 @@
  * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 교육과정은 인도네시아 Kurikulum Merdeka(IPAS SD fase C, IPA SMP fase D),
  *   독일 주별 Lehrplan(Sachunterricht, Sek. I Physik Optik), 브라질 BNCC(Ciências anos iniciais·finais, 성취 코드는 적지 않음)에 「berkaitan dengan /
  *   im Zusammenhang / relaciona-se」로만 이었다. 「중학교」 절 제목은 「SMP / Sekundarstufe I / Anos finais」. 원리 카드는 영어 카드(en-ch1), 그림은 -id/-de/-pt-BR.svg.
+ * - 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 교육과정은 베트남 GDPT 2018, 이탈리아 Indicazioni nazionali, 튀르키예 MEB Fen Bilimleri에 「liên quan / si collega / ile ilgili」로만 이었고, 그림은 -vi/-it/-tr.svg(tools/learn-diagrams.mjs가 만들어야 함), 카드는 영어 카드(en-ch1).
  */
 export default {
   slug: 'reflection',
@@ -51,7 +52,7 @@ export default {
   chapter: 1,
   date: '2026-11-17',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   worksheet: 'path-of-light',
   text: {
     ko: {
@@ -734,6 +735,234 @@ export default {
         'Os espelhos de casa são um vidro com uma fina camada de metal atrás, coberta de tinta, então só uma face funciona como espelho. Os espelhos do jogo refletem a luz pelos dois lados.',
         'Um espelho de verdade absorve um pouco de luz, então a luz refletida é um pouco mais fraca do que a que chegou. O jogo não leva em conta o brilho da luz, e os espelhos também não mudam a cor dela.',
         'Na realidade, quase todos os objetos refletem a luz, e as superfícies ásperas a espalham em muitas direções. No jogo, as únicas peças que refletem a luz são os espelhos e os espelhos semitransparentes do capítulo 2; os cristais, as fontes de luz e as paredes absorvem a luz que chega até eles.',
+      ],
+    },
+
+    vi: {
+      title: 'Sự phản xạ ánh sáng',
+      seoTitle: 'Sự phản xạ ánh sáng và định luật phản xạ: góc tới, góc phản xạ có hình vẽ | PRISM',
+      subtitle: 'Hiểu dễ dàng qua thí nghiệm với gương cầm tay · PRISM chương 1 “Reflect” (phản xạ)',
+      desc: 'Sự phản xạ ánh sáng là gì? Bài này giải thích bằng thí nghiệm với gương cầm tay và đèn pin để học sinh tiểu học nào cũng hiểu, rồi đi tiếp đến định luật phản xạ ở THCS (góc tới = góc phản xạ) và các tấm gương trong chương 1 của trò chơi giải đố ánh sáng PRISM.',
+      definition: 'Sự phản xạ ánh sáng là hiện tượng ánh sáng đang truyền đi gặp bề mặt của một vật như tấm gương thì đổi hướng và quay trở lại; trên bề mặt nhẵn, góc tới và góc phản xạ bằng nhau.',
+      level: 'Lớp 5–6 · THCS',
+      minutes: '10 phút',
+      materials: 'Một chiếc gương cầm tay và một chiếc đèn pin. Với hoạt động đo góc: giấy, bút chì, thước đo góc và một mảnh bìa cứng.',
+      curriculum: 'Nội dung liên quan đến Chương trình giáo dục phổ thông 2018. Ở môn Khoa học bậc tiểu học, học sinh tìm hiểu về ánh sáng và tác dụng của nó: ánh sáng truyền theo đường thẳng và bị phản xạ bởi những bề mặt như gương. Ở tiểu học chủ yếu là quan sát các hiện tượng này, chưa có quy tắc về góc. Ở bậc THCS, môn Khoa học tự nhiên quay lại với ánh sáng một cách chi tiết hơn; đó là chỗ định luật phản xạ (góc tới bằng góc phản xạ) và việc dùng tia sáng để biểu diễn cách ta nhìn thấy vật được đưa vào. Phần “THCS: định luật phản xạ” của trang này tương ứng với cấp học đó.',
+      body: [
+        ['h2', 'Một thí nghiệm nhỏ'],
+        ['p', 'Bạn chỉ cần một chiếc gương cầm tay và một chiếc đèn pin. Nếu căn phòng hơi tối thì sẽ dễ nhìn hơn.'],
+        ['ol', [
+          'Đặt gương cầm tay nằm trên bàn. Cầm đèn pin nghiêng và chiếu vào giữa gương. Hãy tìm <strong>vệt sáng chói</strong> hiện lên trên trần nhà hoặc trên tường.',
+          'Dựng đèn pin thẳng dần lên, rồi lại nghiêng xuống. Quan sát vệt sáng dịch chuyển về phía nào.',
+          'Bây giờ giữ yên đèn pin, kê một cục tẩy dưới mép gương ở phía gần đèn pin để nâng mép đó lên một chút. Quan sát xem vệt sáng thay đổi thế nào.',
+        ]],
+        ['note', '<strong>An toàn</strong>: không bao giờ rọi ánh đèn pin hoặc ánh sáng phản xạ từ gương vào mắt người khác. Nếu dựng đèn pin gần như thẳng đứng, ánh sáng phản xạ sẽ quay lại mặt bạn, vì vậy đừng cúi sát xuống gương. Không dùng gương bị nứt.'],
+
+        ['h2', 'Chuyện gì đã xảy ra?'],
+        ['p', 'Ánh sáng truyền theo đường thẳng. Khi đập vào gương, nó không xuyên qua được nên đổi hướng và quay trở lại. Đó là <strong>sự phản xạ ánh sáng</strong>. Vệt sáng trên trần nhà là chỗ ánh sáng phản xạ chiếu tới. Bạn có thể kiểm tra bằng cách lấy tay che gương: vệt sáng biến mất.'],
+        ['p', 'Khi bạn nghiêng đèn pin, vệt sáng đã dịch chuyển. Hướng của ánh sáng đi tới gương thay đổi thì hướng của ánh sáng đi ra khỏi gương cũng thay đổi. Đèn pin càng dựng thẳng, vệt sáng càng gần chỗ ngay phía trên gương; đèn pin càng nghiêng, vệt sáng càng xa ra, về phía đối diện với đèn pin.'],
+        ['p', 'Ngay cả khi đèn pin đứng yên, vệt sáng cũng dịch chuyển khi bạn chỉ nghiêng gương. Nếu bạn đổi vị trí của gương, nơi ánh sáng phản xạ chiếu tới cũng đổi theo. Đó chính xác là điều xảy ra khi bạn chạm vào một tấm gương trong trò chơi.'],
+        ['p', 'Hãy thử chiếu đèn vào một tờ giấy trắng thay cho gương. Trên trần không hiện lên vệt sáng rõ nét nào. Nhìn dưới kính hiển vi, bề mặt tờ giấy đầy chỗ lồi lõm và làm ánh sáng phản xạ tản ra nhiều hướng. Đó cũng là lý do ta nhìn thấy những vật không tự phát sáng, như một quyển sách hay một khuôn mặt: ánh sáng chúng phản xạ đi vào mắt ta. Và vì ánh sáng ấy tản ra mọi hướng, bạn nhìn thấy vật từ bất cứ chỗ nào trong phòng.'],
+
+        ['h2', 'THCS: định luật phản xạ'],
+        ['p', 'Đường thẳng vuông góc với mặt gương tại điểm ánh sáng tới được gọi là <strong>pháp tuyến</strong>. Góc giữa tia sáng đi tới gương (tia tới) và pháp tuyến là <strong>góc tới</strong>, còn góc giữa tia sáng đi ra khỏi gương (tia phản xạ) và pháp tuyến là <strong>góc phản xạ</strong>.'],
+        ['p', '<strong>Định luật phản xạ</strong>: góc tới và góc phản xạ luôn bằng nhau. Ngoài ra, tia tới, tia phản xạ và pháp tuyến nằm trong cùng một mặt phẳng. Ngay cả trên bề mặt gồ ghề như tờ giấy, từng mặt nhỏ li ti của nó vẫn tuân theo định luật này.'],
+        ['img', {
+          src: '/img/learn/reflection-law-vi.svg',
+          alt: 'Hình vẽ: Một tia sáng chiếu xiên vào một gương phẳng và bị phản xạ. Đường nét đứt vuông góc với gương tại điểm ánh sáng tới là pháp tuyến. Góc giữa tia tới và pháp tuyến là góc tới; góc giữa tia phản xạ và pháp tuyến là góc phản xạ. Hai góc này bằng nhau.',
+          w: 640,
+          h: 340,
+        }],
+        ['ul', [
+          'Cả hai góc đều được đo từ <strong>pháp tuyến</strong>, không phải từ mặt gương. Đo từ mặt gương là một lỗi rất hay gặp.',
+          'Nếu bạn chiếu ánh sáng vuông góc vào gương thì góc tới là 0°. Góc phản xạ cũng là 0°, nên ánh sáng quay lại đúng theo con đường nó đã đi tới.',
+          'Nếu bạn quay gương đi một góc nào đó thì pháp tuyến cũng quay theo. Vì vậy ánh sáng phản xạ quay đi <strong>gấp đôi</strong> góc ấy. Đó là một lý do khiến ở bước 3, chỉ nâng gương lên một chút mà vệt sáng đã dịch chuyển nhiều. Hơn nữa, trần nhà càng xa thì với cùng một góc, vệt sáng càng dịch xa.',
+        ]],
+        ['p', '<strong>Đo trên giấy.</strong> Dùng bìa cứng che phía trước đèn pin, chỉ chừa một khe hẹp: như vậy bạn có một chùm sáng mảnh. Dựng gương đứng trên một tờ giấy, vuông góc với mặt giấy, rồi dùng bút chì kẻ một đường dọc theo mặt sau của gương (mặt tráng bạc). Chiếu sao cho chùm sáng lướt sát mặt giấy và đến gương. Dùng bút chì đánh dấu đường ánh sáng đi vào và đi ra, vẽ pháp tuyến, rồi đo góc tới và góc phản xạ bằng thước đo góc. Bạn sẽ thấy hai góc gần như bằng nhau: chỉ chênh nhau vài độ.'],
+
+        ['h2', 'Trong trò chơi'],
+        ['p', 'PRISM, trò chơi giải đố ánh sáng của A Driven, bắt đầu bằng những tấm gương ở chương 1, “Reflect” (phản xạ). Các bàn chơi của chương này chỉ có ba loại mảnh: nguồn sáng, gương và tinh thể. Nguồn sáng phát ra một tia một màu về một hướng: đỏ, xanh lá hoặc xanh dương. Tinh thể sáng lên khi nhận được ánh sáng cùng màu với nó. Khi mọi tinh thể đều sáng, bàn chơi được giải xong.'],
+        ['p', 'Mỗi tấm gương đặt chéo trong một ô của lưới. Nếu bạn chạm vào, nó quay 90° và đổi giữa dạng “/” và dạng “\\”. Đó là hai vị trí duy nhất của nó. Ánh sáng chỉ đi lên, xuống, sang trái hoặc sang phải, nên luôn chạm gương ở góc 45° và luôn quay đi 90°. Nó quay về phía nào thì tùy vào độ nghiêng của gương.'],
+        ['img', {
+          src: '/img/optics/en-ch1.webp',
+          alt: 'Thẻ nguyên lý của chương 1, “Reflect” (phản xạ), trong PRISM (bằng tiếng Anh, đúng như hiển thị trong trò chơi). Trên cùng là mục tiêu “Light every crystal to finish a level. Tap a piece to steer the beam.” (thắp sáng mọi tinh thể để hoàn thành màn; chạm vào một mảnh để lái tia sáng). Ở bàn chơi “Before tap” (trước khi chạm), tia xanh dương từ nguồn sáng bên trái đập vào một gương dạng “\\” và quay xuống dưới, không tới được tinh thể ở phía trên. Ở bàn chơi “After tap” (sau khi chạm), gương đã chuyển sang dạng “/”, tia sáng quay lên trên và tinh thể xanh dương sáng lên. Bên dưới là phần giải thích ngắn về sự phản xạ và quy tắc của trò chơi.',
+          w: 680,
+          h: 1084,
+        }],
+        ['p', 'Theo định luật phản xạ ở THCS, góc tới và góc phản xạ đều là 45°, nên giữa ánh sáng đi vào và ánh sáng đi ra là 90°. Và nếu gương quay 90° thì ánh sáng phản xạ quay gấp đôi, tức 180°. Trên thẻ ở trên, tia sáng đang đi xuống chuyển sang đi lên chỉ sau một lần chạm: đó là một ví dụ.'],
+        ['p', 'Trong <a href="/play/">bản chơi thử trên trình duyệt</a>, bạn có thể giải ngay 14 bàn chơi của chương 1 mà không cần cài đặt hay đăng ký gì (trò chơi bằng tiếng Anh). Trong giờ học, hãy cho học sinh nói trước ánh sáng sẽ rẽ về phía nào <em>trước khi</em> chạm. Như vậy các em luyện cách dự đoán hướng của ánh sáng phản xạ. Trình tự từng phút của tiết học có trong <a href="/vi/teach-reflection/">giáo án 20 phút</a>.'],
+      ],
+      check: [
+        {
+          q: 'Nếu bạn chiếu đèn pin vuông góc vào mặt gương thì ánh sáng phản xạ đi về đâu?',
+          a: 'Nó quay trở lại đèn pin theo đúng con đường đã đi tới. Ánh sáng tới dọc theo pháp tuyến nên góc tới là 0°, và góc phản xạ cũng là 0°.',
+        },
+        {
+          q: 'Nếu góc tới là 30° thì góc phản xạ bằng bao nhiêu? Còn góc giữa tia tới và tia phản xạ?',
+          a: 'Góc phản xạ là 30°. Hai góc được đo ở hai bên của pháp tuyến, nên góc giữa hai tia là 30° + 30° = 60°.',
+        },
+        {
+          q: 'Trong PRISM, một tia đang đi sang phải gặp một gương dạng “/”. Nó đi về đâu? Và nếu bạn chạm vào gương một lần thì sao?',
+          a: 'Nó quay lên trên. Nếu bạn chạm một lần, gương chuyển sang dạng “\\” và ánh sáng quay xuống dưới. Trong cả hai trường hợp ánh sáng tới gương ở góc 45° nên quay đi 90°.',
+        },
+      ],
+      differs: [
+        'Một tấm gương thật phản xạ ánh sáng tới ở bất kì góc nào, luôn với góc phản xạ bằng góc tới. Ngoài ra, bạn có thể quay gương từng chút một. Trong trò chơi, ánh sáng chỉ đi lên, xuống, sang trái hoặc sang phải, và mỗi lần chạm làm gương đổi giữa hai vị trí lệch nhau 90°, nên ánh sáng luôn quay đúng 90°.',
+        'Gương trong nhà là một tấm kính có phủ một lớp kim loại mỏng ở mặt sau, bên ngoài sơn che, nên chỉ một mặt có tác dụng làm gương. Các gương trong trò chơi phản xạ ánh sáng cả hai mặt.',
+        'Một tấm gương thật hấp thụ một ít ánh sáng, nên ánh sáng phản xạ yếu hơn một chút so với ánh sáng tới. Trò chơi không tính độ sáng của ánh sáng, và các gương cũng không đổi màu của nó.',
+        'Ngoài đời, hầu như mọi vật đều phản xạ ánh sáng, và những bề mặt gồ ghề làm ánh sáng tản ra nhiều hướng. Trong trò chơi, chỉ có gương và gương bán mờ ở chương 2 phản xạ ánh sáng; tinh thể, nguồn sáng và tường hấp thụ ánh sáng chiếu tới chúng.',
+      ],
+    },
+
+    it: {
+      title: 'La riflessione della luce',
+      seoTitle: 'Riflessione della luce e legge della riflessione: angolo di incidenza e di riflessione con disegni | PRISM',
+      subtitle: 'Capirla facilmente con un esperimento con lo specchietto · PRISM, capitolo 1 «Reflect» (riflettere)',
+      desc: 'Che cos’è la riflessione della luce, spiegata con un esperimento con uno specchietto e una torcia, così che la capisca qualsiasi alunno della primaria, e come passare da lì alla legge della riflessione della secondaria di primo grado (angolo di incidenza = angolo di riflessione) e agli specchi del capitolo 1 del puzzle di luce PRISM.',
+      definition: 'La riflessione della luce è il fenomeno per cui la luce che si propaga incontra la superficie di un oggetto, come uno specchio, cambia direzione e torna indietro; su una superficie liscia l’angolo di incidenza e l’angolo di riflessione sono uguali.',
+      level: 'Classi quarta e quinta della primaria · scuola secondaria di primo grado',
+      minutes: '10 minuti',
+      materials: 'Uno specchietto e una torcia. Per l’attività di misura degli angoli: carta, matita, goniometro e un pezzo di cartoncino spesso.',
+      curriculum: 'Si collega alle Indicazioni nazionali. Nella scuola primaria, in scienze, si osservano la luce e i suoi effetti: la luce si propaga in linea retta e viene riflessa da superfici come gli specchi. Alla primaria il lavoro è soprattutto di osservazione di questi fenomeni; le regole sugli angoli non compaiono ancora. Nella scuola secondaria di primo grado, scienze riprende la luce in modo più dettagliato, ed è lì che trovano posto la legge della riflessione (l’angolo di incidenza è uguale all’angolo di riflessione) e l’uso dei raggi per rappresentare come vediamo gli oggetti. La parte «Secondaria di primo grado: la legge della riflessione» di questa pagina corrisponde a quel livello.',
+      body: [
+        ['h2', 'Un piccolo esperimento'],
+        ['p', 'Ti bastano uno specchietto e una torcia. Si vede meglio se la stanza è un po’ buia.'],
+        ['ol', [
+          'Appoggia lo specchietto sul tavolo. Tieni la torcia inclinata e illumina il centro dello specchio. Cerca la <strong>macchia di luce brillante</strong> che compare sul soffitto o su una parete.',
+          'Metti la torcia sempre più in verticale e poi inclinala di nuovo. Osserva da che parte si sposta la macchia di luce.',
+          'Ora tieni ferma la torcia e solleva un po’ il bordo dello specchio dalla parte della torcia, mettendo una gomma sotto. Osserva che cosa succede alla macchia di luce.',
+        ]],
+        ['note', '<strong>Sicurezza</strong>: non puntare mai la luce della torcia né la luce riflessa dallo specchio negli occhi di qualcuno. Se tieni la torcia quasi in verticale, la luce riflessa torna verso il tuo viso, quindi non chinarti sullo specchio. Non usare uno specchio crepato.'],
+
+        ['h2', 'Che cosa è successo?'],
+        ['p', 'La luce si propaga in linea retta. Quando colpisce lo specchio non riesce ad attraversarlo, quindi cambia direzione e torna indietro. Questa è la <strong>riflessione della luce</strong>. La macchia sul soffitto è il punto in cui arriva la luce riflessa. Puoi verificarlo coprendo lo specchio con la mano: la macchia sparisce.'],
+        ['p', 'Quando hai inclinato la torcia, la macchia di luce si è spostata. Se cambia la direzione della luce che arriva sullo specchio, cambia anche la direzione della luce che ne esce. Più la torcia è in verticale, più la macchia si avvicina al punto proprio sopra lo specchio; più è inclinata, più la macchia si allontana dalla parte opposta rispetto alla torcia.'],
+        ['p', 'Anche con la torcia ferma, la macchia si è spostata quando hai inclinato solo lo specchio. Se cambi la posizione dello specchio, cambia anche il punto in cui va la luce riflessa. È esattamente quello che succede quando tocchi uno specchio nel gioco.'],
+        ['p', 'Prova a illuminare un foglio di carta bianca al posto dello specchio. Sul soffitto non compare nessuna macchia nitida. Al microscopio la superficie della carta è piena di irregolarità e diffonde la luce riflessa in molte direzioni. È anche per questo che vediamo gli oggetti che non producono luce propria, come un libro o un volto: la luce che riflettono entra nei nostri occhi. E poiché questa luce si diffonde in tutte le direzioni, vedi l’oggetto da qualsiasi punto della stanza.'],
+
+        ['h2', 'Secondaria di primo grado: la legge della riflessione'],
+        ['p', 'La retta perpendicolare alla superficie dello specchio nel punto in cui arriva la luce si chiama <strong>normale</strong>. L’angolo tra la luce che arriva sullo specchio (raggio incidente) e la normale è l’<strong>angolo di incidenza</strong>, e l’angolo tra la luce che esce dallo specchio (raggio riflesso) e la normale è l’<strong>angolo di riflessione</strong>.'],
+        ['p', '<strong>Legge della riflessione</strong>: l’angolo di incidenza e l’angolo di riflessione sono sempre uguali. Inoltre il raggio incidente, il raggio riflesso e la normale stanno sullo stesso piano. Anche su una superficie ruvida come la carta, ognuna delle sue minuscole faccette obbedisce a questa legge.'],
+        ['img', {
+          src: '/img/learn/reflection-law-it.svg',
+          alt: 'Figura: Un raggio di luce arriva inclinato su uno specchio piano e viene riflesso. La linea tratteggiata perpendicolare allo specchio, nel punto in cui arriva la luce, è la normale. L’angolo tra il raggio incidente e la normale è l’angolo di incidenza; l’angolo tra il raggio riflesso e la normale è l’angolo di riflessione. I due angoli sono uguali.',
+          w: 640,
+          h: 340,
+        }],
+        ['ul', [
+          'I due angoli si misurano a partire dalla <strong>normale</strong>, non dalla superficie dello specchio. Misurare a partire dallo specchio è un errore molto comune.',
+          'Se illumini lo specchio perpendicolarmente, l’angolo di incidenza è 0°. Anche l’angolo di riflessione è 0°, quindi la luce torna indietro esattamente lungo lo stesso percorso da cui è arrivata.',
+          'Se ruoti lo specchio di un certo angolo, anche la normale ruota. Perciò la luce riflessa ruota del <strong>doppio</strong> di quell’angolo. È uno dei motivi per cui, al passo 3, la macchia di luce si è spostata tanto quando lo specchio è stato sollevato appena un po’. Inoltre, più il soffitto è lontano, più la macchia si sposta a parità di angolo.',
+        ]],
+        ['p', '<strong>Misura sul foglio.</strong> Copri la parte anteriore della torcia con del cartoncino spesso, lasciando solo una fessura stretta: così ottieni un fascio di luce sottile. Metti lo specchio in piedi su un foglio, perpendicolare alla carta, e traccia con la matita una linea lungo la sua faccia posteriore (quella argentata). Illumina in modo che il fascio scorra rasente al foglio e arrivi allo specchio. Segna con la matita la luce che entra e quella che esce, disegna la normale e misura con il goniometro l’angolo di incidenza e quello di riflessione. Vedrai che i due sono quasi uguali: la differenza è di pochi gradi.'],
+
+        ['h2', 'Nel gioco'],
+        ['p', 'PRISM, il puzzle di luce di A Driven, comincia con gli specchi nel capitolo 1, «Reflect» (riflettere). I campi di gioco di questo capitolo hanno solo tre tipi di pezzo: sorgenti di luce, specchi e cristalli. Una sorgente di luce lancia in una direzione un raggio di un colore: rosso, verde o blu. Un cristallo si accende quando riceve luce del suo stesso colore. Quando tutti i cristalli sono accesi, il campo di gioco è risolto.'],
+        ['p', 'Ogni specchio sta in diagonale dentro una casella della griglia. Se lo tocchi, ruota di 90° e passa dalla forma «/» alla forma «\\» e viceversa. Sono le sue due uniche posizioni. La luce va solo in alto, in basso, a sinistra o a destra, quindi arriva sempre sullo specchio a 45° e gira sempre di 90°. Da che parte gira dipende dall’inclinazione dello specchio.'],
+        ['img', {
+          src: '/img/optics/en-ch1.webp',
+          alt: 'Scheda del principio del capitolo 1, «Reflect» (riflettere), di PRISM (in inglese, come appare nel gioco). In alto c’è l’obiettivo «Light every crystal to finish a level. Tap a piece to steer the beam.» (accendi ogni cristallo per finire un livello; tocca un pezzo per guidare il raggio). Nel campo di gioco «Before tap» (prima del tocco), il raggio blu di una sorgente di luce a sinistra colpisce uno specchio a forma di «\\» e gira verso il basso, senza raggiungere il cristallo in alto. Nel campo di gioco «After tap» (dopo il tocco), lo specchio ha assunto la forma «/», il raggio gira verso l’alto e il cristallo blu si accende. In basso c’è una breve spiegazione della riflessione e la regola del gioco.',
+          w: 680,
+          h: 1084,
+        }],
+        ['p', 'Secondo la legge della riflessione della secondaria, l’angolo di incidenza e quello di riflessione misurano entrambi 45°, quindi tra la luce che entra e quella che esce ci sono 90°. E se lo specchio ruota di 90°, la luce riflessa ruota del doppio, cioè 180°. Nella scheda qui sopra, la luce che andava verso il basso passa ad andare verso l’alto con un solo tocco: è un esempio di questo.'],
+        ['p', 'Nella <a href="/play/">versione di prova nel browser</a> puoi risolvere subito i 14 campi di gioco del capitolo 1 senza installare nulla e senza registrarti (il gioco è in inglese). In classe, chiedi agli alunni di dire da che parte girerà la luce <em>prima</em> di toccare. Così si esercitano a prevedere la direzione della luce riflessa. La sequenza della lezione, minuto per minuto, è nel <a href="/it/teach-reflection/">piano di lezione di 20 minuti</a>.'],
+      ],
+      check: [
+        {
+          q: 'Se illumini uno specchio con la torcia perpendicolarmente alla superficie, dove va la luce riflessa?',
+          a: 'Torna verso la torcia lungo lo stesso percorso da cui è arrivata. La luce arriva lungo la normale, quindi l’angolo di incidenza è 0°, e anche l’angolo di riflessione è 0°.',
+        },
+        {
+          q: 'Se l’angolo di incidenza è 30°, quanto misura l’angolo di riflessione? E l’angolo tra il raggio incidente e il raggio riflesso?',
+          a: 'L’angolo di riflessione misura 30°. I due angoli si misurano uno per parte rispetto alla normale, quindi l’angolo tra i due raggi è 30° + 30° = 60°.',
+        },
+        {
+          q: 'In PRISM, un raggio che va verso destra incontra uno specchio a forma di «/». Dove va? E se tocchi lo specchio una volta?',
+          a: 'Gira verso l’alto. Se tocchi una volta, lo specchio assume la forma «\\» e la luce gira verso il basso. In entrambi i casi la luce arriva sullo specchio a 45°, quindi gira di 90°.',
+        },
+      ],
+      differs: [
+        'Uno specchio vero riflette la luce che arriva con qualsiasi angolo, sempre con l’angolo di riflessione uguale a quello di incidenza. Inoltre si può ruotare lo specchio a poco a poco. Nel gioco la luce va solo in alto, in basso, a sinistra o a destra, e ogni tocco fa passare lo specchio tra due posizioni distanti 90°, quindi la luce gira sempre esattamente di 90°.',
+        'Gli specchi di casa sono un vetro con un sottile strato di metallo dietro, coperto di vernice, quindi solo una faccia funziona da specchio. Gli specchi del gioco riflettono la luce da entrambi i lati.',
+        'Uno specchio vero assorbe un po’ di luce, quindi la luce riflessa è un po’ più debole di quella arrivata. Il gioco non tiene conto della luminosità della luce, e gli specchi non ne cambiano nemmeno il colore.',
+        'Nella realtà quasi tutti gli oggetti riflettono la luce, e le superfici ruvide la diffondono in molte direzioni. Nel gioco i soli pezzi che riflettono la luce sono gli specchi e gli specchi semiriflettenti del capitolo 2; i cristalli, le sorgenti di luce e le pareti assorbono la luce che li colpisce.',
+      ],
+    },
+
+    tr: {
+      title: 'Işığın yansıması',
+      seoTitle: 'Işığın yansıması ve yansıma yasası: gelme açısı ve yansıma açısı çizimlerle | PRISM',
+      subtitle: 'El aynasıyla yapılan bir deneyle kolayca anla · PRISM 1. bölüm “Reflect” (yansıtmak)',
+      desc: 'Işığın yansıması nedir? Bir el aynası ve fenerle yapılan deneyle her ilkokul öğrencisinin anlayacağı şekilde anlatılıyor; oradan ortaokuldaki yansıma yasasına (gelme açısı = yansıma açısı) ve PRISM ışık bulmacasının 1. bölümündeki aynalara nasıl geçileceği gösteriliyor.',
+      definition: 'Işığın yansıması, yayılan ışığın ayna gibi bir cismin yüzeyine çarpıp yön değiştirerek geri dönmesi olayıdır; düzgün bir yüzeyde gelme açısı ile yansıma açısı eşittir.',
+      level: '5–6. sınıf · ortaokul',
+      minutes: '10 dakika',
+      materials: 'Bir el aynası ve bir fener. Açı ölçme etkinliği için: kâğıt, kurşun kalem, iletki ve kalın bir karton parçası.',
+      curriculum: 'MEB Fen Bilimleri Dersi Öğretim Programı ile ilgilidir. İlkokul düzeyinde ışık ve etkileri ele alınır: ışık doğrusal yolla yayılır ve ayna gibi yüzeylerden yansır. İlkokulda çalışma daha çok bu olayları gözlemlemektir; açılarla ilgili kurallar henüz yer almaz. Ortaokulda Fen Bilimleri ışığı daha ayrıntılı ele alır; yansıma yasası (gelme açısı yansıma açısına eşittir) ve cisimleri nasıl gördüğümüzü ışın çizimleriyle göstermek burada yer alır. Bu sayfadaki “Ortaokul: yansıma yasası” bölümü bu düzeye karşılık gelir.',
+      body: [
+        ['h2', 'Küçük bir deney'],
+        ['p', 'Tek ihtiyacın bir el aynası ve bir fener. Oda biraz loşsa daha kolay görürsün.'],
+        ['ol', [
+          'El aynasını masanın üzerine yatır. Feneri eğik tutup aynanın ortasına tut. Tavanda ya da duvarda beliren <strong>parlak ışık lekesini</strong> bul.',
+          'Feneri yavaş yavaş daha dik hâle getir, sonra yine eğ. Işık lekesinin hangi yöne kaydığını izle.',
+          'Şimdi feneri sabit tut ve aynanın fenere yakın kenarının altına bir silgi koyarak o kenarı biraz kaldır. Işık lekesine ne olduğunu izle.',
+        ]],
+        ['note', '<strong>Güvenlik</strong>: fenerin ışığını ya da aynadan yansıyan ışığı hiç kimsenin gözüne tutma. Feneri neredeyse dik tutarsan yansıyan ışık yüzüne geri döner, bu yüzden aynanın üzerine eğilme. Çatlak ayna kullanma.'],
+
+        ['h2', 'Ne oldu?'],
+        ['p', 'Işık doğrusal yolla yayılır. Aynaya çarptığında içinden geçemez, bu yüzden yön değiştirip geri döner. Buna <strong>ışığın yansıması</strong> denir. Tavandaki leke, yansıyan ışığın ulaştığı yerdir. Aynayı eliyle kapatarak kontrol edebilirsin: leke kaybolur.'],
+        ['p', 'Feneri eğdiğinde ışık lekesi kaydı. Aynaya gelen ışığın yönü değişirse aynadan çıkan ışığın yönü de değişir. Fener ne kadar dikse leke aynanın tam üstündeki yere o kadar yaklaşır; fener ne kadar eğikse leke, fenerin karşı tarafına doğru o kadar uzaklaşır.'],
+        ['p', 'Fener sabit dururken bile yalnızca aynayı eğdiğinde leke kaydı. Aynanın konumunu değiştirirsen yansıyan ışığın gittiği yer de değişir. Oyunda bir aynaya dokunduğunda olan şey tam olarak budur.'],
+        ['p', 'Ayna yerine bir beyaz kâğıdı aydınlatmayı dene. Tavanda net bir leke belirmez. Mikroskopla bakıldığında kâğıdın yüzeyi girinti çıkıntılarla doludur ve yansıyan ışığı birçok yöne dağıtır. Kendi ışığı olmayan cisimleri, örneğin bir kitabı ya da bir yüzü görmemizin nedeni de budur: yansıttıkları ışık gözümüze girer. Bu ışık her yöne dağıldığı için cismi odanın her yerinden görebilirsin.'],
+
+        ['h2', 'Ortaokul: yansıma yasası'],
+        ['p', 'Işığın geldiği noktada ayna yüzeyine dik olan doğruya <strong>normal</strong> denir. Aynaya gelen ışık (gelen ışın) ile normal arasındaki açı <strong>gelme açısı</strong>, aynadan çıkan ışık (yansıyan ışın) ile normal arasındaki açı ise <strong>yansıma açısı</strong>dır.'],
+        ['p', '<strong>Yansıma yasası</strong>: gelme açısı ile yansıma açısı her zaman eşittir. Ayrıca gelen ışın, yansıyan ışın ve normal aynı düzlemdedir. Kâğıt gibi pürüzlü bir yüzeyde bile küçücük yüzeylerinin her biri bu yasaya uyar.'],
+        ['img', {
+          src: '/img/learn/reflection-law-tr.svg',
+          alt: 'Çizim: Bir ışık ışını düz bir aynaya eğik gelir ve yansır. Işığın geldiği noktada aynaya dik olan kesik çizgi normaldir. Gelen ışın ile normal arasındaki açı gelme açısı, yansıyan ışın ile normal arasındaki açı yansıma açısıdır. İki açı eşittir.',
+          w: 640,
+          h: 340,
+        }],
+        ['ul', [
+          'İki açı da aynanın yüzeyinden değil, <strong>normalden</strong> ölçülür. Aynanın yüzeyinden ölçmek çok yapılan bir hatadır.',
+          'Aynayı dik olarak aydınlatırsan gelme açısı 0°’dir. Yansıma açısı da 0°’dir, yani ışık geldiği yoldan tam olarak geri döner.',
+          'Aynayı belli bir açı kadar döndürürsen normal de döner. Bu yüzden yansıyan ışık o açının <strong>iki katı</strong> kadar döner. 3. adımda aynayı yalnızca biraz kaldırdığında ışık lekesinin bu kadar çok kaymasının nedenlerinden biri budur. Ayrıca tavan ne kadar uzaksa aynı açı için leke o kadar çok kayar.',
+        ]],
+        ['p', '<strong>Kâğıt üzerinde ölç.</strong> Fenerin önünü kalın bir kartonla kapat ve yalnızca dar bir aralık bırak: böylece ince bir ışık demeti elde edersin. Aynayı bir kâğıdın üzerine, kâğıda dik olarak ayakta tut ve kurşun kalemle arka yüzü (gümüş kaplı yüz) boyunca bir çizgi çiz. Işık demeti kâğıda sürtünürcesine geçip aynaya ulaşacak şekilde aydınlat. Giren ve çıkan ışığı kalemle işaretle, normali çiz ve iletkiyle gelme açısını ve yansıma açısını ölç. İkisinin neredeyse eşit olduğunu göreceksin: fark birkaç derecedir.'],
+
+        ['h2', 'Oyunda'],
+        ['p', 'A Driven’ın ışık bulmacası PRISM, 1. bölüm “Reflect” (yansıtmak) ile aynalarla başlar. Bu bölümün tahtalarında yalnızca üç tür parça vardır: ışık kaynakları, aynalar ve kristaller. Bir ışık kaynağı bir yöne tek renkli bir ışın gönderir: kırmızı, yeşil ya da mavi. Bir kristal, kendi renginde ışık aldığında yanar. Tüm kristaller yandığında tahta çözülmüş olur.'],
+        ['p', 'Her ayna, ızgaranın bir karesinin içinde çapraz durur. Ona dokunursan 90° döner ve “/” biçimi ile “\\” biçimi arasında geçiş yapar. Bunlar onun tek iki konumudur. Işık yalnızca yukarı, aşağı, sola ya da sağa gider; bu yüzden aynaya hep 45° ile gelir ve hep 90° döner. Hangi yöne döneceği aynanın eğimine bağlıdır.'],
+        ['img', {
+          src: '/img/optics/en-ch1.webp',
+          alt: 'PRISM’in 1. bölümü “Reflect” (yansıtmak) için ilke kartı (İngilizce, oyunda göründüğü gibi). En üstte “Light every crystal to finish a level. Tap a piece to steer the beam.” (bir seviyeyi bitirmek için her kristali yak; ışını yönlendirmek için bir parçaya dokun) hedefi var. “Before tap” (dokunmadan önce) tahtasında, soldaki ışık kaynağının mavi ışını “\\” biçimindeki bir aynaya çarpıp aşağı dönüyor ve yukarıdaki kristale ulaşmıyor. “After tap” (dokunduktan sonra) tahtasında ayna “/” biçimine geçmiş, ışın yukarı dönüyor ve mavi kristal yanıyor. Altta yansımanın kısa bir açıklaması ve oyunun kuralı yer alıyor.',
+          w: 680,
+          h: 1084,
+        }],
+        ['p', 'Ortaokuldaki yansıma yasasına göre gelme açısı ile yansıma açısı ikisi de 45°’dir; yani giren ışıkla çıkan ışık arasında 90° vardır. Ayna 90° dönerse yansıyan ışık iki katı, yani 180° döner. Yukarıdaki kartta aşağı giden ışığın tek bir dokunuşla yukarı gitmeye başlaması bunun bir örneğidir.'],
+        ['p', '<a href="/play/">Tarayıcıdaki deneme sürümünde</a> hiçbir şey yüklemeden ve kayıt olmadan 1. bölümün 14 tahtasını hemen çözebilirsin (oyun İngilizcedir). Derste öğrencilerden dokunmadan <em>önce</em> ışığın hangi yöne döneceğini söylemelerini iste. Böylece yansıyan ışığın yönünü tahmin etmeyi alıştırma yaparlar. Dersin dakika dakika akışı <a href="/tr/teach-reflection/">20 dakikalık ders planında</a> var.'],
+      ],
+      check: [
+        {
+          q: 'Bir aynayı fenerle yüzeye dik olarak aydınlatırsan yansıyan ışık nereye gider?',
+          a: 'Geldiği yoldan aynı şekilde fenere geri döner. Işık normal boyunca geldiği için gelme açısı 0°’dir ve yansıma açısı da 0°’dir.',
+        },
+        {
+          q: 'Gelme açısı 30° ise yansıma açısı kaç derecedir? Peki gelen ışın ile yansıyan ışın arasındaki açı?',
+          a: 'Yansıma açısı 30°’dir. İki açı normalin iki yanında ölçülür, bu yüzden iki ışın arasındaki açı 30° + 30° = 60°’dir.',
+        },
+        {
+          q: 'PRISM’de sağa giden bir ışın “/” biçimindeki bir aynayla karşılaşıyor. Nereye gider? Aynaya bir kez dokunursan ne olur?',
+          a: 'Yukarı döner. Bir kez dokunursan ayna “\\” biçimine geçer ve ışık aşağı döner. Her iki durumda da ışık aynaya 45° ile geldiği için 90° döner.',
+        },
+      ],
+      differs: [
+        'Gerçek bir ayna, hangi açıyla gelirse gelsin ışığı yansıtır; yansıma açısı her zaman gelme açısına eşittir. Ayrıca aynayı azar azar döndürebilirsin. Oyunda ışık yalnızca yukarı, aşağı, sola ya da sağa gider ve her dokunuş aynayı birbirinden 90° farklı iki konum arasında geçirir; bu yüzden ışık her zaman tam olarak 90° döner.',
+        'Evdeki aynalar, arkası ince bir metal tabakayla kaplı ve üstü boyalı bir camdır; bu yüzden yalnızca bir yüzü ayna görevi görür. Oyundaki aynalar ışığı iki yüzünden de yansıtır.',
+        'Gerçek bir ayna biraz ışığı soğurur, bu yüzden yansıyan ışık gelen ışıktan biraz daha zayıftır. Oyun ışığın parlaklığını hesaba katmaz, aynalar da ışığın rengini değiştirmez.',
+        'Gerçekte hemen hemen her cisim ışığı yansıtır ve pürüzlü yüzeyler onu birçok yöne dağıtır. Oyunda ışığı yalnızca aynalar ve 2. bölümdeki yarı geçirgen aynalar yansıtır; kristaller, ışık kaynakları ve duvarlar üzerlerine gelen ışığı soğurur.',
       ],
     },
   },

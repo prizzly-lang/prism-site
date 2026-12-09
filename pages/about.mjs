@@ -8,6 +8,7 @@
  *
  * 2026-12-03: 스페인어·프랑스어를 더했다. 프랑스어는 「연락처 :」처럼 쌍점 앞에 줄바꿈 없는 공백을 둔다.
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 세 언어는 쌍점 앞에 공백을 두지 않는다.
+ * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 세 언어도 쌍점 앞에 공백을 두지 않는다.
  */
 
 import { ORIGIN, ORG, COMPANY, LANGS, UI, EMAIL, FAMILY, esc, homeOf, aboutPath, familyName, familyNameLang, familyHref } from '../site.mjs';
@@ -114,6 +115,39 @@ const T = {
     current: 'Você está aqui',
     contactH: 'Contato',
     contact: 'Perguntas sobre o PRISM',
+  },
+  vi: {
+    title: 'A Driven',
+    sub: 'Công ty đứng sau PRISM',
+    desc: 'A Driven Inc. là công ty làm ra PRISM, trò chơi giải đố ánh sáng. Dưới đây là các dịch vụ do A Driven xây dựng và vận hành.',
+    intro: 'A Driven Inc. là công ty Hàn Quốc làm ra PRISM. Dưới đây là các dịch vụ do A Driven xây dựng và vận hành. Chọn một cái tên để mở trang của dịch vụ đó.',
+    servicesH: 'Các dịch vụ của A Driven',
+    prismDesc: 'Một trò chơi giải đố ánh sáng và tài liệu để tìm hiểu về ánh sáng',
+    current: 'Bạn đang ở đây',
+    contactH: 'Liên hệ',
+    contact: 'Câu hỏi về PRISM',
+  },
+  it: {
+    title: 'A Driven',
+    sub: 'L’azienda dietro PRISM',
+    desc: 'A Driven Inc. è l’azienda che crea PRISM, il puzzle di luce. Qui trovi i servizi che A Driven realizza e gestisce.',
+    intro: 'A Driven Inc. è l’azienda coreana che crea PRISM. Questi sono i servizi che A Driven realizza e gestisce. Scegli un nome per aprire il sito di quel servizio.',
+    servicesH: 'I servizi di A Driven',
+    prismDesc: 'Un puzzle di luce e materiali per imparare la luce',
+    current: 'Sei qui',
+    contactH: 'Contatti',
+    contact: 'Domande su PRISM',
+  },
+  tr: {
+    title: 'A Driven',
+    sub: 'PRISM’in arkasındaki şirket',
+    desc: 'A Driven Inc., ışık bulmacası PRISM’i yapan şirkettir. İşte A Driven’ın geliştirip işlettiği hizmetler.',
+    intro: 'A Driven Inc., PRISM’i yapan Koreli şirkettir. Aşağıda A Driven’ın geliştirip işlettiği hizmetler var. Bir hizmetin sitesine gitmek için adına dokun.',
+    servicesH: 'A Driven’ın hizmetleri',
+    prismDesc: 'Bir ışık bulmacası ve ışığı öğrenmek için materyaller',
+    current: 'Şu an buradasın',
+    contactH: 'İletişim',
+    contact: 'PRISM hakkında sorular',
   },
 };
 

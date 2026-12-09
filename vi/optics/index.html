@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Học về ánh sáng bằng một trò chơi giải đố: bảy chương của PRISM | PRISM</title>
+    <meta name="description" content="PRISM, trò chơi giải đố ánh sáng của A Driven, dành mỗi chương cho một nguyên lý quang học: phản xạ, tách tia, tán sắc qua lăng kính, các màu cơ bản của ánh sáng, kính lọc màu, quang phổ học và phân cực. Hướng dẫn này dành cho giáo viên và gia đình, tập hợp theo từng chương nguyên lý, một ví dụ thực tế, một câu hỏi để suy nghĩ và chỗ trò chơi đơn giản hóa quang học thật." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/vi/optics/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/optics/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/optics/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/optics/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/optics/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/optics/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/optics/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/optics/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/optics/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/optics/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/optics/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/optics/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/optics/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/optics/" />
+    <meta property="og:title" content="Học về ánh sáng bằng một trò chơi giải đố: bảy chương của PRISM | PRISM" />
+    <meta property="og:description" content="PRISM, trò chơi giải đố ánh sáng của A Driven, dành mỗi chương cho một nguyên lý quang học: phản xạ, tách tia, tán sắc qua lăng kính, các màu cơ bản của ánh sáng, kính lọc màu, quang phổ học và phân cực. Hướng dẫn này dành cho giáo viên và gia đình, tập hợp theo từng chương nguyên lý, một ví dụ thực tế, một câu hỏi để suy nghĩ và chỗ trò chơi đơn giản hóa quang học thật." />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:url" content="https://prism.adriven.co/vi/optics/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Bàn chơi PRISM: ánh sáng trắng tán sắc qua lăng kính thành đỏ và xanh lá, làm sáng hai tinh thể" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "headline": "Học về ánh sáng bằng một trò chơi giải đố: bảy chương của PRISM",
+      "description": "PRISM, trò chơi giải đố ánh sáng của A Driven, dành mỗi chương cho một nguyên lý quang học: phản xạ, tách tia, tán sắc qua lăng kính, các màu cơ bản của ánh sáng, kính lọc màu, quang phổ học và phân cực. Hướng dẫn này dành cho giáo viên và gia đình, tập hợp theo từng chương nguyên lý, một ví dụ thực tế, một câu hỏi để suy nghĩ và chỗ trò chơi đơn giản hóa quang học thật.",
+      "inLanguage": "vi",
+      "url": "https://prism.adriven.co/vi/optics/",
+      "datePublished": "2026-11-12",
+      "dateModified": "2026-11-12",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "about": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM",
+        "url": "https://prism.adriven.co/vi/"
+      },
+      "isAccessibleForFree": true,
+      "image": [
+        "https://prism.adriven.co/img/optics/en-ch1.webp",
+        "https://prism.adriven.co/img/optics/en-ch2.webp",
+        "https://prism.adriven.co/img/optics/en-ch3.webp",
+        "https://prism.adriven.co/img/optics/en-ch4.webp",
+        "https://prism.adriven.co/img/optics/en-ch5.webp",
+        "https://prism.adriven.co/img/optics/en-ch6.webp",
+        "https://prism.adriven.co/img/optics/en-ch7.webp"
+      ],
+      "teaches": [
+        "phản xạ ánh sáng",
+        "tách tia",
+        "tán sắc qua lăng kính",
+        "trộn màu cộng của ánh sáng",
+        "kính lọc màu",
+        "quang phổ học",
+        "phân cực"
+      ],
+      "learningResourceType": "teacher guide",
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "teacher"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Học về ánh sáng bằng một trò chơi giải đố: bảy chương của PRISM"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Chuyển đến nội dung chính</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/vi/">PRISM</a>
+        <nav class="site-nav" aria-label="Menu chính">
+          <ul>
+          <li><a href="/vi/learn/">Học</a></li>
+          <li><a href="/vi/worksheets/">Phiếu bài tập</a></li>
+          <li><a href="/vi/daily/">Câu đố mỗi ngày</a></li>
+          <li><a href="/vi/play/">Chơi</a></li>
+          <li><a href="/vi/">Ứng dụng</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Ngôn ngữ"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="vi">Tiếng Việt</span></summary><ul><li><a href="/optics/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/optics/" hreflang="en" lang="en">English</a></li><li><a href="/ja/optics/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/optics/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/optics/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/optics/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/optics/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/optics/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/optics/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/optics/" hreflang="vi" lang="vi" aria-current="true">Tiếng Việt</a></li><li><a href="/it/optics/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/optics/" hreflang="tr" lang="tr">Türkçe</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="Bạn đang ở đây"><ol><li><a href="/vi/">PRISM</a></li></ol></nav>
+    <main id="main" class="page" tabindex="-1">
+      <article>
+        <header class="page-head">
+          <h1>Học về ánh sáng bằng một trò chơi giải đố: bảy chương của PRISM</h1>
+          <p class="page-head__date"><time datetime="2026-11-12">Ngày 12 tháng 11 năm 2026</time> · A Driven Inc.</p>
+          <p class="lead">PRISM là một trò chơi giải đố ánh sáng cho iOS và Android do A Driven làm. Bạn chạm vào một mảnh để xoay nó, đổi đường đi của ánh sáng, và bàn chơi được giải khi mỗi tinh thể nhận đúng màu mà nó yêu cầu. <strong>Mỗi chương trong bảy chương giới thiệu một nguyên lý quang học có thật,</strong> và lần đầu bạn vào một chương sẽ có một thẻ giải thích nguyên lý đó. Trang này gom bảy thẻ ấy vào một chỗ và thêm một câu hỏi để hỏi trong lớp. Trò chơi không có tiếng Việt: màn hình và các thẻ hiển thị bằng tiếng Anh.</p>
+        </header>
+        <div class="prose">
+        <h2>Tóm tắt</h2>
+        <div class="table-wrap" tabindex="0"><table>
+          <thead><tr><th scope="col">Chương</th><th scope="col">Nguyên lý</th><th scope="col">Màn</th><th scope="col">Ví dụ thực tế</th></tr></thead>
+          <tbody><tr><td>1 “Reflect” (phản xạ)</td><td>Phản xạ trên gương</td><td>14</td><td>Quả bóng nảy vào tường</td></tr><tr><td>2 “Split” (tách)</td><td>Gương bán mờ (bộ tách tia)</td><td>32</td><td>Máy dò sóng hấp dẫn LIGO</td></tr><tr><td>3 “Disperse” (tán sắc)</td><td>Lăng kính tách ánh sáng trắng</td><td>44</td><td>Thí nghiệm lăng kính của Newton</td></tr><tr><td>4 “Mix” (trộn)</td><td>Trộn màu cộng của ánh sáng (các màu cơ bản)</td><td>52</td><td>Màn hình điện thoại</td></tr><tr><td>5 “Refine” (lọc)</td><td>Kính lọc màu (trừ màu)</td><td>53</td><td>Giấy bóng kính đỏ</td></tr><tr><td>6 “Converge” (hội tụ)</td><td>Máy quang phổ làm từ các mảnh nối với nhau</td><td>45</td><td>Tìm các nguyên tố trong ánh sáng của các vì sao</td></tr><tr><td>7 “Polarize” (phân cực)</td><td>Kính phân cực</td><td>60</td><td>Kính râm phân cực, màn hình LCD</td></tr></tbody>
+        </table></div>
+        <p>Các mảnh bạn học ở một chương vẫn tiếp tục xuất hiện ở các chương sau. Chương 6 không có mảnh mới: trong một bàn chơi duy nhất, bạn dùng tất cả những gì đã học đến lúc đó.</p>
+        <h2>Chương 1: Phản xạ</h2>
+        <figure class="figure"><img src="/img/optics/en-ch1.webp" alt="Thẻ nguyên lý của chương 1, “Reflection” (bằng tiếng Anh, như trong trò chơi), của ứng dụng PRISM: bàn chơi trước và sau một lần chạm, vật lí thực tế và luật chơi" width="680" height="1084" loading="lazy" decoding="async" /></figure>
+        <p>Nếu bạn ném một quả bóng xiên vào tường, nó nảy sang phía bên kia với cùng độ nghiêng. Ánh sáng nảy trên gương đúng y như vậy. Điều này gọi là phản xạ.</p>
+        <p><strong>Trong trò chơi:</strong> Khi chạm vào một chiếc gương, độ nghiêng của nó đảo ngược. Ánh sáng luôn rẽ một góc vuông.</p>
+        <p><strong>Câu hỏi để suy nghĩ:</strong> Một tia sáng nằm ngang tới một chiếc gương nghiêng 45°. Nó đi ra theo hướng nào?</p>
+        <p>Nó đi ra theo góc vuông so với hướng đã tới, lên trên hay xuống dưới tùy độ nghiêng của gương. Đó là vì góc tới và góc ra đều bằng 45°. Vì thế trong trò chơi, ánh sáng luôn rẽ một góc vuông.</p>
+        <h2>Chương 2: Tách</h2>
+        <figure class="figure"><img src="/img/optics/en-ch2.webp" alt="Thẻ nguyên lý của chương 2, “Splitting” (bằng tiếng Anh, như trong trò chơi), của ứng dụng PRISM: bàn chơi trước và sau một lần chạm, vật lí thực tế và luật chơi" width="680" height="1052" loading="lazy" decoding="async" /></figure>
+        <p>Nếu bạn phủ lên một tấm kính một lớp bạc cực mỏng, sẽ xảy ra một điều lạ: một nửa ánh sáng đi thẳng qua và nửa còn lại nảy lại như trên gương. Đó là một dụng cụ thí nghiệm có thật.</p>
+        <p><strong>Trong trò chơi:</strong> Gương bán mờ vừa cho ánh sáng đi qua vừa phản xạ nó. Một tia thành hai.</p>
+        <p>Bộ phận then chốt của LIGO, thiết bị lần đầu tiên phát hiện sóng hấp dẫn, chính là bộ tách tia này. Nó gửi ánh sáng đi theo hai cánh tay dài 4 km, rồi ghép lại và nhờ đó đọc được dấu vết của sự giãn ra của không-thời gian.</p>
+        <p><strong>Câu hỏi để suy nghĩ:</strong> Một tia sáng đi thẳng qua hai gương bán mờ liên tiếp. Còn lại bao nhiêu phần độ sáng ban đầu?</p>
+        <p>Một phần tư. Không tính sự hấp thụ, sau mỗi chiếc gương còn lại một nửa. Trò chơi không tính đến độ sáng, chỉ quan tâm đường đi của ánh sáng.</p>
+        <h2>Chương 3: Tán sắc</h2>
+        <figure class="figure"><img src="/img/optics/en-ch3.webp" alt="Thẻ nguyên lý của chương 3, “Dispersion” (bằng tiếng Anh, như trong trò chơi), của ứng dụng PRISM: bàn chơi trước và sau một lần chạm, vật lí thực tế và luật chơi" width="680" height="1052" loading="lazy" decoding="async" /></figure>
+        <p>Ánh sáng trắng thật ra là nhiều màu chồng lên nhau. Khi đi qua thủy tinh, mỗi màu bị lệch một kiểu khác nhau, nên các màu đi ra từ lăng kính tách rời nhau. Màu xanh dương lệch nhiều nhất; màu đỏ lệch ít nhất.</p>
+        <p><strong>Trong trò chơi:</strong> Lăng kính tách ánh sáng trắng thành ba tia: đỏ, xanh lá và xanh dương. Ánh sáng đã có màu thì đi thẳng qua, không đổi.</p>
+        <p>Chính Newton đã chứng minh bằng một lăng kính rằng ánh sáng trắng là hỗn hợp của các màu. Trước đó, người ta tin rằng lăng kính “tạo ra” các màu.</p>
+        <p><strong>Câu hỏi để suy nghĩ:</strong> Nếu bạn lấy riêng ánh sáng đỏ đi ra từ một lăng kính rồi cho nó qua lăng kính thứ hai, điều gì xảy ra?</p>
+        <p>Nó lại bị lệch, nhưng không tách ra nữa: nó đi ra vẫn màu đỏ. Newton đã làm thí nghiệm này thật, và đó là bằng chứng rằng lăng kính không tạo ra màu, chỉ tách chúng ra. Trò chơi bỏ qua cả sự lệch, nên ánh sáng có màu đi thẳng qua lăng kính.</p>
+        <h2>Chương 4: Trộn</h2>
+        <figure class="figure"><img src="/img/optics/en-ch4.webp" alt="Thẻ nguyên lý của chương 4, “Mixing” (bằng tiếng Anh, như trong trò chơi), của ứng dụng PRISM: bàn chơi trước và sau một lần chạm, vật lí thực tế và luật chơi" width="680" height="1144" loading="lazy" decoding="async" /></figure>
+        <p>Sơn càng trộn nhiều càng tối, còn ánh sáng thì ngược lại: càng trộn càng sáng. Đỏ và xanh lá cho vàng; đỏ và xanh dương cho đỏ tươi (magenta); xanh lá và xanh dương cho xanh lơ (cyan). Cả ba cùng nhau cho ánh sáng trắng.</p>
+        <p><strong>Trong trò chơi:</strong> Khi hai tia tới cùng một tinh thể, các màu cộng lại. Với tinh thể vàng, phải gửi đỏ và xanh lá cùng lúc; với tinh thể đỏ tươi, đỏ và xanh dương.</p>
+        <p>Không có bước sóng vàng mới nào xuất hiện. Mắt người chỉ có ba loại tế bào nhận biết màu; khi tế bào đỏ và tế bào xanh lá cùng bị kích thích, não hiểu đó là màu vàng. Màn hình tạo ra mọi màu bằng đúng nguyên lý này. Những chữ bạn đang đọc lúc này chỉ được tạo từ các chấm đỏ, xanh lá và xanh dương.</p>
+        <p><strong>Câu hỏi để suy nghĩ:</strong> Trộn sơn vàng và sơn xanh dương, bạn được màu xanh lá. Ghép ánh sáng vàng và ánh sáng xanh dương thì được màu gì?</p>
+        <p>Trắng. Ánh sáng vàng là đỏ cộng xanh lá, nên khi thêm xanh dương thì cả ba màu gặp nhau. Đây là một câu hỏi hay để cho thấy sơn và ánh sáng hoạt động ngược nhau.</p>
+        <h2>Chương 5: Lọc</h2>
+        <figure class="figure"><img src="/img/optics/en-ch5.webp" alt="Thẻ nguyên lý của chương 5, “Filtering” (bằng tiếng Anh, như trong trò chơi), của ứng dụng PRISM: bàn chơi trước và sau một lần chạm, vật lí thực tế và luật chơi" width="680" height="1052" loading="lazy" decoding="async" /></figure>
+        <p>Nếu bạn đặt một tờ giấy bóng kính đỏ trước mắt, mọi thứ trở nên đỏ. Giấy bóng kính không tạo ra màu đỏ: nó nuốt các màu khác và chỉ để lại màu đỏ. Vì thế, nếu bạn gửi ánh sáng xanh dương vào một kính lọc đỏ, không có gì đi ra.</p>
+        <p><strong>Trong trò chơi:</strong> Một kính lọc chỉ cho phần có màu của chính nó đi qua. Nếu không còn phần nào, ánh sáng biến mất.</p>
+        <p>Vì vậy, chồng càng nhiều kính lọc thì càng tối. Kính lọc không cộng: nó trừ.</p>
+        <p><strong>Câu hỏi để suy nghĩ:</strong> Điều gì đi ra nếu bạn gửi ánh sáng vàng vào một kính lọc đỏ? Còn vào một kính lọc xanh dương?</p>
+        <p>Từ kính lọc đỏ chỉ ra màu đỏ, vì chỉ còn lại phần đỏ có trong màu vàng. Từ kính lọc xanh dương không ra gì cả: màu vàng không có phần xanh dương.</p>
+        <h2>Chương 6: Hội tụ</h2>
+        <figure class="figure"><img src="/img/optics/en-ch6.webp" alt="Thẻ nguyên lý của chương 6, “Convergence” (bằng tiếng Anh, như trong trò chơi), của ứng dụng PRISM: bàn chơi trước và sau một lần chạm, vật lí thực tế và luật chơi" width="680" height="1188" loading="lazy" decoding="async" /></figure>
+        <p>Một dụng cụ quang học thật chẳng qua là chính những mảnh này nối với nhau. Thiết bị nghiên cứu ánh sáng của các vì sao thu hẹp chùm sáng, tách các màu bằng một lăng kính và đo cường độ của từng màu. Mỗi mảnh bạn đã dùng cho đến giờ đều là một bộ phận có thật.</p>
+        <p><strong>Trong trò chơi:</strong> Không có mảnh mới. Bạn dùng tất cả những gì đã học trong một bàn chơi duy nhất: tách ánh sáng trắng, ghép lại các màu đã tách và lọc bỏ phần không cần.</p>
+        <p>Cấu trúc này trả lời câu hỏi làm sao ta biết các vì sao được tạo nên từ gì. Khi tách ánh sáng của một ngôi sao bằng lăng kính, thiếu đi một số màu, chúng hiện ra màu đen, và những khoảng trống này cho biết nguyên tố nào đã nuốt ánh sáng đó. Heli được phát hiện trong quang phổ của Mặt Trời trước khi được tìm thấy trên Trái Đất.</p>
+        <p><strong>Câu hỏi để suy nghĩ:</strong> Khi tách ánh sáng của một ngôi sao bằng lăng kính, chỗ của một số màu hiện ra trống và đen. Điều đó cho ta biết gì?</p>
+        <p>Trong khí quyển của ngôi sao, nơi ánh sáng đi qua, có những nguyên tố nuốt các màu đó. Mỗi nguyên tố hấp thụ màu ở những vị trí cố định, nên các khoảng trống cho biết những nguyên tố nào có mặt ở đó. Đó cũng là ý tưởng của kính lọc ở chương 5, thứ trừ bớt màu.</p>
+        <h2>Chương 7: Phân cực</h2>
+        <figure class="figure"><img src="/img/optics/en-ch7.webp" alt="Thẻ nguyên lý của chương 7, “Polarization” (bằng tiếng Anh, như trong trò chơi), của ứng dụng PRISM: bàn chơi trước và sau một lần chạm, vật lí thực tế và luật chơi" width="680" height="1144" loading="lazy" decoding="async" /></figure>
+        <p>Ánh sáng truyền đi trong khi dao động. Ánh sáng Mặt Trời dao động theo mọi hướng, nhưng kính phân cực chỉ cho đi qua ánh sáng dao động theo một hướng. Kính râm phân cực loại bỏ ánh chói từ mặt nước theo cách đó.</p>
+        <p><strong>Trong trò chơi:</strong> Một kính phân cực chỉ cho đi qua ánh sáng dao động cùng hướng với các vạch của nó. Ánh sáng gặp các vạch vuông góc thì biến mất. Một nguồn sáng có vạch phát ngay từ đầu ánh sáng dao động theo một hướng duy nhất.</p>
+        <p>Màn hình điện thoại cũng có kính phân cực. Màn hình LCD xoay hướng dao động của ánh sáng giữa hai kính phân cực để điều chỉnh độ sáng. Kính xem phim 3D cũng đặt một kính phân cực khác nhau trước mỗi mắt.</p>
+        <p><strong>Câu hỏi để suy nghĩ:</strong> Nếu bạn chồng hai chiếc kính râm phân cực lên nhau và chỉ xoay một chiếc 90°, bạn thấy gì?</p>
+        <p>Gần như tối đen. Ánh sáng đi qua tròng kính đầu dao động theo một hướng duy nhất, và tròng kính thứ hai chỉ cho đi qua hướng vuông góc với hướng đó. Đó là điều xảy ra trong trò chơi khi ánh sáng biến mất gặp các vạch vuông góc.</p>
+        <h2>Chỗ trò chơi khác với quang học thật</h2>
+        <p>Một số điều được đơn giản hóa để thành luật chơi. Màn hình “How light works” (ánh sáng hoạt động thế nào) trong ứng dụng nêu cùng những điểm này. Trò chuyện với học sinh về câu “vì sao trò chơi lại làm như vậy?” cũng là một bài học hay.</p>
+        <ul><li>Ánh sáng thật đi theo mọi góc. Trò chơi này giới hạn nó ở bốn hướng (lên, xuống, trái, phải) để khớp với lưới ô.</li><li>Một lăng kính thật trải màu thành cầu vồng liên tục. Trò chơi này cắt nó thành ba tia: đỏ, xanh lá và xanh dương. Màn hình cũng tạo ra màu theo cách đó.</li><li>Tinh thể chỉ sáng khi màu khớp <strong>chính xác</strong> với màu nó yêu cầu: đó là luật của trò chơi. Một vật thật nhận thêm ánh sáng thì đơn giản là sáng hơn.</li><li>Ở đây các tia sáng cắt nhau mà không ảnh hưởng đến nhau. Trong thực tế sẽ có các vân giao thoa.</li><li>Một kính phân cực thật khi xoay nghiêng chỉ cho một phần ánh sáng đi qua, và ánh sáng không phân cực đi ra chỉ còn một nửa độ sáng. Kính phân cực trong trò chơi này chỉ có hai vị trí: ánh sáng hoặc đi qua hoàn toàn, hoặc bị chặn hoàn toàn, và độ sáng không đổi.</li></ul>
+        <h2>Dùng trong lớp hoặc ở nhà</h2>
+        <ul><li>14 màn của chương 1 có thể chơi ngay trên trình duyệt mà không cần cài gì: <a href="/vi/play/">thử bản chơi thử</a> (trò chơi bằng tiếng Anh). Hữu ích để xem qua trước giờ học.</li><li>Có <a href="/vi/worksheets/path-of-light/">phiếu học tập để in, “Đường đi của ánh sáng”</a>, làm từ bốn bàn chơi của các chương 1 đến 4. In đen trắng vẫn giải được, và có một tờ đáp án riêng.</li><li>Không có quảng cáo và không cần đăng ký. Không cần kết nối mạng trong khi chơi.</li><li>Vẫn hoàn thành được mọi thứ dù khó phân biệt màu. Mỗi tinh thể được khắc một hình cho mỗi màu (đỏ hình tam giác; xanh lá hình vuông; xanh dương hình tròn; tinh thể vàng có một hình tam giác và một hình vuông).</li><li>Cỡ chữ chỉnh được ở ba mức, và trò chơi tôn trọng cài đặt “Giảm chuyển động” của thiết bị.</li><li>Mỗi thẻ nguyên lý hiện ra lần đầu bạn vào chương của nó, và bạn có thể xem lại bất cứ lúc nào ở màn hình “How light works” của ứng dụng. Các câu chuyện thêm (LIGO, Newton, heli, v.v.) nằm trong màn hình đó.</li><li>Trò chơi có bằng tiếng Anh, tiếng Hàn, tiếng Nhật và tiếng Trung giản thể (không có tiếng Việt). Mỗi bàn chơi có đúng một đáp án, nên người bị kẹt không thể qua màn nhờ may mắn: họ phải suy luận lại về ánh sáng.</li></ul>
+        </div>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/vi/learn/">Học</a></li><li><a href="/vi/worksheets/">Phiếu bài tập</a></li><li><a href="/vi/daily/">Câu đố mỗi ngày</a></li><li><a href="/vi/play/">Chơi</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-vi-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-vi-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="Bài đọc">
+            <h2>Bài đọc</h2>
+            <ul><li><a href="/vi/optics/">Học về ánh sáng bằng một trò chơi giải đố: bảy chương của PRISM</a></li><li><a href="/vi/teach-reflection/">Phản xạ ánh sáng: bài học 20 phút</a></li><li><a href="/vi/proven-unique/">Tôi không làm các màn chơi bằng tay</a></li><li><a href="/vi/light-beam-games/">Trò chơi ánh sáng giống Lazors</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/vi/about/">Giới thiệu A Driven</a></li><li><a href="/vi/support.html">Hỗ trợ và liên hệ</a></li><li><a href="/vi/privacy.html">Chính sách quyền riêng tư</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="Các trang web của gia đình A Driven">
+          <h2>Các trang web của gia đình A Driven</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Phiếu bài tập tính toán miễn phí, mỗi lần một bộ mới và vừa sức từng em, lớp 1 đến lớp 6</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Ứng dụng đóng dấu thói quen đơn giản, dùng ngay mà không cần đăng ký</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">Bản đồ chùa chiền Hàn Quốc, check-in và hành hương (bằng tiếng Anh)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Đo và chẩn đoán cách thương hiệu xuất hiện trong câu trả lời của AI, từ ChatGPT, Gemini đến Naver AI Briefing</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">Trò chơi thẻ bài hóa học mà mỗi lá bài là một nguyên tố, kèm câu hỏi hằng ngày và phiếu bài tập (bằng tiếng Anh)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Bản đồ lịch sử miễn phí: xem biên giới các nước thay đổi từ năm 5000 TCN đến nay bằng thanh trượt năm và quả địa cầu</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">Trang web công ty: tiếp thị dựa trên dữ liệu do chính người dùng chọn chia sẻ</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="Thông tin công ty">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>Người đại diện</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>Số đăng ký kinh doanh (Hàn Quốc)</dt><dd>150-87-01606</dd></div><div><dt>Số đăng ký bán hàng từ xa (Hàn Quốc)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>Địa chỉ</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>Điện thoại</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>Liên hệ</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="Chứng nhận"><li>Chứng nhận Main-Biz (doanh nghiệp vừa và nhỏ đổi mới quản trị, Hàn Quốc)</li><li>Chứng nhận Inno-Biz (doanh nghiệp vừa và nhỏ đổi mới công nghệ, Hàn Quốc)</li><li>Chứng nhận ISO 9001:2015 (hệ thống quản lý chất lượng)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015, chứng chỉ số QSC6320 · Korea International Standards Certification (KIC) · có hiệu lực từ ngày 2 tháng 11 năm 2026 đến ngày 1 tháng 11 năm 2029 · phạm vi: phát triển và cung cấp dịch vụ giải pháp AI và ứng dụng tiếp thị</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

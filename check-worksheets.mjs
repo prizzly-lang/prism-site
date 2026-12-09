@@ -13,6 +13,7 @@
  *                    HTML 개체(&mdash; &#8212;)도 풀어서 본다
  *   5. 금지어        가격(₩, $숫자, 「가격」, 「price」, 숫자에 붙은 「원」), 「계정」, 영어 「…account」
  *                    2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다(BANNED에 그 셋의 금지어).
+ *                    2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다(BANNED에 그 셋의 금지어).
  *   6. 정답지·이용 허락  정답지는 noindex이고 어느 sitemap에도 없다. 학습지는 화면 글자와
  *                    JSON-LD 둘 다에 CC BY-NC 4.0을 밝힌다
  *   7. 쪽 넘침       .sheet는 297mm에 overflow:hidden이라 넘치면 쪽이 늘지 않고 **잘린다**. 그래서
@@ -91,6 +92,11 @@ const BANNED = {
   id: [/\bharga\b/i, /€|\$\s?\d|₩|\bRp\.?\s?\d|\brupiah\b/i, /\bakun\b/i],
   de: [/\bPreis(?:e|en)?\b/i, /€|\$\s?\d|₩|\bEuro\b/i, /\b(?:ein|einem|einen|dein|deinem|deinen|Ihr|Ihrem|Ihren|mein|meinem|meinen|neues|kostenloses|ohne)\s+Konto\b/i, /(?:Benutzer|Nutzer|Kunden)konto|\bKonto\s+(?:anlegen|erstellen|eröffnen)/i],
   'pt-BR': [/\bpreços?(?!\p{L})/iu, /€|\$\s?\d|₩/, /\b(?:criar|crie|abrir|abra|nova|sua|minha|tua)\s+(?:uma\s+)?conta\b/i, /\bcontas? de usuário/i],
+  // vi·it·tr(2026-12-09): 가격·통화, 「계정」 뜻의 tài khoản / account / hesap. \b는 비ASCII 글자 뒤에서 안 먹어 \p{L} lookaround를 쓴다.
+  // 베트남어 「giá」는 「giá trị(값)」「giá đỡ」「đánh giá(평가)」를 빼고 센다. 튀르키예어 「hesap」은 「계산」 뜻이 있어 「hesap oluştur/aç」「yeni hesap」「kullanıcı hesabı」만 센다.
+  vi: [/(?<!\p{L})(?<!đánh\s)giá(?!\p{L})(?!\s+(?:trị|đỡ|sách|thể))/iu, /€|\$\s?\d|₩|₫|\bVND\b|\d\s?(?:đồng|VNĐ)/iu, /tài khoản/iu],
+  it: [/\bprezz[oi]\b/i, /€|\$\s?\d|₩|\beuro\b/i, /\baccount\b/i],
+  tr: [/(?<!\p{L})fiyat/iu, /€|\$\s?\d|₩|₺|\bTL\b|(?<!\p{L})ücret(?:i|ler|leri|e|in)?(?!\p{L})/iu, /(?<!\p{L})yeni\s+hesap|hesap\s+(?:oluştur|aç)|kullanıcı\s+hesab/iu],
 };
 
 const coverage = JSON.parse(readFileSync(resolve(HERE, 'fonts/coverage.json'), 'utf8')).hangul;

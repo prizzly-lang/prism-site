@@ -34,6 +34,7 @@
  * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다.
  *   교육과정은 인도네시아 Kurikulum Merdeka(IPAS SD fase C, IPA SMP fase D), 독일(Sachunterricht, Physik Sek. I Optik, 주마다 다름),
  *   브라질 BNCC(Ciências 초·중, 코드는 확실하지 않아 쓰지 않음)에 일반적인 수준으로만 이었다.
+ * - 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 교육과정은 GDPT 2018(Khoa học 초·Khoa học tự nhiên 중)·Indicazioni nazionali·MEB Fen Bilimleri에 일반적인 수준으로만 이었다.
  */
 export default {
   slug: 'straight-light',
@@ -41,7 +42,7 @@ export default {
   chapter: null,
   date: '2026-12-04',
   updated: '2026-12-04',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   worksheet: null,
   text: {
     ko: {
@@ -653,6 +654,210 @@ export default {
         'Um feixe do jogo é uma linha com uma só direção, e a largura física e a intensidade dele não são calculadas. A luz de verdade vai ficando mais fraca à medida que se espalha.',
         'No jogo não há sombras. A luz que chega a uma parede ou a um cristal simplesmente termina ali, e a região de trás não é desenhada mais escura.',
         'A luz de verdade também não anda sempre em linha reta. Onde muda o material por onde ela passa, como ao entrar do ar na água, ela se desvia (refração), e o jogo não calcula essa mudança de direção.',
+      ],
+    },
+
+    vi: {
+      title: 'Ánh sáng truyền thẳng và bóng tối',
+      seoTitle: 'Ánh sáng truyền theo đường thẳng: vì sao hình thành bóng và vì sao bóng đổi kích thước | PRISM',
+      subtitle: 'Thí nghiệm với đèn pin và bóng bàn tay · kiến thức khoa học',
+      desc: 'Vì sao ánh sáng đi thẳng? Với ba tấm bìa đục lỗ và một chiếc đèn pin, bạn tự kiểm chứng rằng ánh sáng truyền theo đường thẳng và tìm hiểu vì sao bóng hình thành, vì sao kích thước của bóng thay đổi, bằng lời giải thích mà học sinh phổ thông nào cũng hiểu.',
+      definition: 'Sự truyền thẳng của ánh sáng là tính chất ánh sáng đi theo đường thẳng, không bị lệch, trong một môi trường đồng đều như không khí; khi một vật không trong suốt chắn đường, phía sau nó hình thành một vùng tối mà ánh sáng từ nguồn đó không tới được: đó là bóng.',
+      level: 'Lớp 5–6 · THCS',
+      minutes: '15 phút',
+      materials: 'Một chiếc đèn pin, ba mảnh bìa các-tông hoặc giấy đen giống nhau (xếp chồng cả ba lên nhau và dùng đầu bút chì chọc một lỗ nhỏ xuyên qua tất cả, như vậy các lỗ sẽ ở cùng độ cao), đất nặn hoặc kẹp, một đoạn chỉ, một bức tường trắng hoặc một tờ giấy trắng, một vật như bàn tay bạn hay một món đồ chơi, một cây thước và một căn phòng tối.',
+      curriculum: 'Trang này liên quan đến Chương trình giáo dục phổ thông 2018. Ở môn Khoa học bậc tiểu học, học sinh quan sát ánh sáng và tác dụng của nó, như việc ánh sáng đi qua các vật và sự hình thành bóng; hai thí nghiệm trong trang này phù hợp với cấp học đó. Ở THCS, môn Khoa học tự nhiên tìm hiểu ánh sáng chi tiết hơn, và mô hình tia sáng đi theo đường thẳng giúp giải thích bóng tối và các hiện tượng nhật thực, nguyệt thực.',
+      body: [
+        ['h2', 'Một thí nghiệm nhỏ'],
+        ['p', 'Bạn sẽ làm hai việc. Trước tiên, kiểm tra xem ánh sáng có đi thẳng không, sau đó quan sát bóng thay đổi như thế nào.'],
+        ['h3', '1. Ánh sáng chỉ đi qua khi các lỗ thẳng hàng'],
+        ['ol', [
+          'Xếp chồng ba mảnh bìa hoặc giấy đen lên nhau và dùng đầu bút chì chọc một lỗ ở giữa: như vậy các lỗ ở cùng độ cao. Dùng đất nặn dựng chúng đứng trên bàn và đặt sao cho các lỗ thẳng hàng. Nếu bạn luồn một sợi chỉ qua các lỗ và căng thật thẳng, bạn sẽ biết chúng có thẳng hàng không; kiểm tra xong thì bỏ sợi chỉ ra. Phía sau mảnh bìa thứ ba, dựng đứng một tờ giấy trắng (màn hứng).',
+          'Làm tối căn phòng, đặt đèn pin trên đường thẳng đi qua các lỗ, thật sát lỗ của mảnh bìa thứ nhất, rồi bật lên. Xem trên màn có hiện một vệt sáng nhỏ, mờ không.',
+          'Dịch mảnh bìa ở giữa sang bên, nhiều hơn bề rộng của một lỗ, để lỗ của nó lệch khỏi hàng, rồi chiếu lại. Xem vệt sáng còn trên màn không.',
+        ]],
+        ['h3', '2. Kích thước và hình dạng của bóng'],
+        ['ol', [
+          'Trong căn phòng tối, chiếu đèn pin vào bức tường trắng. Đặt một bàn tay xòe ra giữa đèn pin và bức tường rồi quan sát bóng trên tường.',
+          'Đưa bàn tay lại gần đèn pin, rồi lại đưa ra xa về phía bức tường. Để ý kích thước và đường viền của bóng thay đổi thế nào.',
+          'Dùng hai tay tạo hình một chú chim hay một chú thỏ và nhờ ai đó nhìn cái bóng đoán xem đó là gì.',
+        ]],
+        ['note', '<strong>An toàn</strong>: không bao giờ chiếu đèn pin thẳng vào mắt người khác. Các lỗ nên do người lớn đục, bằng đầu nhọn của bút chì hoặc dụng cụ đục lỗ, và không dùng bút laser. Ngay cả khi có nhật thực, cũng không nhìn thẳng vào Mặt Trời bằng mắt thường hay khi không có dụng cụ bảo vệ phù hợp.'],
+
+        ['h2', 'Chuyện gì đã xảy ra?'],
+        ['p', 'Ở thí nghiệm đầu tiên, ánh sáng chỉ tới được màn khi cả ba lỗ thẳng hàng. Khi lỗ ở giữa bị dịch hẳn sang bên, ánh sáng bị chắn lại. Ánh sáng không uốn cong để đi theo các lỗ: nó đi theo <strong>đường thẳng</strong>. Đó là <strong>sự truyền thẳng của ánh sáng</strong>. Trong một môi trường đồng đều ở mọi chỗ như không khí, ánh sáng đi theo đường thẳng.'],
+        ['p', 'Bóng ở thí nghiệm thứ hai hình thành vì cùng một lý do. Ánh sáng từ đèn pin đi theo đường thẳng cho đến khi bàn tay bạn chắn đường. Không có ánh sáng nào xuyên qua bàn tay, nên trên tường, phía sau nó, có một vùng tối mà ánh sáng không tới được. Đó là <strong>bóng</strong>. Bóng không phải là thứ gì mới xuất hiện: nó là nơi ánh sáng không tới.'],
+        ['p', 'Nếu bạn đưa bàn tay lại gần đèn pin, bóng to hơn. Hãy hình dung đèn pin là một điểm: ánh sáng đi ra từ điểm đó lướt qua mép bàn tay bạn và tiếp tục theo đường thẳng; bàn tay càng gần nguồn sáng, ánh sáng ấy khi tới tường đã càng loe rộng ra. Nếu bạn áp bàn tay vào tường, bóng gần bằng bàn tay và đường viền rõ nét hơn.'],
+        ['p', 'Nguồn sáng càng lớn thì đường viền của bóng càng nhòe. Một nguồn gần như là một điểm, như một bóng LED nhỏ, tạo ra bóng rõ nét; một bóng đèn huỳnh quang dài hay một bầu trời nhiều mây tạo ra bóng có viền mờ. Nguồn lớn chiếu sáng mép của vật từ nhiều hướng, nên quanh phần tối hoàn toàn xuất hiện một vùng nửa tối, nơi chỉ một phần ánh sáng bị chắn.'],
+        ['h3', 'Bóng và nhật thực, nguyệt thực'],
+        ['p', 'Nhật thực xảy ra khi Mặt Trăng nằm giữa Mặt Trời và Trái Đất và bóng của nó đổ lên một phần của Trái Đất. Nguyệt thực xảy ra khi Mặt Trăng đi vào bóng của Trái Đất. Bóng trong không gian hoạt động giống hệt bóng bàn tay của bạn.'],
+
+        ['h2', 'Sự truyền thẳng xuất hiện ở đâu?'],
+        ['ul', [
+          '<strong>Những tia nắng xuyên qua các đám mây</strong>: ánh sáng Mặt Trời bị tán xạ trên bụi và những giọt nước nhỏ trong không khí, nên đường đi thẳng của nó hiện ra thành những vệt, và các dải tối xen giữa là bóng của mây.',
+          '<strong>Đồng hồ mặt trời</strong>: vì Trái Đất quay, Mặt Trời dường như di chuyển trên bầu trời, và bóng của chiếc cọc đổi hướng và đổi độ dài.',
+          '<strong>Kiểm tra xem một vật có thẳng không</strong>: khi một người thợ mộc nhắm một mắt nhìn dọc theo tấm ván để xem nó có cong vênh không, ông ấy tận dụng việc ánh sáng đến mắt mình theo đường thẳng.',
+        ]],
+
+        ['h2', 'Một cảnh trong trò chơi'],
+        ['p', 'Trong PRISM, trò chơi giải đố ánh sáng của A Driven, tia sáng đi qua các ô theo một hướng và theo đường thẳng. Nó không tự đổi hướng cho đến khi gặp một mảnh như gương hay lăng kính; bạn cần chạm vào một mảnh có thể xoay, như gương, để đổi đường đi của ánh sáng. Khi tia sáng tới một bức tường, một tinh thể hoặc một nguồn sáng, nó kết thúc ở đó.'],
+        ['p', 'Trong trò chơi không có bóng. Vùng phía sau một bức tường không tối đi: ánh sáng đơn giản là dừng lại ở bức tường. Dù vậy, ý tưởng “ánh sáng đi thẳng và nếu có gì chắn thì kết thúc ở đó” giúp bạn đọc các bàn chơi dễ hơn. Hãy bắt đầu từ một nguồn sáng và dùng mắt đi theo tia sáng đến chỗ nó đi thẳng được. Sau đó, ở trang về <a href="/vi/learn/reflection/">sự phản xạ</a>, hãy đổi đường đi của ánh sáng bằng một tấm gương, và thử cả <a href="/vi/daily/">câu đố ánh sáng mỗi ngày</a>.'],
+      ],
+      check: [
+        {
+          q: 'Trong thí nghiệm với ba tấm bìa đục lỗ, nếu bạn dịch hẳn tấm bìa ở giữa sang bên, vì sao ánh sáng không tới được màn nữa?',
+          a: 'Ánh sáng đi theo đường thẳng và không uốn cong để đi theo các lỗ. Khi các lỗ không còn thẳng hàng, tấm bìa ở giữa chắn mất ánh sáng.',
+        },
+        {
+          q: 'Vì sao bóng được hình thành?',
+          a: 'Ánh sáng đi theo đường thẳng, và nếu một vật không trong suốt chắn đường thì ánh sáng không tới được vùng phía sau nó. Vùng mà ánh sáng không tới được đó chính là bóng.',
+        },
+        {
+          q: 'Nếu bạn đưa bàn tay lại gần đèn pin thì bóng trên tường thế nào?',
+          a: 'Bóng to hơn. Bàn tay càng gần nguồn sáng thì ánh sáng đi thẳng qua mép bàn tay càng loe rộng ra trước khi tới tường.',
+        },
+      ],
+      differs: [
+        'Trong trò chơi, ánh sáng đi qua các ô chỉ theo hướng lên, xuống, sang trái hoặc sang phải. Ánh sáng của một bóng đèn hay một chiếc đèn pin thật tỏa ra mọi hướng.',
+        'Một tia sáng trong trò chơi là một đường chỉ có một hướng, và bề rộng vật lí cũng như cường độ của nó không được tính. Ánh sáng thật yếu dần đi khi lan rộng ra.',
+        'Trong trò chơi không có bóng. Ánh sáng tới một bức tường hay một tinh thể đơn giản là kết thúc ở đó, và vùng phía sau không được vẽ tối hơn.',
+        'Ánh sáng thật cũng không phải lúc nào cũng đi thẳng. Ở chỗ môi trường nó đi qua thay đổi, như khi đi từ không khí vào nước, nó bị lệch hướng (khúc xạ), và trò chơi không tính sự đổi hướng này.',
+      ],
+    },
+
+    it: {
+      title: 'La propagazione rettilinea della luce e le ombre',
+      seoTitle: 'La luce si propaga in linea retta: perché si formano le ombre e perché cambiano di dimensione | PRISM',
+      subtitle: 'Esperimento con la torcia e ombre con le mani · concetto di scienze',
+      desc: 'Perché la luce va in linea retta? Con tre cartoncini forati e una torcia verifichi che la luce si propaga in linea retta e scopri perché si formano le ombre e perché cambia la loro dimensione, con una spiegazione che capisce qualsiasi studente di primaria e secondaria.',
+      definition: 'La propagazione rettilinea della luce è la proprietà della luce di procedere in linea retta, senza deviare, in un mezzo uniforme come l’aria; quando un oggetto opaco ostacola il cammino, dietro di esso si forma una zona buia in cui la luce di quella sorgente non arriva: l’ombra.',
+      level: 'Classi quarta e quinta della primaria · scuola secondaria di primo grado',
+      minutes: '15 minuti',
+      materials: 'Una torcia, tre pezzi uguali di cartone ondulato o di carta nera (impilali e fai con la punta di una matita un forellino che li attraversi tutti, così i fori sono alla stessa altezza), pongo o mollette, un pezzo di filo, una parete bianca o un foglio di carta bianca, un oggetto come la tua mano o un giocattolo, un righello e una stanza buia.',
+      curriculum: 'Questa pagina si collega alle Indicazioni nazionali. In scienze, nella scuola primaria, i bambini osservano la luce e i suoi effetti, come il passaggio della luce attraverso gli oggetti e la formazione delle ombre; i due esperimenti di questa pagina sono adatti a quel livello. Nella scuola secondaria di primo grado, scienze studia la luce in modo più dettagliato, e il modello del raggio di luce che procede in linea retta aiuta a spiegare le ombre e le eclissi.',
+      body: [
+        ['h2', 'Un piccolo esperimento'],
+        ['p', 'Farai due cose. Prima verifichi se la luce va in linea retta, poi osservi come cambia un’ombra.'],
+        ['h3', '1. La luce passa solo se i fori sono allineati'],
+        ['ol', [
+          'Impila i tre pezzi di cartone o di carta nera e fai un foro al centro con la punta di una matita: così i fori sono alla stessa altezza. Mettili in piedi sul tavolo con il pongo e posizionali in modo che i fori siano allineati. Se fai passare un filo attraverso i fori e lo tendi bene, saprai se sono in linea retta; dopo aver controllato, togli il filo. Dietro il terzo cartone metti in piedi un foglio di carta bianca (lo schermo).',
+          'Oscura la stanza, metti la torcia sulla linea formata dai fori, vicinissima al foro del primo cartone, e accendila. Guarda se sullo schermo compare un puntino di luce piccolo e debole.',
+          'Sposta di lato il cartone di mezzo, più della larghezza di un foro, in modo che il suo foro esca dalla fila, e illumina di nuovo. Guarda se il puntino di luce c’è ancora sullo schermo.',
+        ]],
+        ['h3', '2. La dimensione e la forma dell’ombra'],
+        ['ol', [
+          'In una stanza buia, punta la torcia contro una parete bianca. Metti una mano aperta tra la torcia e la parete e osserva l’ombra sulla parete.',
+          'Avvicina la mano alla torcia e poi allontanala verso la parete. Nota come cambiano la dimensione e il bordo dell’ombra.',
+          'Con le mani fai la forma di un uccellino o di un coniglio e chiedi a qualcuno di indovinare che cos’è guardando l’ombra.',
+        ]],
+        ['note', '<strong>Sicurezza</strong>: non puntare mai la torcia direttamente negli occhi di qualcuno. I fori devono essere fatti da un adulto, con la punta affilata di una matita o con una perforatrice, e non usare un puntatore laser. Nemmeno durante un’eclissi guardare il Sole a occhio nudo o senza la protezione adeguata.'],
+
+        ['h2', 'Che cosa è successo?'],
+        ['p', 'Nel primo esperimento la luce è arrivata allo schermo solo quando i tre fori erano allineati. Quando il foro di mezzo è stato spostato bene di lato, la luce è stata bloccata. La luce non ha fatto una curva per seguire i fori: è andata in <strong>linea retta</strong>. Questa è la <strong>propagazione rettilinea della luce</strong>. In un materiale uguale in ogni punto, come l’aria, la luce va in linea retta.'],
+        ['p', 'L’ombra del secondo esperimento si forma per lo stesso motivo. La luce della torcia va in linea retta finché la tua mano non le sbarra la strada. Nessuna luce attraversa la mano, quindi sulla parete, dietro di essa, resta una zona buia in cui la luce non arriva. Questa è l’<strong>ombra</strong>. L’ombra non è qualcosa di nuovo che appare: è il luogo in cui la luce non arriva.'],
+        ['p', 'Se avvicini la mano alla torcia, l’ombra diventa più grande. Se immagini la torcia come un punto, la luce che parte da quel punto sfiora il bordo della tua mano e prosegue in linea retta; più la mano è vicina alla sorgente di luce, più questa luce si è già aperta quando arriva alla parete. Se appoggi la mano alla parete, l’ombra è quasi della stessa dimensione della mano e il bordo è più netto.'],
+        ['p', 'Il bordo dell’ombra è più sfumato quanto più grande è la sorgente di luce. Una sorgente quasi puntiforme, come un singolo piccolo LED, fa un’ombra nitida; una lunga lampada fluorescente o un cielo nuvoloso fanno ombre dal bordo sfumato. Una sorgente grande illumina il bordo dell’oggetto da molte direzioni, quindi intorno alla parte completamente buia compare una zona di penombra, dove solo una parte della luce è bloccata.'],
+        ['h3', 'Le ombre e le eclissi'],
+        ['p', 'Un’eclissi di Sole avviene quando la Luna si trova tra il Sole e la Terra e la sua ombra cade su una parte della Terra. Un’eclissi di Luna avviene quando la Luna entra nell’ombra della Terra. Le ombre nello spazio funzionano come l’ombra della tua mano.'],
+
+        ['h2', 'Dove si vede la propagazione in linea retta?'],
+        ['ul', [
+          '<strong>I raggi di sole tra le nuvole</strong>: la luce del sole si diffonde sulla polvere e sulle goccioline d’acqua dell’aria, perciò il suo percorso rettilineo appare come linee, e le fasce scure in mezzo sono le ombre delle nuvole.',
+          '<strong>La meridiana</strong>: poiché la Terra ruota, il Sole sembra muoversi nel cielo, e l’ombra dell’asta cambia direzione e lunghezza.',
+          '<strong>Controllare se qualcosa è dritto</strong>: quando un falegname guarda un’asse da un’estremità all’altra con un occhio solo per vedere se è storta, sfrutta il fatto che la luce gli arriva in linea retta.',
+        ]],
+
+        ['h2', 'Una scena del gioco'],
+        ['p', 'In PRISM, il puzzle di luce di A Driven, il raggio di luce avanza attraverso le caselle in una sola direzione e in linea retta. Non cambia direzione da solo finché non incontra un pezzo come uno specchio o un prisma; devi toccare un pezzo che può ruotare, come uno specchio, per cambiare il percorso della luce. Quando il raggio arriva a una parete, a un cristallo o a una sorgente di luce, finisce lì.'],
+        ['p', 'Nel gioco non ci sono ombre. La zona dietro una parete non diventa buia: la luce semplicemente si ferma alla parete. Eppure l’idea che «la luce va in linea retta e, se qualcosa la blocca, finisce lì» rende i campi di gioco più facili da leggere. Parti da una sorgente di luce e segui con lo sguardo fin dove il raggio va dritto. Poi, nella pagina sulla <a href="/it/learn/reflection/">riflessione</a>, devia il percorso della luce con uno specchio, e prova anche gli <a href="/it/daily/">enigmi del giorno</a>.'],
+      ],
+      check: [
+        {
+          q: 'Nell’esperimento con i tre cartoncini forati, se sposti molto di lato il cartoncino di mezzo, perché la luce non arriva più allo schermo?',
+          a: 'La luce va in linea retta e non riesce a fare una curva per seguire i fori. Quando i fori non sono più allineati, il cartoncino di mezzo blocca la luce.',
+        },
+        {
+          q: 'Perché si forma un’ombra?',
+          a: 'La luce va in linea retta e, se un oggetto opaco ostacola il cammino, non arriva alla zona dietro di esso. Quella zona in cui la luce non arriva è l’ombra.',
+        },
+        {
+          q: 'Se avvicini la mano alla torcia, che cosa succede all’ombra sulla parete?',
+          a: 'L’ombra diventa più grande. Più la mano è vicina alla sorgente di luce, più si apre la luce che passa in linea retta rasente al bordo della mano prima di arrivare alla parete.',
+        },
+      ],
+      differs: [
+        'Nel gioco la luce avanza attraverso le caselle solo verso l’alto, verso il basso, a sinistra o a destra. La luce di una lampadina o di una torcia vera si diffonde in tutte le direzioni.',
+        'Un raggio del gioco è una linea con una sola direzione, e la sua larghezza fisica e la sua intensità non vengono calcolate. La luce vera si indebolisce man mano che si diffonde.',
+        'Nel gioco non ci sono ombre. La luce che arriva a una parete o a un cristallo finisce semplicemente lì, e la zona dietro non è disegnata più scura.',
+        'Neanche la luce vera va sempre in linea retta. Dove cambia il materiale che attraversa, come quando passa dall’aria all’acqua, devia (rifrazione), e il gioco non calcola questo cambio di direzione.',
+      ],
+    },
+
+    tr: {
+      title: 'Işığın doğrusal yayılması ve gölgeler',
+      seoTitle: 'Işık doğrusal yolla yayılır: gölgeler neden oluşur ve boyutları neden değişir | PRISM',
+      subtitle: 'Fenerle deney ve el gölgeleri · fen kavramı',
+      desc: 'Işık neden düz gider? Delikli üç kartonla ve bir fenerle ışığın doğrusal yolla yayıldığını kendin kanıtlar, gölgelerin neden oluştuğunu ve boyutlarının neden değiştiğini her öğrencinin anlayacağı bir açıklamayla öğrenirsin.',
+      definition: 'Işığın doğrusal yayılması, ışığın havaya benzer düzgün bir ortamda sapmadan düz bir çizgide ilerleme özelliğidir; opak bir cisim yolu kapattığında cismin arkasında o kaynağın ışığının ulaşamadığı karanlık bir bölge oluşur: gölge.',
+      level: '5–6. sınıf · ortaokul',
+      minutes: '15 dakika',
+      materials: 'Bir fener, aynı boyda üç parça oluklu karton ya da siyah kâğıt (üçünü üst üste koy ve bir kurşun kalemin ucuyla hepsini delen küçük bir delik aç; böylece delikler aynı yükseklikte olur), oyun hamuru ya da mandal, bir parça ip, beyaz bir duvar ya da beyaz bir kâğıt, elin ya da bir oyuncak gibi bir cisim, bir cetvel ve karanlık bir oda.',
+      curriculum: 'Bu sayfa MEB Fen Bilimleri Dersi Öğretim Programı ile ilgilidir. İlkokul düzeyinde Fen Bilimleri dersinde çocuklar ışığı ve etkilerini gözlemler; ışığın cisimlerden geçmesi ve gölge oluşması bunlardandır, bu sayfadaki iki deney bu düzeye uygundur. Ortaokulda Fen Bilimleri ışığı daha ayrıntılı ele alır; ışığın doğrusal yolla ilerleyen ışın modeli gölgeleri ve tutulmaları açıklamaya yardım eder.',
+      body: [
+        ['h2', 'Küçük bir deney'],
+        ['p', 'İki şey yapacaksın. Önce ışığın düz gidip gitmediğini kontrol edeceksin, sonra bir gölgenin nasıl değiştiğini izleyeceksin.'],
+        ['h3', '1. Işık yalnızca delikler hizalıysa geçer'],
+        ['ol', [
+          'Üç karton ya da siyah kâğıt parçasını üst üste koy ve bir kurşun kalemin ucuyla ortadan bir delik aç: böylece delikler aynı yükseklikte olur. Hamurla masanın üzerinde dik tut ve delikler aynı hizada olacak şekilde yerleştir. Deliklerden bir ip geçirip iyice gerersen deliklerin düz bir hatta olup olmadığını anlarsın; kontrol ettikten sonra ipi çıkar. Üçüncü kartonun arkasına beyaz bir kâğıdı (perde) dik koy.',
+          'Odayı karart, feneri deliklerin oluşturduğu hatta, ilk kartonun deliğine çok yakın yerleştir ve yak. Perdede küçük ve soluk bir ışık noktası belirip belirmediğine bak.',
+          'Ortadaki kartonu bir deliğin genişliğinden daha fazla yana kaydır; deliği sıradan çıksın. Yine aydınlat. Işık noktasının perdede hâlâ olup olmadığına bak.',
+        ]],
+        ['h3', '2. Gölgenin boyutu ve biçimi'],
+        ['ol', [
+          'Karanlık bir odada feneri beyaz bir duvara tut. Fenerle duvar arasına açık bir elini koy ve duvardaki gölgeyi izle.',
+          'Elini fenere yaklaştır, sonra duvara doğru uzaklaştır. Gölgenin boyutunun ve kenarının nasıl değiştiğine dikkat et.',
+          'Ellerinle bir kuş ya da tavşan biçimi yap ve birinden gölgeye bakarak ne olduğunu tahmin etmesini iste.',
+        ]],
+        ['note', '<strong>Güvenlik</strong>: feneri hiç kimsenin gözüne doğrudan tutma. Delikleri bir yetişkin kurşun kalemin sivri ucuyla ya da delgeçle açmalı; lazer işaretçi kullanma. Tutulma sırasında bile Güneş’e çıplak gözle ya da uygun koruma olmadan bakma.'],
+
+        ['h2', 'Ne oldu?'],
+        ['p', 'İlk deneyde ışık perdeye yalnızca üç delik hizalıyken ulaştı. Ortadaki delik iyice yana kaydırıldığında ışık engellendi. Işık delikleri izlemek için bir kıvrım yapmadı: <strong>düz bir çizgide</strong> ilerledi. Buna <strong>ışığın doğrusal yayılması</strong> denir. Her yerde aynı olan bir ortamda, örneğin havada, ışık düz bir çizgide gider.'],
+        ['p', 'İkinci deneydeki gölge de aynı nedenle oluşur. Fenerin ışığı, elin yolu kapatana kadar düz bir çizgide gider. Elinden hiç ışık geçmez, bu yüzden duvarda, elinin arkasında ışığın ulaşamadığı karanlık bir bölge kalır. Bu <strong>gölge</strong>dir. Gölge yeni ortaya çıkan bir şey değildir: ışığın ulaşmadığı yerdir.'],
+        ['p', 'Elini fenere yaklaştırırsan gölge büyür. Feneri bir nokta olarak düşün: bu noktadan çıkan ışık elinin kenarına sürtünerek geçer ve düz bir çizgide devam eder; el ışık kaynağına ne kadar yakınsa bu ışık duvara vardığında o kadar çok açılmıştır. Elini duvara dayarsan gölge neredeyse elin kadar olur ve kenarı daha net görünür.'],
+        ['p', 'Işık kaynağı büyüdükçe gölgenin kenarı daha bulanık olur. Küçük tek bir LED gibi neredeyse noktasal bir kaynak keskin bir gölge yapar; uzun bir floresan lamba ya da bulutlu bir gökyüzü kenarı yumuşak gölgeler yapar. Büyük bir kaynak cismin kenarını birçok yönden aydınlatır, bu yüzden tamamen karanlık kısmın çevresinde ışığın yalnızca bir kısmının engellendiği yarı gölge bölgesi oluşur.'],
+        ['h3', 'Gölgeler ve tutulmalar'],
+        ['p', 'Güneş tutulması, Ay’ın Güneş ile Dünya arasına girip gölgesinin Dünya’nın bir bölümüne düşmesiyle olur. Ay tutulması ise Ay’ın Dünya’nın gölgesine girmesiyle olur. Uzaydaki gölgeler, elinin gölgesiyle aynı şekilde işler.'],
+
+        ['h2', 'Doğrusal yayılma nerelerde görülür?'],
+        ['ul', [
+          '<strong>Bulutların arasından gelen güneş ışınları</strong>: güneş ışığı havadaki toz ve küçük su damlacıklarında saçılır, bu yüzden düz yolu çizgiler hâlinde görünür; aradaki karanlık şeritler bulutların gölgeleridir.',
+          '<strong>Güneş saati</strong>: Dünya döndüğü için Güneş gökyüzünde hareket ediyormuş gibi görünür ve çubuğun gölgesi yön ve uzunluk değiştirir.',
+          '<strong>Bir şeyin düz olup olmadığını kontrol etmek</strong>: bir marangoz bir tahtanın eğri olup olmadığını görmek için tahtaya bir ucundan tek gözüyle baktığında, ışığın gözüne düz bir çizgide ulaşmasından yararlanır.',
+        ]],
+
+        ['h2', 'Oyundan bir sahne'],
+        ['p', 'A Driven’ın ışık bulmacası PRISM’de ışık ışını kareler boyunca tek bir yönde ve düz bir çizgide ilerler. Ayna ya da prizma gibi bir parçayla karşılaşana kadar kendiliğinden yön değiştirmez; ışığın yolunu değiştirmek için ayna gibi dönebilen bir parçaya dokunman gerekir. Işın bir duvara, bir kristale ya da bir ışık kaynağına geldiğinde orada biter.'],
+        ['p', 'Oyunda gölge yoktur. Bir duvarın arkasındaki bölge kararmaz: ışık duvarda yalnızca durur. Yine de “ışık düz gider ve bir şey engellerse orada biter” fikri tahtaları okumayı kolaylaştırır. Bir ışık kaynağından başla ve ışının düz gittiği yere kadar gözünle izle. Sonra <a href="/tr/learn/reflection/">yansıma</a> sayfasında ışığın yolunu bir aynayla değiştir; <a href="/tr/daily/">günün bulmacasını</a> da dene.'],
+      ],
+      check: [
+        {
+          q: 'Delikli üç kartonla yapılan deneyde ortadaki kartonu epey yana kaydırırsan ışık neden perdeye ulaşmaz?',
+          a: 'Işık düz bir çizgide gider ve delikleri izlemek için kıvrılamaz. Delikler aynı hizada olmayınca ortadaki karton ışığı engeller.',
+        },
+        {
+          q: 'Gölge neden oluşur?',
+          a: 'Işık düz bir çizgide gider ve opak bir cisim yolu kapatırsa cismin arkasındaki bölgeye ulaşmaz. Işığın ulaşmadığı bu bölge gölgedir.',
+        },
+        {
+          q: 'Elini fenere yaklaştırırsan duvardaki gölgeye ne olur?',
+          a: 'Gölge büyür. El ışık kaynağına ne kadar yakınsa, elin kenarından düz geçen ışık duvara varmadan önce o kadar çok açılır.',
+        },
+      ],
+      differs: [
+        'Oyunda ışık kareler boyunca yalnızca yukarı, aşağı, sola ya da sağa ilerler. Gerçek bir ampulün ya da fenerin ışığı her yöne yayılır.',
+        'Oyundaki bir ışın tek yönlü bir çizgidir ve fiziksel genişliği ile şiddeti hesaplanmaz. Gerçek ışık yayıldıkça zayıflar.',
+        'Oyunda gölge yoktur. Bir duvara ya da kristale ulaşan ışık orada biter ve arkadaki bölge daha koyu çizilmez.',
+        'Gerçek ışık da her zaman düz gitmez. Geçtiği ortamın değiştiği yerde, örneğin havadan suya girerken, yön değiştirir (kırılma) ve oyun bu yön değişimini hesaplamaz.',
       ],
     },
   },

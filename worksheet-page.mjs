@@ -22,6 +22,7 @@
  * 스크린 리더에는 판마다 role="img"와 이름을 준다(그림 속 글자 대신 무엇을 하는 판인지).
  *
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. CC deed는 id·de·pt(브라질 포르투갈어도 pt).
+ * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. CC deed는 it·tr만 번역본이 있다(vi는 영어로 되돌아가 DEED에 넣지 않았다. 2026-12-09 확인).
  */
 
 import { readFileSync, existsSync } from 'node:fs';
@@ -100,6 +101,21 @@ const LIST = {
     desc: 'Atividades gratuitas para imprimir, feitas com tabuleiros do PRISM, o jogo de quebra-cabeças de luz: reflexão, espelhos semitransparentes, prismas e mistura de luzes coloridas, para resolver a lápis. Pensadas para impressão em preto e branco, com gabarito separado.',
     lead: 'Atividades em A4 para imprimir e usar na sala de aula ou em casa. Dá para resolver mesmo impressas em preto e branco, e cada uma tem um gabarito separado para o professor.',
   },
+  vi: {
+    title: 'Phiếu bài tập quang học để in',
+    desc: 'Bộ phiếu bài tập miễn phí để in, làm từ các bàn chơi của PRISM, trò chơi giải đố ánh sáng: phản xạ, gương bán mờ, lăng kính và trộn ánh sáng màu, để giải bằng bút chì. Thiết kế để in đen trắng, kèm đáp án riêng.',
+    lead: 'Phiếu bài tập khổ A4 để in và dùng trên lớp hoặc ở nhà. In đen trắng vẫn giải được, và mỗi phiếu có một bản đáp án riêng dành cho giáo viên.',
+  },
+  it: {
+    title: 'Schede di ottica da stampare',
+    desc: 'Schede gratuite da stampare, realizzate con i campi di gioco di PRISM, il gioco di puzzle di luce: riflessione, specchi semiriflettenti, prismi e miscela di luci colorate, da risolvere a matita. Pensate per la stampa in bianco e nero, con soluzioni separate.',
+    lead: 'Schede in formato A4 da stampare e usare in classe o a casa. Si risolvono anche stampate in bianco e nero, e ognuna ha una scheda delle soluzioni separata per l’insegnante.',
+  },
+  tr: {
+    title: 'Yazdırılabilir optik çalışma kâğıtları',
+    desc: 'PRISM ışık bulmacası oyununun tahtalarından hazırlanmış, yazdırılabilir ücretsiz çalışma kâğıtları: yansıma, yarı geçirgen aynalar, prizmalar ve renkli ışıkların karışımı, kurşun kalemle çözülür. Siyah-beyaz yazdırma için tasarlandı, cevap anahtarı ayrıdır.',
+    lead: 'Sınıfta ya da evde yazdırıp kullanabileceğin A4 çalışma kâğıtları. Siyah-beyaz yazdırınca da çözülür ve her birinin öğretmen için ayrı bir cevap anahtarı vardır.',
+  },
 };
 /*
   이용 허락: CC BY-NC 4.0(사용자 결정 2026-11-10). 교사가 커뮤니티·클래스룸에 올려 나누는 것이
@@ -107,11 +123,11 @@ const LIST = {
 */
 const LICENSE = 'https://creativecommons.org/licenses/by-nc/4.0/';
 /** 라이선스 설명 페이지(deed)는 CC가 번역해 둔 언어로. 없는 언어는 영어. */
-const DEED = { ko: 'ko', ja: 'ja', 'zh-Hans': 'zh-hans', es: 'es', fr: 'fr', id: 'id', de: 'de', 'pt-BR': 'pt' };
+const DEED = { ko: 'ko', ja: 'ja', 'zh-Hans': 'zh-hans', es: 'es', fr: 'fr', id: 'id', de: 'de', 'pt-BR': 'pt', it: 'it', tr: 'tr' };
 const licenseDeed = (l) => `${LICENSE}deed.${DEED[l] ?? 'en'}`;
 
 /** 학습지에 level이 없을 때 JSON-LD educationalLevel. */
-const LEVEL = { ko: '초등 5~6학년, 중학교', en: 'Ages 10 to 14', ja: '小学校高学年・中学生', 'zh-Hans': '小学高年级 · 初中', es: '10 a 14 años', fr: '10 à 14 ans', id: '10–14 tahun', de: '10 bis 14 Jahre', 'pt-BR': '10 a 14 anos' };
+const LEVEL = { ko: '초등 5~6학년, 중학교', en: 'Ages 10 to 14', ja: '小学校高学年・中学生', 'zh-Hans': '小学高年级 · 初中', es: '10 a 14 años', fr: '10 à 14 ans', id: '10–14 tahun', de: '10 bis 14 Jahre', 'pt-BR': '10 a 14 anos', vi: '10–14 tuổi', it: '10–14 anni', tr: '10–14 yaş' };
 
 export function worksheetPages(HERE) {
   const out = [];

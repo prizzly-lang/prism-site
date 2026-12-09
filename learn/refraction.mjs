@@ -32,6 +32,7 @@
  *   id Kurikulum Merdeka IPA SMP fase D(cahaya, 반사와 함께 pembiasan), de Physik Sek I Optik(Bundesland마다 다름),
  *   pt-BR BNCC Ciências anos finais(luz). 수직선은 garis normal / Lot / reta normal, 스넬 법칙은 hukum Snellius /
  *   Brechungsgesetz von Snellius / lei de Snell.
+ * - 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 교육과정은 GDPT 2018·Indicazioni nazionali·MEB Fen Bilimleri에 일반적인 수준으로만 이었다. 수준 표기: vi 5~9학년 / it classe quinta~terza media / tr 5–8. sınıf.
  */
 export default {
   slug: 'refraction',
@@ -39,7 +40,7 @@ export default {
   chapter: null,
   date: '2026-12-06',
   updated: '2026-12-08',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   worksheet: null,
   text: {
     ko: {
@@ -642,6 +643,207 @@ export default {
         'O prisma do jogo separa por cores a luz branca que entra pelo lado da base, mas não calcula grandezas físicas como o índice de refração: o jogo define as direções com sua própria regra.',
         'A luz real se desvia em muitos ângulos diferentes, conforme o ângulo com que chega à superfície de separação. No jogo a luz só avança em quatro direções, então esses ângulos contínuos não aparecem.',
         'Esta página explica com palavras para onde a luz se desvia e por quê. Não trata de como calcular exatamente quanto ela se desvia (a lei de Snell).',
+      ],
+    },
+
+    vi: {
+      title: 'Sự khúc xạ ánh sáng',
+      seoTitle: 'Sự khúc xạ ánh sáng: vì sao đồng xu trong cốc nước trông như nổi lên | PRISM',
+      subtitle: 'Thí nghiệm với cốc nước và đồng xu · kiến thức khoa học',
+      desc: 'Vì sao ánh sáng bị gãy khúc khi đi vào nước? Với thí nghiệm đồng xu giấu trong cốc trông như nổi lên và thí nghiệm chiếc bút chì trông như bị gãy, ta quan sát sự khúc xạ ánh sáng và giải thích đơn giản vì sao bể bơi trông nông hơn thực tế.',
+      definition: 'Sự khúc xạ ánh sáng là hiện tượng khi ánh sáng đi xiên từ môi trường này sang môi trường khác (chẳng hạn từ không khí vào nước), nó đổi hướng tại mặt phân cách giữa hai môi trường, vì tốc độ của ánh sáng khác nhau trong mỗi môi trường.',
+      level: 'Lớp 5 đến lớp 9',
+      minutes: '15 phút',
+      materials: 'Một chiếc cốc không trong suốt có đáy phẳng (có thể là cốc giấy), một đồng xu và băng dính, nước, một chiếc cốc nhựa (hoặc thủy tinh) trong suốt, một cây bút chì và một người bạn giúp đỡ.',
+      curriculum: 'Liên quan đến Chương trình giáo dục phổ thông 2018: ở THCS, môn Khoa học tự nhiên học về ánh sáng, và sự khúc xạ xuất hiện cùng với sự phản xạ.',
+      body: [
+        ['h2', 'Một thí nghiệm nhỏ'],
+        ['p', 'Bạn sẽ làm hai việc. Trước tiên, quan sát đồng xu hiện ra thế nào trước và sau khi đổ nước; sau đó nhìn một cây bút chì trong nước, từ phía trên và nhìn xiên.'],
+        ['h3', '1. Đồng xu bị giấu lại hiện ra'],
+        ['ol', [
+          'Dán một đồng xu bằng băng dính vào giữa đáy chiếc cốc không trong suốt. Đặt cốc lên bàn.',
+          'Lùi ra xa cốc và cúi đầu xuống cho đến khi tìm được điểm mà mép cốc vừa vặn che mất đồng xu. Từ lúc đó, đừng cử động đầu.',
+          'Bạn của bạn từ từ rót nước vào cốc. Cẩn thận đừng chạm vào cốc: nếu cốc hoặc đầu bạn nhúc nhích thì điểm ban đầu sẽ thay đổi. Khi nước hết gợn, hãy nhắm một mắt nhìn và xem đồng xu có hiện ra không.',
+        ]],
+        ['h3', '2. Chiếc bút chì trông như bị gãy trong nước'],
+        ['ol', [
+          'Đổ nước vào chiếc cốc trong suốt đến khoảng một nửa và đặt chiếc bút chì nghiêng vào trong.',
+          'Nhìn vào cốc từ phía trên, nhìn xiên, và quan sát cây bút chì hiện ra thế nào gần mặt nước.',
+          'Hãy xem thêm phần bút chì nằm dưới nước có trông ngắn hơn thực tế không. Nhìn từ bên cạnh, chiếc cốc tròn hoạt động như một thấu kính và có thể làm bút chì trông to hơn, nhưng điều đó đến từ hình dạng của cốc và khác với sự khúc xạ ở mặt nước.',
+        ]],
+        ['note', '<strong>An toàn</strong>: hãy đặt chiếc cốc thủy tinh, vốn dễ vỡ, vào giữa bàn, và nếu nước đổ ra thì lau ngay để không ai bị trượt. Không làm thí nghiệm gần các thiết bị điện.'],
+
+        ['h2', 'Chuyện gì đã xảy ra?'],
+        ['p', 'Ở thí nghiệm đầu tiên, trước khi đổ nước, ánh sáng từ đồng xu bị mép cốc chắn lại và không tới mắt bạn. Đồng xu hiện ra sau khi đổ nước vì ánh sáng từ nó <strong>bị lệch hướng tại mặt phân cách giữa nước và không khí</strong>, đi qua phía trên mép cốc và vào mắt bạn. Đó là <strong>sự khúc xạ ánh sáng</strong>.'],
+        ['p', 'Ánh sáng bị lệch hướng vì tốc độ của nó khác nhau trong mỗi môi trường. Trong nước, ánh sáng chậm đi và truyền với tốc độ khoảng ba phần tư tốc độ của nó trong không khí. Khi ánh sáng tới mặt phân cách giữa hai môi trường theo hướng xiên, tốc độ của nó đổi trước ở một phía, và hướng đi bị lệch. Ánh sáng tới vuông góc với mặt phân cách chỉ đổi tốc độ; hướng đi của nó không bị lệch.'],
+        ['p', 'Khi ánh sáng đi từ không khí vào nước, nó lệch về phía gần đường vuông góc với mặt phân cách (pháp tuyến); khi đi từ nước ra không khí, nó lệch ra xa pháp tuyến. Nhưng mắt ta không biết ánh sáng đã bị lệch: ta thấy vật nằm trên phần kéo dài của hướng ánh sáng tới, như thể nó đi thẳng tới. Vì vậy đồng xu trông cao hơn vị trí thật, và cây bút chì trong nước trông như bị gãy ở mặt nước.'],
+        ['h3', 'Vì sao bể bơi trông nông hơn'],
+        ['p', 'Vì cùng một lý do, đáy nước nhìn từ phía trên trông nông hơn thực tế. Khi nhìn gần như thẳng đứng, nó trông ở độ sâu khoảng ba phần tư độ sâu thật. Dù nước trông nông, cũng đừng chủ quan, và đừng xuống nước nếu bạn không biết độ sâu.'],
+
+        ['h2', 'Sự khúc xạ ánh sáng được dùng ở đâu?'],
+        ['ul', [
+          '<strong>Kính mắt và ống kính máy ảnh</strong>: tận dụng sự lệch hướng của ánh sáng tại các mặt cong của thấu kính bằng thủy tinh hoặc nhựa để hội tụ hoặc làm tản ánh sáng.',
+          '<strong>Lăng kính và cầu vồng</strong>: ánh sáng bị lệch một lượng hơi khác nhau tùy theo màu, nên ánh sáng trắng tách thành nhiều màu. Có thêm chi tiết ở trang về <a href="/vi/learn/dispersion/">sự tán sắc ánh sáng</a>.',
+          '<strong>Khi bắt cá dưới nước</strong>: một con cá trong nước hiện ra ở chỗ khác với chỗ thật của nó, nên các loài vật và những người đi bắt cá phải tính đến sự chênh lệch giữa chỗ cá hiện ra và chỗ thật.',
+        ]],
+
+        ['h2', 'Một cảnh trong trò chơi'],
+        ['p', 'Trong trò chơi giải đố ánh sáng PRISM của A Driven, không có gì tính toán sự khúc xạ. Ánh sáng đi thẳng qua các ô và khi gặp một mảnh như gương hay gương bán mờ, nó đổi hướng hoặc chia làm hai theo một quy tắc cố định.'],
+        ['p', 'Lăng kính tách ánh sáng trắng đi vào từ phía đáy thành các màu, nhưng nó làm vậy theo một quy tắc do trò chơi định ra, chứ không phải kết quả của một phép tính khúc xạ. Chỉ cần biết rằng ở một lăng kính thật, nguyên nhân khiến các màu tách ra là sự khúc xạ. Hãy tìm hiểu thêm về lăng kính ở trang về <a href="/vi/learn/dispersion/">sự tán sắc ánh sáng</a> và thử cả <a href="/vi/daily/">câu đố ánh sáng mỗi ngày</a>.'],
+      ],
+      check: [
+        {
+          q: 'Trong thí nghiệm với cái cốc, vì sao đồng xu bị giấu lại hiện ra khi đổ nước vào?',
+          a: 'Vì ánh sáng từ đồng xu, khi đi từ nước ra không khí, bị lệch hướng tại mặt phân cách, đi qua phía trên mép cốc và tới mắt. Sự lệch hướng của ánh sáng tại mặt phân cách đó là sự khúc xạ.',
+        },
+        {
+          q: 'Vì sao ánh sáng bị lệch hướng khi đi vào nước?',
+          a: 'Vì tốc độ của ánh sáng khác nhau trong mỗi môi trường. Trong nước ánh sáng chậm hơn trong không khí, và khi tới mặt phân cách theo hướng xiên, tốc độ của nó đổi và hướng đi bị lệch.',
+        },
+        {
+          q: 'Nếu ánh sáng tới vuông góc với mặt nước thì nó có bị lệch hướng không?',
+          a: 'Không. Ánh sáng đi vào vuông góc chỉ đổi tốc độ; nó vẫn tiếp tục đi theo cùng một hướng.',
+        },
+      ],
+      differs: [
+        'Trong trò chơi không có khúc xạ. Nó không tính việc ánh sáng đổi tốc độ và bị lệch hướng thế nào khi đi qua nước hay thủy tinh.',
+        'Lăng kính trong trò chơi tách ánh sáng trắng đi vào từ phía đáy thành các màu, nhưng không tính các đại lượng vật lí như chiết suất: trò chơi định ra các hướng bằng quy tắc riêng của nó.',
+        'Ánh sáng thật bị lệch theo nhiều góc khác nhau, tùy theo góc tới mặt phân cách. Trong trò chơi ánh sáng chỉ đi theo bốn hướng, nên những góc liên tục ấy không xuất hiện.',
+        'Trang này giải thích bằng lời ánh sáng lệch về phía nào và vì sao. Nó không nói về cách tính chính xác ánh sáng lệch bao nhiêu (định luật Snell).',
+      ],
+    },
+
+    it: {
+      title: 'La rifrazione della luce',
+      seoTitle: 'Rifrazione della luce: perché una moneta nel bicchiere sembra salire | PRISM',
+      subtitle: 'Esperimento con un bicchiere e una moneta · concetto di scienze',
+      desc: 'Perché la luce devia quando entra nell’acqua? Con un esperimento in cui una moneta nascosta in un bicchiere sembra salire e un altro in cui una matita sembra spezzata, osserviamo la rifrazione della luce e spieghiamo in modo semplice perché una piscina sembra meno profonda di quanto è.',
+      definition: 'La rifrazione della luce è il fenomeno per cui la luce, passando in modo obliquo da un materiale a un altro (per esempio dall’aria all’acqua), cambia direzione sulla superficie di separazione tra i due materiali, perché la velocità della luce è diversa in ciascun materiale.',
+      level: 'Dalla classe quinta della primaria alla terza della secondaria di primo grado',
+      minutes: '15 minuti',
+      materials: 'Un bicchiere opaco a fondo piatto (va bene uno di carta), una moneta e del nastro adesivo, acqua, un bicchiere trasparente di plastica (o di vetro), una matita e un amico o un’amica che ti aiuti.',
+      curriculum: 'Si collega alle Indicazioni nazionali: in scienze, nella scuola secondaria di primo grado, si studia la luce, e la rifrazione compare insieme alla riflessione.',
+      body: [
+        ['h2', 'Un piccolo esperimento'],
+        ['p', 'Farai due cose. Prima osserva come appare una moneta prima e dopo aver versato l’acqua; poi guarda una matita nell’acqua, dall’alto e di sbieco.'],
+        ['h3', '1. Una moneta nascosta riappare'],
+        ['ol', [
+          'Fissa una moneta con il nastro adesivo al centro del fondo del bicchiere opaco. Appoggia il bicchiere sul tavolo.',
+          'Allontanati dal bicchiere abbassando la testa finché trovi il punto in cui il bordo del bicchiere ha appena nascosto la moneta. Da quel punto in poi non muovere la testa.',
+          'Il tuo amico o la tua amica versa piano l’acqua nel bicchiere. Fai attenzione a non toccare il bicchiere: se il bicchiere o la tua testa si muovono, il punto iniziale cambia. Quando l’acqua smette di muoversi, guarda con un occhio solo e vedi se la moneta riappare.',
+        ]],
+        ['h3', '2. Una matita che sembra spezzata nell’acqua'],
+        ['ol', [
+          'Riempi il bicchiere trasparente d’acqua fino a circa metà e metti dentro la matita inclinata.',
+          'Guarda il bicchiere dall’alto, di sbieco, e osserva come appare la matita vicino alla superficie dell’acqua.',
+          'Guarda anche se la parte della matita che sta sott’acqua sembra più corta di quanto è. Visto di lato, il bicchiere tondo funziona come una lente e può far sembrare la matita più spessa, ma questo dipende dalla forma del bicchiere ed è diverso dalla rifrazione sulla superficie dell’acqua.',
+        ]],
+        ['note', '<strong>Sicurezza</strong>: metti il bicchiere di vetro, che si rompe facilmente, al centro del tavolo, e se l’acqua si rovescia asciugala subito perché nessuno scivoli. Non fare l’esperimento vicino ad apparecchi elettrici.'],
+
+        ['h2', 'Che cosa è successo?'],
+        ['p', 'Nel primo esperimento, prima di versare l’acqua, la luce che veniva dalla moneta era bloccata dal bordo del bicchiere e non arrivava al tuo occhio. La moneta è apparsa dopo aver versato l’acqua perché la luce che veniva da essa <strong>ha deviato sulla superficie di separazione tra l’acqua e l’aria</strong>, è passata sopra il bordo del bicchiere ed è entrata nel tuo occhio. Questa è la <strong>rifrazione della luce</strong>.'],
+        ['p', 'La luce devia perché la sua velocità è diversa in ciascun materiale. Nell’acqua la luce rallenta e avanza a circa tre quarti della sua velocità nell’aria. Quando la luce arriva obliqua alla superficie di separazione tra due materiali, la sua velocità cambia prima da un lato, e la sua direzione devia. La luce che arriva perpendicolare alla superficie di separazione cambia solo velocità; la sua direzione non devia.'],
+        ['p', 'Quando la luce passa dall’aria all’acqua, devia avvicinandosi alla perpendicolare alla superficie di separazione (la normale); quando passa dall’acqua all’aria, devia allontanandosi dalla normale. Ma i nostri occhi non sanno che la luce ha deviato: vediamo l’oggetto sul prolungamento della direzione da cui arriva la luce, come se fosse venuta in linea retta. Per questo la moneta sembra più in alto di dove è davvero, e la matita nell’acqua sembra spezzata sulla superficie.'],
+        ['h3', 'Perché una piscina sembra meno profonda'],
+        ['p', 'Per lo stesso motivo, il fondo dell’acqua visto dall’alto sembra meno profondo di quanto è. Guardando quasi in verticale, sembra trovarsi a circa tre quarti della profondità reale. Anche se l’acqua sembra poco profonda, non essere imprudente, e non entrare se non sai quanto è profonda.'],
+
+        ['h2', 'Dove si usa la rifrazione della luce?'],
+        ['ul', [
+          '<strong>Occhiali e obiettivi fotografici</strong>: sfruttano la deviazione della luce sulle superfici curve delle lenti di vetro o di plastica per concentrare o disperdere la luce.',
+          '<strong>Prismi e arcobaleni</strong>: la luce devia di una quantità leggermente diversa a seconda del colore, quindi la luce bianca si separa in molti colori. Ci sono più dettagli nella pagina sulla <a href="/it/learn/dispersion/">dispersione della luce</a>.',
+          '<strong>Quando si pescano pesci nell’acqua</strong>: un pesce nell’acqua appare in un posto diverso da dove si trova davvero, quindi gli animali e le persone che pescano devono tenere conto della differenza tra il punto in cui il pesce appare e il punto reale.',
+        ]],
+
+        ['h2', 'Una scena del gioco'],
+        ['p', 'Nel puzzle di luce PRISM di A Driven, niente calcola la rifrazione. La luce avanza in linea retta attraverso le caselle e, quando incontra un pezzo come uno specchio o uno specchio semiriflettente, cambia direzione o si divide in due secondo una regola fissa.'],
+        ['p', 'Il prisma separa in colori la luce bianca che entra dal lato della base, ma lo fa con una regola definita dal gioco, e non come risultato di un calcolo di rifrazione. Basta sapere che, in un prisma vero, la causa della separazione dei colori è la rifrazione. Scopri di più sul prisma nella pagina sulla <a href="/it/learn/dispersion/">dispersione della luce</a> e prova anche gli <a href="/it/daily/">enigmi del giorno</a>.'],
+      ],
+      check: [
+        {
+          q: 'Nell’esperimento del bicchiere, perché la moneta nascosta è apparsa quando è stata versata l’acqua?',
+          a: 'Perché la luce che veniva dalla moneta, passando dall’acqua all’aria, ha deviato sulla superficie di separazione, è passata sopra il bordo del bicchiere ed è arrivata all’occhio. Questa deviazione della luce sulla superficie di separazione è la rifrazione.',
+        },
+        {
+          q: 'Perché la luce devia quando entra nell’acqua?',
+          a: 'Perché la velocità della luce è diversa in ciascun materiale. Nell’acqua la luce è più lenta che nell’aria, e quando arriva obliqua alla superficie di separazione la sua velocità cambia e la sua direzione devia.',
+        },
+        {
+          q: 'Se la luce arriva perpendicolare alla superficie dell’acqua, devia?',
+          a: 'No. La luce che entra perpendicolare cambia solo velocità; continua ad avanzare nella stessa direzione.',
+        },
+      ],
+      differs: [
+        'Nel gioco non c’è rifrazione. Non calcola come la luce cambia velocità e devia attraversando l’acqua o il vetro.',
+        'Il prisma del gioco separa in colori la luce bianca che entra dal lato della base, ma non calcola grandezze fisiche come l’indice di rifrazione: il gioco definisce le direzioni con una sua regola.',
+        'La luce reale devia con molti angoli diversi, a seconda dell’angolo con cui arriva alla superficie di separazione. Nel gioco la luce avanza solo in quattro direzioni, quindi questi angoli continui non compaiono.',
+        'Questa pagina spiega a parole da che parte devia la luce e perché. Non tratta di come calcolare esattamente quanto devia (la legge di Snell).',
+      ],
+    },
+
+    tr: {
+      title: 'Işığın kırılması',
+      seoTitle: 'Işığın kırılması: bardaktaki para neden yükselmiş gibi görünür | PRISM',
+      subtitle: 'Bardak ve parayla deney · fen kavramı',
+      desc: 'Işık suya girerken neden yön değiştirir? Bardakta saklı bir paranın yükselmiş gibi göründüğü ve bir kalemin kırık göründüğü iki deneyle ışığın kırılmasını gözlemliyor ve bir havuzun neden olduğundan sığ göründüğünü kolayca açıklıyoruz.',
+      definition: 'Işığın kırılması, ışık bir maddeden başka bir maddeye (örneğin havadan suya) eğik girdiğinde, ışığın hızı her maddede farklı olduğu için iki maddenin sınırında yön değiştirmesi olayıdır.',
+      level: '5–8. sınıf',
+      minutes: '15 dakika',
+      materials: 'Tabanı düz, saydam olmayan bir bardak (kâğıt bardak olabilir), bir madeni para ve bant, su, saydam plastik (ya da cam) bir bardak, bir kurşun kalem ve yardım edecek bir arkadaş.',
+      curriculum: 'MEB Fen Bilimleri Dersi Öğretim Programı ile ilgilidir: ortaokulda Fen Bilimleri dersinde ışık işlenir ve kırılma, yansıma ile birlikte yer alır.',
+      body: [
+        ['h2', 'Küçük bir deney'],
+        ['p', 'İki şey yapacaksın. Önce paranın su koymadan önce ve sonra nasıl göründüğünü izle; sonra suyun içindeki bir kaleme yukarıdan ve eğik bakarak bak.'],
+        ['h3', '1. Saklı bir para yeniden görünür'],
+        ['ol', [
+          'Bir madeni parayı bantla saydam olmayan bardağın tabanının ortasına yapıştır. Bardağı masaya koy.',
+          'Bardaktan uzaklaşıp başını alçaltarak bardağın kenarının parayı tam olarak gizlediği noktayı bul. O noktadan sonra başını oynatma.',
+          'Arkadaşın bardağa yavaşça su doldursun. Bardağa dokunmamaya dikkat et: bardak ya da başın kımıldarsa ilk nokta değişir. Su dalgalanmayı bırakınca tek gözünle bak ve paranın yeniden görünüp görünmediğine bak.',
+        ]],
+        ['h3', '2. Suda kırık görünen kalem'],
+        ['ol', [
+          'Saydam bardağı yaklaşık yarısına kadar suyla doldur ve kalemi eğik olarak içine koy.',
+          'Bardağa yukarıdan, eğik olarak bak ve kalemin su yüzeyine yakın yerde nasıl göründüğünü izle.',
+          'Kalemin su altında kalan kısmının olduğundan kısa görünüp görünmediğine de bak. Yandan bakıldığında yuvarlak bardak bir mercek gibi çalışır ve kalemi daha kalın gösterebilir; ama bu bardağın biçiminden gelir ve su yüzeyindeki kırılmadan farklıdır.',
+        ]],
+        ['note', '<strong>Güvenlik</strong>: kolay kırılan cam bardağı masanın ortasına koy; su dökülürse kimse kaymasın diye hemen sil. Deneyi elektrikli aletlerin yakınında yapma.'],
+
+        ['h2', 'Ne oldu?'],
+        ['p', 'İlk deneyde, su koymadan önce paradan gelen ışık bardağın kenarı tarafından engelleniyordu ve gözüne ulaşmıyordu. Su konduktan sonra para göründü, çünkü ondan gelen ışık <strong>su ile hava arasındaki sınırda yön değiştirdi</strong>, bardağın kenarının üstünden geçti ve gözüne girdi. Buna <strong>ışığın kırılması</strong> denir.'],
+        ['p', 'Işık, hızı her maddede farklı olduğu için yön değiştirir. Suda ışık yavaşlar ve havadaki hızının yaklaşık dörtte üçüyle ilerler. Işık iki madde arasındaki sınıra eğik geldiğinde hızı önce bir tarafta değişir ve yönü sapar. Sınıra dik gelen ışık yalnızca hız değiştirir; yönü sapmaz.'],
+        ['p', 'Işık havadan suya geçerken sınıra dik doğruya (normale) yaklaşacak şekilde sapar; sudan havaya geçerken normalden uzaklaşacak şekilde sapar. Ama gözlerimiz ışığın yön değiştirdiğini bilmez: cismi, ışığın geldiği yönün uzantısında, sanki ışık düz gelmiş gibi görürüz. Bu yüzden para gerçekte olduğundan daha yüksekte görünür ve suyun içindeki kalem su yüzeyinde kırılmış gibi görünür.'],
+        ['h3', 'Havuz neden daha sığ görünür'],
+        ['p', 'Aynı nedenle, suyun dibi yukarıdan bakıldığında olduğundan daha sığ görünür. Neredeyse dik bakıldığında gerçek derinliğin yaklaşık dörtte üçünde görünür. Su sığ görünse bile dikkatsiz olma ve derinliğini bilmiyorsan suya girme.'],
+
+        ['h2', 'Işığın kırılması nerelerde kullanılır?'],
+        ['ul', [
+          '<strong>Gözlükler ve kamera mercekleri</strong>: cam ya da plastik merceklerin eğri yüzeylerinde ışığın yön değiştirmesinden yararlanarak ışığı toplar ya da dağıtır.',
+          '<strong>Prizmalar ve gökkuşağı</strong>: ışık renge göre biraz farklı miktarda sapar, bu yüzden beyaz ışık birçok renge ayrılır. Daha fazla ayrıntı <a href="/tr/learn/dispersion/">ışığın dispersiyonu</a> sayfasında var.',
+          '<strong>Suda balık avlarken</strong>: sudaki bir balık gerçekte olduğu yerden farklı bir yerde görünür; bu yüzden balık avlayan hayvanlar ve insanlar balığın göründüğü yer ile gerçek yeri arasındaki farkı hesaba katmak zorundadır.',
+        ]],
+
+        ['h2', 'Oyundan bir sahne'],
+        ['p', 'A Driven’ın ışık bulmacası PRISM’de hiçbir şey kırılmayı hesaplamaz. Işık karelerde düz ilerler ve ayna ya da yarı geçirgen ayna gibi bir parçayla karşılaştığında sabit bir kurala göre yön değiştirir ya da ikiye ayrılır.'],
+        ['p', 'Prizma, taban tarafından giren beyaz ışığı renklerine ayırır; ama bunu bir kırılma hesabının sonucu olarak değil, oyunun belirlediği bir kuralla yapar. Gerçek bir prizmada renklerin ayrılma nedeninin kırılma olduğunu bilmek yeterlidir. Prizma hakkında daha fazlasını <a href="/tr/learn/dispersion/">ışığın dispersiyonu</a> sayfasında öğren ve <a href="/tr/daily/">günün bulmacasını</a> da dene.'],
+      ],
+      check: [
+        {
+          q: 'Bardak deneyinde su konduğunda saklı para neden göründü?',
+          a: 'Çünkü paradan gelen ışık, sudan havaya geçerken sınırda yön değiştirdi, bardağın kenarının üstünden geçti ve gözüne ulaştı. Işığın sınırdaki bu yön değiştirmesi kırılmadır.',
+        },
+        {
+          q: 'Işık suya girerken neden yön değiştirir?',
+          a: 'Çünkü ışığın hızı her maddede farklıdır. Suda ışık havadakinden yavaştır ve sınıra eğik geldiğinde hızı değişir ve yönü sapar.',
+        },
+        {
+          q: 'Işık su yüzeyine dik gelirse yön değiştirir mi?',
+          a: 'Hayır. Dik giren ışık yalnızca hız değiştirir; aynı yönde ilerlemeye devam eder.',
+        },
+      ],
+      differs: [
+        'Oyunda kırılma yoktur. Işığın su ya da camdan geçerken hızını nasıl değiştirdiğini ve nasıl saptığını hesaplamaz.',
+        'Oyundaki prizma taban tarafından giren beyaz ışığı renklerine ayırır; ama kırılma indisi gibi fiziksel nicelikleri hesaplamaz: oyun yönleri kendi kuralıyla belirler.',
+        'Gerçek ışık, sınıra geliş açısına göre birçok farklı açıyla sapar. Oyunda ışık yalnızca dört yönde ilerler, bu yüzden bu sürekli açılar görünmez.',
+        'Bu sayfa ışığın hangi yöne saptığını ve nedenini sözcüklerle açıklar. Ne kadar saptığının tam olarak nasıl hesaplanacağını (Snell yasası) ele almaz.',
       ],
     },
   },

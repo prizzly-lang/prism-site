@@ -10,6 +10,7 @@
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 언어가 아홉(곧 열여섯 안팎)이 되어
  * 언어 전환을 펼친 목록에서 <details><summary> 드롭다운(자바스크립트 없음)으로 바꿨다. 375px에서 머리말이
  * 여러 줄로 불어나지 않게 하려는 것이다.
+ * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다(OG_ALT만 언어별 글자다).
  */
 
 import {
@@ -35,6 +36,9 @@ const OG_ALT = {
   id: 'Papan teka-teki PRISM: cahaya putih terurai di prisma menjadi merah dan hijau lalu menyalakan dua kristal',
   de: 'Ein PRISM-Spielfeld: Weißes Licht wird in einem Prisma in Rot und Grün zerlegt und lässt zwei Kristalle leuchten',
   'pt-BR': 'Tabuleiro de PRISM: a luz branca se separa em vermelho e verde num prisma e acende dois cristais',
+  vi: 'Bàn chơi PRISM: ánh sáng trắng tán sắc qua lăng kính thành đỏ và xanh lá, làm sáng hai tinh thể',
+  it: 'Un campo di gioco di PRISM: la luce bianca si separa in rosso e verde in un prisma e accende due cristalli',
+  tr: 'PRISM tahtası: beyaz ışık bir prizmada kırmızı ve yeşile ayrılır ve iki kristali yakar',
 };
 
 /** 언어별 본문 글꼴. 첫 화면 글자가 이것으로 그려지므로 미리 받는다. */

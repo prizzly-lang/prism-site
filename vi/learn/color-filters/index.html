@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kính lọc màu hoạt động thế nào: thí nghiệm với giấy bóng kính đỏ | PRISM</title>
+    <meta name="description" content="Vì sao nhìn qua giấy bóng kính đỏ thì cả thế giới ngả sang màu đỏ? Thí nghiệm với đèn pin và giấy bóng kính cho thấy kính lọc màu loại bỏ ánh sáng ra sao, vì sao chồng nhiều lớp thì tối đi, và chương 5 của trò chơi giải đố ánh sáng PRISM dùng chúng thế nào." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/vi/learn/color-filters/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/color-filters/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/color-filters/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/color-filters/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/color-filters/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/color-filters/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/color-filters/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/color-filters/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/color-filters/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/color-filters/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/color-filters/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/color-filters/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/color-filters/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/color-filters/" />
+    <meta property="og:title" content="Kính lọc màu hoạt động thế nào: thí nghiệm với giấy bóng kính đỏ | PRISM" />
+    <meta property="og:description" content="Vì sao nhìn qua giấy bóng kính đỏ thì cả thế giới ngả sang màu đỏ? Thí nghiệm với đèn pin và giấy bóng kính cho thấy kính lọc màu loại bỏ ánh sáng ra sao, vì sao chồng nhiều lớp thì tối đi, và chương 5 của trò chơi giải đố ánh sáng PRISM dùng chúng thế nào." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:url" content="https://prism.adriven.co/vi/learn/color-filters/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Bàn chơi PRISM: ánh sáng trắng tán sắc qua lăng kính thành đỏ và xanh lá, làm sáng hai tinh thể" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "Kính lọc màu",
+      "description": "Vì sao nhìn qua giấy bóng kính đỏ thì cả thế giới ngả sang màu đỏ? Thí nghiệm với đèn pin và giấy bóng kính cho thấy kính lọc màu loại bỏ ánh sáng ra sao, vì sao chồng nhiều lớp thì tối đi, và chương 5 của trò chơi giải đố ánh sáng PRISM dùng chúng thế nào.",
+      "inLanguage": "vi",
+      "url": "https://prism.adriven.co/vi/learn/color-filters/",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-12-03",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "Kính lọc màu",
+        "description": "Kính lọc màu là vật liệu trong suốt chỉ cho ánh sáng cùng màu với nó đi qua và hấp thụ phần lớn phần còn lại, nên ánh sáng trắng đi qua kính lọc đỏ thì ra màu đỏ, còn ánh sáng xanh dương không đi qua được kính lọc đỏ."
+      },
+      "teaches": "Kính lọc màu",
+      "educationalLevel": "từ tiểu học lớp trên đến THCS",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/color-filter-vi.svg",
+        "https://prism.adriven.co/img/optics/en-ch5.webp"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Học",
+          "item": "https://prism.adriven.co/vi/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Kính lọc màu"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Chuyển đến nội dung chính</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/vi/">PRISM</a>
+        <nav class="site-nav" aria-label="Menu chính">
+          <ul>
+          <li><a href="/vi/learn/" aria-current="true">Học</a></li>
+          <li><a href="/vi/worksheets/">Phiếu bài tập</a></li>
+          <li><a href="/vi/daily/">Câu đố mỗi ngày</a></li>
+          <li><a href="/vi/play/">Chơi</a></li>
+          <li><a href="/vi/">Ứng dụng</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Ngôn ngữ"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="vi">Tiếng Việt</span></summary><ul><li><a href="/learn/color-filters/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/color-filters/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/color-filters/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/color-filters/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/color-filters/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/color-filters/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/color-filters/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/color-filters/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/color-filters/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/color-filters/" hreflang="vi" lang="vi" aria-current="true">Tiếng Việt</a></li><li><a href="/it/learn/color-filters/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/color-filters/" hreflang="tr" lang="tr">Türkçe</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="Bạn đang ở đây"><ol><li><a href="/vi/">PRISM</a></li><li><a href="/vi/learn/">Học</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>Danh sách khái niệm · 5 / 11 Kính lọc màu</summary>
+          <nav aria-label="Danh sách khái niệm"><ol><li><a href="/vi/learn/reflection/">Phản xạ ánh sáng</a></li><li><a href="/vi/learn/beam-splitter/">Gương bán mờ (bộ tách tia)</a></li><li><a href="/vi/learn/dispersion/">Tán sắc ánh sáng</a></li><li><a href="/vi/learn/light-mixing/">Trộn ánh sáng màu</a></li><li><a href="/vi/learn/color-filters/" aria-current="page">Kính lọc màu</a></li><li><a href="/vi/learn/spectroscopy/">Quang phổ học</a></li><li><a href="/vi/learn/polarization/">Phân cực ánh sáng</a></li><li><a href="/vi/learn/straight-light/">Ánh sáng truyền thẳng và bóng</a></li><li><a href="/vi/learn/refraction/">Khúc xạ ánh sáng</a></li><li><a href="/vi/learn/lenses/">Thấu kính hội tụ và phân kì</a></li><li><a href="/vi/learn/plane-mirror/">Ảnh tạo bởi gương phẳng</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">5 / 11</p>
+          <h1>Kính lọc màu</h1>
+          <p class="page-head__sub">PRISM, chương 5 “Filtering” (lọc màu)</p>
+          <p class="page-head__date">Cập nhật lần cuối <time datetime="2026-12-03">3 tháng 12, 2026</time> · A Driven Inc.</p>
+          <p class="definition">Kính lọc màu là vật liệu trong suốt chỉ cho ánh sáng cùng màu với nó đi qua và hấp thụ phần lớn phần còn lại, nên ánh sáng trắng đi qua kính lọc đỏ thì ra màu đỏ, còn ánh sáng xanh dương không đi qua được kính lọc đỏ.</p>
+          <dl class="meta"><dt>Dành cho</dt><dd>từ tiểu học lớp trên đến THCS</dd><dt>Thời gian</dt><dd>10 phút</dd><dt>Dụng cụ</dt><dd>Một chiếc đèn pin LED ánh sáng trắng, giấy bóng kính màu đỏ, xanh lá và xanh dương (nếu có thêm màu vàng và xanh lơ thì càng tốt), dây thun, một bức tường trắng hoặc tờ giấy trắng, vài đồ vật có màu (cốc đỏ, lá xanh) và một căn phòng tối.</dd><dt>Chương trình học</dt><dd>Trong Chương trình Giáo dục phổ thông 2018 của Việt Nam, ánh sáng được học ở môn Khoa học (tiểu học) và môn Khoa học tự nhiên (THCS, chủ đề ánh sáng). Trang này liên quan đến nội dung ấy nhưng không bám sát một yêu cầu cần đạt nào, nên có thể dùng như hoạt động mở rộng về màu sắc: màu của một vật phụ thuộc vào việc nó hấp thụ và phản xạ những màu ánh sáng nào.</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>Một thí nghiệm nhỏ</h2>
+        <p>Che phía trước chiếc đèn pin trắng bằng giấy bóng kính đỏ, cố định bằng dây thun rồi chiếu vào bức tường trắng trong phòng tối. Đèn pin phát ra ánh sáng trắng, nhưng vệt sáng trên tường lại màu đỏ. Hãy đổi giấy bóng kính để thử các bước dưới đây.</p>
+        <ol><li>Chiếu đèn pin qua một lớp giấy bóng kính đỏ và nhìn vệt sáng. Thử cả giấy bóng kính xanh lá và xanh dương.</li><li>Che đèn pin bằng giấy bóng kính đỏ, rồi đặt thêm một lớp giấy bóng kính xanh lá lên trên và chiếu. So sánh độ sáng của vệt sáng với khi chỉ có một lớp. Giấy bóng kính không hoàn hảo nên có thể không tối hẳn, nhưng rõ ràng tối đi.</li><li>Tắt đèn pin và bật sáng căn phòng. Đặt giấy bóng kính đỏ trước mắt rồi nhìn một vật màu đỏ và một vật màu xanh lá. Hãy nói vật nào trông sáng hơn và vật nào trông tối hơn.</li><li>(Làm thêm) Nếu có giấy bóng kính màu vàng và xanh lơ, hãy chồng chúng lại và chiếu lên tường. Bạn sẽ thấy một màu gần với xanh lá.</li></ol>
+        <div class="callout callout--note"><p><strong>An toàn</strong>: không chiếu đèn pin thẳng vào mắt ai. Không dùng bút laser. Hãy dùng đèn pin LED ít nóng để giấy bóng kính không bị nóng lên.</p></div>
+        <h2>Điều gì đã xảy ra?</h2>
+        <p>Ánh sáng trắng là hỗn hợp của ánh sáng nhiều màu (ở trang <a href="/vi/learn/dispersion/">sự tán sắc ánh sáng</a>, lăng kính đã tách các màu ấy ra). Giấy bóng kính đỏ <strong>cho ánh sáng đỏ đi qua và hấp thụ các màu còn lại</strong>, nên chỉ có màu đỏ tới được tường. Giấy bóng kính không tạo ra màu đỏ. Nó chỉ loại bỏ phần còn lại.</p>
+        <figure class="figure"><img src="/img/learn/color-filter-vi.svg" alt="Hình minh họa: Phía trên: ánh sáng trắng đi qua kính lọc đỏ và chỉ có ánh sáng đỏ đi ra. Phía dưới: ánh sáng xanh dương bị kính lọc đỏ hấp thụ và không đi qua được." width="640" height="310" loading="lazy" decoding="async" /></figure>
+        <p>Chồng thêm giấy bóng kính xanh lá lên trên làm vệt sáng tối đi cũng vì lý do đó. Ánh sáng đã đi qua giấy bóng kính đỏ gần như toàn là ánh sáng đỏ, mà giấy bóng kính xanh lá hấp thụ ánh sáng đỏ. Mỗi lớp thêm vào chỉ có thể lấy bớt ánh sáng đi chứ không bao giờ thêm vào, nên càng nhiều kính lọc thì kết quả càng tối. Giấy bóng kính vàng cho đỏ và xanh lá đi qua, còn giấy bóng kính xanh lơ cho xanh lá và xanh dương đi qua, nên khi chồng chúng lại chỉ còn xanh lá, màu duy nhất mà cả hai đều cho đi qua.</p>
+        <p>Đây là chiều ngược lại với <a href="/vi/learn/light-mixing/">trộn ánh sáng màu</a>. Trộn thì cộng thêm màu và sáng lên, còn lọc thì bớt đi màu và tối đi. Kiểu trộn bằng cách lấy bớt ánh sáng đi được gọi là trộn trừ. Màu vẽ và mực in cũng tối đi khi trộn vì lý do tương tự.</p>
+        <h3>Màu của một vật có phải là ý tưởng tương tự không?</h3>
+        <p>Ở bước thứ ba, vật màu đỏ trông sáng qua giấy bóng kính đỏ còn vật màu xanh lá trông tối. Vật màu đỏ phản xạ tốt ánh sáng đỏ, còn vật màu xanh lá phản xạ rất ít ánh sáng đỏ. Màu của một vật cũng đến từ việc nó phản xạ những màu ánh sáng nào và hấp thụ những màu nào.</p>
+        <h2>Kính lọc được dùng ở đâu?</h2>
+        <ul><li><strong>Chụp ảnh và làm phim</strong>: kính lọc màu gắn trên ống kính làm thay đổi không khí bức ảnh hoặc loại bớt một màu không mong muốn.</li><li><strong>Ánh sáng sân khấu</strong>: một tấm màng màu đặt trước đèn trắng tạo ra ánh sáng đỏ hoặc xanh dương.</li><li><strong>Đèn giao thông</strong>: nắp màu chỉ cho một màu trong ánh sáng của bóng đèn đi ra.</li></ul>
+        <h2>Một cảnh trong trò chơi</h2>
+        <p>Trong trò chơi giải đố ánh sáng PRISM, các mảnh kính lọc màu xuất hiện lần đầu ở chương 5 “Filtering” (lọc màu). Kính lọc không làm lệch ánh sáng. Nó cho ánh sáng đi thẳng qua nhưng <strong>chỉ giữ lại màu của chính nó</strong>. Ánh sáng trắng đi qua kính lọc đỏ thành ánh sáng đỏ, còn ánh sáng xanh dương tới kính lọc đỏ thì không còn gì, nên tia sáng kết thúc ngay tại đó. Trò chơi có kính lọc đỏ, xanh lá và xanh dương.</p>
+        <figure class="figure"><img src="/img/optics/en-ch5.webp" alt="Thẻ nguyên lý của chương 5 PRISM, “Filtering” (lọc màu), chữ trên thẻ bằng tiếng Anh như trong trò chơi. Ở bàn chơi bên trái, trước khi chạm, ánh sáng trắng từ nguồn sáng bên trái bị một chiếc gương làm lệch xuống dưới, tránh xa kính lọc đỏ và tinh thể đỏ. Ở bàn chơi bên phải, sau khi chạm, chiếc gương đã xoay và ánh sáng trắng đi lên qua kính lọc đỏ, chỉ còn lại màu đỏ, và tinh thể đỏ sáng lên. Bên dưới là phần giải thích về lọc màu và luật chơi." width="680" height="1052" loading="lazy" decoding="async" /></figure>
+        <p>Giống như ở chương 4, tinh thể chỉ sáng khi màu sau khi cộng <strong>đúng bằng</strong> màu mục tiêu của nó. Ánh sáng trắng chiếu thẳng vào tinh thể đỏ có chứa đỏ, xanh lá và xanh dương, nên tinh thể vẫn tắt. Ánh sáng phải đi qua kính lọc đỏ trước để chỉ còn màu đỏ. Kính lọc là mảnh ngăn một màu không cho tới tinh thể không được nhận màu đó.</p>
+        <p>Thẻ nguyên lý chỉ cho thấy một kính lọc, nhưng mọi bàn chơi ở chương 5 đều tách ánh sáng trắng thành các màu bằng <a href="/vi/learn/dispersion/">lăng kính</a>, chia tia bằng <a href="/vi/learn/beam-splitter/">gương bán mờ (bộ tách tia)</a> và dùng kính lọc để gửi đúng những màu cần thiết tới từng tinh thể. Kính lọc cũng xuất hiện ở chương 6, và bạn có thể gặp chúng trong <a href="/vi/daily/">câu đố mỗi ngày</a>. Trên lớp, trước khi chạm vào bất cứ thứ gì, hãy hỏi học sinh: sau khi một tia đi qua kính lọc thì còn lại màu gì, và nếu không còn gì thì tia kết thúc ở đâu?</p>
+          <h2>Kiểm tra xem bạn đã hiểu chưa</h2>
+          <div><details class="disclosure"><summary>Khi ánh sáng trắng chiếu vào kính lọc đỏ thì ra ánh sáng gì, còn ánh sáng xanh dương thì sao?</summary><div class="disclosure__body"><p>Ánh sáng trắng đi ra thành màu đỏ, vì chỉ còn lại phần màu đỏ. Ánh sáng xanh dương bị kính lọc đỏ hấp thụ nên gần như không có gì đi ra.</p></div></details><details class="disclosure"><summary>Vì sao chồng thêm nhiều kính lọc màu thì ánh sáng tối đi?</summary><div class="disclosure__body"><p>Kính lọc chỉ hấp thụ những màu không phải màu của nó và không bao giờ tạo thêm ánh sáng mới. Mỗi lớp thêm vào chỉ có thể làm giảm ánh sáng đi qua.</p></div></details><details class="disclosure"><summary>Trong PRISM, nếu ánh sáng trắng chiếu thẳng vào tinh thể đỏ thì nó có sáng không? Nó cần gì?</summary><div class="disclosure__body"><p>Không. Ánh sáng trắng có cả đỏ, xanh lá và xanh dương, khác với màu đỏ mục tiêu. Ánh sáng phải đi qua kính lọc đỏ trước để chỉ còn lại màu đỏ.</p></div></details></div>
+          <h2>Chỗ trò chơi khác với ánh sáng thật</h2>
+          <ul><li>Kính lọc trong trò chơi là đỏ, xanh lá hoặc xanh dương, giữ lại hoàn toàn màu của mình và loại bỏ hết phần còn lại. Kính lọc thật cũng hấp thụ một chút màu của chính nó nên làm màu đó hơi tối đi, và để lọt một ít các màu khác.</li><li>Ánh sáng trong trò chơi không có độ sáng, chỉ có các màu bật hoặc tắt. Ngoài đời, ánh sáng yếu đi mỗi lần đi qua một kính lọc.</li><li>Trò chơi không có kính lọc vàng hay xanh lơ. Một kính lọc vàng thật cho cả đỏ và xanh lá cùng đi qua.</li><li>Kính lọc thật cho một dải bước sóng khá rộng đi qua chứ không phải đúng một màu. Trò chơi đơn giản hóa điều này thành đỏ, xanh lá và xanh dương.</li></ul>
+          <h2>Tiếp tục</h2>
+          <ul>
+            
+            <li><a href="/vi/play/">Chơi chương 1 của PRISM trên trình duyệt</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="Khái niệm trước và sau"><a class="pager__prev" href="/vi/learn/light-mixing/"><span>Trước</span>Trộn ánh sáng màu</a><a class="pager__next" href="/vi/learn/spectroscopy/"><span>Tiếp</span>Quang phổ học</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/vi/learn/">Học</a></li><li><a href="/vi/worksheets/">Phiếu bài tập</a></li><li><a href="/vi/daily/">Câu đố mỗi ngày</a></li><li><a href="/vi/play/">Chơi</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-vi-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-vi-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="Bài đọc">
+            <h2>Bài đọc</h2>
+            <ul><li><a href="/vi/optics/">Học về ánh sáng bằng một trò chơi giải đố: bảy chương của PRISM</a></li><li><a href="/vi/teach-reflection/">Phản xạ ánh sáng: bài học 20 phút</a></li><li><a href="/vi/proven-unique/">Tôi không làm các màn chơi bằng tay</a></li><li><a href="/vi/light-beam-games/">Trò chơi ánh sáng giống Lazors</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/vi/about/">Giới thiệu A Driven</a></li><li><a href="/vi/support.html">Hỗ trợ và liên hệ</a></li><li><a href="/vi/privacy.html">Chính sách quyền riêng tư</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="Các trang web của gia đình A Driven">
+          <h2>Các trang web của gia đình A Driven</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Phiếu bài tập tính toán miễn phí, mỗi lần một bộ mới và vừa sức từng em, lớp 1 đến lớp 6</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Ứng dụng đóng dấu thói quen đơn giản, dùng ngay mà không cần đăng ký</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">Bản đồ chùa chiền Hàn Quốc, check-in và hành hương (bằng tiếng Anh)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Đo và chẩn đoán cách thương hiệu xuất hiện trong câu trả lời của AI, từ ChatGPT, Gemini đến Naver AI Briefing</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">Trò chơi thẻ bài hóa học mà mỗi lá bài là một nguyên tố, kèm câu hỏi hằng ngày và phiếu bài tập (bằng tiếng Anh)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Bản đồ lịch sử miễn phí: xem biên giới các nước thay đổi từ năm 5000 TCN đến nay bằng thanh trượt năm và quả địa cầu</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">Trang web công ty: tiếp thị dựa trên dữ liệu do chính người dùng chọn chia sẻ</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="Thông tin công ty">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>Người đại diện</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>Số đăng ký kinh doanh (Hàn Quốc)</dt><dd>150-87-01606</dd></div><div><dt>Số đăng ký bán hàng từ xa (Hàn Quốc)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>Địa chỉ</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>Điện thoại</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>Liên hệ</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="Chứng nhận"><li>Chứng nhận Main-Biz (doanh nghiệp vừa và nhỏ đổi mới quản trị, Hàn Quốc)</li><li>Chứng nhận Inno-Biz (doanh nghiệp vừa và nhỏ đổi mới công nghệ, Hàn Quốc)</li><li>Chứng nhận ISO 9001:2015 (hệ thống quản lý chất lượng)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015, chứng chỉ số QSC6320 · Korea International Standards Certification (KIC) · có hiệu lực từ ngày 2 tháng 11 năm 2026 đến ngày 1 tháng 11 năm 2029 · phạm vi: phát triển và cung cấp dịch vụ giải pháp AI và ứng dụng tiếp thị</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

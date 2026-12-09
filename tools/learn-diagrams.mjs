@@ -15,6 +15,9 @@
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. desc도 개념 페이지 그림 alt와 같은 문장이다
  * (alt 앞에 「Gambar: 」「Abbildung: 」「Figura: 」를 붙인다). 독일어 법선은 「Lot」, 포르투갈어는 「reta normal」.
  * 세 언어 모두 분산 그림의 빨강 글자가 길어 일본어처럼 redY로 빛줄기 위에 올렸다.
+ *
+ * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. desc는 개념 페이지 그림 alt와 같은 문장이어야 한다(alt 앞에
+ * 「Hình: 」「Figura: 」「Şekil: 」). 빛의 합성 이름은 xanh lơ·đỏ tươi / ciano·magenta / camgöbeği·magenta, 분산 그림은 세 언어 모두 redY.
  */
 import { writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
@@ -26,7 +29,7 @@ const OUT = join(ROOT, 'img/learn');
 const INK = '#1d1d1b';
 const BG = '#f4f0e8';
 const FONT = "Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif";
-const LANG_ATTR = { ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-Hans', es: 'es', fr: 'fr', id: 'id', de: 'de', 'pt-BR': 'pt-BR' };
+const LANG_ATTR = { ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-Hans', es: 'es', fr: 'fr', id: 'id', de: 'de', 'pt-BR': 'pt-BR', vi: 'vi', it: 'it', tr: 'tr' };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -86,6 +89,12 @@ const REFLECTION = {
     desc: 'Ein Lichtstrahl trifft schräg auf einen ebenen Spiegel und wird reflektiert. Die gestrichelte Linie, die dort, wo das Licht auftrifft, senkrecht auf dem Spiegel steht, ist das Lot. Der Winkel zwischen dem einfallenden Strahl und dem Lot ist der Einfallswinkel; der Winkel zwischen dem reflektierten Strahl und dem Lot ist der Reflexionswinkel. Die beiden Winkel sind gleich groß.' },
   'pt-BR': { title: 'A lei da reflexão: ângulo de incidência e ângulo de reflexão', mirror: 'espelho', normal: 'reta normal', inRay: 'raio incidente', outRay: 'raio refletido', i: ['ângulo de', 'incidência'], r: ['ângulo de', 'reflexão'], law: 'ângulo de incidência = ângulo de reflexão',
     desc: 'Um raio de luz chega inclinado a um espelho plano e é refletido. A linha tracejada perpendicular ao espelho, no ponto onde a luz chega, é a reta normal. O ângulo entre o raio incidente e a reta normal é o ângulo de incidência; o ângulo entre o raio refletido e a reta normal é o ângulo de reflexão. Os dois ângulos são iguais.' },
+  vi: { title: 'Định luật phản xạ ánh sáng: góc tới và góc phản xạ', mirror: 'gương', normal: 'pháp tuyến', inRay: 'tia tới', outRay: 'tia phản xạ', i: ['góc tới'], r: ['góc phản xạ'], law: 'góc tới = góc phản xạ',
+    desc: 'Một tia sáng chiếu xiên vào một gương phẳng rồi bị phản xạ. Đường nét đứt vuông góc với gương tại điểm tia sáng chạm vào là pháp tuyến. Góc giữa tia tới và pháp tuyến là góc tới; góc giữa tia phản xạ và pháp tuyến là góc phản xạ. Hai góc này bằng nhau.' },
+  it: { title: 'La legge della riflessione: angolo di incidenza e angolo di riflessione', mirror: 'specchio', normal: 'normale', inRay: 'raggio incidente', outRay: 'raggio riflesso', i: ['angolo di', 'incidenza'], r: ['angolo di', 'riflessione'], law: 'angolo di incidenza = angolo di riflessione',
+    desc: 'Un raggio di luce arriva inclinato su uno specchio piano e viene riflesso. La linea tratteggiata perpendicolare allo specchio, nel punto in cui arriva la luce, è la normale. L’angolo tra il raggio incidente e la normale è l’angolo di incidenza; l’angolo tra il raggio riflesso e la normale è l’angolo di riflessione. I due angoli sono uguali.' },
+  tr: { title: 'Yansıma yasası: gelme açısı ve yansıma açısı', mirror: 'ayna', normal: 'normal', inRay: 'gelen ışın', outRay: 'yansıyan ışın', i: ['gelme', 'açısı'], r: ['yansıma', 'açısı'], law: 'gelme açısı = yansıma açısı',
+    desc: 'Bir ışık ışını düz bir aynaya eğik gelir ve yansır. Işığın değdiği noktada aynaya dik olan kesikli çizgi normaldir. Gelen ışınla normal arasındaki açı gelme açısı, yansıyan ışınla normal arasındaki açı yansıma açısıdır. İki açı eşittir.' },
 };
 
 function reflection(lang) {
@@ -139,6 +148,12 @@ const SPLIT = {
     desc: 'Ein Lichtstrahl kommt von links und trifft auf einen halbdurchlässigen Spiegel, der im Winkel von 45 Grad steht. Ein Teil des Lichts geht geradeaus hindurch und läuft weiter nach rechts; ein anderer Teil wird reflektiert und biegt nach oben ab. Die beiden austretenden Strahlen sind dünner gezeichnet als der einfallende Strahl.' },
   'pt-BR': { title: 'Um espelho semitransparente (divisor de feixe) que transforma um feixe em dois', inc: 'luz que chega', thru: ['luz que passa', '(uma parte)'], refl: 'luz refletida (uma parte)', part: 'espelho semitransparente',
     desc: 'Um feixe de luz chega pela esquerda e atinge um espelho semitransparente colocado a 45 graus. Uma parte da luz o atravessa em linha reta e segue para a direita; outra parte é refletida e vira para cima. Os dois feixes que saem estão desenhados mais finos que o feixe que chega.' },
+  vi: { title: 'Gương bán mờ (bộ tách tia) biến một chùm sáng thành hai', inc: 'ánh sáng tới', thru: ['ánh sáng đi qua', '(một phần)'], refl: 'ánh sáng phản xạ (một phần)', part: 'gương bán mờ',
+    desc: 'Một chùm sáng đi từ bên trái tới một gương bán mờ đặt nghiêng 45 độ. Một phần ánh sáng xuyên thẳng qua gương và đi tiếp sang phải; một phần khác bị phản xạ và rẽ lên trên. Hai chùm sáng đi ra được vẽ mảnh hơn chùm sáng đi tới.' },
+  it: { title: 'Uno specchio semiriflettente (divisore di fascio) che trasforma un fascio in due', inc: 'luce in arrivo', thru: ['luce che passa', '(una parte)'], refl: 'luce riflessa (una parte)', part: 'specchio semiriflettente',
+    desc: 'Un fascio di luce arriva da sinistra e colpisce uno specchio semiriflettente messo a 45 gradi. Una parte della luce lo attraversa in linea retta e prosegue verso destra; un’altra parte viene riflessa e gira verso l’alto. I due fasci in uscita sono disegnati più sottili del fascio in arrivo.' },
+  tr: { title: 'Bir ışık demetini ikiye bölen yarı geçirgen ayna (ışın bölücü)', inc: 'gelen ışık', thru: ['geçen ışık', '(bir kısmı)'], refl: 'yansıyan ışık (bir kısmı)', part: 'yarı geçirgen ayna',
+    desc: 'Soldan gelen bir ışık demeti, 45 derece eğik duran yarı geçirgen aynaya çarpar. Işığın bir kısmı aynadan düz geçip sağa doğru ilerler; bir kısmı yansıyıp yukarı döner. Çıkan iki demet, gelen demetten daha ince çizilmiştir.' },
 };
 
 function beamSplitter(lang) {
@@ -179,6 +194,12 @@ const MIX = {
     desc: 'Drei Kreise aus rotem, grünem und blauem Licht überlagern sich auf dunklem Hintergrund. Wo sich Rot und Grün überlagern, ist das Licht gelb; Grün und Blau ergeben Cyan, Rot und Blau ergeben Magenta, und die Mitte, wo sich alle drei überlagern, ist weiß.' },
   'pt-BR': { title: 'Mistura de luzes coloridas: vermelho, verde e azul sobrepostos', names: ['vermelho', 'verde', 'azul', 'amarelo', 'ciano', 'magenta', 'branco'],
     desc: 'Três círculos de luz vermelha, verde e azul se sobrepõem sobre um fundo escuro. Onde o vermelho e o verde se cruzam, a luz é amarela; o verde e o azul dão ciano; o vermelho e o azul dão magenta, e o centro, onde os três se sobrepõem, é branco.' },
+  vi: { title: 'Trộn ánh sáng màu: ánh sáng đỏ, xanh lá và xanh dương chồng lên nhau', names: ['đỏ', 'xanh lá', 'xanh dương', 'vàng', 'xanh lơ', 'đỏ tươi', 'trắng'],
+    desc: 'Ba vòng sáng đỏ, xanh lá và xanh dương chồng lên nhau trên nền tối. Chỗ đỏ và xanh lá giao nhau cho ánh sáng vàng; xanh lá và xanh dương cho xanh lơ (cyan); đỏ và xanh dương cho đỏ tươi (magenta), còn ở giữa, nơi cả ba chồng lên nhau, là màu trắng.' },
+  it: { title: 'Mescolanza di luci colorate: rosso, verde e blu sovrapposti', names: ['rosso', 'verde', 'blu', 'giallo', 'ciano', 'magenta', 'bianco'],
+    desc: 'Tre cerchi di luce rossa, verde e blu si sovrappongono su uno sfondo scuro. Dove si incrociano il rosso e il verde, la luce è gialla; il verde e il blu danno il ciano; il rosso e il blu danno il magenta, e al centro, dove si sovrappongono tutti e tre, è bianca.' },
+  tr: { title: 'Renkli ışıkların karışımı: üst üste binen kırmızı, yeşil ve mavi', names: ['kırmızı', 'yeşil', 'mavi', 'sarı', 'camgöbeği', 'magenta', 'beyaz'],
+    desc: 'Koyu bir zemin üzerinde kırmızı, yeşil ve mavi ışıktan üç daire üst üste biner. Kırmızıyla yeşilin kesiştiği yerde ışık sarıdır; yeşille mavi camgöbeği verir; kırmızıyla mavi magenta verir; üçünün üst üste bindiği merkez ise beyazdır.' },
 };
 
 function lightMixing(lang) {
@@ -222,6 +243,12 @@ const FILTER = {
     desc: 'Oben: Weißes Licht geht durch einen roten Filter, und nur rotes Licht kommt heraus. Unten: Blaues Licht wird vom roten Filter absorbiert und kommt nicht durch.' },
   'pt-BR': { title: 'Como um filtro vermelho deixa passar só uma parte da luz', white: 'luz branca', blue: 'luz azul', filter: 'filtro vermelho', pass: ['só passa', 'a luz vermelha'], stop: ['não passa', '(é absorvida)'],
     desc: 'Em cima: a luz branca atravessa um filtro vermelho e só sai luz vermelha. Embaixo: a luz azul é absorvida pelo filtro vermelho e não passa.' },
+  vi: { title: 'Kính lọc màu đỏ chỉ cho một phần ánh sáng đi qua', white: 'ánh sáng trắng', blue: 'ánh sáng xanh dương', filter: 'kính lọc màu đỏ', pass: ['chỉ ánh sáng', 'đỏ đi qua'], stop: ['không đi qua', '(bị hấp thụ)'],
+    desc: 'Phía trên: ánh sáng trắng đi qua một kính lọc màu đỏ và chỉ còn ánh sáng đỏ đi ra. Phía dưới: ánh sáng xanh dương bị kính lọc màu đỏ hấp thụ nên không đi qua được.' },
+  it: { title: 'Come un filtro rosso lascia passare solo una parte della luce', white: 'luce bianca', blue: 'luce blu', filter: 'filtro rosso', pass: ['passa solo', 'la luce rossa'], stop: ['non passa', '(viene assorbita)'],
+    desc: 'In alto: la luce bianca attraversa un filtro rosso ed esce solo luce rossa. In basso: la luce blu viene assorbita dal filtro rosso e non passa.' },
+  tr: { title: 'Kırmızı bir renk filtresi ışığın yalnızca bir kısmını nasıl geçirir', white: 'beyaz ışık', blue: 'mavi ışık', filter: 'kırmızı renk filtresi', pass: ['yalnızca kırmızı', 'ışık geçer'], stop: ['geçmez', '(soğurulur)'],
+    desc: 'Üstte: beyaz ışık kırmızı bir renk filtresinden geçer ve yalnızca kırmızı ışık çıkar. Altta: mavi ışık kırmızı renk filtresi tarafından soğurulur ve geçemez.' },
 };
 
 function colorFilter(lang) {
@@ -263,6 +290,12 @@ const POL = {
     desc: 'Links schwingt das Licht in alle Richtungen. Nach einem senkrechten Polarisator bleibt nur Licht übrig, das auf und ab schwingt. Dieses Licht kommt durch einen waagerechten Polarisator fast nicht hindurch, deshalb sehen zwei gekreuzte Polarisatoren dunkel aus.' },
   'pt-BR': { title: 'Por que dois polarizadores cruzados bloqueiam a luz', un: ['luz que vibra em', 'todas as direções'], pol: ['luz que vibra em', 'uma só direção'], p1: ['polarizador', '(vertical)'], p2: ['polarizador', '(horizontal)'], dark: ['quase nenhuma', 'luz passa'],
     desc: 'À esquerda, a luz vibra em todas as direções. Depois de um polarizador vertical, só resta a luz que vibra de cima para baixo. Essa luz quase não consegue atravessar um polarizador horizontal, por isso dois polarizadores cruzados parecem escuros.' },
+  vi: { title: 'Vì sao hai kính phân cực đặt vuông góc nhau chặn ánh sáng', un: ['ánh sáng dao động', 'theo mọi hướng'], pol: ['ánh sáng dao động', 'theo một hướng'], p1: ['kính phân cực', '(dọc)'], p2: ['kính phân cực', '(ngang)'], dark: ['hầu như không có', 'ánh sáng đi qua'],
+    desc: 'Bên trái, ánh sáng dao động theo mọi hướng. Sau kính phân cực dọc, chỉ còn lại ánh sáng dao động theo phương thẳng đứng. Ánh sáng này hầu như không qua được kính phân cực ngang, vì vậy hai kính phân cực đặt vuông góc nhau trông tối.' },
+  it: { title: 'Perché due polarizzatori incrociati bloccano la luce', un: ['luce che vibra in', 'tutte le direzioni'], pol: ['luce che vibra in', 'una sola direzione'], p1: ['polarizzatore', '(verticale)'], p2: ['polarizzatore', '(orizzontale)'], dark: ['quasi nessuna', 'luce passa'],
+    desc: 'A sinistra la luce vibra in tutte le direzioni. Dopo un polarizzatore verticale resta solo la luce che vibra dall’alto verso il basso. Questa luce non riesce quasi ad attraversare un polarizzatore orizzontale, per questo due polarizzatori incrociati appaiono scuri.' },
+  tr: { title: 'İki çapraz polarizör ışığı neden engeller', un: ['her yönde', 'titreşen ışık'], pol: ['tek yönde', 'titreşen ışık'], p1: ['polarizör', '(dikey)'], p2: ['polarizör', '(yatay)'], dark: ['neredeyse hiç', 'ışık geçmez'],
+    desc: 'Solda ışık her yönde titreşir. Dikey bir polarizörden sonra yalnızca yukarıdan aşağıya titreşen ışık kalır. Bu ışık yatay bir polarizörden neredeyse hiç geçemez; bu yüzden çapraz duran iki polarizör karanlık görünür.' },
 };
 
 function polarization(lang) {
@@ -315,6 +348,12 @@ const SPEC = {
     desc: 'Das obere Band ist das kontinuierliche Spektrum von weißem Licht: Es reicht ohne Lücke von Violett bei etwa 400 nm bis Rot bei etwa 700 nm. Das untere Band ist Licht von Wasserstoffgas: Auf schwarzem Grund gibt es nur bei 410, 434, 486 und 656 nm helle Linien. Jedes Element hat seine Linien an eigenen Stellen, wie ein Fingerabdruck.' },
   'pt-BR': { title: 'Um espectro contínuo e o espectro de linhas do hidrogênio', cont: 'Luz branca (Sol, lâmpada) decomposta: todas as cores, sem falhas', lines: 'Luz do gás hidrogênio decomposta: só quatro linhas de cores fixas', nm: 'comprimento de onda (nm)',
     desc: 'A faixa de cima é o espectro contínuo da luz branca: vai sem interrupção do violeta, perto de 400 nm, até o vermelho, perto de 700 nm. A faixa de baixo é a luz do gás hidrogênio: sobre um fundo preto, só há linhas brilhantes em 410, 434, 486 e 656 nm. Cada elemento tem suas linhas em lugares próprios, como uma impressão digital.' },
+  vi: { title: 'Quang phổ liên tục và quang phổ vạch của hiđrô', cont: 'Ánh sáng trắng (Mặt Trời, bóng đèn) được tách ra: mọi màu liền nhau không đứt đoạn', lines: 'Ánh sáng của khí hiđrô được tách ra: chỉ có bốn vạch với màu cố định', nm: 'bước sóng (nm)',
+    desc: 'Dải phía trên là quang phổ liên tục của ánh sáng trắng: đi liền mạch từ màu tím, gần 400 nm, đến màu đỏ, gần 700 nm. Dải phía dưới là ánh sáng của khí hiđrô: trên nền đen chỉ có các vạch sáng tại 410, 434, 486 và 656 nm. Mỗi nguyên tố có các vạch ở những vị trí riêng, giống như dấu vân tay.' },
+  it: { title: 'Uno spettro continuo e lo spettro a righe dell’idrogeno', cont: 'Luce bianca (Sole, lampadina) scomposta: tutti i colori, senza interruzioni', lines: 'Luce dell’idrogeno gassoso scomposta: solo quattro righe di colori fissi', nm: 'lunghezza d’onda (nm)',
+    desc: 'La fascia in alto è lo spettro continuo della luce bianca: va senza interruzioni dal violetto, vicino a 400 nm, al rosso, vicino a 700 nm. La fascia in basso è la luce dell’idrogeno gassoso: su sfondo nero ci sono solo righe luminose a 410, 434, 486 e 656 nm. Ogni elemento ha le sue righe in posti propri, come un’impronta digitale.' },
+  tr: { title: 'Sürekli tayf ve hidrojenin çizgi tayfı', cont: 'Beyaz ışık (Güneş, ampul) ayrıştırıldığında: tüm renkler kesintisiz tek bir bant', lines: 'Hidrojen gazının ışığı ayrıştırıldığında: sabit renklerde yalnızca dört çizgi', nm: 'dalga boyu (nm)',
+    desc: 'Üstteki bant beyaz ışığın sürekli tayfıdır: 400 nm civarındaki mordan 700 nm civarındaki kırmızıya kesintisiz uzanır. Alttaki bant hidrojen gazının ışığıdır: siyah zemin üzerinde yalnızca 410, 434, 486 ve 656 nm’de parlak çizgiler vardır. Her elementin çizgileri kendine özgü yerlerdedir, tıpkı bir parmak izi gibi.' },
 };
 
 function spectroscopy(lang) {
@@ -359,6 +398,12 @@ const DISP = {
     desc: 'Ein Strahl weißen Lichts tritt durch die linke Fläche eines dreieckigen Glasprismas ein, wird im Glas gebrochen und fächert sich beim Austritt aus der rechten Fläche zu einem Farbband auf. Rot wird am wenigsten gebrochen und tritt am weitesten oben aus; Violett wird am stärksten gebrochen und tritt am weitesten unten aus, zur Grundseite des Prismas hin.' },
   'pt-BR': { title: 'Um prisma de vidro decompõe a luz branca em cores', white: 'luz branca', prism: 'prisma de vidro', red: 'vermelho: menor desvio', redY: 146, violet: 'violeta: maior desvio',
     desc: 'Um raio de luz branca entra pela face esquerda de um prisma triangular de vidro, é desviado dentro do vidro e, ao sair pela face direita, se abre em uma faixa de cores. O vermelho é o que menos se desvia e sai mais acima; o violeta é o que mais se desvia e sai mais abaixo, em direção à base do prisma.' },
+  vi: { title: 'Lăng kính thủy tinh tán sắc ánh sáng trắng thành nhiều màu', white: 'ánh sáng trắng', prism: 'lăng kính thủy tinh', red: 'đỏ: lệch ít nhất', redY: 146, violet: 'tím: lệch nhiều nhất',
+    desc: 'Một tia sáng trắng đi vào mặt bên trái của lăng kính thủy tinh hình tam giác, bị lệch trong thủy tinh và khi ra khỏi mặt bên phải thì xòe thành một dải màu. Màu đỏ lệch ít nhất và ra ở phía trên cùng; màu tím lệch nhiều nhất và ra ở phía dưới cùng, hướng về đáy lăng kính.' },
+  it: { title: 'Un prisma di vetro scompone la luce bianca nei colori', white: 'luce bianca', prism: 'prisma di vetro', red: 'rosso: meno deviato', redY: 146, violet: 'violetto: più deviato',
+    desc: 'Un raggio di luce bianca entra dalla faccia sinistra di un prisma triangolare di vetro, viene deviato dentro il vetro e, uscendo dalla faccia destra, si apre in una fascia di colori. Il rosso è il meno deviato ed esce più in alto; il violetto è il più deviato ed esce più in basso, verso la base del prisma.' },
+  tr: { title: 'Cam bir prizma beyaz ışığı renklere ayırır', white: 'beyaz ışık', prism: 'cam prizma', red: 'kırmızı: en az kırılır', redY: 146, violet: 'mor: en çok kırılır',
+    desc: 'Bir beyaz ışık ışını üçgen biçimli cam prizmanın sol yüzünden girer, camın içinde kırılır ve sağ yüzden çıkarken bir renk bandına açılır. Kırmızı en az kırılır ve en üstten çıkar; mor en çok kırılır ve en alttan, prizmanın tabanına doğru çıkar.' },
 };
 
 function dispersion(lang) {

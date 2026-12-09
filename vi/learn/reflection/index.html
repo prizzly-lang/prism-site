@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sự phản xạ ánh sáng và định luật phản xạ: góc tới, góc phản xạ có hình vẽ | PRISM</title>
+    <meta name="description" content="Sự phản xạ ánh sáng là gì? Bài này giải thích bằng thí nghiệm với gương cầm tay và đèn pin để học sinh tiểu học nào cũng hiểu, rồi đi tiếp đến định luật phản xạ ở THCS (góc tới = góc phản xạ) và các tấm gương trong chương 1 của trò chơi giải đố ánh sáng PRISM." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/vi/learn/reflection/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/reflection/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/reflection/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/reflection/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/reflection/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/reflection/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/reflection/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/reflection/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/reflection/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/reflection/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/reflection/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/reflection/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/reflection/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/reflection/" />
+    <meta property="og:title" content="Sự phản xạ ánh sáng và định luật phản xạ: góc tới, góc phản xạ có hình vẽ | PRISM" />
+    <meta property="og:description" content="Sự phản xạ ánh sáng là gì? Bài này giải thích bằng thí nghiệm với gương cầm tay và đèn pin để học sinh tiểu học nào cũng hiểu, rồi đi tiếp đến định luật phản xạ ở THCS (góc tới = góc phản xạ) và các tấm gương trong chương 1 của trò chơi giải đố ánh sáng PRISM." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:url" content="https://prism.adriven.co/vi/learn/reflection/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Bàn chơi PRISM: ánh sáng trắng tán sắc qua lăng kính thành đỏ và xanh lá, làm sáng hai tinh thể" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "Sự phản xạ ánh sáng",
+      "description": "Sự phản xạ ánh sáng là gì? Bài này giải thích bằng thí nghiệm với gương cầm tay và đèn pin để học sinh tiểu học nào cũng hiểu, rồi đi tiếp đến định luật phản xạ ở THCS (góc tới = góc phản xạ) và các tấm gương trong chương 1 của trò chơi giải đố ánh sáng PRISM.",
+      "inLanguage": "vi",
+      "url": "https://prism.adriven.co/vi/learn/reflection/",
+      "datePublished": "2026-11-17",
+      "dateModified": "2026-12-03",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "Sự phản xạ ánh sáng",
+        "description": "Sự phản xạ ánh sáng là hiện tượng ánh sáng đang truyền đi gặp bề mặt của một vật như tấm gương thì đổi hướng và quay trở lại; trên bề mặt nhẵn, góc tới và góc phản xạ bằng nhau."
+      },
+      "teaches": "Sự phản xạ ánh sáng",
+      "educationalLevel": "Lớp 5–6 · THCS",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/reflection-law-vi.svg",
+        "https://prism.adriven.co/img/optics/en-ch1.webp"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Học",
+          "item": "https://prism.adriven.co/vi/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Sự phản xạ ánh sáng"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Chuyển đến nội dung chính</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/vi/">PRISM</a>
+        <nav class="site-nav" aria-label="Menu chính">
+          <ul>
+          <li><a href="/vi/learn/" aria-current="true">Học</a></li>
+          <li><a href="/vi/worksheets/">Phiếu bài tập</a></li>
+          <li><a href="/vi/daily/">Câu đố mỗi ngày</a></li>
+          <li><a href="/vi/play/">Chơi</a></li>
+          <li><a href="/vi/">Ứng dụng</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Ngôn ngữ"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="vi">Tiếng Việt</span></summary><ul><li><a href="/learn/reflection/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/reflection/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/reflection/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/reflection/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/reflection/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/reflection/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/reflection/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/reflection/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/reflection/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/reflection/" hreflang="vi" lang="vi" aria-current="true">Tiếng Việt</a></li><li><a href="/it/learn/reflection/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/reflection/" hreflang="tr" lang="tr">Türkçe</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="Bạn đang ở đây"><ol><li><a href="/vi/">PRISM</a></li><li><a href="/vi/learn/">Học</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>Danh sách khái niệm · 1 / 11 Phản xạ ánh sáng</summary>
+          <nav aria-label="Danh sách khái niệm"><ol><li><a href="/vi/learn/reflection/" aria-current="page">Phản xạ ánh sáng</a></li><li><a href="/vi/learn/beam-splitter/">Gương bán mờ (bộ tách tia)</a></li><li><a href="/vi/learn/dispersion/">Tán sắc ánh sáng</a></li><li><a href="/vi/learn/light-mixing/">Trộn ánh sáng màu</a></li><li><a href="/vi/learn/color-filters/">Kính lọc màu</a></li><li><a href="/vi/learn/spectroscopy/">Quang phổ học</a></li><li><a href="/vi/learn/polarization/">Phân cực ánh sáng</a></li><li><a href="/vi/learn/straight-light/">Ánh sáng truyền thẳng và bóng</a></li><li><a href="/vi/learn/refraction/">Khúc xạ ánh sáng</a></li><li><a href="/vi/learn/lenses/">Thấu kính hội tụ và phân kì</a></li><li><a href="/vi/learn/plane-mirror/">Ảnh tạo bởi gương phẳng</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">1 / 11</p>
+          <h1>Sự phản xạ ánh sáng</h1>
+          <p class="page-head__sub">Hiểu dễ dàng qua thí nghiệm với gương cầm tay · PRISM chương 1 “Reflect” (phản xạ)</p>
+          <p class="page-head__date">Cập nhật lần cuối <time datetime="2026-12-03">3 tháng 12, 2026</time> · A Driven Inc.</p>
+          <p class="definition">Sự phản xạ ánh sáng là hiện tượng ánh sáng đang truyền đi gặp bề mặt của một vật như tấm gương thì đổi hướng và quay trở lại; trên bề mặt nhẵn, góc tới và góc phản xạ bằng nhau.</p>
+          <dl class="meta"><dt>Dành cho</dt><dd>Lớp 5–6 · THCS</dd><dt>Thời gian</dt><dd>10 phút</dd><dt>Dụng cụ</dt><dd>Một chiếc gương cầm tay và một chiếc đèn pin. Với hoạt động đo góc: giấy, bút chì, thước đo góc và một mảnh bìa cứng.</dd><dt>Chương trình học</dt><dd>Nội dung liên quan đến Chương trình giáo dục phổ thông 2018. Ở môn Khoa học bậc tiểu học, học sinh tìm hiểu về ánh sáng và tác dụng của nó: ánh sáng truyền theo đường thẳng và bị phản xạ bởi những bề mặt như gương. Ở tiểu học chủ yếu là quan sát các hiện tượng này, chưa có quy tắc về góc. Ở bậc THCS, môn Khoa học tự nhiên quay lại với ánh sáng một cách chi tiết hơn; đó là chỗ định luật phản xạ (góc tới bằng góc phản xạ) và việc dùng tia sáng để biểu diễn cách ta nhìn thấy vật được đưa vào. Phần “THCS: định luật phản xạ” của trang này tương ứng với cấp học đó.</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>Một thí nghiệm nhỏ</h2>
+        <p>Bạn chỉ cần một chiếc gương cầm tay và một chiếc đèn pin. Nếu căn phòng hơi tối thì sẽ dễ nhìn hơn.</p>
+        <ol><li>Đặt gương cầm tay nằm trên bàn. Cầm đèn pin nghiêng và chiếu vào giữa gương. Hãy tìm <strong>vệt sáng chói</strong> hiện lên trên trần nhà hoặc trên tường.</li><li>Dựng đèn pin thẳng dần lên, rồi lại nghiêng xuống. Quan sát vệt sáng dịch chuyển về phía nào.</li><li>Bây giờ giữ yên đèn pin, kê một cục tẩy dưới mép gương ở phía gần đèn pin để nâng mép đó lên một chút. Quan sát xem vệt sáng thay đổi thế nào.</li></ol>
+        <div class="callout callout--note"><p><strong>An toàn</strong>: không bao giờ rọi ánh đèn pin hoặc ánh sáng phản xạ từ gương vào mắt người khác. Nếu dựng đèn pin gần như thẳng đứng, ánh sáng phản xạ sẽ quay lại mặt bạn, vì vậy đừng cúi sát xuống gương. Không dùng gương bị nứt.</p></div>
+        <h2>Chuyện gì đã xảy ra?</h2>
+        <p>Ánh sáng truyền theo đường thẳng. Khi đập vào gương, nó không xuyên qua được nên đổi hướng và quay trở lại. Đó là <strong>sự phản xạ ánh sáng</strong>. Vệt sáng trên trần nhà là chỗ ánh sáng phản xạ chiếu tới. Bạn có thể kiểm tra bằng cách lấy tay che gương: vệt sáng biến mất.</p>
+        <p>Khi bạn nghiêng đèn pin, vệt sáng đã dịch chuyển. Hướng của ánh sáng đi tới gương thay đổi thì hướng của ánh sáng đi ra khỏi gương cũng thay đổi. Đèn pin càng dựng thẳng, vệt sáng càng gần chỗ ngay phía trên gương; đèn pin càng nghiêng, vệt sáng càng xa ra, về phía đối diện với đèn pin.</p>
+        <p>Ngay cả khi đèn pin đứng yên, vệt sáng cũng dịch chuyển khi bạn chỉ nghiêng gương. Nếu bạn đổi vị trí của gương, nơi ánh sáng phản xạ chiếu tới cũng đổi theo. Đó chính xác là điều xảy ra khi bạn chạm vào một tấm gương trong trò chơi.</p>
+        <p>Hãy thử chiếu đèn vào một tờ giấy trắng thay cho gương. Trên trần không hiện lên vệt sáng rõ nét nào. Nhìn dưới kính hiển vi, bề mặt tờ giấy đầy chỗ lồi lõm và làm ánh sáng phản xạ tản ra nhiều hướng. Đó cũng là lý do ta nhìn thấy những vật không tự phát sáng, như một quyển sách hay một khuôn mặt: ánh sáng chúng phản xạ đi vào mắt ta. Và vì ánh sáng ấy tản ra mọi hướng, bạn nhìn thấy vật từ bất cứ chỗ nào trong phòng.</p>
+        <h2>THCS: định luật phản xạ</h2>
+        <p>Đường thẳng vuông góc với mặt gương tại điểm ánh sáng tới được gọi là <strong>pháp tuyến</strong>. Góc giữa tia sáng đi tới gương (tia tới) và pháp tuyến là <strong>góc tới</strong>, còn góc giữa tia sáng đi ra khỏi gương (tia phản xạ) và pháp tuyến là <strong>góc phản xạ</strong>.</p>
+        <p><strong>Định luật phản xạ</strong>: góc tới và góc phản xạ luôn bằng nhau. Ngoài ra, tia tới, tia phản xạ và pháp tuyến nằm trong cùng một mặt phẳng. Ngay cả trên bề mặt gồ ghề như tờ giấy, từng mặt nhỏ li ti của nó vẫn tuân theo định luật này.</p>
+        <figure class="figure"><img src="/img/learn/reflection-law-vi.svg" alt="Hình vẽ: Một tia sáng chiếu xiên vào một gương phẳng và bị phản xạ. Đường nét đứt vuông góc với gương tại điểm ánh sáng tới là pháp tuyến. Góc giữa tia tới và pháp tuyến là góc tới; góc giữa tia phản xạ và pháp tuyến là góc phản xạ. Hai góc này bằng nhau." width="640" height="340" loading="lazy" decoding="async" /></figure>
+        <ul><li>Cả hai góc đều được đo từ <strong>pháp tuyến</strong>, không phải từ mặt gương. Đo từ mặt gương là một lỗi rất hay gặp.</li><li>Nếu bạn chiếu ánh sáng vuông góc vào gương thì góc tới là 0°. Góc phản xạ cũng là 0°, nên ánh sáng quay lại đúng theo con đường nó đã đi tới.</li><li>Nếu bạn quay gương đi một góc nào đó thì pháp tuyến cũng quay theo. Vì vậy ánh sáng phản xạ quay đi <strong>gấp đôi</strong> góc ấy. Đó là một lý do khiến ở bước 3, chỉ nâng gương lên một chút mà vệt sáng đã dịch chuyển nhiều. Hơn nữa, trần nhà càng xa thì với cùng một góc, vệt sáng càng dịch xa.</li></ul>
+        <p><strong>Đo trên giấy.</strong> Dùng bìa cứng che phía trước đèn pin, chỉ chừa một khe hẹp: như vậy bạn có một chùm sáng mảnh. Dựng gương đứng trên một tờ giấy, vuông góc với mặt giấy, rồi dùng bút chì kẻ một đường dọc theo mặt sau của gương (mặt tráng bạc). Chiếu sao cho chùm sáng lướt sát mặt giấy và đến gương. Dùng bút chì đánh dấu đường ánh sáng đi vào và đi ra, vẽ pháp tuyến, rồi đo góc tới và góc phản xạ bằng thước đo góc. Bạn sẽ thấy hai góc gần như bằng nhau: chỉ chênh nhau vài độ.</p>
+        <h2>Trong trò chơi</h2>
+        <p>PRISM, trò chơi giải đố ánh sáng của A Driven, bắt đầu bằng những tấm gương ở chương 1, “Reflect” (phản xạ). Các bàn chơi của chương này chỉ có ba loại mảnh: nguồn sáng, gương và tinh thể. Nguồn sáng phát ra một tia một màu về một hướng: đỏ, xanh lá hoặc xanh dương. Tinh thể sáng lên khi nhận được ánh sáng cùng màu với nó. Khi mọi tinh thể đều sáng, bàn chơi được giải xong.</p>
+        <p>Mỗi tấm gương đặt chéo trong một ô của lưới. Nếu bạn chạm vào, nó quay 90° và đổi giữa dạng “/” và dạng “\”. Đó là hai vị trí duy nhất của nó. Ánh sáng chỉ đi lên, xuống, sang trái hoặc sang phải, nên luôn chạm gương ở góc 45° và luôn quay đi 90°. Nó quay về phía nào thì tùy vào độ nghiêng của gương.</p>
+        <figure class="figure"><img src="/img/optics/en-ch1.webp" alt="Thẻ nguyên lý của chương 1, “Reflect” (phản xạ), trong PRISM (bằng tiếng Anh, đúng như hiển thị trong trò chơi). Trên cùng là mục tiêu “Light every crystal to finish a level. Tap a piece to steer the beam.” (thắp sáng mọi tinh thể để hoàn thành màn; chạm vào một mảnh để lái tia sáng). Ở bàn chơi “Before tap” (trước khi chạm), tia xanh dương từ nguồn sáng bên trái đập vào một gương dạng “\” và quay xuống dưới, không tới được tinh thể ở phía trên. Ở bàn chơi “After tap” (sau khi chạm), gương đã chuyển sang dạng “/”, tia sáng quay lên trên và tinh thể xanh dương sáng lên. Bên dưới là phần giải thích ngắn về sự phản xạ và quy tắc của trò chơi." width="680" height="1084" loading="lazy" decoding="async" /></figure>
+        <p>Theo định luật phản xạ ở THCS, góc tới và góc phản xạ đều là 45°, nên giữa ánh sáng đi vào và ánh sáng đi ra là 90°. Và nếu gương quay 90° thì ánh sáng phản xạ quay gấp đôi, tức 180°. Trên thẻ ở trên, tia sáng đang đi xuống chuyển sang đi lên chỉ sau một lần chạm: đó là một ví dụ.</p>
+        <p>Trong <a href="/vi/play/">bản chơi thử trên trình duyệt</a>, bạn có thể giải ngay 14 bàn chơi của chương 1 mà không cần cài đặt hay đăng ký gì (trò chơi bằng tiếng Anh). Trong giờ học, hãy cho học sinh nói trước ánh sáng sẽ rẽ về phía nào <em>trước khi</em> chạm. Như vậy các em luyện cách dự đoán hướng của ánh sáng phản xạ. Trình tự từng phút của tiết học có trong <a href="/vi/teach-reflection/">giáo án 20 phút</a>.</p>
+          <h2>Kiểm tra xem bạn đã hiểu chưa</h2>
+          <div><details class="disclosure"><summary>Nếu bạn chiếu đèn pin vuông góc vào mặt gương thì ánh sáng phản xạ đi về đâu?</summary><div class="disclosure__body"><p>Nó quay trở lại đèn pin theo đúng con đường đã đi tới. Ánh sáng tới dọc theo pháp tuyến nên góc tới là 0°, và góc phản xạ cũng là 0°.</p></div></details><details class="disclosure"><summary>Nếu góc tới là 30° thì góc phản xạ bằng bao nhiêu? Còn góc giữa tia tới và tia phản xạ?</summary><div class="disclosure__body"><p>Góc phản xạ là 30°. Hai góc được đo ở hai bên của pháp tuyến, nên góc giữa hai tia là 30° + 30° = 60°.</p></div></details><details class="disclosure"><summary>Trong PRISM, một tia đang đi sang phải gặp một gương dạng “/”. Nó đi về đâu? Và nếu bạn chạm vào gương một lần thì sao?</summary><div class="disclosure__body"><p>Nó quay lên trên. Nếu bạn chạm một lần, gương chuyển sang dạng “\” và ánh sáng quay xuống dưới. Trong cả hai trường hợp ánh sáng tới gương ở góc 45° nên quay đi 90°.</p></div></details></div>
+          <h2>Chỗ trò chơi khác với ánh sáng thật</h2>
+          <ul><li>Một tấm gương thật phản xạ ánh sáng tới ở bất kì góc nào, luôn với góc phản xạ bằng góc tới. Ngoài ra, bạn có thể quay gương từng chút một. Trong trò chơi, ánh sáng chỉ đi lên, xuống, sang trái hoặc sang phải, và mỗi lần chạm làm gương đổi giữa hai vị trí lệch nhau 90°, nên ánh sáng luôn quay đúng 90°.</li><li>Gương trong nhà là một tấm kính có phủ một lớp kim loại mỏng ở mặt sau, bên ngoài sơn che, nên chỉ một mặt có tác dụng làm gương. Các gương trong trò chơi phản xạ ánh sáng cả hai mặt.</li><li>Một tấm gương thật hấp thụ một ít ánh sáng, nên ánh sáng phản xạ yếu hơn một chút so với ánh sáng tới. Trò chơi không tính độ sáng của ánh sáng, và các gương cũng không đổi màu của nó.</li><li>Ngoài đời, hầu như mọi vật đều phản xạ ánh sáng, và những bề mặt gồ ghề làm ánh sáng tản ra nhiều hướng. Trong trò chơi, chỉ có gương và gương bán mờ ở chương 2 phản xạ ánh sáng; tinh thể, nguồn sáng và tường hấp thụ ánh sáng chiếu tới chúng.</li></ul>
+          <h2>Tiếp tục</h2>
+          <ul>
+            <li>Phiếu bài tập để in: <a href="/vi/worksheets/path-of-light/">Đường đi của ánh sáng</a></li>
+            <li><a href="/vi/play/">Chơi chương 1 của PRISM trên trình duyệt</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="Khái niệm trước và sau"><a class="pager__next" href="/vi/learn/beam-splitter/"><span>Tiếp</span>Gương bán mờ (bộ tách tia)</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/vi/learn/">Học</a></li><li><a href="/vi/worksheets/">Phiếu bài tập</a></li><li><a href="/vi/daily/">Câu đố mỗi ngày</a></li><li><a href="/vi/play/">Chơi</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-vi-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-vi-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="Bài đọc">
+            <h2>Bài đọc</h2>
+            <ul><li><a href="/vi/optics/">Học về ánh sáng bằng một trò chơi giải đố: bảy chương của PRISM</a></li><li><a href="/vi/teach-reflection/">Phản xạ ánh sáng: bài học 20 phút</a></li><li><a href="/vi/proven-unique/">Tôi không làm các màn chơi bằng tay</a></li><li><a href="/vi/light-beam-games/">Trò chơi ánh sáng giống Lazors</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/vi/about/">Giới thiệu A Driven</a></li><li><a href="/vi/support.html">Hỗ trợ và liên hệ</a></li><li><a href="/vi/privacy.html">Chính sách quyền riêng tư</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="Các trang web của gia đình A Driven">
+          <h2>Các trang web của gia đình A Driven</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Phiếu bài tập tính toán miễn phí, mỗi lần một bộ mới và vừa sức từng em, lớp 1 đến lớp 6</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Ứng dụng đóng dấu thói quen đơn giản, dùng ngay mà không cần đăng ký</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">Bản đồ chùa chiền Hàn Quốc, check-in và hành hương (bằng tiếng Anh)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Đo và chẩn đoán cách thương hiệu xuất hiện trong câu trả lời của AI, từ ChatGPT, Gemini đến Naver AI Briefing</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">Trò chơi thẻ bài hóa học mà mỗi lá bài là một nguyên tố, kèm câu hỏi hằng ngày và phiếu bài tập (bằng tiếng Anh)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Bản đồ lịch sử miễn phí: xem biên giới các nước thay đổi từ năm 5000 TCN đến nay bằng thanh trượt năm và quả địa cầu</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">Trang web công ty: tiếp thị dựa trên dữ liệu do chính người dùng chọn chia sẻ</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="Thông tin công ty">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>Người đại diện</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>Số đăng ký kinh doanh (Hàn Quốc)</dt><dd>150-87-01606</dd></div><div><dt>Số đăng ký bán hàng từ xa (Hàn Quốc)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>Địa chỉ</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>Điện thoại</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>Liên hệ</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="Chứng nhận"><li>Chứng nhận Main-Biz (doanh nghiệp vừa và nhỏ đổi mới quản trị, Hàn Quốc)</li><li>Chứng nhận Inno-Biz (doanh nghiệp vừa và nhỏ đổi mới công nghệ, Hàn Quốc)</li><li>Chứng nhận ISO 9001:2015 (hệ thống quản lý chất lượng)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015, chứng chỉ số QSC6320 · Korea International Standards Certification (KIC) · có hiệu lực từ ngày 2 tháng 11 năm 2026 đến ngày 1 tháng 11 năm 2029 · phạm vi: phát triển và cung cấp dịch vụ giải pháp AI và ứng dụng tiếp thị</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

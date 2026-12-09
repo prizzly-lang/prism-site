@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PRISM: Light Puzzle · Işığı bük, kristalleri yak</title>
+    <meta name="description" content="PRISM bir ışık bulmacası oyunu: aynaları ve prizmaları döndürüp ışığı kristallere ulaştır. 300 seviye, her birinin tek çözümü var. Reklamsız, tek seferlik ödeme." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/tr/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/" />
+    <meta property="og:title" content="PRISM: Light Puzzle · Işığı bük, kristalleri yak" />
+    <meta property="og:description" content="PRISM bir ışık bulmacası oyunu: aynaları ve prizmaları döndürüp ışığı kristallere ulaştır. 300 seviye, her birinin tek çözümü var. Reklamsız, tek seferlik ödeme." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:url" content="https://prism.adriven.co/tr/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="PRISM tahtası: beyaz ışık bir prizmada kırmızı ve yeşile ayrılır ve iki kristali yakar" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prism.adriven.co/#website",
+      "name": "PRISM",
+      "alternateName": "PRISM by A Driven",
+      "url": "https://prism.adriven.co/",
+      "inLanguage": [
+        "ko",
+        "en",
+        "ja",
+        "zh-Hans",
+        "es",
+        "fr",
+        "id",
+        "de",
+        "pt-BR",
+        "vi",
+        "it",
+        "tr"
+      ],
+      "publisher": {
+        "@id": "https://adriven.co/#org"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://prism.adriven.co/#app",
+      "name": "PRISM",
+      "sameAs": [
+        "https://apps.apple.com/app/id6803019903",
+        "https://play.google.com/store/apps/details?id=co.adriven.prism"
+      ],
+      "alternateName": [
+        "PRISM: Light Puzzle",
+        "PRISM: Light Puzzle · Işığı bük, kristalleri yak"
+      ],
+      "description": "Dokun, ışık yön değiştirsin. Tek kuralı olan minimalist bir bulmaca. 300 seviye, her birinin tek bir çözümü var. Reklamsız, aboneliksiz; tek seferlik ödeme her şeyi açar.",
+      "url": "https://prism.adriven.co/tr/",
+      "inLanguage": "tr",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "PuzzleGame",
+      "operatingSystem": "iOS 16.0 or later, Android 7.0 or later",
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6803019903",
+        "https://play.google.com/store/apps/details?id=co.adriven.prism"
+      ],
+      "installUrl": [
+        "https://apps.apple.com/app/id6803019903",
+        "https://play.google.com/store/apps/details?id=co.adriven.prism"
+      ],
+      "fileSize": "5MB",
+      "softwareVersion": "1.7",
+      "availableOnDevice": [
+        "iPhone",
+        "iPad",
+        "Android"
+      ],
+      "datePublished": "2026-08-27",
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/app/id6803019903",
+          "description": "1. bölümle (14 seviye) birlikte ücretsiz indir; uygulama içindeki tek seferlik bir ödeme 300 seviyenin hepsini açar."
+        }
+      ],
+      "author": {
+        "@id": "https://adriven.co/#org"
+      },
+      "publisher": {
+        "@id": "https://adriven.co/#org"
+      },
+      "video": {
+        "@id": "https://prism.adriven.co/tr/#video"
+      },
+      "screenshot": [
+        "https://prism.adriven.co/img/board-prism.png",
+        "https://prism.adriven.co/img/board-rule.png",
+        "https://prism.adriven.co/img/board-mixing.png"
+      ],
+      "featureList": [
+        "Yedi bölümde 300 bulmaca",
+        "Her bulmacanın tek bir çözümü var",
+        "Gösterilen en az dokunuş sayısı, kapsamlı aramayla kanıtlanmış gerçek en küçük değerdir",
+        "Reklam yok · abonelik yok · kayıt yok",
+        "Ağı yalnızca bir satın alma yapmak için kullanır"
+      ],
+      "accessibilityFeature": [
+        "highContrastDisplay",
+        "largePrint",
+        "reducedMotion"
+      ],
+      "accessibilityHazard": [
+        "noFlashingHazard",
+        "noMotionSimulationHazard",
+        "noSoundHazard"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Gerçekten reklam yok mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yok. Abonelik, kayıt ya da giriş de yok. iPhone ve iPad’de ücretsiz indirirsin: 1. bölümü (14 seviye) oynarsın, tek seferlik bir ödeme kalan 286 seviyeyi açar. Android’de indirirken bir kez ödersin ve 300 seviyenin hepsi baştan açıktır. Reklamsız bir bulmaca oyunu arıyorsan, bu oyun tam da bu yüzden var."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "İnternet olmadan çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Yalnızca bir satın alma yapmak için internete bağlanır. Uçakta, metroda, sinyal olmayan her yerde çalışır. İlerlemen yalnızca bu cihazda saklanır ve hiçbir yere gönderilmez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Renk körüysem oynayabilir miyim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Her kristal istenen rengi bir şekil olarak da taşır (kırmızı üçgen, yeşil kare, mavi daire), bu yüzden renkleri hiç ayırt etmeden 300 tahtanın hepsini çözebilirsin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kaç seviye var, ne kadar zor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yedi bölüm, 300 tahta. Her tahtanın tek bir çözümü var, yani hiçbir şey şansla çözülmez ve takılırsan mutlaka bir nedeni vardır. Gösterilen en az dokunuş sayısı, kapsamlı aramayla kanıtlanmış gerçek en küçük değerdir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Android sürümü var mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Var. Aynı 300 tahta ve her iki durumda da yalnızca bir kez ödersin: iOS’ta ücretsiz indirirsin ve uygulama içinde açarsın, Android’de indirirken ödersin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ne kadar yer kaplıyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "5 MB’tan az, çünkü içinde tek bir resim dosyası bile yok. Ekrandaki ışık ve şekillerin hepsi kodla çizilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Derste kullanılabilir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Yedi bölüm sırayla yansımayı, ışın bölmeyi, prizmada dispersiyonu, ışığın temel renklerini, renk filtrelerini, tayf bilimini ve kutuplanmayı ele alır; her bölümün başında gerçek fiziği ve oyunun neyi basitleştirdiğini anlatan bir kart bulunur. Bu sitede, her bölümün ilkesini ve öğrencilere sorulacak soruları özetleyen bir öğretmen kılavuzu var."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Prism adlı diğer bulmaca oyunlarıyla aynı mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Bu oyunun resmî adı «PRISM: Light Puzzle», yapımcısı Koreli bir şirket olan A Driven Inc. App Store kimliği 6803019903, Google Play kimliği co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out ve Prismlight, başka yapımcıların başka ışık bulmacası oyunlarıdır."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://prism.adriven.co/tr/#video",
+      "name": "30 saniyede bunun nasıl bir oyun olduğunu anlarsın",
+      "description": "Gerçek PRISM oyunundan 30 saniye (İngilizce): ışığı kristallere ulaştırmak için aynalara ve prizmalara dokunuluyor. Sessiz.",
+      "thumbnailUrl": "https://prism.adriven.co/media/preview-en.jpg",
+      "contentUrl": "https://prism.adriven.co/media/preview-en.mp4",
+      "uploadDate": "2026-12-07T12:00:00+09:00",
+      "publisher": {
+        "@id": "https://adriven.co/#org"
+      },
+      "duration": "PT26S",
+      "inLanguage": "en"
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Ana içeriğe geç</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/tr/" aria-current="page">PRISM</a>
+        <nav class="site-nav" aria-label="Ana menü">
+          <ul>
+          <li><a href="/tr/learn/">Öğren</a></li>
+          <li><a href="/tr/worksheets/">Çalışma kâğıtları</a></li>
+          <li><a href="/tr/daily/">Günün bulmacası</a></li>
+          <li><a href="/tr/play/">Oyna</a></li>
+          <li><a href="/tr/" aria-current="page">Uygulama</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Dil"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="tr">Türkçe</span></summary><ul><li><a href="/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li></ul></details></nav>
+      </div>
+    </header>
+    <main id="main" class="page" tabindex="-1">
+      <header class="hero">
+        <img class="hero__board" src="/img/board-prism.png" alt="Çözülmüş bir tahta: beyaz ışık bir prizmadan geçip kırmızı ve yeşile ayrılıyor ve iki kristali yakıyor; üstte üç kristal arkadaş sevinç çığlığı atıyor" width="720" height="720" fetchpriority="high" />
+        <!-- h1에 장르를 넣는다. 브랜드명 하나뿐이면 검색·답변 엔진이 무엇에 관한 페이지인지 h1에서 못 읽는다(2026-12-07 점검). -->
+        <h1>PRISM <span class="hero__genre">Işık bulmacası oyunu</span></h1>
+        <p class="tagline">Işığı bük, kristalleri yak</p>
+        <p class="hero__what">iPhone, iPad ve Android için bir ışık bulmacası oyunu. iPhone ve iPad’de 1. bölümle birlikte ücretsiz indirirsin, tek seferlik bir ödeme geri kalanını açar; Android’de bir kez satın alırsın. Seul’deki A Driven Inc. yapıyor. undefined</p>
+        <p class="store-links">
+          <a class="button" href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-tr-home-top&mt=8">App Store’dan indir</a>
+          <a class="button button--secondary" href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-tr-home-top">Google Play’den edin</a>
+        </p>
+        <!--
+          체험판 링크. 설치도 결제도 없이 브라우저에서 바로 돌아간다. 스토어 버튼 아래에
+          밑줄 링크로 둔다. 살 사람의 길이 먼저 보여야 하고, 체험판은 그 길을 지나친 사람에게만 필요하다.
+        -->
+        <p class="hero__demo"><a href="/tr/play/">Önce 14 seviyeyi dene (İngilizce)</a></p>
+        <!-- 숫자 넷으로 제품 전체를 말한다. 답변 엔진이 인용할 때 집는 것도 이 숫자들이다. -->
+        <ul class="stats">
+          <li><b>300</b><span>bulmaca</span></li>
+          <li><b>7</b><span>bölüm</span></li>
+          <li><b>1</b><span>tahta başına çözüm</span></li>
+          <li><b>0</b><span>reklam · abonelik · kayıt</span></li>
+        </ul>
+      </header>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>30 saniyede bunun nasıl bir oyun olduğunu anlarsın</h2>
+        <!--
+          영상: 소리 없이 저절로 돌지만 멈출 수 있어야 한다(WCAG 2.2.2). 「동작 줄이기」를 켠
+          방문자에게는 저절로 틀지 않는다. 스크립트가 없으면 기본 컨트롤을 그대로 보인다.
+        -->
+        <figure class="video-preview">
+          <video src="/media/preview-en.mp4" poster="/media/preview-en.jpg" width="540" height="856" muted loop playsinline preload="metadata" controls></video>
+          <button class="video-preview__toggle" type="button" hidden data-play="Videoyu oynat" data-pause="Videoyu duraklat"></button>
+          <figcaption>Gerçek oyun (oyun İngilizce görünür). Sessiz.</figcaption>
+        </figure>
+        <script>
+          (function () {
+            var f = document.currentScript.previousElementSibling;
+            var v = f.querySelector('video');
+            var b = f.querySelector('button');
+            var label = function () { b.textContent = v.paused ? b.dataset.play : b.dataset.pause; };
+            v.removeAttribute('controls');
+            b.hidden = false;
+            b.onclick = function () { v.paused ? v.play() : v.pause(); };
+            v.onplay = v.onpause = label;
+            label();
+            if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            // 화면에 들어올 때 튼다. 첫 화면 아래에 있어 로드 직후 영상 전체를 받을 까닭이 없다.
+            if (!('IntersectionObserver' in window)) { v.play().catch(label); return; }
+            var seen = false;
+            new IntersectionObserver(function (es) {
+              if (seen || !es[0].isIntersecting) return;
+              seen = true;
+              v.play().catch(label);
+            }, { rootMargin: '200px' }).observe(v);
+          })();
+        </script>
+      </section>
+
+      <section class="section">
+        <h2>Tek bir kural var</h2>
+        <p class="lead">Bir parçaya dokun, parça 90° döner; ışık hemen yeni bir yol bulur. Tüm kristaller aynı anda tam olarak istedikleri rengi alınca tahta çözülür. Kural bundan ibaret, kılavuz da yok: seviyeler öğretir.</p>
+        <figure class="board-figure">
+          <img src="/img/board-rule.png" alt="İlk seviye. Aynaya bir kez dokunmak yeter." width="720" height="720" loading="lazy" />
+          <figcaption>İlk seviye. Aynaya bir kez dokunmak yeter.</figcaption>
+        </figure>
+        <ul class="facts">
+          <li>Yedi bölümde <strong>300</strong> bulmaca</li>
+          <li>Her bulmacanın <strong>tek bir çözümü</strong> var</li>
+          <li>Gösterilen en az dokunuş sayısı, <strong>kapsamlı aramayla kanıtlanmış gerçek en küçük değerdir</strong></li>
+          <li>Reklam yok · abonelik yok · kayıt yok</li>
+          <li>Ağı yalnızca bir satın alma yapmak için kullanır</li>
+        </ul>
+      </section>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>Yedi bölüm</h2>
+        <p>Seviyeler optiği sırayla öğretir. Her bölüm tam olarak bir yeni parça getirir. Adlar, oyundaki gibi İngilizce görünür.</p>
+        <ol class="chapters">
+          <li class="chapter chapter--1"><span class="chapter__num">I</span><strong class="chapter__name">Reflect</strong><span class="chapter__desc">Yansıtmak: bir ayna ışığı 90 derece döndürür</span></li>
+          <li class="chapter chapter--2"><span class="chapter__num">II</span><strong class="chapter__name">Split</strong><span class="chapter__desc">Bölmek: yarı geçirgen ayna ışığı hem geçirir hem de yansıtır</span></li>
+          <li class="chapter chapter--3"><span class="chapter__num">III</span><strong class="chapter__name">Disperse</strong><span class="chapter__desc">Ayrıştırmak: bir prizma beyaz ışığı kırmızı, yeşil ve maviye ayırır</span></li>
+          <li class="chapter chapter--4"><span class="chapter__num">IV</span><strong class="chapter__name">Mix</strong><span class="chapter__desc">Karıştırmak: bir kristalde buluşan iki ışın yeni bir renk oluşturur</span></li>
+          <li class="chapter chapter--5"><span class="chapter__num">V</span><strong class="chapter__name">Refine</strong><span class="chapter__desc">Arıtmak: bir filtre yalnızca istediğin bileşeni bırakır</span></li>
+          <li class="chapter chapter--6"><span class="chapter__num">VI</span><strong class="chapter__name">Converge</strong><span class="chapter__desc">Birleştirmek: öğrendiğin her şey tek bir tahtada buluşur, tıpkı gerçek bir spektroskobun parçaları gibi</span></li>
+          <li class="chapter chapter--7"><span class="chapter__num">VII</span><strong class="chapter__name">Polarize</strong><span class="chapter__desc">Kutuplamak: çizgileri çapraz iki polarizör ışığı yok eder</span></li>
+        </ol>
+      </section>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>Gerçek optik</h2>
+        <p>Bir aynanın yansıma açısı, prizmadaki dispersiyon, ışığın toplamsal renk karışımı ve çapraz iki polarizör arasında ışığın kaybolması gerçek fiziktir. Her bölüm, tahtayı bir dokunuştan önce ve sonra yan yana iki resimle gösteren bir ilke kartı açar (oyunda kartlar İngilizcedir). Kart, bir ilkokul çocuğunun okuyabileceği şekilde yazılmıştır. Oyunun gerçek fizikten nerede ayrıldığını da anlatıyoruz.</p>
+        <p><a href="/tr/learn/">Işığın her ilkesini çizimlerle anlatılmış olarak gör</a></p>
+      </section>
+
+      <section class="section">
+        <h2>Renkleri ayırt etmekte zorlansan da sonuna kadar oynanır</h2>
+        <p>Her kristalde istenen renk bir şekil olarak da işlenmiştir. Karışık renklerde bileşenlerin şekilleri yan yana durur: sarı bir kristalde hem üçgen hem kare birlikte bulunur. Hiç renk göremesen bile 300 bulmacanın hepsini çözebilirsin.</p>
+        <ul class="shape-legend">
+          <li><svg class="glyph glyph--r" viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,3 18,17 2,17" /></svg>kırmızı = üçgen</li>
+          <li><svg class="glyph glyph--g" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2" /></svg>yeşil = kare</li>
+          <li><svg class="glyph glyph--b" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" /></svg>mavi = daire</li>
+        </ul>
+        <figure class="board-figure">
+          <img src="/img/board-mixing.png" alt="Kırmızı ve yeşili birlikte gönder, sarı elde edersin. Kristalin hem üçgen hem kare taşımasının nedeni budur." width="720" height="720" loading="lazy" />
+          <figcaption>Kırmızı ve yeşili birlikte gönder, sarı elde edersin. Kristalin hem üçgen hem kare taşımasının nedeni budur.</figcaption>
+        </figure>
+        <ul class="facts">
+          <li>Yazı boyutunu normal, büyük veya çok büyük olarak seçebilirsin</li>
+          <li>Cihazında «Hareketi Azalt»ı açarsan ekrandaki efektler azalır</li>
+          <li>Dokunuşun biraz kaçsa bile en yakın parça yine de döner</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Oyun dört dilde</h2>
+        <p>Oyun dört dilde var: Korece, İngilizce, Japonca ve Basitleştirilmiş Çince. Türkçe yok: Türkçe ayarlı bir cihazda oyun İngilizce görünür. Dili Ayarlar’dan da seçebilirsin.</p>
+      </section>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>Sık sorulan sorular</h2>
+        <!-- 접어 둔다. 첫 문답만 열어 무엇이 접혀 있는지 보이게 한다. 답은 DOM에 그대로 있다. -->
+        <div><details class="disclosure" open><summary>Gerçekten reklam yok mu?</summary><div class="disclosure__body"><p>Yok. Abonelik, kayıt ya da giriş de yok. iPhone ve iPad’de ücretsiz indirirsin: 1. bölümü (14 seviye) oynarsın, tek seferlik bir ödeme kalan 286 seviyeyi açar. Android’de indirirken bir kez ödersin ve 300 seviyenin hepsi baştan açıktır. Reklamsız bir bulmaca oyunu arıyorsan, bu oyun tam da bu yüzden var.</p></div></details><details class="disclosure"><summary>İnternet olmadan çalışır mı?</summary><div class="disclosure__body"><p>Evet. Yalnızca bir satın alma yapmak için internete bağlanır. Uçakta, metroda, sinyal olmayan her yerde çalışır. İlerlemen yalnızca bu cihazda saklanır ve hiçbir yere gönderilmez.</p></div></details><details class="disclosure"><summary>Renk körüysem oynayabilir miyim?</summary><div class="disclosure__body"><p>Evet. Her kristal istenen rengi bir şekil olarak da taşır (kırmızı üçgen, yeşil kare, mavi daire), bu yüzden renkleri hiç ayırt etmeden 300 tahtanın hepsini çözebilirsin.</p></div></details><details class="disclosure"><summary>Kaç seviye var, ne kadar zor?</summary><div class="disclosure__body"><p>Yedi bölüm, 300 tahta. Her tahtanın tek bir çözümü var, yani hiçbir şey şansla çözülmez ve takılırsan mutlaka bir nedeni vardır. Gösterilen en az dokunuş sayısı, kapsamlı aramayla kanıtlanmış gerçek en küçük değerdir.</p></div></details><details class="disclosure"><summary>Android sürümü var mı?</summary><div class="disclosure__body"><p>Var. Aynı 300 tahta ve her iki durumda da yalnızca bir kez ödersin: iOS’ta ücretsiz indirirsin ve uygulama içinde açarsın, Android’de indirirken ödersin.</p></div></details><details class="disclosure"><summary>Ne kadar yer kaplıyor?</summary><div class="disclosure__body"><p>5 MB’tan az, çünkü içinde tek bir resim dosyası bile yok. Ekrandaki ışık ve şekillerin hepsi kodla çizilir.</p></div></details><details class="disclosure"><summary>Derste kullanılabilir mi?</summary><div class="disclosure__body"><p>Evet. Yedi bölüm sırayla yansımayı, ışın bölmeyi, prizmada dispersiyonu, ışığın temel renklerini, renk filtrelerini, tayf bilimini ve kutuplanmayı ele alır; her bölümün başında gerçek fiziği ve oyunun neyi basitleştirdiğini anlatan bir kart bulunur. Bu sitede, her bölümün ilkesini ve öğrencilere sorulacak soruları özetleyen bir öğretmen kılavuzu var.</p></div></details><details class="disclosure"><summary>Prism adlı diğer bulmaca oyunlarıyla aynı mı?</summary><div class="disclosure__body"><p>Hayır. Bu oyunun resmî adı «PRISM: Light Puzzle», yapımcısı Koreli bir şirket olan A Driven Inc. App Store kimliği 6803019903, Google Play kimliği co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out ve Prismlight, başka yapımcıların başka ışık bulmacası oyunlarıdır.</p></div></details></div>
+      </section>
+
+      <section class="closer">
+        <p class="closer__line">Işığı bük, kristalleri yak</p>
+        <p class="store-links store-links--lg">
+          <a class="button" href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-tr-home-end&mt=8">App Store’dan indir</a>
+          <a class="button button--secondary" href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-tr-home-end">Google Play’den edin</a>
+        </p>
+        <p class="page-head__date">Son güncelleme <time datetime="2026-12-09">9 Aralık 2026</time> · A Driven Inc.</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/tr/learn/">Öğren</a></li><li><a href="/tr/worksheets/">Çalışma kâğıtları</a></li><li><a href="/tr/daily/">Günün bulmacası</a></li><li><a href="/tr/play/">Oyna</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-tr-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-tr-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="Okumalar">
+            <h2>Okumalar</h2>
+            <ul><li><a href="/tr/optics/">Işığı bir bulmaca oyunuyla öğrenmek: PRISM'in yedi bölümü</a></li><li><a href="/tr/teach-reflection/">Işığın yansıması: 20 dakikalık ders</a></li><li><a href="/tr/proven-unique/">Bulmaca seviyelerini elle yapmadım</a></li><li><a href="/tr/light-beam-games/">Lazors gibi ışık oyunları</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/tr/about/">A Driven hakkında</a></li><li><a href="/tr/support.html">Destek ve iletişim</a></li><li><a href="/tr/privacy.html">Gizlilik Politikası</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="A Driven ailesinin siteleri">
+          <h2>A Driven ailesinin siteleri</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(yalnızca Korece)</span><span class="family__desc">Her seferinde yeniden hazırlanan, her çocuğa göre ayarlanmış ücretsiz hesaplama çalışma kâğıtları (1. sınıftan 6. sınıfa)</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(yalnızca Korece)</span><span class="family__desc">Kayıt olmadan hemen kullanabileceğin basit bir alışkanlık damgası uygulaması</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">Kore tapınakları haritası, check-in’ler ve hac yolculukları (İngilizce)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(yalnızca Korece)</span><span class="family__desc">Markaların ChatGPT ve Gemini’den Naver AI Briefing’e kadar yapay zekâ yanıtlarında nasıl yer aldığını ölçer</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">Her kartın bir element olduğu kimya kart oyunu; günlük sorular ve çalışma kâğıtları da var (İngilizce)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(yalnızca Korece)</span><span class="family__desc">Ücretsiz tarih haritası: M.Ö. 5000’den bugüne sınırların değişimini yıl çubuğu ve küreyle izle</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">Şirket sitesi: insanların kendi isteğiyle paylaştığı verilerle pazarlama</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="Şirket bilgileri">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>Genel müdür</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>İşletme kayıt no. (Kore)</dt><dd>150-87-01606</dd></div><div><dt>Uzaktan satış kayıt no. (Kore)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>Adres</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>Telefon</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>İletişim</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="Sertifikalar"><li>Main-Biz sertifikalı (yönetim yeniliği odaklı KOBİ, Kore)</li><li>Inno-Biz sertifikalı (teknoloji yeniliği odaklı KOBİ, Kore)</li><li>ISO 9001:2015 sertifikalı (kalite yönetim sistemi)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015, sertifika no. QSC6320 · Korea International Standards Certification (KIC) · geçerlilik: 2 Kasım 2026 – 1 Kasım 2029 · kapsam: yapay zekâ çözümlerinin ve pazarlama uygulamalarının geliştirilmesi ve hizmete sunulması</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

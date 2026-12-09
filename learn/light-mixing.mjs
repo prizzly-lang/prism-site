@@ -35,6 +35,7 @@
  *   `en-ch4.webp`(카드 글이 영어임을 alt에 밝혔다). 챕터 이름은 화면 이름 「Mix」에 뜻을 붙였다.
  * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 원리 그림은 `light-mixing-<lang>.svg`(alt = learn-diagrams.mjs의 desc),
  *   게임 카드는 es/fr처럼 영어판 `en-ch4.webp`(카드 글이 영어임을 alt에 밝힘). 교육과정은 dispersion.mjs와 같은 수준으로 썼다(BNCC 코드 없음).
+ * - 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다.
  */
 export default {
   slug: 'light-mixing',
@@ -42,7 +43,7 @@ export default {
   chapter: 4,
   date: '2026-11-26',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   worksheet: null,
   text: {
     ko: {
@@ -689,6 +690,222 @@ export default {
         'No jogo, cada cor está só acesa ou apagada, sem níveis de brilho. Na realidade, se você mudar a intensidade das três luzes, pode conseguir muito mais cores, como laranja, rosa ou verde-claro.',
         'No jogo, os feixes não se misturam no ar e só se somam nos cristais. Na realidade, os feixes de luz também não se misturam no ar: eles se cruzam e seguem seu caminho. Mas, quando duas luzes chegam à mesma parede ou ao mesmo olho, nesse ponto se vê a cor somada. No jogo, o cristal faz o papel desse ponto.',
         'Os cristais do jogo só acendem se a cor somada for exatamente igual. O olho real às vezes vê duas cores parecidas como se fossem a mesma.',
+      ],
+    },
+
+    vi: {
+      title: 'Trộn ánh sáng màu',
+      seoTitle: 'Trộn ánh sáng màu: đỏ, xanh lá và xanh dương tạo ra màu trắng thế nào | PRISM',
+      subtitle: 'PRISM, chương 4 “Mix” (trộn màu)',
+      desc: 'Vì sao chồng ánh sáng đỏ, xanh lá và xanh dương lên nhau lại ra màu vàng, đỏ tươi (magenta), xanh lơ (cyan) và trắng? Tìm hiểu qua thí nghiệm đèn pin, ba loại tế bào nón trong mắt, màu sắc của màn hình và chương 4 của trò chơi giải đố ánh sáng PRISM.',
+      definition: 'Trộn ánh sáng màu là chồng các ánh sáng khác màu lên nhau để mắt thấy một màu mới: chồng hai trong ba ánh sáng đỏ, xanh lá, xanh dương sẽ được màu vàng, đỏ tươi (magenta) hoặc xanh lơ (cyan), còn chồng cả ba thì nhìn gần như màu trắng.',
+      level: 'THCS (học sinh tiểu học lớp trên có thể làm thí nghiệm)',
+      minutes: '10 phút',
+      materials: 'Ba chiếc đèn pin, giấy bóng kính màu đỏ, xanh lá và xanh dương (hoặc màng nhựa trong có màu), dây thun, một bức tường trắng hoặc tờ giấy trắng và một căn phòng tối.',
+      curriculum: 'Trong Chương trình Giáo dục phổ thông 2018 của Việt Nam, ánh sáng được học ở môn Khoa học (tiểu học) và môn Khoa học tự nhiên (THCS, chủ đề ánh sáng). Trang này liên quan đến nội dung về ánh sáng và màu sắc đó: phần thí nghiệm có thể dùng ở tiểu học, còn các mục “Điều gì đã xảy ra?” và “Ánh sáng vàng có thật sự là màu vàng không?” hợp với THCS như phần mở rộng về sự trộn ánh sáng và cách mắt nhìn màu.',
+      body: [
+        ['h2', 'Một thí nghiệm nhỏ'],
+        ['p', 'Dùng giấy bóng kính đỏ, xanh lá và xanh dương che phía trước ba chiếc đèn pin, mỗi đèn một màu, rồi cố định bằng dây thun. Trong phòng tối, chiếu ba đèn pin vào bức tường trắng. Đầu tiên bật từng đèn một, sau đó bật hai đèn cùng lúc, cuối cùng chồng cả ba lên nhau.'],
+        ['ol', [
+          'Bật từng đèn pin một. Trên tường sẽ có một vệt sáng đỏ, một vệt xanh lá và một vệt xanh dương.',
+          'Chiếu đèn đỏ và đèn xanh lá vào cùng một chỗ rồi xem màu tạo thành. Làm tương tự với đỏ và xanh dương, xanh lá và xanh dương.',
+          'Chồng cả ba đèn pin lên cùng một chỗ rồi xem màu. Đặt đèn pin cách tường khoảng 1 m, kê trên sách hoặc dán băng dính để dễ chồng các vệt sáng. Chỉ dùng một lớp giấy bóng kính (hai lớp làm ánh sáng tối đi nhiều). Dù không ra trắng hoàn toàn, chỉ cần vệt sáng nhìn gần như trắng là thành công.',
+        ]],
+        ['note', '<strong>An toàn</strong>: không chiếu đèn pin thẳng vào mắt ai. Không dùng bút laser. Để giấy bóng kính không bị nóng, hãy dùng đèn pin ít tỏa nhiệt như đèn LED.'],
+
+        ['h2', 'Điều gì đã xảy ra?'],
+        ['p', 'Chỗ đỏ và xanh lá chồng lên nhau, bạn thấy màu <strong>vàng</strong>. Đỏ và xanh dương cho màu <strong>đỏ tươi (magenta)</strong> (một màu hồng pha tím), còn xanh lá và xanh dương cho màu <strong>xanh lơ (cyan)</strong> (một màu xanh dương pha xanh lá). Khi chồng cả ba, màu nhìn gần như <strong>trắng</strong>. Đỏ, xanh lá và xanh dương được gọi là <strong>ba màu cơ bản của ánh sáng</strong>.'],
+        ['img', {
+          src: '/img/learn/light-mixing-vi.svg',
+          alt: 'Hình minh họa: Ba vòng tròn ánh sáng đỏ, xanh lá và xanh dương chồng lên nhau trên nền tối. Chỗ đỏ và xanh lá chồng lên nhau có màu vàng, xanh lá và xanh dương cho màu xanh lơ, đỏ và xanh dương cho màu đỏ tươi, còn ở giữa, nơi cả ba chồng lên nhau, là màu trắng.',
+          w: 640,
+          h: 380,
+        }],
+        ['p', 'Cách trộn này ngược với trộn màu vẽ. Màu vẽ càng trộn càng tối, còn ánh sáng càng chồng lên nhau càng sáng. Kiểu trộn cộng các ánh sáng lại với nhau này gọi là “trộn cộng” (tổng hợp cộng). Nếu <a href="/vi/learn/dispersion/">sự tán sắc ánh sáng</a> mà ta đã xem trước đó tách ánh sáng trắng thành các màu, thì trộn cộng lại gom các màu ấy về thành ánh sáng trắng.'],
+        ['h3', 'Ánh sáng vàng có thật sự là màu vàng không?'],
+        ['p', 'Màu vàng trên tường không phải do có một ánh sáng mới với bước sóng vàng. Võng mạc của mắt người có ba loại <strong>tế bào nón</strong>, là những tế bào phân biệt màu; mỗi loại phản ứng mạnh nhất với ánh sáng vùng đỏ, vùng xanh lá hoặc vùng xanh dương, và các vùng này chồng lấn lên nhau. Khi ánh sáng đỏ và xanh lá cùng đến và kích thích hai loại tế bào nón cùng lúc, não sẽ hiểu tín hiệu đó là màu vàng. Vì vậy, cùng một màu vàng có thể là một ánh sáng bước sóng vàng, hoặc là tổng của đỏ và xanh lá.'],
+
+        ['h2', 'Trộn ánh sáng được dùng ở đâu?'],
+        ['ul', [
+          '<strong>Màn hình tivi, điện thoại và máy tính</strong>: tạo ra mọi màu bằng cách điều chỉnh độ sáng của ba loại chấm nhỏ màu đỏ, xanh lá và xanh dương. Nếu soi màn hình bằng kính lúp, bạn sẽ thấy những chấm này.',
+          '<strong>Ánh sáng sân khấu</strong>: thay đổi độ sáng của các đèn đỏ, xanh lá và xanh dương để có ánh sáng đúng màu mong muốn.',
+          '<strong>Máy in và màu vẽ</strong> hoạt động theo nguyên lý khác. Các màu hấp thụ ánh sáng, nên trộn lại thì tối hơn. Nội dung này được nối tiếp ở khái niệm sau, “Kính lọc màu”.',
+        ]],
+
+        ['h2', 'Một cảnh trong trò chơi'],
+        ['p', 'Trò chơi giải đố ánh sáng PRISM của A Driven xoay quanh các tinh thể màu vàng, đỏ tươi và xanh lơ ở chương 4, “Mix” (trộn màu). Mỗi tinh thể có một màu mục tiêu cần được thắp sáng. Tinh thể đỏ cần ánh sáng đỏ chiếu tới, còn tinh thể vàng cần <strong>ánh sáng đỏ và xanh lá cùng lúc</strong>.'],
+        ['img', {
+          src: '/img/optics/en-ch4.webp',
+          alt: 'Thẻ nguyên lý của chương 4 PRISM, “Mixing” (trộn màu), chữ trên thẻ bằng tiếng Anh như trong trò chơi. Ở bàn chơi bên trái, trước khi chạm, tia đỏ từ nguồn sáng bên trái đi sang phải tới một tinh thể vàng, nhưng tia xanh lá từ phía dưới bên phải bị một chiếc gương làm lệch xuống dưới và không tới tinh thể, nên tinh thể vẫn tắt. Ở bàn chơi bên phải, sau khi chạm, chiếc gương đã xoay và tia xanh lá đi lên tới cùng tinh thể đó, tinh thể sáng lên. Bên dưới là phần giải thích về trộn ánh sáng và luật chơi.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Có hai luật. Thứ nhất, các tia sáng không trộn với nhau giữa không khí. Màu chỉ được cộng lại khi ánh sáng tới tinh thể. Thứ hai, tinh thể chỉ sáng khi màu sau khi cộng <strong>đúng bằng</strong> màu mục tiêu của nó. Nếu tinh thể vàng chỉ nhận ánh sáng đỏ thì còn thiếu màu nên nó vẫn tắt; nếu nhận cả đỏ, xanh lá và xanh dương thì kết quả là trắng chứ không phải vàng, nên nó cũng vẫn tắt.'],
+        ['p', 'Vì thế, ở chương 4 bạn phải giải cùng lúc hai câu hỏi: “mình gửi ánh sáng màu nào tới mỗi tinh thể?” và “cái gì chặn những màu không được tới tinh thể này?”. Nếu bạn chia một tia bằng <a href="/vi/learn/beam-splitter/">gương bán mờ (bộ tách tia)</a>, bạn có thể gửi cùng một màu tới hai tinh thể, nên khái niệm trước đó cũng được dùng lại ở đây. Trong <a href="/vi/daily/">câu đố mỗi ngày</a> thường xuất hiện các tinh thể có màu. Trên lớp, trước khi chạm vào bất cứ thứ gì, hãy yêu cầu học sinh nói trước: “tinh thể này cần ánh sáng màu nào và những màu nào không được tới nó?”.'],
+      ],
+      check: [
+        {
+          q: 'Chồng ánh sáng đỏ và xanh lá lên nhau thì được màu gì? Còn xanh dương và xanh lá thì sao?',
+          a: 'Đỏ và xanh lá cho màu vàng, xanh lá và xanh dương cho màu xanh lơ (cyan, một màu xanh dương pha xanh lá). Đỏ và xanh dương cho màu đỏ tươi (magenta, một màu hồng pha tím).',
+        },
+        {
+          q: 'Trộn ánh sáng khác trộn màu vẽ ở điểm nào?',
+          a: 'Màu vẽ càng trộn càng hấp thụ nhiều ánh sáng hơn, nên càng tối. Ánh sáng thì càng chồng lên nhau càng sáng. Vì vậy chồng ba màu cơ bản của ánh sáng không được màu tối mà được ánh sáng trắng.',
+        },
+        {
+          q: 'Trong PRISM, nếu ánh sáng đỏ, xanh lá và xanh dương cùng tới một tinh thể vàng thì nó có sáng không?',
+          a: 'Không sáng. Ba màu cộng lại thành màu trắng, khác với màu vàng mục tiêu. Tinh thể chỉ sáng khi màu sau khi cộng đúng bằng màu mục tiêu của nó.',
+        },
+      ],
+      differs: [
+        'Trong trò chơi chỉ có đỏ, xanh lá, xanh dương và bốn cách kết hợp của chúng (vàng, đỏ tươi, xanh lơ và trắng). Ánh sáng thật có vô số bước sóng và mức sáng.',
+        'Trong trò chơi, mỗi màu chỉ có bật hoặc tắt, không có mức sáng. Ngoài đời, nếu thay đổi cường độ của ba ánh sáng, bạn có thể tạo ra nhiều màu hơn nữa, như cam, hồng hay xanh lá nhạt.',
+        'Trong trò chơi, các tia sáng không trộn với nhau giữa không khí mà chỉ cộng lại ở tinh thể. Ngoài đời, các tia sáng cũng không trộn với nhau giữa không khí: chúng đi xuyên qua nhau rồi tiếp tục đường của mình. Nhưng khi hai ánh sáng rọi vào cùng một bức tường hoặc cùng đi vào một con mắt, ở đó ta mới thấy màu đã cộng. Trong trò chơi, tinh thể đóng vai trò của chỗ đó.',
+        'Tinh thể trong trò chơi chỉ sáng khi màu cộng lại đúng hoàn toàn. Mắt thật đôi khi coi hai màu gần giống nhau là cùng một màu.',
+      ],
+    },
+
+    it: {
+      title: 'La miscela delle luci colorate',
+      seoTitle: 'Miscela delle luci colorate: come rosso, verde e blu fanno il bianco | PRISM',
+      subtitle: 'PRISM, capitolo 4 “Mix” (miscelare)',
+      desc: 'Perché sovrapponendo luce rossa, verde e blu si ottengono giallo, magenta, ciano e bianco? Lo scopriamo con un esperimento con le torce, i tre tipi di coni dell’occhio, i colori degli schermi e il capitolo 4 del puzzle di luce PRISM.',
+      definition: 'Miscelare luci colorate significa sovrapporre luci di colori diversi in modo che l’occhio veda un colore nuovo: sovrapponendo due delle luci rossa, verde e blu si ottiene giallo, magenta o ciano, e sovrapponendole tutte e tre la luce appare quasi bianca.',
+      level: 'scuola secondaria di primo grado (alla scuola primaria, come esperimento)',
+      minutes: '10 minuti',
+      materials: 'Tre torce, cellophane rosso, verde e blu (o pellicola trasparente colorata), elastici, una parete bianca o un foglio di carta bianco e una stanza buia.',
+      curriculum: 'In Italia le Indicazioni nazionali trattano la luce in scienze, nella scuola primaria e nella scuola secondaria di primo grado. Questa pagina si collega a quei contenuti su luce e colori: l’esperimento si può proporre alla primaria, mentre le sezioni “Che cosa è successo?” e “La luce gialla è davvero gialla?” si adattano alla secondaria di primo grado come approfondimento sulla miscela additiva e sulla visione dei colori.',
+      body: [
+        ['h2', 'Un piccolo esperimento'],
+        ['p', 'Copri la parte anteriore di tre torce con cellophane rosso, verde e blu, uno per torcia, e fissalo con un elastico. In una stanza buia, punta le tre torce su una parete bianca. Prima accendine una alla volta, poi due alla volta e infine sovrapponile tutte e tre.'],
+        ['ol', [
+          'Accendi una torcia alla volta. Sulla parete compaiono una macchia di luce rossa, una verde e una blu.',
+          'Illumina lo stesso punto con la torcia rossa e con quella verde insieme e guarda che colore si forma. Fai lo stesso con rosso e blu, e con verde e blu.',
+          'Sovrapponi le tre torce nello stesso punto e guarda il colore. Se le appoggi su dei libri o le fissi con del nastro a circa 1 m dalla parete, è più facile far coincidere le macchie di luce. Usa un solo strato di cellophane (con due strati la luce diventa molto più debole). Anche se non esce un bianco perfetto, se la macchia sembra quasi bianca l’esperimento è riuscito.',
+        ]],
+        ['note', '<strong>Sicurezza</strong>: non puntare la luce delle torce direttamente negli occhi di nessuno. Non usare puntatori laser. Perché il cellophane non si scaldi, usa torce che scaldano poco, come quelle a LED.'],
+
+        ['h2', 'Che cosa è successo?'],
+        ['p', 'Dove il rosso e il verde si sovrappongono, vedi il <strong>giallo</strong>. Rosso e blu danno il <strong>magenta</strong> (un rosa tendente al viola), e verde e blu danno il <strong>ciano</strong> (un azzurro tendente al verde). Se sovrapponi tutte e tre le luci, il colore sembra quasi <strong>bianco</strong>. Rosso, verde e blu si chiamano <strong>colori primari della luce</strong>.'],
+        ['img', {
+          src: '/img/learn/light-mixing-it.svg',
+          alt: 'Figura: Tre cerchi di luce rossa, verde e blu si sovrappongono su uno sfondo scuro. Dove rosso e verde si incrociano la luce è gialla, verde e blu danno ciano, rosso e blu danno magenta, e al centro, dove si sovrappongono tutti e tre, è bianca.',
+          w: 640,
+          h: 380,
+        }],
+        ['p', 'Questa miscela è il contrario di quella dei colori a tempera. I colori a tempera diventano più scuri quanto più li mescoli, mentre la luce diventa più chiara quanto più la sovrapponi. La miscela in cui le luci si sommano si chiama “miscela additiva” (sintesi additiva). Se <a href="/it/learn/dispersion/">la dispersione della luce</a>, che abbiamo visto prima, separa la luce bianca nei suoi colori, la miscela additiva riunisce di nuovo quei colori in luce bianca.'],
+        ['h3', 'La luce gialla è davvero gialla?'],
+        ['p', 'Il giallo sulla parete non compare perché nasce una nuova luce con lunghezza d’onda gialla. La retina dell’occhio umano ha tre tipi di <strong>coni</strong>, le cellule che distinguono i colori; ognuno risponde meglio alla luce della zona del rosso, del verde o del blu, e queste zone si sovrappongono. Quando la luce rossa e quella verde arrivano insieme e stimolano due tipi di coni nello stesso momento, il cervello interpreta quel segnale come giallo. Così lo stesso giallo può essere una sola lunghezza d’onda gialla oppure la somma di rosso e verde.'],
+
+        ['h2', 'Dove si usa la miscela delle luci?'],
+        ['ul', [
+          '<strong>Schermi di televisori, telefoni e computer</strong>: formano tutti i colori regolando la luminosità di tre tipi di puntini: rossi, verdi e blu. Se guardi uno schermo con una lente d’ingrandimento, vedrai questi puntini.',
+          '<strong>Illuminazione di scena</strong>: si cambia l’intensità di proiettori rossi, verdi e blu per ottenere la luce del colore desiderato.',
+          '<strong>Stampanti e colori a tempera</strong> funzionano con un altro principio. I colori assorbono la luce e, mescolandoli, il risultato diventa più scuro. Questo prosegue nel prossimo concetto, “Filtri colorati”.',
+        ]],
+
+        ['h2', 'Una scena del gioco'],
+        ['p', 'Il puzzle di luce PRISM di A Driven lavora a fondo sui cristalli gialli, magenta e ciano nel capitolo 4, “Mix” (miscelare). Ogni cristallo ha un colore obiettivo da accendere. Al cristallo rosso deve arrivare luce rossa, e al cristallo giallo <strong>luce rossa e verde insieme</strong>.'],
+        ['img', {
+          src: '/img/optics/en-ch4.webp',
+          alt: 'Scheda del principio del capitolo 4 di PRISM, “Mixing” (miscela), con il testo in inglese, come appare nel gioco. Nel campo di gioco a sinistra, prima di toccare, il raggio rosso della sorgente di luce di sinistra va verso destra fino a un cristallo giallo, ma il raggio verde che arriva dal basso a destra viene deviato verso il basso da uno specchio e non raggiunge il cristallo, che resta spento. Nel campo di gioco a destra, dopo il tocco, lo specchio è girato e il raggio verde sale fino allo stesso cristallo, che si accende. Sotto ci sono una spiegazione della miscela delle luci e la regola del gioco.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'Ci sono due regole. La prima: i raggi di luce non si mescolano a mezz’aria. I colori si sommano solo quando la luce arriva a un cristallo. La seconda: un cristallo si accende solo quando il colore sommato è <strong>esattamente uguale</strong> al suo colore obiettivo. Se al cristallo giallo arriva solo luce rossa, manca colore e resta spento; se arrivano rosso, verde e blu, il risultato è bianco, non giallo, quindi resta spento anche così.'],
+        ['p', 'Per questo, nel capitolo 4 bisogna risolvere due domande insieme: “che luce colorata mando a ogni cristallo?” e “chi blocca i colori che non devono arrivare a questo cristallo?”. Se dividi un raggio con uno <a href="/it/learn/beam-splitter/">specchio semiriflettente (divisore di fascio)</a>, puoi mandare lo stesso colore a due cristalli, quindi qui entra in gioco anche il concetto precedente. Nell’<a href="/it/daily/">enigma del giorno</a> compaiono spesso cristalli colorati. In classe, prima di toccare qualsiasi cosa, chiedi agli alunni di dire prima: “di che colore di luce ha bisogno questo cristallo e quali colori non devono arrivarci?”.'],
+      ],
+      check: [
+        {
+          q: 'Se sovrapponi luce rossa e verde, che colore si forma? E se sovrapponi blu e verde?',
+          a: 'Rosso e verde danno il giallo, e verde e blu danno il ciano (un azzurro tendente al verde). Rosso e blu danno il magenta (un rosa tendente al viola).',
+        },
+        {
+          q: 'Qual è la differenza tra mescolare colori a tempera e mescolare luci?',
+          a: 'I colori a tempera assorbono più luce quanto più li mescoli, perciò diventano più scuri; la luce, al contrario, diventa più chiara quanto più la sovrapponi. Per questo, sovrapponendo i tre colori primari della luce non si ottiene un colore scuro, ma luce bianca.',
+        },
+        {
+          q: 'In PRISM, se luce rossa, verde e blu arrivano a un cristallo giallo, questo si accende?',
+          a: 'No, non si accende. I tre colori insieme danno il bianco, che è diverso dal giallo del colore obiettivo. Un cristallo si accende solo quando il colore sommato è esattamente uguale al suo colore obiettivo.',
+        },
+      ],
+      differs: [
+        'Nel gioco esistono solo rosso, verde e blu e le loro quattro combinazioni (giallo, magenta, ciano e bianco). La luce reale ha infinite lunghezze d’onda e livelli di luminosità.',
+        'Nel gioco ogni colore è solo acceso o spento, senza livelli di luminosità. Nella realtà, se cambi l’intensità delle tre luci, puoi ottenere molti più colori, come arancione, rosa o verde chiaro.',
+        'Nel gioco i raggi non si mescolano a mezz’aria e si sommano solo nei cristalli. Nella realtà, anche i raggi di luce non si mescolano a mezz’aria: si incrociano e proseguono per la loro strada. Ma quando due luci arrivano sulla stessa parete o nello stesso occhio, lì si vede il colore sommato. Nel gioco, il cristallo fa la parte di quel punto.',
+        'I cristalli del gioco si accendono solo se il colore sommato è esattamente uguale. L’occhio reale a volte vede due colori simili come se fossero lo stesso.',
+      ],
+    },
+
+    tr: {
+      title: 'Renkli ışıkları karıştırmak',
+      seoTitle: 'Renkli ışıkların karışımı: kırmızı, yeşil ve mavi beyazı nasıl oluşturur | PRISM',
+      subtitle: 'PRISM, 4. bölüm “Mix” (karıştır)',
+      desc: 'Kırmızı, yeşil ve mavi ışık üst üste gelince neden sarı, magenta, camgöbeği ve beyaz oluşur? Bir el feneri deneyi, gözdeki üç çeşit koni hücresi, ekranların renkleri ve PRISM ışık bulmacasının 4. bölümüyle öğreniyoruz.',
+      definition: 'Renkli ışıkları karıştırmak, farklı renkteki ışıkları üst üste getirip gözün yeni bir renk görmesini sağlamaktır: kırmızı, yeşil ve mavi ışıktan ikisini üst üste getirince sarı, magenta ya da camgöbeği, üçünü birden getirince neredeyse beyaz bir ışık görülür.',
+      level: 'ortaokul (ilkokulda deney olarak)',
+      minutes: '10 dakika',
+      materials: 'Üç el feneri, kırmızı, yeşil ve mavi selofan (ya da renkli şeffaf film), lastik, beyaz bir duvar ya da beyaz kâğıt ve karanlık bir oda.',
+      curriculum: 'Türkiye’de MEB Fen Bilimleri Dersi Öğretim Programı’nda ışık, ilkokul ve ortaokul fen bilimlerinde işlenir. Bu sayfa ışık ve renk konularıyla ilgilidir: deney ilkokulda kullanılabilir; “Ne oldu?” ve “Sarı ışık gerçekten sarı mı?” bölümleri ise toplamsal karışım ve renk görme konusunda ek bilgi olarak ortaokula uyar.',
+      body: [
+        ['h2', 'Küçük bir deney'],
+        ['p', 'Üç el fenerinin önünü sırasıyla kırmızı, yeşil ve mavi selofanla kapat ve bir lastikle sabitle. Karanlık bir odada üç el fenerini beyaz bir duvara tut. Önce teker teker, sonra ikişer ikişer, en son da üçünü üst üste getirerek dene.'],
+        ['ol', [
+          'El fenerlerini tek tek yak. Duvarda bir kırmızı, bir yeşil ve bir mavi ışık lekesi görürsün.',
+          'Kırmızı ve yeşil el fenerini aynı yere tut ve oluşan rengi gör. Aynısını kırmızı ile mavi, yeşil ile mavi için de yap.',
+          'Üç el fenerini aynı yerde üst üste getir ve rengi gör. El fenerlerini duvardan yaklaşık 1 m uzağa, kitaplara dayayarak ya da bantla sabitleyerek yerleştirirsen ışık lekelerini üst üste getirmek kolaylaşır. Tek kat selofan kullan (iki katta ışık çok sönükleşir). Tam beyaz çıkmasa da leke neredeyse beyaz görünüyorsa deney başarılıdır.',
+        ]],
+        ['note', '<strong>Güvenlik</strong>: el feneri ışığını kimsenin gözüne doğrultma. Lazer işaretleyici kullanma. Selofan ısınmasın diye LED’li fenerler gibi az ısınan el fenerleri kullan.'],
+
+        ['h2', 'Ne oldu?'],
+        ['p', 'Kırmızı ile yeşilin üst üste geldiği yerde <strong>sarı</strong> görürsün. Kırmızı ile mavi <strong>magenta</strong> (morumsu pembe), yeşil ile mavi <strong>camgöbeği</strong> (yeşilimsi mavi) verir. Üçünü birden üst üste getirince renk neredeyse <strong>beyaz</strong> görünür. Kırmızı, yeşil ve mavi <strong>ışığın ana renkleri</strong> olarak adlandırılır.'],
+        ['img', {
+          src: '/img/learn/light-mixing-tr.svg',
+          alt: 'Şekil: Koyu bir arka planda kırmızı, yeşil ve mavi ışıktan üç daire üst üste biniyor. Kırmızı ile yeşilin kesiştiği yerde ışık sarı, yeşil ile mavi camgöbeği, kırmızı ile mavi magenta veriyor; üçünün birden üst üste bindiği merkez ise beyaz.',
+          w: 640,
+          h: 380,
+        }],
+        ['p', 'Bu karışım, boyaları karıştırmanın tersidir. Boyalar ne kadar çok karıştırılırsa o kadar koyulaşır, ışık ise ne kadar çok üst üste gelirse o kadar parlaklaşır. Işıkların toplandığı bu karışıma “toplamsal karışım” (toplamsal sentez) denir. Daha önce gördüğümüz <a href="/tr/learn/dispersion/">ışığın dispersiyonu</a> beyaz ışığı renklerine ayırıyorsa, toplamsal karışım bu renkleri yeniden bir araya getirip beyaz ışık yapar.'],
+        ['h3', 'Sarı ışık gerçekten sarı mı?'],
+        ['p', 'Duvardaki sarı, sarı dalga boyunda yeni bir ışık ortaya çıktığı için görünmez. İnsan gözünün ağ tabakasında renkleri ayırt eden üç çeşit <strong>koni hücresi</strong> vardır; her biri kırmızı, yeşil ya da mavi bölgesindeki ışığa en iyi yanıt verir ve bu bölgeler birbirine biner. Kırmızı ve yeşil ışık birlikte gelip iki çeşit koniyi aynı anda uyardığında beyin bu sinyali sarı olarak yorumlar. Yani aynı sarı, tek bir sarı dalga boyu da olabilir, kırmızı ile yeşilin toplamı da.'],
+
+        ['h2', 'Işık karışımı nerelerde kullanılır?'],
+        ['ul', [
+          '<strong>Televizyon, telefon ve bilgisayar ekranları</strong>: kırmızı, yeşil ve mavi üç çeşit küçük noktanın parlaklığını ayarlayarak bütün renkleri oluşturur. Bir ekrana büyüteçle bakarsan bu noktaları görürsün.',
+          '<strong>Sahne aydınlatması</strong>: istenen renkte ışık elde etmek için kırmızı, yeşil ve mavi spotların şiddeti değiştirilir.',
+          '<strong>Yazıcılar ve boyalar</strong> başka bir ilkeyle çalışır. Renkler ışığı soğurur ve karıştırınca sonuç koyulaşır. Bu, bir sonraki kavram olan “Renk filtreleri”nde devam eder.',
+        ]],
+
+        ['h2', 'Oyundan bir sahne'],
+        ['p', 'A Driven’ın ışık bulmacası PRISM, 4. bölüm “Mix” (karıştır) bölümünde sarı, magenta ve camgöbeği kristalleri derinlemesine işler. Her kristalin yakılması gereken bir hedef rengi vardır. Kırmızı kristale kırmızı ışık, sarı kristale ise <strong>kırmızı ve yeşil ışık birlikte</strong> ulaşmalıdır.'],
+        ['img', {
+          src: '/img/optics/en-ch4.webp',
+          alt: 'PRISM 4. bölümün, “Mixing” (karıştırma) ilke kartı; yazılar oyundaki gibi İngilizce. Soldaki tahtada, dokunmadan önce, soldaki ışık kaynağından çıkan kırmızı ışın sağa doğru gidip sarı bir kristale ulaşıyor; ama sağ alttan gelen yeşil ışın bir ayna tarafından aşağıya saptırılıyor ve kristale ulaşmıyor, kristal sönük kalıyor. Sağdaki tahtada, dokunduktan sonra ayna dönmüş ve yeşil ışın aynı kristale yukarı çıkıyor, kristal yanıyor. Altta ışık karışımının açıklaması ve oyun kuralı var.',
+          w: 680,
+          h: 1144,
+        }],
+        ['p', 'İki kural var. Birincisi: ışınlar havada birbirine karışmaz. Renkler yalnızca ışık bir kristale ulaştığında toplanır. İkincisi: bir kristal ancak toplanan renk hedef rengiyle <strong>tam olarak aynı</strong> olduğunda yanar. Sarı kristale yalnızca kırmızı ışık ulaşırsa renk eksiktir ve sönük kalır; kırmızı, yeşil ve mavi ulaşırsa sonuç sarı değil beyazdır, bu yüzden yine sönük kalır.'],
+        ['p', 'Bu yüzden 4. bölümde iki soruyu birlikte çözmen gerekir: “her kristale hangi renkli ışığı gönderiyorum?” ve “bu kristale ulaşmaması gereken renkleri kim engelliyor?”. Bir ışını <a href="/tr/learn/beam-splitter/">yarı geçirgen ayna (ışın bölücü)</a> ile bölersen aynı rengi iki kristale gönderebilirsin; yani önceki kavram burada da devreye girer. <a href="/tr/daily/">Günün bulmacası</a>nda sık sık renkli kristaller çıkar. Sınıfta, herhangi bir şeye dokunmadan önce öğrencilerden önce şunu söylemelerini iste: “bu kristalin hangi renkte ışığa ihtiyacı var ve hangi renkler ona ulaşmamalı?”.'],
+      ],
+      check: [
+        {
+          q: 'Kırmızı ve yeşil ışığı üst üste getirirsen hangi renk oluşur? Peki mavi ile yeşili getirirsen?',
+          a: 'Kırmızı ile yeşil sarıyı, yeşil ile mavi camgöbeğini (yeşilimsi mavi) verir. Kırmızı ile mavi magentayı (morumsu pembe) verir.',
+        },
+        {
+          q: 'Işıkları karıştırmak ile boyaları karıştırmak arasındaki fark nedir?',
+          a: 'Boyalar ne kadar çok karıştırılırsa o kadar çok ışık soğurur, bu yüzden koyulaşır; ışık ise tam tersine ne kadar çok üst üste gelirse o kadar parlaklaşır. Bu yüzden ışığın üç ana rengini üst üste getirince koyu bir renk değil, beyaz ışık elde edilir.',
+        },
+        {
+          q: 'PRISM’de sarı bir kristale kırmızı, yeşil ve mavi ışık ulaşırsa kristal yanar mı?',
+          a: 'Yanmaz. Üç renk birlikte beyazı verir; bu, hedef rengi olan sarıdan farklıdır. Bir kristal ancak toplanan renk hedef rengiyle tam olarak aynı olduğunda yanar.',
+        },
+      ],
+      differs: [
+        'Oyunda yalnızca kırmızı, yeşil ve mavi ile bunların dört birleşimi (sarı, magenta, camgöbeği ve beyaz) vardır. Gerçek ışığın sonsuz sayıda dalga boyu ve parlaklık düzeyi vardır.',
+        'Oyunda her renk yalnızca açık ya da kapalıdır, parlaklık düzeyi yoktur. Gerçekte üç ışığın şiddetini değiştirirsen turuncu, pembe ya da açık yeşil gibi çok daha fazla renk elde edebilirsin.',
+        'Oyunda ışınlar havada karışmaz, yalnızca kristallerde toplanır. Gerçekte de ışık ışınları havada birbirine karışmaz: birbirinin içinden geçip yollarına devam eder. Ama iki ışık aynı duvara ya da aynı göze ulaştığında toplanmış renk orada görülür. Oyunda kristal o noktanın rolünü oynar.',
+        'Oyundaki kristaller yalnızca toplanan renk tam olarak aynıysa yanar. Gerçek göz, birbirine benzeyen iki rengi bazen aynı renk olarak görür.',
       ],
     },
   },

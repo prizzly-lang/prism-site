@@ -41,6 +41,7 @@
  * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 교육과정은 「교과 밖 심화」로 쓰고 바탕인 반사만 Kurikulum Merdeka
  *   (IPAS SD fase C, IPA SMP fase D), 독일 Sachunterricht·Sek. I Physik Optik(주마다 다름), 브라질 BNCC Ciências에 이었다. 원리 카드는 영어 카드
  *   (en-ch2, 680×1052), 그림은 -id/-de/-pt-BR.svg. 이름: cermin setengah tembus / halbdurchlässiger Spiegel (Strahlteiler) / espelho semitransparente.
+ * - 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 교육과정은 「교과 밖 심화」로 쓰고 반사만 GDPT 2018·Indicazioni nazionali·MEB Fen Bilimleri에 이었다. 원리 카드는 영어 카드(en-ch2), 그림은 -vi/-it/-tr.svg. 이름: gương bán mờ (bộ tách tia) / specchio semiriflettente (divisore di fascio) / yarı geçirgen ayna (ışın bölücü).
  */
 export default {
   slug: 'beam-splitter',
@@ -48,7 +49,7 @@ export default {
   chapter: 2,
   date: '2026-11-19',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   worksheet: 'path-of-light',
   text: {
     ko: {
@@ -767,6 +768,246 @@ export default {
         'Uma placa de verdade tem espessura, então a face de trás produz mais uma reflexão, mais fraca, e a luz que a atravessa inclinada sai um pouco deslocada para o lado. No jogo, o raio se divide exatamente em dois no centro da casa.',
         'Na realidade, um espelho semitransparente pode ser colocado em qualquer ângulo. No jogo, assim como os espelhos, ele só tem duas posições, “/” e “\\”, então o raio que gira sempre sai a 90°.',
         'Se na realidade você junta de novo em um mesmo lugar a luz que dividiu, podem aparecer franjas claras e escuras de interferência, e os interferômetros aproveitam esse efeito. No jogo não há interferência.',
+      ],
+    },
+
+    vi: {
+      title: 'Gương bán mờ (bộ tách tia)',
+      seoTitle: 'Gương bán mờ (bộ tách tia): chiếc gương chia ánh sáng làm đôi | PRISM',
+      subtitle: 'PRISM chương 2 “Split” (chia tách)',
+      desc: 'Cách một gương bán mờ (bộ tách tia) chia một chùm sáng thành hai: thí nghiệm với một tấm trong suốt và đèn pin, ô cửa sổ ban đêm, máy nhắc chữ (teleprompter), LIGO và chương 2 của trò chơi giải đố ánh sáng PRISM.',
+      definition: 'Gương bán mờ (bộ tách tia) là một linh kiện quang học cho một phần ánh sáng tới đi qua và phản xạ một phần khác, nhờ vậy chia một chùm sáng thành hai.',
+      level: 'Lớp 5–6 · THCS (nội dung mở rộng, ngoài chương trình)',
+      minutes: '10 phút',
+      materials: 'Một chiếc đèn pin, một tấm nhựa trong suốt (nắp hộp đựng đĩa CD trống hoặc một tấm bìa kẹp hồ sơ trong suốt) và một tờ giấy trắng.',
+      curriculum: 'Chương trình giáo dục phổ thông 2018 không đề cập trực tiếp đến gương bán mờ: đây là chủ đề mở rộng, ngoài chương trình. Nền tảng của nó, sự phản xạ ánh sáng, liên quan đến phần ánh sáng trong môn Khoa học ở tiểu học và môn Khoa học tự nhiên ở THCS.',
+      body: [
+        ['h2', 'Một thí nghiệm nhỏ'],
+        ['p', 'Bạn không cần có gương bán mờ thật, vì một tấm nhựa trong suốt cũng phản xạ một ít ánh sáng. Phòng càng tối thì càng dễ nhìn.'],
+        ['ol', [
+          'Đặt đèn pin nằm trên bàn và chiếu vào tường. Tìm <strong>vệt sáng</strong> hiện trên tường.',
+          'Cầm tấm trong suốt đứng thẳng giữa đèn pin và bức tường sao cho ánh sáng tới nó theo hướng xiên (khoảng 45°). Xem vệt sáng trên tường còn đó không.',
+          'Hãy tưởng tượng tấm này là một cánh cửa khép hờ. Nếu mặt bạn nhìn thấy ở phía đèn pin quay sang trái thì đặt tờ giấy trắng đứng ở bên trái tấm; nếu quay sang phải thì đặt ở bên phải. Để tờ giấy cách tấm chừng một gang tay. Tìm trên tờ giấy một <strong>vệt sáng thứ hai</strong>. Nó yếu hơn vệt trên tường rất nhiều. Nếu chưa thấy, hãy từ từ dịch tờ giấy quanh tấm cho đến khi tìm được.',
+          'Xoay tấm đi thật nhẹ. Quan sát xem vệt sáng nào trong hai vệt dịch chuyển. Nếu vệt sáng ra khỏi tờ giấy, hãy dịch tờ giấy theo nó.',
+        ]],
+        ['note', '<strong>An toàn</strong>: hãy dùng tấm nhựa thay vì một mảnh kính vì kính có thể vỡ. Không bao giờ rọi ánh đèn pin hoặc ánh sáng phản xạ từ tấm vào mắt người khác. Không dùng bút laser.'],
+
+        ['h2', 'Chuyện gì đã xảy ra?'],
+        ['p', 'Khi tới tấm trong suốt, một chùm sáng duy nhất đã chia làm hai. Phần lớn ánh sáng <strong>đi xuyên qua</strong> tấm và tiếp tục thẳng tới bức tường, còn một phần bị bề mặt tấm <strong>phản xạ</strong> và tới tờ giấy bên cạnh. Ngay cả một vật trông trong suốt cũng không cho toàn bộ ánh sáng đi qua.'],
+        ['img', {
+          src: '/img/learn/beam-splitter-vi.svg',
+          alt: 'Hình vẽ: Một chùm sáng đi tới từ bên trái và gặp một gương bán mờ đặt nghiêng 45 độ. Một phần ánh sáng đi xuyên qua theo đường thẳng sang phải; phần còn lại bị phản xạ và rẽ lên trên. Hai chùm đi ra được vẽ mảnh hơn chùm đi tới.',
+          w: 640,
+          h: 300,
+        }],
+        ['p', 'Khi xoay tấm, chỉ vệt sáng trên tờ giấy dịch chuyển; vệt trên tường gần như đứng yên. Ánh sáng phản xạ đi theo vị trí của tấm, còn ánh sáng đi xuyên qua vẫn tiếp tục theo hướng nó đã đi.'],
+        ['p', 'Kính và nhựa trong suốt phản xạ khoảng 4% ánh sáng tới gần như vuông góc ở mỗi bề mặt. Một tấm có mặt trước và mặt sau, nên tổng cộng khoảng 8%, và nhiều hơn một chút nếu ánh sáng tới xiên. Vì thế vệt sáng trên tờ giấy rất yếu. Có một sự phản xạ ở mặt trước và một ở mặt sau, nhưng với vệt sáng của đèn pin thì hai vệt gần như trùng nhau và trông như một.'],
+        ['p', '<strong>Ô cửa sổ ban đêm.</strong> Đêm nào bạn cũng có thể thấy điều tương tự. Nếu ban đêm bạn nhìn vào cửa sổ của một căn phòng đang bật đèn, bạn thấy hình phản chiếu của chính mình. Ban ngày kính phản xạ y như vậy, nhưng ánh sáng từ bên ngoài mạnh hơn nhiều và che lấp hình phản chiếu mờ nhạt đó.'],
+
+        ['h2', 'Gương bán mờ thật'],
+        ['p', 'Dù tên là bán mờ, chúng không đục như giấy can. Đó là những tấm mà ta nhìn xuyên qua rất rõ và đồng thời phản xạ như một tấm gương.'],
+        ['p', 'Gương bán mờ trong phòng thí nghiệm được làm bằng cách phủ lên một tấm kính một lớp kim loại cực mỏng, hoặc xếp chồng nhiều lớp trong suốt. Bằng cách điều chỉnh độ dày và vật liệu của các lớp này, người ta xác định tỉ lệ ánh sáng bị phản xạ và ánh sáng đi qua. Phổ biến nhất là chia đôi (50:50), nhưng cũng có những loại cố ý chia không đều, như 70:30 hoặc 90:10. Vì chúng chia (tiếng Anh: split) một chùm sáng (beam), nên trong tiếng Anh chúng được gọi là beam splitter, tức bộ tách tia.'],
+        ['p', 'Dù chia theo tỉ lệ nào, cũng không sinh ra ánh sáng mới. <strong>Ánh sáng đi qua, ánh sáng phản xạ và phần ánh sáng ít ỏi mà tấm hấp thụ luôn cộng lại bằng ánh sáng đã tới.</strong> Vì vậy cả hai chùm đều yếu hơn ánh sáng đã tới. Với gương bán mờ 50:50, mỗi chùm có độ sáng khoảng một nửa ban đầu.'],
+        ['h3', 'Chúng được dùng ở đâu?'],
+        ['ul', [
+          '<strong>Máy nhắc chữ (teleprompter)</strong>: là thiết bị giúp người dẫn bản tin vừa nhìn vào máy quay vừa đọc được văn bản. Một tấm kính đặt nghiêng trước ống kính máy quay phản xạ các chữ từ một màn hình đặt bên dưới tới người dẫn. Máy quay, nằm sau tấm kính, quay người dẫn bằng ánh sáng đi xuyên qua kính.',
+          '<strong>Gương một chiều (chỉ nhìn được từ một phía)</strong>: một tấm kính có lớp kim loại mỏng được đặt giữa một căn phòng sáng và một căn phòng tối. Ở phòng sáng, ánh sáng phản xạ của chính căn phòng mạnh hơn nhiều, nên tấm kính trông như gương; ở phòng tối, ánh sáng từ phía bên kia mạnh hơn, nên nó trông như cửa sổ. Nguyên lý cũng giống ô cửa sổ ban đêm.',
+          '<strong>Màn hiển thị trên kính chắn gió ô tô (head-up display)</strong>: chiếu thông tin như tốc độ lên kính chắn gió. Tấm kính phản xạ ánh sáng đó tới người lái, còn ánh sáng từ con đường thì đơn giản đi xuyên qua nó.',
+          '<strong>Giao thoa kế</strong>: nếu bạn chia ánh sáng làm hai bằng một gương bán mờ, cho mỗi phần đi theo một đường khác nhau rồi nhập chúng lại, bạn có thể nhận ra một thay đổi cực nhỏ về chiều dài của một trong hai đường. LIGO, thiết bị lần đầu tiên phát hiện sóng hấp dẫn vào ngày 14 tháng 9 năm 2015, là một giao thoa kế như vậy. Mỗi một trong hai cánh tay của nó dài 4 km.',
+        ]],
+
+        ['h2', 'Trong trò chơi'],
+        ['p', 'PRISM, trò chơi giải đố ánh sáng của A Driven, giới thiệu gương bán mờ lần đầu ở chương 2, “Split” (chia tách). Giống như gương, chúng đặt chéo trong một ô của lưới và khi bạn chạm vào, chúng đổi giữa dạng “/” và dạng “\\”. Chúng được vẽ bằng hai đường để có thể phân biệt với gương.'],
+        ['p', 'Khi một tia tới gương bán mờ, nó thành hai tia. Một tia <strong>đi thẳng</strong> theo hướng nó đã đi, còn tia kia <strong>quay đi 90°</strong>, như thể gặp một tấm gương có cùng dạng. Cả hai có cùng màu với tia đi tới. Khi bạn chạm vào nó, chỉ tia quay đi đổi phía; tia đi thẳng không thay đổi. Điều này giống như trong thí nghiệm, khi vệt sáng trên tường đứng yên dù tấm xoay.'],
+        ['img', {
+          src: '/img/optics/en-ch2.webp',
+          alt: 'Thẻ nguyên lý của chương 2, “Split” (chia tách), trong PRISM (bằng tiếng Anh, đúng như hiển thị trong trò chơi). Ở bàn chơi “Before tap” (trước khi chạm), một gương bán mờ dạng “\\” chia tia xanh lá từ nguồn sáng bên trái làm hai: một tia đi thẳng sang phải và tia kia quay xuống dưới. Tinh thể ở phía trên đang tắt. Ở bàn chơi “After tap” (sau khi chạm), gương bán mờ đã chuyển sang dạng “/”. Tia đi thẳng không đổi, còn tia kia giờ quay lên trên và làm tinh thể xanh lá sáng lên. Bên dưới là phần giải thích ngắn về gương bán mờ và quy tắc của trò chơi.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Vì số tia tăng lên, chỉ một nguồn sáng cũng có thể thắp sáng nhiều tinh thể. Khi qua một gương bán mờ, ánh sáng chia thành hai nhánh, và nếu một trong hai nhánh đi qua một gương bán mờ khác thì thành ba. 32 bàn chơi của chương 2 cùng đặt ra một câu hỏi: “cần chia ánh sáng này ở đâu để nó tới được mọi tinh thể?”. Một số bàn chơi còn có tường. Tường hấp thụ ánh sáng chiếu tới nó, nên tia sáng kết thúc ở đó.'],
+        ['p', '<a href="/play/">Bản chơi thử trên trình duyệt</a> chỉ đến hết chương 1, chương chỉ có gương (trò chơi bằng tiếng Anh). Gương bán mờ xuất hiện thường xuyên trong <a href="/vi/daily/">câu đố ánh sáng mỗi ngày</a>, với ba bàn chơi mới mỗi ngày, và cả ở bàn chơi thứ hai của phiếu bài tập in ra ngay bên dưới. Trong giờ học, hãy cho học sinh vẽ ra, <em>trước khi</em> chạm, ánh sáng sẽ chia thành bao nhiêu tia và mỗi tia sẽ tới đâu.'],
+      ],
+      check: [
+        {
+          q: 'Một gương bán mờ phản xạ 30% ánh sáng tới. Nếu bỏ qua phần ánh sáng mà tấm hấp thụ thì bao nhiêu phần trăm ánh sáng đi xuyên qua?',
+          a: '70%. Ánh sáng đi qua và ánh sáng phản xạ phải cộng lại bằng ánh sáng đã tới, nên 100% - 30% = 70%. Trên thực tế tấm hấp thụ một ít, nên giá trị thật nhỏ hơn một chút.',
+        },
+        {
+          q: 'Ban đêm, trong một căn phòng bật đèn, bạn thấy hình phản chiếu của mình trên cửa sổ. Vì sao ban ngày hình đó hầu như không hiện ra?',
+          a: 'Kính phản xạ cùng một phần ánh sáng cả ban ngày lẫn ban đêm. Ban ngày, ánh sáng từ bên ngoài đi xuyên qua kính vào phòng mạnh hơn rất nhiều, và hình phản chiếu yếu ớt kia không ai để ý. Ban đêm bên ngoài tối và chỉ còn lại hình phản chiếu của bạn.',
+        },
+        {
+          q: 'Trong PRISM, một tia đang đi sang phải gặp một gương bán mờ dạng “\\”. Chuyện gì xảy ra? Và nếu bạn chạm vào nó một lần thì sao?',
+          a: 'Tia chia làm hai: một tia tiếp tục sang phải và tia kia quay xuống dưới. Nếu bạn chạm một lần, nó chuyển sang dạng “/”: tia đi sang phải không đổi, và chỉ tia quay đi giờ đi lên trên.',
+        },
+      ],
+      differs: [
+        'Sau một gương bán mờ thật, cả hai chùm đều yếu hơn chùm đi tới. Trò chơi không tính độ sáng của ánh sáng: dù bạn chia một tia bao nhiêu lần, mỗi nhánh vẫn thắp sáng trọn vẹn một tinh thể.',
+        'Ở các gương bán mờ thật, tỉ lệ chia ánh sáng khác nhau tùy từng loại và cũng thay đổi đôi chút theo góc tới và màu của ánh sáng. Ngoài ra tấm còn hấp thụ một ít ánh sáng. Trong trò chơi, gương bán mờ luôn chia ánh sáng mọi màu theo cùng một cách: một tia đi thẳng và một tia quay đi.',
+        'Một tấm thật có độ dày, nên mặt sau tạo thêm một sự phản xạ yếu hơn, và ánh sáng đi xiên qua tấm thì ló ra lệch sang một bên một chút. Trong trò chơi, tia chia đúng làm hai ở tâm của ô.',
+        'Ngoài đời, gương bán mờ có thể đặt ở bất kì góc nào. Trong trò chơi, giống như gương, nó chỉ có hai vị trí, “/” và “\\”, nên tia quay đi luôn ló ra ở góc 90°.',
+        'Ngoài đời, nếu bạn nhập lại ở cùng một chỗ phần ánh sáng đã chia, có thể xuất hiện các vân giao thoa sáng và tối, và các giao thoa kế tận dụng hiệu ứng này. Trong trò chơi không có giao thoa.',
+      ],
+    },
+
+    it: {
+      title: 'Specchio semiriflettente (divisore di fascio)',
+      seoTitle: 'Specchio semiriflettente (divisore di fascio): lo specchio che divide la luce in due | PRISM',
+      subtitle: 'PRISM, capitolo 2 «Split» (dividere)',
+      desc: 'Come uno specchio semiriflettente (divisore di fascio) divide un fascio di luce in due: un esperimento con una lastra trasparente e una torcia, la finestra di notte, il teleprompter, LIGO e il capitolo 2 del puzzle di luce PRISM.',
+      definition: 'Uno specchio semiriflettente (divisore di fascio) è un componente ottico che lascia passare una parte della luce che arriva e ne riflette un’altra parte, dividendo così un fascio di luce in due.',
+      level: 'Classi quarta e quinta della primaria · scuola secondaria di primo grado (approfondimento, fuori programma)',
+      minutes: '10 minuti',
+      materials: 'Una torcia, una lastra di plastica trasparente (il coperchio di una custodia per CD vuota o una cartellina trasparente) e un foglio di carta bianca.',
+      curriculum: 'Le Indicazioni nazionali non trattano direttamente gli specchi semiriflettenti: è un tema di approfondimento, fuori programma. La base, la riflessione della luce, si collega allo studio della luce in scienze nella scuola primaria e nella secondaria di primo grado.',
+      body: [
+        ['h2', 'Un piccolo esperimento'],
+        ['p', 'Non serve uno specchio semiriflettente vero, perché anche una lastra di plastica trasparente riflette un po’ di luce. Più la stanza è buia, meglio si vede.'],
+        ['ol', [
+          'Appoggia la torcia sul tavolo e illumina una parete. Trova la <strong>macchia di luce</strong> che compare sulla parete.',
+          'Tieni la lastra trasparente in piedi tra la torcia e la parete, in modo che la luce la raggiunga di sbieco (circa 45°). Guarda se la macchia sulla parete c’è ancora.',
+          'Immagina che la lastra sia una porta socchiusa. Se la faccia che vedi dalla parte della torcia è rivolta a sinistra, metti il foglio bianco in piedi a sinistra della lastra; se è rivolta a destra, a destra. Tieni il foglio a una spanna dalla lastra. Cerca sul foglio una <strong>seconda macchia di luce</strong>. È molto più debole di quella sulla parete. Se non la trovi, sposta lentamente il foglio intorno alla lastra finché non la vedi.',
+          'Ruota la lastra pochissimo. Osserva quale delle due macchie di luce si sposta. Se la macchia esce dal foglio, sposta il foglio per seguirla.',
+        ]],
+        ['note', '<strong>Sicurezza</strong>: usa una lastra di plastica invece di un pezzo di vetro, che potrebbe rompersi. Non puntare mai la luce della torcia né la luce riflessa dalla lastra negli occhi di qualcuno. Non usare un puntatore laser.'],
+
+        ['h2', 'Che cosa è successo?'],
+        ['p', 'Arrivando alla lastra, un unico fascio di luce si è diviso in due. La maggior parte l’ha <strong>attraversata</strong> ed è proseguita dritta fino alla parete, e una parte è stata <strong>riflessa</strong> dalla sua superficie ed è arrivata sul foglio accanto. Nemmeno un oggetto che sembra trasparente lascia passare tutta la luce.'],
+        ['img', {
+          src: '/img/learn/beam-splitter-it.svg',
+          alt: 'Figura: Un fascio di luce arriva da sinistra e colpisce uno specchio semiriflettente posto a 45 gradi. Una parte della luce lo attraversa in linea retta e prosegue verso destra; un’altra parte viene riflessa e gira verso l’alto. I due fasci in uscita sono disegnati più sottili del fascio in arrivo.',
+          w: 640,
+          h: 300,
+        }],
+        ['p', 'Ruotando la lastra, si sposta solo la macchia sul foglio; quella sulla parete resta quasi al suo posto. La luce riflessa segue la posizione della lastra, ma la luce che l’attraversa continua nella direzione in cui andava.'],
+        ['p', 'Il vetro e la plastica trasparente riflettono, a ogni superficie, circa il 4% della luce che arriva quasi di fronte. Una lastra ha una faccia anteriore e una posteriore, quindi in totale è circa l’8%, e un po’ di più se la luce arriva di sbieco. Per questo la macchia sul foglio è così debole. C’è una riflessione sulla faccia anteriore e una su quella posteriore, ma con la macchia di una torcia le due coincidono quasi e sembrano una sola.'],
+        ['p', '<strong>La finestra di notte.</strong> Puoi vedere la stessa cosa ogni sera. Se di notte guardi la finestra di una stanza con la luce accesa, vedi il tuo riflesso. Di giorno il vetro riflette allo stesso modo, ma la luce che viene da fuori è molto più forte e copre questo debole riflesso.'],
+
+        ['h2', 'Veri specchi semiriflettenti'],
+        ['p', 'Nonostante il nome, non sono opachi come la carta da lucido. Sono lastre attraverso le quali si vede nitidamente e che allo stesso tempo riflettono come uno specchio.'],
+        ['p', 'Gli specchi semiriflettenti da laboratorio si fanno ricoprendo una lastra di vetro con uno strato sottilissimo di metallo oppure sovrapponendo più strati trasparenti. Regolando lo spessore e il materiale di questi strati, si stabilisce la proporzione di luce riflessa e di luce che passa. Il caso più comune è la divisione a metà (50:50), ma esistono anche divisioni volutamente diseguali, come 70:30 o 90:10. Poiché dividono (in inglese, split) un fascio (beam) di luce, in inglese si chiamano beam splitter, cioè divisore di fascio.'],
+        ['p', 'Qualunque sia la divisione, non nasce luce nuova. <strong>La luce che passa, la luce riflessa e la poca luce che la lastra assorbe sommate danno sempre la luce che è arrivata.</strong> Per questo entrambi i fasci sono più deboli della luce arrivata. Con uno specchio semiriflettente 50:50, ogni fascio ha più o meno metà della luminosità iniziale.'],
+        ['h3', 'Dove si usano?'],
+        ['ul', [
+          '<strong>Teleprompter</strong>: è l’apparecchio che permette a chi conduce il telegiornale di leggere il testo mentre guarda in camera. Un vetro inclinato davanti all’obiettivo della telecamera riflette verso il conduttore le parole di uno schermo posto sotto. La telecamera, dietro il vetro, riprende il conduttore con la luce che attraversa il vetro.',
+          '<strong>Specchio unidirezionale (che si vede solo da un lato)</strong>: un vetro con un sottile strato di metallo viene messo tra una stanza illuminata e una stanza buia. Nella stanza illuminata il riflesso della sua stessa luce è molto più forte, quindi il vetro sembra uno specchio; nella stanza buia prevale la luce che viene dall’altra parte, quindi sembra una finestra. È lo stesso principio della finestra di notte.',
+          '<strong>Display sul parabrezza dell’auto (head-up display)</strong>: proiettano informazioni come la velocità sul parabrezza. Il vetro riflette quella luce verso chi guida, e la luce che viene dalla strada lo attraversa semplicemente.',
+          '<strong>Interferometri</strong>: se dividi la luce in due con uno specchio semiriflettente, mandi ciascuna parte per un percorso diverso e poi le riunisci, puoi accorgerti di una variazione minuscola nella lunghezza di uno dei percorsi. LIGO, che ha rilevato per la prima volta le onde gravitazionali il 14 settembre 2015, è un interferometro di questo tipo. Ognuno dei suoi due bracci misura 4 km.',
+        ]],
+
+        ['h2', 'Nel gioco'],
+        ['p', 'PRISM, il puzzle di luce di A Driven, introduce gli specchi semiriflettenti per la prima volta nel capitolo 2, «Split» (dividere). Come gli specchi, stanno in diagonale dentro una casella della griglia e, quando li tocchi, passano dalla forma «/» alla forma «\\» e viceversa. Sono disegnati con due linee per distinguerli dagli specchi.'],
+        ['p', 'Quando un raggio arriva a uno specchio semiriflettente, diventa due. Uno <strong>prosegue dritto</strong> nella direzione in cui andava, e l’altro <strong>gira di 90°</strong>, come se incontrasse uno specchio della stessa forma. Entrambi hanno lo stesso colore del raggio arrivato. Quando lo tocchi, cambia lato solo il raggio che gira; quello che prosegue dritto non cambia. È come nell’esperimento, quando la macchia sulla parete restava ferma anche se la lastra ruotava.'],
+        ['img', {
+          src: '/img/optics/en-ch2.webp',
+          alt: 'Scheda del principio del capitolo 2, «Split» (dividere), di PRISM (in inglese, come appare nel gioco). Nel campo di gioco «Before tap» (prima del tocco), uno specchio semiriflettente a forma di «\\» divide in due il raggio verde di una sorgente di luce a sinistra: un raggio prosegue dritto verso destra e l’altro gira verso il basso. Il cristallo in alto è spento. Nel campo di gioco «After tap» (dopo il tocco), lo specchio semiriflettente ha assunto la forma «/». Il raggio dritto non cambia, e l’altro ora gira verso l’alto e accende il cristallo verde. In basso c’è una breve spiegazione degli specchi semiriflettenti e la regola del gioco.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Poiché il numero di raggi aumenta, una sola sorgente di luce può accendere più cristalli. Passando per uno specchio semiriflettente la luce si divide in due rami, e se uno dei due passa per un altro specchio semiriflettente, in tre. I 32 campi di gioco del capitolo 2 pongono la stessa domanda: «dove bisogna dividere questa luce perché arrivi a tutti i cristalli?». Alcuni campi di gioco hanno anche delle pareti. Una parete assorbe la luce che la raggiunge, quindi il raggio finisce lì.'],
+        ['p', 'La <a href="/play/">versione di prova nel browser</a> arriva fino al capitolo 1, che ha solo specchi (il gioco è in inglese). Gli specchi semiriflettenti compaiono spesso nell’<a href="/it/daily/">enigma del giorno</a>, con tre campi di gioco nuovi ogni giorno, e anche nel secondo campo di gioco della scheda da stampare, qui sotto. In classe, chiedi agli alunni di disegnare, <em>prima</em> di toccare, in quanti raggi si dividerà la luce e dove arriverà ciascuno.'],
+      ],
+      check: [
+        {
+          q: 'Uno specchio semiriflettente riflette il 30% della luce che arriva. Se non tieni conto della luce che la lastra assorbe, quale percentuale di luce lo attraversa?',
+          a: 'Il 70%. La luce che passa e la luce riflessa devono sommarsi alla luce arrivata, quindi 100% - 30% = 70%. In realtà la lastra assorbe un po’, quindi il valore reale è un po’ più basso.',
+        },
+        {
+          q: 'Di notte, in una stanza con la luce accesa, vedi il tuo riflesso nella finestra. Perché di giorno quasi non compare?',
+          a: 'Il vetro riflette la stessa parte di luce di giorno e di notte. Di giorno la luce che entra da fuori attraverso il vetro è molto più forte, e il riflesso, così debole, passa inosservato. Di notte fuori è buio e rimane solo il tuo riflesso.',
+        },
+        {
+          q: 'In PRISM, un raggio che va verso destra incontra uno specchio semiriflettente a forma di «\\». Che cosa succede? E se lo tocchi una volta?',
+          a: 'Il raggio si divide in due: uno continua verso destra e l’altro gira verso il basso. Se tocchi una volta, assume la forma «/»: il raggio che va verso destra non cambia, e solo quello che gira ora va verso l’alto.',
+        },
+      ],
+      differs: [
+        'Dopo uno specchio semiriflettente vero, entrambi i fasci sono più deboli di quello arrivato. Il gioco non tiene conto della luminosità della luce: per quante volte tu divida un raggio, ogni ramo accende un cristallo per intero.',
+        'Negli specchi semiriflettenti veri la proporzione in cui la luce viene divisa cambia da modello a modello e varia un po’ anche con l’angolo con cui arriva la luce e con il suo colore. Inoltre la lastra assorbe un po’ di luce. Nel gioco lo specchio semiriflettente divide sempre la luce di qualsiasi colore allo stesso modo: un raggio che prosegue dritto e uno che gira.',
+        'Una lastra vera ha uno spessore, quindi la faccia posteriore produce un’altra riflessione, più debole, e la luce che l’attraversa di sbieco esce un po’ spostata di lato. Nel gioco il raggio si divide esattamente in due al centro della casella.',
+        'Nella realtà uno specchio semiriflettente si può mettere a qualsiasi angolo. Nel gioco, come gli specchi, ha solo due posizioni, «/» e «\\», quindi il raggio che gira esce sempre a 90°.',
+        'Se nella realtà riunisci nello stesso punto la luce che hai diviso, possono comparire frange chiare e scure di interferenza, e gli interferometri sfruttano questo effetto. Nel gioco non c’è interferenza.',
+      ],
+    },
+
+    tr: {
+      title: 'Yarı geçirgen ayna (ışın bölücü)',
+      seoTitle: 'Yarı geçirgen ayna (ışın bölücü): ışığı ikiye bölen ayna | PRISM',
+      subtitle: 'PRISM 2. bölüm “Split” (bölmek)',
+      desc: 'Yarı geçirgen aynanın (ışın bölücünün) bir ışık demetini nasıl ikiye böldüğü: şeffaf bir levha ve fenerle yapılan bir deney, geceleri pencere, teleprompter, LIGO ve PRISM ışık bulmacasının 2. bölümü.',
+      definition: 'Yarı geçirgen ayna (ışın bölücü), gelen ışığın bir kısmını geçiren, bir kısmını da yansıtan ve böylece bir ışık demetini ikiye bölen optik bir parçadır.',
+      level: '5–6. sınıf · ortaokul (ek bilgi, müfredat dışı)',
+      minutes: '10 dakika',
+      materials: 'Bir fener, şeffaf bir plastik levha (boş bir CD kutusunun kapağı ya da şeffaf bir dosya kapağı) ve beyaz bir kâğıt.',
+      curriculum: 'MEB Fen Bilimleri Dersi Öğretim Programı yarı geçirgen aynaları doğrudan ele almaz: bu, müfredat dışı bir ek konudur. Temeli olan ışığın yansıması, ilkokul ve ortaokuldaki Fen Bilimleri dersinin ışık konusuyla ilgilidir.',
+      body: [
+        ['h2', 'Küçük bir deney'],
+        ['p', 'Gerçek bir yarı geçirgen aynaya gerek yok, çünkü şeffaf bir plastik levha da biraz ışık yansıtır. Oda ne kadar karanlıksa o kadar iyi görürsün.'],
+        ['ol', [
+          'Feneri masanın üzerine yatır ve bir duvarı aydınlat. Duvarda beliren <strong>ışık lekesini</strong> bul.',
+          'Şeffaf levhayı fenerle duvar arasında dik tut; ışık ona eğik (yaklaşık 45°) gelsin. Duvardaki lekenin hâlâ orada olup olmadığına bak.',
+          'Levhanın aralık bir kapı olduğunu düşün. Fener tarafında gördüğün yüz sola bakıyorsa beyaz kâğıdı levhanın soluna, sağa bakıyorsa sağına dik tut. Kâğıdı levhadan bir karış kadar uzakta tut. Kâğıt üzerinde <strong>ikinci bir ışık lekesi</strong> ara. Bu, duvardakinden çok daha zayıftır. Bulamazsan kâğıdı levhanın çevresinde yavaşça gezdirerek bul.',
+          'Levhayı çok az döndür. İki ışık lekesinden hangisinin kaydığını izle. Leke kâğıttan çıkarsa kâğıdı onu izleyecek şekilde kaydır.',
+        ]],
+        ['note', '<strong>Güvenlik</strong>: kırılabileceği için cam parçası yerine plastik levha kullan. Fenerin ışığını ya da levhadan yansıyan ışığı hiç kimsenin gözüne tutma. Lazer işaretçi kullanma.'],
+
+        ['h2', 'Ne oldu?'],
+        ['p', 'Levhaya ulaşan tek bir ışık demeti ikiye bölündü. Büyük kısmı levhanın <strong>içinden geçti</strong> ve doğrudan duvara gitti; bir kısmı da yüzeyinden <strong>yansıdı</strong> ve yandaki kâğıda ulaştı. Şeffaf görünen bir cisim bile ışığın hepsini geçirmez.'],
+        ['img', {
+          src: '/img/learn/beam-splitter-tr.svg',
+          alt: 'Çizim: Soldan gelen bir ışık demeti 45 derece eğik duran yarı geçirgen aynaya çarpar. Işığın bir kısmı aynadan doğrusal yolla geçerek sağa devam eder; bir kısmı yansır ve yukarı döner. Çıkan iki demet, gelen demetten daha ince çizilmiştir.',
+          w: 640,
+          h: 300,
+        }],
+        ['p', 'Levhayı döndürdüğünde yalnızca kâğıttaki leke kayar; duvardaki leke neredeyse aynı yerde kalır. Yansıyan ışık levhanın konumunu izler, ama içinden geçen ışık geldiği yönde devam eder.'],
+        ['p', 'Cam ve şeffaf plastik, neredeyse karşıdan gelen ışığın her yüzeyde yaklaşık %4’ünü yansıtır. Bir levhanın ön ve arka yüzü olduğu için toplam yaklaşık %8 eder; ışık eğik gelirse biraz daha fazla. Kâğıttaki lekenin bu kadar zayıf olmasının nedeni budur. Ön yüzde bir, arka yüzde bir yansıma vardır; ama bir fener lekesinde ikisi neredeyse üst üste biner ve tek gibi görünür.'],
+        ['p', '<strong>Geceleri pencere.</strong> Aynı şeyi her akşam görebilirsin. Geceleyin ışığı yanan bir odanın penceresine bakarsan kendi yansımanı görürsün. Gündüz cam aynı şekilde yansıtır, ama dışarıdan gelen ışık çok daha güçlüdür ve bu silik yansımayı bastırır.'],
+
+        ['h2', 'Gerçek yarı geçirgen aynalar'],
+        ['p', 'Adı yarı geçirgen olsa da aynalar aydınger kâğıdı gibi bulanık değildir. İçinden net görülen ve aynı zamanda ayna gibi yansıtan levhalardır.'],
+        ['p', 'Laboratuvardaki yarı geçirgen aynalar, bir cam levhanın üzerini çok ince bir metal tabakayla kaplayarak ya da birkaç şeffaf tabakayı üst üste koyarak yapılır. Bu tabakaların kalınlığı ve malzemesi ayarlanarak yansıyan ışık ile geçen ışığın oranı belirlenir. En yaygını yarı yarıya (50:50) bölmektir; ama 70:30 ya da 90:10 gibi bilerek eşit olmayan bölenler de vardır. Bir ışık demetini (İngilizce: beam) böldükleri (İngilizce: split) için İngilizcede beam splitter, yani ışın bölücü denir.'],
+        ['p', 'Bölünme nasıl olursa olsun yeni ışık oluşmaz. <strong>Geçen ışık, yansıyan ışık ve levhanın soğurduğu az miktardaki ışık toplamda her zaman gelen ışığa eşittir.</strong> Bu yüzden iki demet de gelen ışıktan daha zayıftır. 50:50 bir yarı geçirgen aynada her demet başlangıçtaki parlaklığın yaklaşık yarısına sahiptir.'],
+        ['h3', 'Nerelerde kullanılır?'],
+        ['ul', [
+          '<strong>Teleprompter</strong>: haber spikerinin kameraya bakarken metni okumasını sağlayan cihazdır. Kamera merceğinin önünde eğik duran bir cam, altta bulunan bir ekrandaki yazıları spikere yansıtır. Camın arkasındaki kamera ise spikeri camdan geçen ışıkla çeker.',
+          '<strong>Tek yönlü ayna (yalnızca bir taraftan görülen)</strong>: ince bir metal tabakalı bir cam, aydınlık bir oda ile karanlık bir oda arasına konur. Aydınlık odada kendi ışığının yansıması çok daha güçlüdür, bu yüzden cam ayna gibi görünür; karanlık odada ise öbür taraftan gelen ışık daha güçlüdür, bu yüzden pencere gibi görünür. Bu, geceleri pencerede görülenle aynı ilkedir.',
+          '<strong>Araba ön camındaki göstergeler (head-up display)</strong>: hız gibi bilgileri ön cama yansıtır. Cam bu ışığı sürücüye yansıtır, yoldan gelen ışık ise içinden geçer.',
+          '<strong>Girişimölçerler</strong>: ışığı bir yarı geçirgen aynayla ikiye bölüp her parçayı farklı bir yoldan gönderir, sonra yeniden birleştirirsen yollardan birinin uzunluğundaki çok küçük bir değişikliği fark edebilirsin. 14 Eylül 2015’te kütle çekim dalgalarını ilk kez algılayan LIGO bu türden bir girişimölçerdir. İki kolunun her biri 4 km uzunluğundadır.',
+        ]],
+
+        ['h2', 'Oyunda'],
+        ['p', 'A Driven’ın ışık bulmacası PRISM, yarı geçirgen aynaları ilk kez 2. bölüm “Split” (bölmek) ile tanıtır. Aynalar gibi, ızgaranın bir karesinin içinde çapraz dururlar ve onlara dokunduğunda “/” biçimi ile “\\” biçimi arasında geçiş yaparlar. Aynalardan ayırt edilebilmeleri için iki çizgiyle çizilmişlerdir.'],
+        ['p', 'Bir ışın yarı geçirgen aynaya geldiğinde ikiye ayrılır. Biri geldiği yönde <strong>düz devam eder</strong>, öbürü ise aynı biçimde bir aynayla karşılaşmış gibi <strong>90° döner</strong>. İkisi de gelen ışınla aynı renktedir. Ona dokunduğunda yalnızca dönen ışın taraf değiştirir; düz devam eden değişmez. Bu, deneyde levha dönerken duvardaki lekenin yerinde kalmasıyla aynıdır.'],
+        ['img', {
+          src: '/img/optics/en-ch2.webp',
+          alt: 'PRISM’in 2. bölümü “Split” (bölmek) için ilke kartı (İngilizce, oyunda göründüğü gibi). “Before tap” (dokunmadan önce) tahtasında, “\\” biçimindeki bir yarı geçirgen ayna soldaki ışık kaynağının yeşil ışınını ikiye böler: bir ışın sağa düz devam eder, öbürü aşağı döner. Yukarıdaki kristal sönüktür. “After tap” (dokunduktan sonra) tahtasında yarı geçirgen ayna “/” biçimine geçmiştir. Düz giden ışın değişmez, öbürü artık yukarı döner ve yeşil kristali yakar. Altta yarı geçirgen aynaların kısa bir açıklaması ve oyunun kuralı yer alıyor.',
+          w: 680,
+          h: 1052,
+        }],
+        ['p', 'Işın sayısı arttığı için tek bir ışık kaynağı birden çok kristali yakabilir. Işık bir yarı geçirgen aynadan geçince iki dala ayrılır; bu iki daldan biri başka bir yarı geçirgen aynadan geçerse üç dala ayrılır. 2. bölümün 32 tahtası aynı soruyu sorar: “bu ışığı bütün kristallere ulaşsın diye nerede bölmek gerekir?”. Bazı tahtalarda duvarlar da vardır. Duvar kendine gelen ışığı soğurur, bu yüzden ışın orada biter.'],
+        ['p', '<a href="/play/">Tarayıcıdaki deneme sürümü</a> yalnızca aynaların olduğu 1. bölüme kadar gider (oyun İngilizcedir). Yarı geçirgen aynalar, her gün üç yeni tahtanın olduğu <a href="/tr/daily/">günün bulmacasında</a> ve ayrıca hemen aşağıdaki yazdırılabilir çalışma kâğıdının ikinci tahtasında sık sık çıkar. Derste öğrencilerden dokunmadan <em>önce</em> ışığın kaç ışına bölüneceğini ve her birinin nereye ulaşacağını çizmelerini iste.'],
+      ],
+      check: [
+        {
+          q: 'Yarı geçirgen bir ayna gelen ışığın %30’unu yansıtıyor. Levhanın soğurduğu ışığı hesaba katmazsan ışığın yüzde kaçı içinden geçer?',
+          a: '%70. Geçen ışık ile yansıyan ışığın toplamı gelen ışığa eşit olmalıdır, yani %100 - %30 = %70. Gerçekte levha biraz soğurur, bu yüzden gerçek değer biraz daha düşüktür.',
+        },
+        {
+          q: 'Geceleyin ışığı yanan bir odada pencerede kendi yansımanı görüyorsun. Gündüz neden neredeyse hiç görünmez?',
+          a: 'Cam ışığın aynı bölümünü gündüz de gece de yansıtır. Gündüz camdan içeri giren dış ışık çok daha güçlüdür ve o zayıf yansıma fark edilmez. Geceleyin dışarısı karanlıktır ve yalnızca senin yansıman kalır.',
+        },
+        {
+          q: 'PRISM’de sağa giden bir ışın “\\” biçimindeki bir yarı geçirgen aynayla karşılaşıyor. Ne olur? Ona bir kez dokunursan ne olur?',
+          a: 'Işın ikiye ayrılır: biri sağa devam eder, öbürü aşağı döner. Bir kez dokunursan “/” biçimine geçer: sağa giden ışın değişmez, yalnızca dönen ışın artık yukarı gider.',
+        },
+      ],
+      differs: [
+        'Gerçek bir yarı geçirgen aynadan sonra iki demet de gelen demetten daha zayıftır. Oyun ışığın parlaklığını hesaba katmaz: bir ışını kaç kez bölersen böl, her dal bir kristali tamamen yakar.',
+        'Gerçek yarı geçirgen aynalarda ışığın bölünme oranı modelden modele değişir ve ışığın geliş açısına ve rengine göre de biraz farklılaşır. Ayrıca levha biraz ışık soğurur. Oyunda yarı geçirgen ayna her renkteki ışığı hep aynı şekilde böler: düz devam eden bir ışın ve dönen bir ışın.',
+        'Gerçek bir levhanın kalınlığı vardır, bu yüzden arka yüz bir yansıma daha üretir (daha zayıf) ve levhadan eğik geçen ışık biraz yana kayarak çıkar. Oyunda ışın karenin ortasında tam olarak ikiye bölünür.',
+        'Gerçekte yarı geçirgen ayna herhangi bir açıyla konabilir. Oyunda aynalar gibi yalnızca iki konumu vardır, “/” ve “\\”; bu yüzden dönen ışın her zaman 90° ile çıkar.',
+        'Gerçekte böldüğün ışığı aynı yerde yeniden birleştirirsen aydınlık ve karanlık girişim saçakları oluşabilir ve girişimölçerler bu etkiden yararlanır. Oyunda girişim yoktur.',
       ],
     },
   },

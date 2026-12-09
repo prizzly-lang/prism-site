@@ -45,6 +45,7 @@
  * - 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 구조·그림 위치는 es/fr과 같고(`dispersion-prism-<lang>.svg`,
  *   alt = learn-diagrams.mjs의 desc), 교육과정은 Kurikulum Merdeka(IPA SD fase C·SMP fase D), 독일은 주마다 다르다고 밝힌
  *   Sachunterricht·Physik Sek. I Optik, 브라질은 BNCC Ciências(anos iniciais/finais)에 「이어진다」 수준으로만 썼다(BNCC 코드는 넣지 않음).
+ * - 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다.
  */
 export default {
   slug: 'dispersion',
@@ -52,7 +53,7 @@ export default {
   chapter: 3,
   date: '2026-11-21',
   updated: '2026-12-03',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   worksheet: null,
   text: {
     ko: {
@@ -698,6 +699,243 @@ export default {
         'No jogo, a luz branca só se separa quando entra pelo lado da base. Um prisma real separa as cores seja qual for a face de entrada, e, se o ângulo de entrada muda, o ângulo das cores também muda.',
         'No jogo, os feixes separados só saem em direções fixas (reto, à esquerda ou à direita). Na realidade, podem sair com qualquer ângulo.',
         'Em um prisma real, a faixa de cores não começa em um único ponto: as cores ficam um pouco deslocadas, e o brilho também muda de uma cor para outra. O jogo não representa o brilho.',
+      ],
+    },
+
+    vi: {
+      title: 'Sự tán sắc ánh sáng',
+      subtitle: 'PRISM, chương 3 “Dispersion” (tán sắc)',
+      seoTitle: 'Sự tán sắc ánh sáng: lăng kính tách ánh sáng trắng như thế nào | PRISM',
+      desc: 'Sự tán sắc ánh sáng: lăng kính tách ánh sáng trắng thành quang phổ vì thủy tinh làm mỗi màu khúc xạ khác nhau. Có hình minh họa, thứ tự các màu và một thí nghiệm dễ làm.',
+      definition: 'Tán sắc ánh sáng là sự trải rộng của ánh sáng trắng thành các màu của nó, vì mức độ một vật liệu làm lệch ánh sáng phụ thuộc vào bước sóng (màu), nên một lăng kính hay một giọt nước tách các màu ra.',
+      level: 'từ tiểu học lớp trên đến THCS (chủ đề mở rộng)',
+      minutes: '10 phút',
+      materials: 'Một chiếc đèn pin, một lăng kính thủy tinh có cạnh nhọn (hoặc một hộp trong suốt hình tam giác đựng đầy nước), một tờ giấy trắng và một căn phòng tối.',
+      curriculum: 'Đây là chủ đề mở rộng, liên quan đến nội dung về ánh sáng trong Chương trình Giáo dục phổ thông 2018 của Việt Nam (môn Khoa học ở tiểu học; môn Khoa học tự nhiên ở THCS, chủ đề ánh sáng), chủ yếu là sự phản xạ và khúc xạ ánh sáng. Trang này không bám sát một yêu cầu cần đạt nào và xây dựng trên các trang về phản xạ và khúc xạ.',
+      body: [
+        ['h2', 'Lăng kính tách ánh sáng trắng như thế nào'],
+        ['img', {
+          src: '/img/learn/dispersion-prism-vi.svg',
+          alt: 'Hình minh họa: một tia sáng trắng đi vào mặt trái của một lăng kính thủy tinh hình tam giác, bị lệch bên trong thủy tinh và đi ra khỏi mặt phải, trải thành một dải màu. Màu đỏ bị lệch ít nhất và đi ra cao nhất; màu tím bị lệch nhiều nhất và đi ra thấp nhất, về phía đáy của lăng kính.',
+          w: 640,
+          h: 340,
+        }],
+        ['p', 'Ánh sáng chậm lại khi đi từ không khí vào thủy tinh, và nó bị lệch ở bề mặt. Sự lệch này gọi là khúc xạ. Mức độ thủy tinh làm chậm ánh sáng được đo bằng <strong>chiết suất</strong>, và trong thủy tinh chiết suất hơi khác nhau với mỗi màu: với thủy tinh thông thường, nó khoảng 1,51 với ánh sáng đỏ và khoảng 1,53 với ánh sáng tím.'],
+        ['p', 'Một lăng kính làm lệch ánh sáng hai lần, một lần khi vào và một lần khi ra, và cả hai lần lệch đều bẻ ánh sáng về phía đáy của lăng kính. Vì ánh sáng tím có chiết suất lớn hơn nên nó bị lệch nhiều nhất; ánh sáng đỏ bị lệch ít nhất. Ánh sáng trắng đi vào như một tia sẽ đi ra thành một chùm màu hình quạt gọi là <strong>quang phổ</strong>. Sự trải ánh sáng theo màu này là <strong>sự tán sắc</strong>.'],
+        ['h3', 'Lăng kính tán sắc là gì?'],
+        ['p', 'Lăng kính tán sắc là lăng kính dùng để tách ánh sáng thành các màu, như lăng kính thủy tinh hình tam giác trong hình minh họa. Các lăng kính khác chỉ dùng để đổi hướng ánh sáng bằng cách phản xạ nó, ví dụ trong ống nhòm và kính tiềm vọng. Chúng được gọi là lăng kính phản xạ, và được thiết kế để các màu không bị tách ra.'],
+        ['h3', 'Thứ tự các màu'],
+        ['p', 'Từ bị lệch ít nhất đến bị lệch nhiều nhất: đỏ, cam, vàng, xanh lá, xanh dương, chàm và tím. Ánh sáng đỏ có bước sóng dài nhất và ánh sáng tím ngắn nhất, nên trong thủy tinh, bước sóng càng ngắn thì ánh sáng càng bị lệch nhiều.'],
+
+        ['h2', 'Một thí nghiệm nhỏ'],
+        ['p', 'Trong phòng tối, chiếu đèn pin vào một tờ giấy trắng. Ánh sáng trông có màu trắng. Bây giờ đặt một lăng kính thủy tinh đứng trên đường đi của ánh sáng (một hộp trong suốt hình tam giác đựng nước cũng được). Quan sát ánh sáng trên tờ giấy thay đổi thế nào.'],
+        ['ol', [
+          'Đặt đèn pin nằm nghiêng trên bàn sao cho chùm sáng chiếu vào tờ giấy trắng. Kiểm tra là bạn có một vệt sáng trắng.',
+          'Đặt lăng kính vào giữa chùm sáng, sao cho ánh sáng đi vào một mặt theo một góc nghiêng.',
+          'Từ từ xoay lăng kính. Nhìn thứ tự của dải màu xuất hiện trên tờ giấy. Nếu các màu mờ, hãy làm căn phòng tối hơn.',
+        ]],
+        ['note', '<strong>An toàn</strong>: cạnh thủy tinh có thể sắc, nên hãy cầm cẩn thận. Không chiếu ánh sáng, hoặc ánh sáng phản xạ từ thủy tinh, vào mắt ai. Không dùng bút laser.'],
+
+        ['h2', 'Điều gì đã xảy ra?'],
+        ['p', 'Ánh sáng trắng thật ra là hỗn hợp của nhiều màu. Các bước sóng từ đỏ đến tím trộn với nhau, và kết quả trông có màu trắng. Trong thủy tinh, ánh sáng chậm lại và bị lệch, và mỗi màu lệch một lượng hơi khác nhau. Vì vậy ánh sáng đi vào cùng một góc sẽ đi ra theo một hướng khác nhau với mỗi màu, và một dải màu xuất hiện trên tờ giấy.'],
+        ['p', 'Như trong hình minh họa ở trên, màu tím và xanh dương bị lệch nhiều nhất còn màu đỏ ít nhất, nên màu đỏ xuất hiện ở một đầu của dải còn màu tím ở đầu kia.'],
+        ['h3', 'Cầu vồng trong giọt mưa'],
+        ['p', 'Trong lúc mưa hoặc ngay sau khi mưa, hãy đứng quay lưng về phía Mặt Trời và nhìn những giọt nước trong không khí, bạn có thể thấy một cầu vồng. Mỗi giọt nước hoạt động như một lăng kính nhỏ, làm lệch và phản xạ ánh sáng và tách các màu của nó. Vô số giọt nước làm điều này cùng nhau.'],
+
+        ['h2', 'Thí nghiệm lăng kính của Newton'],
+        ['p', 'Vào cuối những năm 1600, Isaac Newton cho ánh sáng Mặt Trời đi vào một căn phòng tối qua một lỗ nhỏ và cho nó đi qua một lăng kính. Một dải màu xuất hiện trên tường. Sau đó ông chọn một màu trong dải và cho nó đi qua một lăng kính thứ hai. Màu đó không tách thêm nữa. Cuối cùng ông gom các màu lại về một chỗ để tạo lại ánh sáng trắng.'],
+        ['p', 'Thí nghiệm cho thấy ánh sáng trắng là hỗn hợp của các màu. Trước đó, nhiều người tin rằng lăng kính tạo ra các màu. Các kết quả của Newton được tập hợp trong cuốn sách Opticks của ông, xuất bản năm 1704.'],
+
+        ['h2', 'Sự tán sắc được dùng ở đâu?'],
+        ['ul', [
+          '<strong>Máy quang phổ</strong>: trải ánh sáng theo màu để biết nó chứa gì. Các nhà thiên văn trải ánh sáng của các ngôi sao theo cách tương tự và tìm xem những màu nào bị thiếu, điều này cho họ biết ngôi sao được tạo thành từ gì.',
+          '<strong>Ống kính máy ảnh</strong>: mỗi màu hội tụ ở một điểm hơi khác nhau, nên ảnh có thể có viền màu ở mép. Những ống kính tốt kết hợp nhiều loại thủy tinh để giảm điều này.',
+          '<strong>Truyền thông bằng cáp quang</strong>: các màu (bước sóng) khác nhau truyền với tốc độ hơi khác nhau, có thể làm tín hiệu bị loe ra. Người thiết kế tính đến điều này.',
+        ]],
+        ['p', 'Các trang về <a href="/vi/learn/reflection/">sự phản xạ ánh sáng</a> và <a href="/vi/learn/beam-splitter/">gương bán mờ (bộ tách tia)</a> chỉ nói về hướng của ánh sáng. Sự tán sắc thêm vào rằng hướng đó có thể phụ thuộc vào màu của chính ánh sáng ấy.'],
+
+        ['h2', 'Một cảnh trong trò chơi'],
+        ['p', 'Trong trò chơi giải đố ánh sáng PRISM, chương 3 “Dispersion” (tán sắc) giới thiệu lăng kính. Lăng kính có hình tam giác, và hướng của đỉnh được đặt theo từng câu đố. Chạm vào nó sẽ xoay lăng kính sang một trong bốn hướng.'],
+        ['p', 'Khi ánh sáng trắng đi vào qua <strong>mặt đáy</strong> của lăng kính, nó tách thành ba tia. Đỏ đi thẳng, xanh lá rẽ trái và xanh dương rẽ phải. Ánh sáng trắng đi vào qua bất kỳ mặt nào khác thì đi ra thành một tia mà không tách. Ánh sáng đã có màu, ví dụ ánh sáng chỉ có màu đỏ, cũng đi ra thành một tia.'],
+        ['p', 'Ở chương 3, câu đố yêu cầu bạn xoay lăng kính và chọn mặt mà ánh sáng đi vào, để cả ba màu tới được các tinh thể mục tiêu của chúng. Khi ba màu phải thắp sáng các tinh thể khác nhau, câu hỏi là ánh sáng trắng nên đi vào mặt nào và từ hướng nào. <a href="/vi/daily/">Câu đố mỗi ngày</a> thường có một lăng kính. Trên lớp, hãy yêu cầu học sinh vẽ ba tia sẽ đi đâu trước khi giải bàn chơi.'],
+      ],
+      check: [
+        {
+          q: 'Khi ánh sáng trắng đi qua một lăng kính, màu nào bị lệch nhiều nhất và màu nào bị lệch ít nhất?',
+          a: 'Tím và xanh dương bị lệch nhiều nhất, và đỏ bị lệch ít nhất. Thủy tinh có chiết suất hơi lớn hơn với các bước sóng ngắn hơn.',
+        },
+        {
+          q: 'Điều gì xảy ra nếu chiếu ánh sáng chỉ có màu đỏ vào một lăng kính?',
+          a: 'Nó không trải thành một dải. Nó đi ra thành một tia, dù thủy tinh vẫn làm nó lệch một chút. Sự tán sắc tạo ra một dải màu từ một hỗn hợp như ánh sáng trắng. Trong PRISM, ánh sáng đã có màu cũng đi ra thành một tia.',
+        },
+        {
+          q: 'Cầu vồng hình thành như thế nào, và nguyên lý đó hoạt động ở đâu nữa?',
+          a: 'Trong lúc mưa hoặc ngay sau khi mưa, ánh sáng Mặt Trời bị lệch và phản xạ bên trong các giọt nước trong không khí, và mỗi màu đi ra theo một hướng hơi khác nhau, nên nó hiện ra thành một dải màu. Mỗi giọt nước tách các màu như một lăng kính nhỏ.',
+        },
+      ],
+      differs: [
+        'Trong thủy tinh thật, sự tán sắc diễn ra từ từ và liên tục: mọi bước sóng từ đỏ đến tím đều lệch một lượng hơi khác nhau. Lăng kính trong trò chơi chỉ tách ánh sáng thành ba tia: đỏ, xanh lá và xanh dương.',
+        'Trong trò chơi, ánh sáng trắng chỉ tách khi đi vào qua mặt đáy. Một lăng kính thật tách ánh sáng qua mặt nào cũng được, và đổi góc đi vào sẽ đổi góc của các màu.',
+        'Trong trò chơi, các tia sau khi tách chỉ đi ra theo những hướng cố định (thẳng, trái hoặc phải), theo từng bước 90 độ. Ngoài đời, chúng đi ra theo bất kỳ góc nào.',
+        'Trong một lăng kính thật, dải màu không bắt đầu từ một điểm, và độ sáng của nó thay đổi từ màu này sang màu khác. Trò chơi không mô phỏng độ sáng.',
+      ],
+    },
+
+    it: {
+      title: 'La dispersione della luce',
+      subtitle: 'PRISM, capitolo 3 “Dispersion” (dispersione)',
+      seoTitle: 'Dispersione della luce: come un prisma separa la luce bianca | PRISM',
+      desc: 'La dispersione della luce: un prisma separa la luce bianca in uno spettro perché il vetro devia ogni colore in modo diverso. Con uno schema, l’ordine dei colori e un esperimento facile.',
+      definition: 'La dispersione della luce è l’allargarsi della luce bianca nei suoi colori, perché la quantità di cui un materiale devia la luce dipende dalla lunghezza d’onda (colore), quindi un prisma o una goccia d’acqua separa i colori.',
+      level: 'dalla scuola primaria (classi alte) alla secondaria di primo grado (argomento di approfondimento)',
+      minutes: '10 minuti',
+      materials: 'Una torcia, un prisma di vetro con uno spigolo (oppure un contenitore trasparente triangolare pieno d’acqua), un foglio di carta bianco e una stanza buia.',
+      curriculum: 'È un argomento di approfondimento che si collega ai contenuti sulla luce delle Indicazioni nazionali per le scienze (scuola primaria e scuola secondaria di primo grado), soprattutto riflessione e rifrazione della luce. La pagina non segue un obiettivo preciso e si basa sulle pagine sulla riflessione e sulla rifrazione.',
+      body: [
+        ['h2', 'Come un prisma separa la luce bianca'],
+        ['img', {
+          src: '/img/learn/dispersion-prism-it.svg',
+          alt: 'Figura: un raggio di luce bianca entra nella faccia sinistra di un prisma di vetro triangolare, si piega dentro il vetro ed esce dalla faccia destra aperto in una banda di colori. Il rosso è deviato di meno ed esce più in alto; il violetto è deviato di più ed esce più in basso, verso la base del prisma.',
+          w: 640,
+          h: 340,
+        }],
+        ['p', 'La luce rallenta quando passa dall’aria al vetro, e si piega sulla superficie. Questa deviazione si chiama rifrazione. Di quanto il vetro rallenta la luce si misura con l’<strong>indice di rifrazione</strong>, e nel vetro l’indice di rifrazione è leggermente diverso per ogni colore: per il vetro comune è circa 1,51 per la luce rossa e circa 1,53 per la luce violetta.'],
+        ['p', 'Un prisma devia la luce due volte, una quando entra e un’altra quando esce, ed entrambe le deviazioni piegano la luce verso la base del prisma. Poiché la luce violetta ha l’indice di rifrazione maggiore, è deviata di più; il rosso è deviato di meno. La luce bianca che è entrata come un solo raggio esce come un ventaglio di colori chiamato <strong>spettro</strong>. Questo allargarsi della luce per colori è la <strong>dispersione</strong>.'],
+        ['h3', 'Che cos’è un prisma dispersivo?'],
+        ['p', 'Un prisma dispersivo è un prisma usato per separare la luce nei suoi colori, come il prisma di vetro triangolare nello schema. Altri prismi servono solo a cambiare la direzione della luce riflettendola, per esempio nei binocoli e nei periscopi. Si chiamano prismi riflettenti, e sono progettati in modo che i colori non si separino.'],
+        ['h3', 'L’ordine dei colori'],
+        ['p', 'Dal meno deviato al più deviato: rosso, arancione, giallo, verde, blu, indaco e violetto. La luce rossa ha la lunghezza d’onda più lunga e quella violetta la più corta, quindi nel vetro, quanto più corta è la lunghezza d’onda, tanto più la luce viene deviata.'],
+
+        ['h2', 'Un piccolo esperimento'],
+        ['p', 'In una stanza buia, punta una torcia su un foglio di carta bianco. La luce appare bianca. Ora metti un prisma di vetro in piedi sul percorso della luce (va bene anche un contenitore trasparente triangolare pieno d’acqua). Osserva come cambia la luce sul foglio.'],
+        ['ol', [
+          'Appoggia la torcia di lato su un tavolo in modo che il fascio colpisca il foglio bianco. Controlla di avere una sola macchia bianca.',
+          'Metti il prisma in mezzo al fascio, in modo che la luce entri in una faccia con un certo angolo.',
+          'Gira lentamente il prisma. Guarda l’ordine della banda colorata che compare sul foglio. Se i colori sono deboli, rendi la stanza più buia.',
+        ]],
+        ['note', '<strong>Sicurezza</strong>: i bordi del vetro possono essere affilati, quindi maneggialo con cura. Non puntare la luce, né la luce riflessa dal vetro, negli occhi di nessuno. Non usare puntatori laser.'],
+
+        ['h2', 'Che cosa è successo?'],
+        ['p', 'La luce bianca è in realtà una miscela di molti colori. Le lunghezze d’onda dal rosso al violetto si mescolano, e il risultato appare bianco. Nel vetro la luce rallenta e si piega, e ogni colore si piega di una quantità leggermente diversa. Così la luce che entra con lo stesso angolo esce in una direzione diversa per ogni colore, e sul foglio compare una banda di colori.'],
+        ['p', 'Come nello schema qui sopra, il violetto e il blu sono deviati di più e il rosso di meno, quindi il rosso compare a un’estremità della banda e il violetto all’altra.'],
+        ['h3', 'Arcobaleni nelle gocce di pioggia'],
+        ['p', 'Durante la pioggia o subito dopo, mettiti con il Sole alle spalle e guarda le goccioline nell’aria: puoi vedere un arcobaleno. Ogni gocciolina agisce come un piccolo prisma, piegando e riflettendo la luce e separandone i colori. Innumerevoli goccioline lo fanno insieme.'],
+
+        ['h2', 'L’esperimento di Newton con il prisma'],
+        ['p', 'Alla fine del Seicento, Isaac Newton fece entrare la luce del Sole in una stanza buia attraverso un piccolo foro e la fece passare attraverso un prisma. Sulla parete comparve una banda di colori. Poi scelse un colore della banda e lo fece passare attraverso un secondo prisma. Quel colore non si separò ulteriormente. Infine riunì i colori in un solo punto per formare di nuovo luce bianca.'],
+        ['p', 'L’esperimento mostrò che la luce bianca è una miscela di colori. Prima di allora molti credevano che fosse il prisma a creare i colori. I risultati di Newton furono raccolti nel suo libro Opticks, pubblicato nel 1704.'],
+
+        ['h2', 'Dove si usa la dispersione?'],
+        ['ul', [
+          '<strong>Spettrometri</strong>: distribuiscono la luce per colori per scoprire cosa contiene. Gli astronomi distribuiscono la luce delle stelle allo stesso modo e trovano quali colori mancano, cosa che dice di cosa è fatta la stella.',
+          '<strong>Obiettivi delle fotocamere</strong>: ogni colore mette a fuoco in un punto leggermente diverso, quindi le foto possono mostrare frange colorate ai bordi. I buoni obiettivi combinano più tipi di vetro per ridurre questo effetto.',
+          '<strong>Comunicazioni in fibra ottica</strong>: colori (lunghezze d’onda) diversi viaggiano a velocità leggermente diverse, il che può allargare un segnale. I progettisti ne tengono conto.',
+        ]],
+        ['p', 'Le pagine sulla <a href="/it/learn/reflection/">riflessione della luce</a> e sugli <a href="/it/learn/beam-splitter/">specchi semiriflettenti (divisori di fascio)</a> trattavano solo la direzione della luce. La dispersione aggiunge che la direzione può dipendere dal colore della stessa luce.'],
+
+        ['h2', 'Una scena del gioco'],
+        ['p', 'Nel puzzle di luce PRISM, il capitolo 3 “Dispersion” (dispersione) introduce il prisma. Un prisma è triangolare, e la direzione della sua punta è stabilita da ogni puzzle. Toccarlo lo gira in una delle quattro direzioni.'],
+        ['p', 'Quando la luce bianca entra dal <strong>lato della base</strong> del prisma, si separa in tre raggi. Il rosso va dritto, il verde gira a sinistra e il blu gira a destra. La luce bianca che entra da qualsiasi altra faccia esce come un solo raggio senza separarsi. Anche la luce che ha già un colore, per esempio luce solo rossa, esce come un solo raggio.'],
+        ['p', 'Nel capitolo 3, il puzzle ti chiede di girare il prisma e scegliere da quale faccia entra la luce, in modo che tutti e tre i colori raggiungano i loro cristalli obiettivo. Quando i tre colori devono accendere cristalli diversi, la domanda è da quale faccia deve entrare la luce bianca e da quale direzione. L’<a href="/it/daily/">enigma del giorno</a> include spesso un prisma. In classe, chiedi agli alunni di disegnare dove andranno i tre raggi prima di risolvere il campo di gioco.'],
+      ],
+      check: [
+        {
+          q: 'Quando la luce bianca attraversa un prisma, quali colori si deviano di più e quale di meno?',
+          a: 'Il violetto e il blu si deviano di più, e il rosso si devia di meno. Il vetro ha un indice di rifrazione leggermente maggiore per le lunghezze d’onda più corte.',
+        },
+        {
+          q: 'Che cosa succede se mandi luce solo rossa in un prisma?',
+          a: 'Non si allarga in una banda. Esce come un solo raggio, anche se il vetro la devia comunque un po’. La dispersione crea una banda di colori da una miscela come la luce bianca. In PRISM, anche la luce che ha già un colore esce come un solo raggio.',
+        },
+        {
+          q: 'Come si forma un arcobaleno, e dove agisce lo stesso principio?',
+          a: 'Durante la pioggia o subito dopo, la luce del Sole si piega e si riflette dentro le goccioline nell’aria, e ogni colore esce in una direzione leggermente diversa, quindi appare come una banda di colori. Ogni gocciolina separa i colori come un piccolo prisma.',
+        },
+      ],
+      differs: [
+        'Nel vetro reale la dispersione è graduale e continua: ogni lunghezza d’onda dal rosso al violetto si devia di una quantità leggermente diversa. Il prisma del gioco separa la luce in soli tre raggi: rosso, verde e blu.',
+        'Nel gioco la luce bianca si separa solo quando entra dal lato della base. Un prisma reale separa la luce da qualsiasi faccia, e un cambio dell’angolo di ingresso cambia gli angoli dei colori.',
+        'Nel gioco i raggi separati escono solo in direzioni fisse (dritto, a sinistra o a destra), a scatti di 90 gradi. Nella realtà escono con qualsiasi angolo.',
+        'In un prisma reale la banda colorata non parte da un punto, e la sua luminosità varia da colore a colore. Il gioco non modella la luminosità.',
+      ],
+    },
+
+    tr: {
+      title: 'Işığın dispersiyonu',
+      subtitle: 'PRISM, 3. bölüm “Dispersion” (dispersiyon)',
+      seoTitle: 'Işığın dispersiyonu: bir prizma beyaz ışığı nasıl ayırır | PRISM',
+      desc: 'Işığın dispersiyonu: cam her rengi farklı kırdığı için bir prizma beyaz ışığı tayfa ayırır. Bir şekil, renklerin sırası ve kolay bir deneyle.',
+      definition: 'Işığın dispersiyonu, beyaz ışığın renklerine yayılmasıdır; çünkü bir malzemenin ışığı ne kadar kıracağı dalga boyuna (renge) bağlıdır ve bu yüzden bir prizma ya da bir su damlası renkleri ayırır.',
+      level: 'ilkokul üst sınıflardan ortaokula (ek konu)',
+      minutes: '10 dakika',
+      materials: 'Bir el feneri, kenarı sivri bir cam prizma (ya da suyla doldurulmuş üçgen şeffaf bir kap), bir tabaka beyaz kâğıt ve karanlık bir oda.',
+      curriculum: 'Bu, Türkiye’de MEB Fen Bilimleri Dersi Öğretim Programı’ndaki ışık içerikleriyle (ilkokul ve ortaokul fen bilimleri), özellikle ışığın yansıması ve kırılmasıyla ilgili bir ek konudur. Sayfa belirli bir kazanıma tam oturmaz ve yansıma ile kırılma sayfalarının üstüne kurulur.',
+      body: [
+        ['h2', 'Bir prizma beyaz ışığı nasıl ayırır'],
+        ['img', {
+          src: '/img/learn/dispersion-prism-tr.svg',
+          alt: 'Şekil: bir beyaz ışık ışını üçgen bir cam prizmanın sol yüzüne giriyor, camın içinde kırılıyor ve sağ yüzden bir renk şeridi halinde yayılarak çıkıyor. Kırmızı en az kırılır ve en yukarıdan çıkar; mor en çok kırılır ve prizmanın tabanına doğru en aşağıdan çıkar.',
+          w: 640,
+          h: 340,
+        }],
+        ['p', 'Işık havadan cama geçerken yavaşlar ve yüzeyde kırılır. Bu bükülmeye kırılma denir. Camın ışığı ne kadar yavaşlattığı <strong>kırılma indisi</strong> ile ölçülür ve camda kırılma indisi her renk için biraz farklıdır: sıradan cam için kırmızı ışıkta yaklaşık 1,51, mor ışıkta yaklaşık 1,53’tür.'],
+        ['p', 'Bir prizma ışığı iki kez kırar, biri girerken, diğeri çıkarken; ve her iki kırılma da ışığı prizmanın tabanına doğru çevirir. Mor ışığın kırılma indisi daha büyük olduğu için en çok kırılır; kırmızı en az kırılır. Tek bir ışın olarak giren beyaz ışık, <strong>tayf</strong> (spektrum) denen yelpaze biçimli bir renk demeti olarak çıkar. Işığın renklerine göre bu şekilde yayılması <strong>dispersiyondur</strong>.'],
+        ['h3', 'Dispersif prizma nedir?'],
+        ['p', 'Dispersif prizma, şekildeki üçgen cam prizma gibi, ışığı renklerine ayırmak için kullanılan prizmadır. Diğer prizmalar, örneğin dürbünlerde ve periskoplarda, ışığı yansıtarak yalnızca yönünü değiştirmek için kullanılır. Bunlara yansıtıcı prizmalar denir ve renkler ayrılmayacak şekilde tasarlanır.'],
+        ['h3', 'Renklerin sırası'],
+        ['p', 'En az kırılandan en çok kırılana: kırmızı, turuncu, sarı, yeşil, mavi, çivit ve mor. Kırmızı ışığın dalga boyu en uzun, morunki en kısadır; bu yüzden camda dalga boyu ne kadar kısaysa ışık o kadar çok kırılır.'],
+
+        ['h2', 'Küçük bir deney'],
+        ['p', 'Karanlık bir odada el fenerini bir tabaka beyaz kâğıda tut. Işık beyaz görünür. Şimdi ışığın yoluna bir cam prizmayı dik koy (suyla dolu üçgen şeffaf bir kap da olur). Kâğıttaki ışığın nasıl değiştiğini izle.'],
+        ['ol', [
+          'El fenerini masaya yan yatır; ışığı beyaz kâğıda düşsün. Tek bir beyaz leke olduğundan emin ol.',
+          'Prizmayı ışığın ortasına koy; ışık bir yüze eğik bir açıyla girsin.',
+          'Prizmayı yavaşça çevir. Kâğıtta beliren renkli şeridin sırasına bak. Renkler soluksa odayı daha karanlık yap.',
+        ]],
+        ['note', '<strong>Güvenlik</strong>: camın kenarları keskin olabilir, dikkatli tut. Işığı ya da camdan yansıyan ışığı kimsenin gözüne tutma. Lazer işaretleyici kullanma.'],
+
+        ['h2', 'Ne oldu?'],
+        ['p', 'Beyaz ışık aslında birçok rengin karışımıdır. Kırmızıdan mora kadar dalga boyları birbirine karışır ve sonuç beyaz görünür. Camda ışık yavaşlar ve kırılır; her renk biraz farklı miktarda kırılır. Böylece aynı açıyla giren ışık her renk için farklı bir yönde çıkar ve kâğıtta bir renk şeridi belirir.'],
+        ['p', 'Yukarıdaki şekilde olduğu gibi mor ve mavi en çok, kırmızı en az kırılır; bu yüzden kırmızı şeridin bir ucunda, mor diğer ucunda görünür.'],
+        ['h3', 'Yağmur damlalarında gökkuşağı'],
+        ['p', 'Yağmur sırasında ya da hemen sonrasında Güneş arkanda dururken havadaki damlacıklara bak; bir gökkuşağı görebilirsin. Her damlacık küçük bir prizma gibi davranır; ışığı kırar, yansıtır ve renklerini ayırır. Sayısız damlacık bunu birlikte yapar.'],
+
+        ['h2', 'Newton’un prizma deneyi'],
+        ['p', '1600’lerin sonunda Isaac Newton, Güneş ışığını küçük bir delikten karanlık bir odaya aldı ve bir prizmadan geçirdi. Duvarda bir renk şeridi belirdi. Sonra şeritten bir renk seçip ikinci bir prizmadan geçirdi. O renk daha fazla ayrılmadı. Son olarak renkleri tek bir noktada toplayıp yeniden beyaz ışık elde etti.'],
+        ['p', 'Deney, beyaz ışığın renklerin karışımı olduğunu gösterdi. Bundan önce birçok kişi renkleri prizmanın yarattığına inanıyordu. Newton’un sonuçları, 1704’te yayımlanan Opticks adlı kitabında toplandı.'],
+
+        ['h2', 'Dispersiyon nerelerde kullanılır?'],
+        ['ul', [
+          '<strong>Spektrometreler</strong>: ışığı neler içerdiğini bulmak için renklerine göre yayar. Astronomlar yıldız ışığını aynı şekilde yayar ve hangi renklerin eksik olduğunu bulur; bu da yıldızın neden yapıldığını söyler.',
+          '<strong>Kamera merceği</strong>: her renk biraz farklı bir noktada odaklanır; bu yüzden fotoğraflarda kenarlarda renkli saçaklar görülebilir. İyi mercekler bunu azaltmak için birkaç çeşit camı birleştirir.',
+          '<strong>Optik fiber haberleşme</strong>: farklı renkler (dalga boyları) biraz farklı hızlarla ilerler ve bu bir sinyali yayabilir. Tasarımcılar bunu hesaba katar.',
+        ]],
+        ['p', '<a href="/tr/learn/reflection/">Işığın yansıması</a> ve <a href="/tr/learn/beam-splitter/">yarı geçirgen aynalar (ışın bölücüler)</a> sayfaları yalnızca ışığın yönünü ele almıştı. Dispersiyon, yönün aynı ışığın rengine bağlı olabileceğini ekler.'],
+
+        ['h2', 'Oyundan bir sahne'],
+        ['p', 'PRISM ışık bulmacasında 3. bölüm “Dispersion” (dispersiyon) prizmayı tanıtır. Prizma üçgendir ve ucunun yönü her bulmacada belirlenir. Dokunmak prizmayı dört yönden birine çevirir.'],
+        ['p', 'Beyaz ışık prizmanın <strong>taban tarafından</strong> girdiğinde üç ışına ayrılır. Kırmızı düz gider, yeşil sola, mavi sağa döner. Başka herhangi bir yüzden giren beyaz ışık ayrılmadan tek ışın olarak çıkar. Zaten rengi olan ışık, örneğin yalnızca kırmızı ışık, da tek ışın olarak çıkar.'],
+        ['p', '3. bölümde bulmaca senden prizmayı çevirmeni ve ışığın hangi yüzden gireceğini seçmeni ister; böylece üç renk de hedef kristallerine ulaşır. Üç renk farklı kristalleri yakacaksa soru, beyaz ışığın hangi yüzden ve hangi yönden girmesi gerektiğidir. <a href="/tr/daily/">Günün bulmacası</a>nda sık sık bir prizma bulunur. Sınıfta, öğrencilerden tahtayı çözmeden önce üç ışının nereye gideceğini çizmelerini iste.'],
+      ],
+      check: [
+        {
+          q: 'Beyaz ışık bir prizmadan geçerken hangi renkler en çok, hangisi en az kırılır?',
+          a: 'Mor ve mavi en çok, kırmızı en az kırılır. Cam, daha kısa dalga boyları için biraz daha büyük bir kırılma indisine sahiptir.',
+        },
+        {
+          q: 'Bir prizmaya yalnızca kırmızı ışık tutarsan ne olur?',
+          a: 'Bir şerit halinde yayılmaz. Cam onu yine de biraz kırsa da tek ışın olarak çıkar. Dispersiyon, beyaz ışık gibi bir karışımdan renk şeridi oluşturur. PRISM’de zaten rengi olan ışık da tek ışın olarak çıkar.',
+        },
+        {
+          q: 'Gökkuşağı nasıl oluşur ve aynı ilke başka nerede iş başındadır?',
+          a: 'Yağmur sırasında ya da hemen sonrasında Güneş ışığı havadaki damlacıkların içinde kırılır ve yansır; her renk biraz farklı bir yönde çıkar ve böylece bir renk şeridi olarak görünür. Her damlacık renkleri küçük bir prizma gibi ayırır.',
+        },
+      ],
+      differs: [
+        'Gerçek camda dispersiyon yavaş yavaş ve süreklidir: kırmızıdan mora her dalga boyu biraz farklı miktarda kırılır. Oyundaki prizma ışığı yalnızca üç ışına ayırır: kırmızı, yeşil ve mavi.',
+        'Oyunda beyaz ışık yalnızca taban tarafından girdiğinde ayrılır. Gerçek bir prizma ışığı herhangi bir yüzden ayırır ve giriş açısını değiştirmek renklerin açılarını değiştirir.',
+        'Oyunda ayrılan ışınlar yalnızca sabit yönlerde (düz, sola ya da sağa), 90 derecelik adımlarla çıkar. Gerçekte herhangi bir açıyla çıkarlar.',
+        'Gerçek bir prizmada renkli şerit tek bir noktadan başlamaz ve parlaklığı renkten renge değişir. Oyun parlaklığı modellemez.',
       ],
     },
   },

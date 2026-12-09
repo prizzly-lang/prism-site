@@ -24,6 +24,7 @@
  *
  * ## 쓰지 않은 것
  * - 가격, 스토어 배지, 「계정」, 게임이 거울 속 상을 다룬다는 말, 오목·볼록 거울의 상, 실상·허상 계산, 광선 작도 공식.
+ * - 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. (교육과정은 기존 언어처럼 한국 [9과10-02]만 밝히고 각국 학년·단원은 쓰지 않았다.)
  */
 export default {
   slug: 'plane-mirror',
@@ -31,7 +32,7 @@ export default {
   chapter: null,
   date: '2026-12-09',
   updated: '2026-12-09',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   worksheet: null,
   text: {
     ko: {
@@ -1055,6 +1056,228 @@ export default {
         "Os espelhos do jogo refletem a luz pelos dois lados. Um espelho de casa é um vidro com uma camada de metal atrás, então só um lado funciona como espelho.",
         "Esta página trata apenas de espelhos planos. Não tratamos das imagens em espelhos côncavos ou convexos nem do cálculo do tamanho da imagem."
       ]
+    },
+
+    vi: {
+      title: 'Ảnh tạo bởi gương phẳng',
+      seoTitle: 'Ảnh tạo bởi gương phẳng: ảnh ở đâu và vì sao chữ bị đảo ngược | PRISM',
+      subtitle: 'Thí nghiệm tấm kính trong suốt và chữ viết · khái niệm trong môn học',
+      desc: 'Hình phản chiếu trong gương phẳng có vẻ nằm ở đâu? Dùng một tấm kính trong suốt và hai đồng xu để đo vị trí của ảnh, rồi tìm hiểu vì sao chữ trông bị đảo ngược trong gương và vì sao xe cứu thương có chữ viết ngược. Giải thích cho bạn từ 12 tuổi trở lên.',
+      definition: 'Ảnh tạo bởi gương phẳng có vẻ nằm sau gương một khoảng bằng khoảng cách từ vật đến gương ở phía trước, cùng kích thước với vật và thẳng đứng. Ảnh hình thành vì ánh sáng phản xạ từ gương đi vào mắt bạn như thể nó đến từ một điểm duy nhất phía sau gương.',
+      level: 'từ THCS trở lên (học sinh tiểu học lớp trên có thể thử)',
+      minutes: '25 phút',
+      materials: 'Một tấm kính hoặc tấm acrylic trong suốt (kính của một khung ảnh nhỏ, hoặc một tấm acrylic trong suốt, các cạnh được dán băng dính), hai đồng xu giống hệt nhau, một cây thước, một tờ giấy, một cây bút chì, một chiếc gương cầm tay, một tờ giấy có viết chữ lớn và một người lớn (người lớn cầm tấm kính).',
+      curriculum: 'Trong môn khoa học THCS của Hàn Quốc (“Ánh sáng và sóng”), học sinh học định luật phản xạ và dùng nó để giải thích vì sao gương phẳng tạo ra ảnh ([9과10-02]). Đây là tham chiếu đến chương trình của Hàn Quốc; cách chủ đề này xuất hiện trong chương trình của bạn có thể khác.',
+      body: [
+        ['h2', 'Một thí nghiệm nhỏ'],
+        ['p', 'Một tấm kính trong suốt phản chiếu các vật phía trước như một chiếc gương, và bạn cũng nhìn xuyên qua nó sang phía bên kia. Điều đó cho phép bạn đo xem ảnh có vẻ nằm ở đâu.'],
+        ['h3', '1. Đo vị trí ảnh của đồng xu'],
+        ['ol', [
+          'Dùng thước kẻ một đường thẳng ngang giữa tờ giấy và dựng tấm kính thẳng đứng trên đường đó. Người lớn giữ cho nó vững, hoặc đỡ nó bằng kẹp hay đất nặn. Hãy dùng tấm kính có các cạnh đã được dán băng dính.',
+          'Đặt đồng xu A ở phía trước tấm kính, về một bên của đường kẻ, và đo khoảng cách từ đường kẻ đến đồng xu. Ví dụ, 6 cm.',
+          'Làm cho phía đồng xu A sáng và vùng phía sau tấm kính mờ tối. Nhìn đồng xu A từ phía trước. Bạn thấy một ảnh của đồng xu trong kính, và ảnh có vẻ nằm sau tấm kính.',
+          'Đặt đồng xu B giống hệt phía sau tấm kính. Nhìn qua kính và tìm chỗ mà đồng xu B thẳng hàng với ảnh của đồng xu A. Nếu bạn di chuyển đầu một chút sang trái và phải mà hai đồng xu vẫn thẳng hàng, đó là đúng chỗ.',
+          'Đo khoảng cách từ đường kẻ đến đồng xu B. Kết quả rất gần 6 cm.',
+        ]],
+        ['note', '<strong>An toàn</strong>: Kính có thể vỡ và các cạnh có thể sắc. Người lớn cầm nó, và bạn dùng tấm kính có các cạnh được dán băng dính. Tấm acrylic an toàn hơn. Không chạm vào kính vỡ; hãy báo người lớn.'],
+        ['h3', '2. Vì sao chữ trông bị đảo ngược?'],
+        ['ol', [
+          'Viết “AMBULANCE” hoặc tên của bạn bằng chữ lớn trên một tờ giấy.',
+          'Dựng một chiếc gương lên tường hoặc bàn. Cầm tờ giấy cạnh đầu với mặt có chữ hướng về phía gương, rồi nhìn vào gương. Chữ trông bị đảo ngược.',
+          'Nhìn kỹ chữ trong gương. Kiểm tra xem nó chỉ bị đổi trái sang phải, hay bị lộn ngược cả lên xuống. Khi cầm như vậy, trên và dưới vẫn giữ nguyên.',
+        ]],
+
+        ['h2', 'Điều gì đã xảy ra?'],
+        ['p', 'Một chiếc gương gửi ánh sáng trở lại theo định luật <a href="/vi/learn/reflection/">phản xạ</a>. Ánh sáng rời một điểm trên đồng xu A theo mọi hướng, và một phần đập vào gương và bị phản xạ với góc phản xạ bằng góc tới, rồi đi vào mắt bạn. Mắt và não bạn lần ngược ánh sáng theo một đường thẳng từ hướng nó tới, nên tất cả ánh sáng phản xạ có vẻ đến từ một điểm duy nhất phía sau gương. Nếu bạn kéo dài các tia phản xạ về phía sau gương, chúng thật sự gặp nhau tại một điểm, và điểm đó là nơi <strong>ảnh</strong> xuất hiện.'],
+        ['p', 'Điểm đó nằm sau gương một khoảng bằng khoảng cách từ đồng xu A đến gương ở phía trước. Đó là lý do trong thí nghiệm 1, đồng xu B thẳng hàng với ảnh ở cùng khoảng cách tính từ đường kẻ. Ảnh cũng cùng kích thước và thẳng đứng. Không có ánh sáng nào thật sự đến từ phía sau gương, nên nếu bạn đặt một tờ giấy ở chỗ đó, sẽ không có ảnh nào hiện trên nó. Một ảnh như vậy gọi là <strong>ảnh ảo</strong>.'],
+        ['p', 'Chữ trông bị đảo ngược vì gương lật hướng đi vào và đi ra khỏi gương. Mặt hướng về phía gương hiện trong gương như một mặt hướng về phía bạn, như thể tờ giấy đã bị xoay lại, nên chữ trông bị đổi từ trái sang phải. Khi cầm như vậy, trên và dưới vẫn giữ nguyên. Ở các nước nói tiếng Anh, chữ “AMBULANCE” viết ngược ở phía trước xe cứu thương được viết sao cho người lái xe phía trước đọc đúng nó trong gương chiếu hậu.'],
+        ['h3', 'Một nhầm lẫn thường gặp'],
+        ['p', 'Mọi người thường nói gương đổi trái và phải nhưng không đổi trên và dưới. Chính xác hơn, nó đổi trước và sau, dọc theo đường vuông góc với gương. Nếu bạn giơ tay phải lên, ảnh giơ tay ở cùng phía với bạn. Nhưng ảnh trông như một người đang quay mặt về phía bạn, và ta đọc đó là tay trái của người ấy, không phải tay phải. Đó là lý do ta nói trái và phải bị đổi.'],
+
+        ['h2', 'Bạn thấy nó ở đâu?'],
+        ['ul', [
+          '<strong>Gương trong nhà tắm và cửa hàng quần áo</strong>: để thấy cả người, một chiếc gương dài bằng nửa chiều cao của bạn là đủ. Đứng gần hơn hay xa hơn không làm khác đi những gì bạn thấy.',
+          '<strong>Chữ trên xe cứu thương</strong>: viết ngược để đọc đúng trong gương chiếu hậu của xe phía trước.',
+          '<strong>Gương chiếu hậu của ô tô</strong>: ánh sáng từ các xe phía sau phản xạ khỏi gương và đi vào mắt bạn.',
+          '<strong>Kính tiềm vọng</strong>: hai chiếc gương bẻ ánh sáng hai lần để bạn nhìn qua một vật cản.',
+        ]],
+
+        ['h2', 'Trong trò chơi'],
+        ['p', 'PRISM, một trò chơi giải đố ánh sáng của A Driven, có gương ở chương 1, “Reflect” (phản xạ). Mỗi chiếc gương nằm chéo trong một ô, và chạm vào nó sẽ đổi giữa hình “/” và hình “\\”. Các tia chỉ đi lên, xuống, trái hoặc phải, nên chúng luôn gặp gương ở góc 45 độ và rẽ một góc vuông. Trò chơi chỉ vẽ đường đi của ánh sáng. Nó không bao giờ cho thấy ảnh trong gương hay bất cứ thứ gì có vẻ nằm phía sau gương.'],
+        ['p', 'Cách gương làm các tia rẽ trong trò chơi nằm ở trang <a href="/vi/learn/reflection/">Sự phản xạ ánh sáng</a>, vì sao ảnh hình thành nằm ở mục “Điều gì đã xảy ra?” trên trang này, và bạn có thể tự xoay gương trong <a href="/vi/daily/">câu đố mỗi ngày</a>.'],
+      ],
+      check: [
+        {
+          q: 'Một vật cách gương phẳng 6 cm ở phía trước. Ảnh của nó có vẻ nằm ở đâu?',
+          a: 'Khoảng 6 cm sau gương. Ảnh nằm sau gương một khoảng bằng khoảng cách từ vật đến gương ở phía trước, và có cùng kích thước.',
+        },
+        {
+          q: 'Vì sao ảnh tạo bởi gương phẳng được gọi là ảnh ảo?',
+          a: 'Không có ánh sáng nào thật sự đến từ điểm phía sau gương nơi ảnh có vẻ nằm. Đó chỉ là điểm các tia phản xạ gặp nhau khi kéo dài ngược lại. Vì vậy đặt giấy hay màn chắn ở đó không hiện ảnh nào.',
+        },
+        {
+          q: 'Vì sao chữ ở phía trước xe cứu thương được viết ngược?',
+          a: 'Gương lật trước và sau, nên trong gương chiếu hậu của xe phía trước, chữ được đọc đúng chiều.',
+        },
+        {
+          q: 'Gương phải dài bao nhiêu để thấy cả người bạn?',
+          a: 'Nửa chiều cao của bạn là đủ, miễn là mép trên của nó ở ngang hoặc cao hơn điểm giữa từ mắt đến đỉnh đầu, và mép dưới ở ngang hoặc thấp hơn điểm giữa từ mắt đến bàn chân.',
+        },
+      ],
+      differs: [
+        'Trò chơi không bao giờ cho thấy ảnh trong gương. Nó chỉ vẽ đường đi của ánh sáng, không vẽ thứ có vẻ nằm phía sau gương.',
+        'Gương trong trò chơi nằm chéo trong một ô và các tia chỉ đi theo bốn hướng, nên chúng luôn rẽ đúng 90 độ. Một gương phẳng phản xạ ánh sáng từ mọi góc với góc phản xạ bằng góc tới.',
+        'Gương trong trò chơi phản xạ ánh sáng từ cả hai mặt. Một chiếc gương trong nhà là kính có lớp phủ kim loại ở mặt sau, nên chỉ một mặt hoạt động như gương.',
+        'Trang này chỉ nói về gương phẳng. Nó không nói về ảnh trong gương cầu lõm hay lồi, hay cách tính kích thước ảnh.',
+      ],
+    },
+
+    it: {
+      title: 'Le immagini negli specchi piani',
+      seoTitle: 'Immagini negli specchi piani: dov’è il riflesso e perché la scrittura risulta invertita | PRISM',
+      subtitle: 'Esperimento con una lastra di vetro trasparente e della scrittura · concetto scolastico',
+      desc: 'Dove sembra trovarsi il tuo riflesso in uno specchio piano? Usa una lastra di vetro trasparente e due monete per misurare dove si trova l’immagine, e scopri perché la scrittura sembra invertita nello specchio e perché le ambulanze hanno la scritta al contrario. Spiegato per chi ha almeno 12 anni.',
+      definition: 'L’immagine in uno specchio piano appare dietro lo specchio a una distanza pari a quella a cui l’oggetto si trova davanti, ha le stesse dimensioni dell’oggetto ed è dritta. Si forma perché la luce riflessa dallo specchio entra nel tuo occhio come se provenisse da un unico punto dietro lo specchio.',
+      level: 'scuola secondaria di primo grado e oltre (la primaria, classi alte, può provare)',
+      minutes: '25 minuti',
+      materials: 'Una lastra di vetro o di acrilico trasparente (il vetro di una piccola cornice, oppure un foglio di acrilico trasparente, con i bordi coperti di nastro), due monete uguali, un righello, un foglio di carta, una matita, uno specchietto a mano, un foglio con una scritta grande e un adulto (l’adulto maneggia il vetro).',
+      curriculum: 'Nella scuola secondaria di primo grado coreana, in scienze (“Luce e onde”), si insegna la legge della riflessione e la si usa per spiegare perché uno specchio piano forma un’immagine ([9과10-02]). È un riferimento al curricolo coreano; il modo in cui l’argomento compare nel tuo curricolo può essere diverso.',
+      body: [
+        ['h2', 'Un piccolo esperimento'],
+        ['p', 'Una lastra di vetro trasparente riflette le cose che ha davanti come uno specchio, e puoi anche vedere attraverso di essa dall’altra parte. Questo ti permette di misurare dove sembra trovarsi l’immagine.'],
+        ['h3', '1. Misura dove si trova l’immagine della moneta'],
+        ['ol', [
+          'Traccia con il righello una linea retta in mezzo al foglio e metti la lastra in piedi sulla linea. Un adulto la tiene ferma, oppure la sostiene con delle mollette o della plastilina. Usa una lastra con i bordi coperti di nastro.',
+          'Metti la moneta A davanti alla lastra, da un lato della linea, e misura la distanza dalla linea alla moneta. Per esempio, 6 cm.',
+          'Illumina bene il lato della moneta A e lascia in penombra la zona dietro la lastra. Guarda la moneta A da davanti. Vedi un’immagine della moneta nel vetro, e sembra trovarsi dietro il vetro.',
+          'Metti la moneta B, uguale, dietro la lastra. Guarda attraverso il vetro e trova il punto in cui la moneta B si allinea con l’immagine della moneta A. Se muovi un po’ la testa a sinistra e a destra e le due monete restano allineate, quello è il punto giusto.',
+          'Misura la distanza dalla linea alla moneta B. Viene molto vicina a 6 cm.',
+        ]],
+        ['note', '<strong>Sicurezza</strong>: il vetro può rompersi e i suoi bordi possono essere affilati. Lo maneggia un adulto, e tu usi una lastra con i bordi coperti di nastro. Un foglio di acrilico è più sicuro. Non toccare il vetro rotto; avvisa un adulto.'],
+        ['h3', '2. Perché la scrittura sembra invertita?'],
+        ['ol', [
+          'Scrivi “AMBULANCE” o il tuo nome a lettere grandi su un foglio di carta.',
+          'Appoggia uno specchio a una parete o su un tavolo. Tieni il foglio accanto alla testa con la scritta rivolta verso lo specchio e guarda nello specchio. La scritta sembra invertita.',
+          'Guarda bene la scritta nello specchio. Controlla se è scambiata solo da sinistra a destra, o anche capovolta. Tenuto così, l’alto e il basso restano uguali.',
+        ]],
+
+        ['h2', 'Che cosa è successo?'],
+        ['p', 'Uno specchio rimanda indietro la luce secondo la legge della <a href="/it/learn/reflection/">riflessione</a>. La luce parte da un punto della moneta A in tutte le direzioni, e una parte colpisce lo specchio e viene riflessa con l’angolo di riflessione uguale all’angolo di incidenza, poi entra nel tuo occhio. I tuoi occhi e il tuo cervello ripercorrono la luce all’indietro lungo una retta a partire dalla direzione da cui arriva, quindi tutta la luce riflessa sembra provenire da un unico punto dietro lo specchio. Se prolunghi i raggi riflessi all’indietro dietro lo specchio, si incontrano davvero in un punto, e quel punto è dove compare l’<strong>immagine</strong>.'],
+        ['p', 'Quel punto si trova dietro lo specchio alla stessa distanza a cui la moneta A si trova davanti. Per questo, nell’esperimento 1, la moneta B si allineava con l’immagine alla stessa distanza dalla linea. L’immagine ha anche le stesse dimensioni ed è dritta. Dalla parte posteriore dello specchio non arriva in realtà nessuna luce, quindi se tenessi un foglio di carta in quel punto, non vi si formerebbe nessuna immagine. Un’immagine di questo tipo si chiama <strong>immagine virtuale</strong>.'],
+        ['p', 'La scrittura sembra invertita perché uno specchio inverte la direzione che entra ed esce dallo specchio. Il lato rivolto verso lo specchio appare nello specchio come un lato rivolto verso di te, come se il foglio fosse stato girato, quindi la scrittura sembra invertita da sinistra a destra. Tenuto così, l’alto e il basso restano uguali. Nei paesi anglofoni, la scritta “AMBULANCE” al contrario sul davanti di un’ambulanza è scritta in modo che chi guida davanti la legga correttamente nello specchietto retrovisore.'],
+        ['h3', 'Una confusione comune'],
+        ['p', 'Si dice spesso che uno specchio scambia destra e sinistra ma non l’alto e il basso. Più precisamente, scambia davanti e dietro, lungo la linea perpendicolare allo specchio. Se alzi la mano destra, l’immagine alza la mano dallo stesso lato della tua. Ma l’immagine sembra una persona rivolta verso di te, e la leggiamo come la sua mano sinistra, non la destra. Per questo diciamo che destra e sinistra sono scambiate.'],
+
+        ['h2', 'Dove lo vedi'],
+        ['ul', [
+          '<strong>Specchi del bagno e dei negozi di abbigliamento</strong>: per vederti tutto intero basta uno specchio alto la metà di te. Stare più vicino o più lontano non cambia ciò che vedi.',
+          '<strong>Le scritte sulle ambulanze</strong>: scritte al contrario per essere lette correttamente nello specchietto retrovisore dell’auto che sta davanti.',
+          '<strong>Specchietti retrovisori delle auto</strong>: la luce delle auto che stanno dietro si riflette sullo specchio ed entra nei tuoi occhi.',
+          '<strong>Periscopi</strong>: due specchi piegano la luce due volte così puoi vedere oltre un ostacolo.',
+        ]],
+
+        ['h2', 'Nel gioco'],
+        ['p', 'PRISM, un gioco di puzzle di luce di A Driven, ha gli specchi nel capitolo 1, “Reflect” (riflettere). Ogni specchio sta in diagonale in una casella, e toccarlo alterna una forma “/” e una forma “\\”. I raggi viaggiano solo in alto, in basso, a sinistra o a destra, quindi incontrano sempre uno specchio a 45 gradi e girano di un angolo retto. Il gioco disegna solo il percorso della luce. Non mostra mai un’immagine in uno specchio o qualcosa che sembri trovarsi dietro.'],
+        ['p', 'Come gli specchi girano i raggi nel gioco è nella pagina sulla <a href="/it/learn/reflection/">riflessione della luce</a>, perché si forma un’immagine è sotto “Che cosa è successo?” in questa pagina, e puoi girare tu stesso gli specchi nell’<a href="/it/daily/">enigma del giorno</a>.'],
+      ],
+      check: [
+        {
+          q: 'Un oggetto si trova a 6 cm davanti a uno specchio piano. Dove sembra trovarsi la sua immagine?',
+          a: 'A circa 6 cm dietro lo specchio. L’immagine si trova dietro lo specchio alla stessa distanza a cui l’oggetto si trova davanti, e ha le stesse dimensioni.',
+        },
+        {
+          q: 'Perché l’immagine in uno specchio piano si chiama immagine virtuale?',
+          a: 'Dal punto dietro lo specchio in cui sembra trovarsi l’immagine non arriva in realtà nessuna luce. È solo il punto in cui i raggi riflessi si incontrano se prolungati all’indietro. Quindi tenere lì un foglio o uno schermo non mostra nessuna immagine.',
+        },
+        {
+          q: 'Perché la parola sul davanti di un’ambulanza è scritta al contrario?',
+          a: 'Uno specchio inverte davanti e dietro, quindi nello specchietto retrovisore dell’auto che sta davanti la scritta si legge nel verso giusto.',
+        },
+        {
+          q: 'Quanto deve essere lungo uno specchio per mostrarti tutto intero?',
+          a: 'Basta la metà della tua altezza, purché il suo bordo superiore sia alla pari o sopra il punto medio tra i tuoi occhi e la sommità della testa, e il suo bordo inferiore alla pari o sotto il punto medio tra i tuoi occhi e i piedi.',
+        },
+      ],
+      differs: [
+        'Il gioco non mostra mai un’immagine in uno specchio. Disegna solo il percorso della luce, non ciò che sembra trovarsi dietro lo specchio.',
+        'Gli specchi del gioco stanno in diagonale in una casella e i raggi viaggiano solo in quattro direzioni, quindi girano sempre esattamente di 90 gradi. Uno specchio piano riflette la luce da qualsiasi angolo con l’angolo di riflessione uguale all’angolo di incidenza.',
+        'Gli specchi del gioco riflettono la luce da entrambi i lati. Uno specchio di casa è un vetro con un rivestimento metallico sul retro, quindi funziona da specchio solo un lato.',
+        'Questa pagina tratta solo gli specchi piani. Non tratta le immagini negli specchi concavi o convessi, né il calcolo delle dimensioni dell’immagine.',
+      ],
+    },
+
+    tr: {
+      title: 'Düz aynada görüntü',
+      seoTitle: 'Düz ayna görüntüsü: yansıma nerede ve yazı neden ters görünür | PRISM',
+      subtitle: 'Şeffaf bir cam levha ve yazı deneyi · ders konusu',
+      desc: 'Düz bir aynada yansımanın nerede olduğu sanılır? Görüntünün yerini ölçmek için şeffaf bir cam levha ve iki bozuk para kullan; yazının aynada neden ters göründüğünü ve ambulansların neden ters yazı taşıdığını öğren. 12 yaş ve üzeri için anlatılmıştır.',
+      definition: 'Düz aynadaki görüntü, nesnenin aynanın önünde olduğu kadar uzaklıkta aynanın arkasındaymış gibi görünür; nesneyle aynı boydadır ve dik durur. Aynadan yansıyan ışık gözüne, aynanın arkasındaki tek bir noktadan gelmiş gibi girdiği için oluşur.',
+      level: 'ortaokul ve üzeri (ilkokul üst sınıflar da deneyebilir)',
+      minutes: '25 dakika',
+      materials: 'Şeffaf bir cam ya da akrilik levha (küçük bir çerçevenin camı ya da şeffaf bir akrilik levha; kenarları bantla sarılı), iki özdeş bozuk para, bir cetvel, bir tabaka kâğıt, bir kurşun kalem, bir el aynası, büyük harflerle yazılmış bir kâğıt ve bir yetişkin (camı yetişkin tutar).',
+      curriculum: 'Güney Kore ortaokul fen dersinde (“Işık ve dalgalar”) yansıma yasası öğretilir ve düz aynanın neden görüntü oluşturduğunu açıklamak için kullanılır ([9과10-02]). Bu, Kore müfredatına bir göndermedir; konunun senin müfredatında nasıl yer aldığı farklı olabilir.',
+      body: [
+        ['h2', 'Küçük bir deney'],
+        ['p', 'Şeffaf bir cam levha, önündeki şeyleri ayna gibi yansıtır ve içinden öbür tarafı da görebilirsin. Bu, görüntünün nerede olduğunu ölçmene izin verir.'],
+        ['h3', '1. Madeni paranın görüntüsünün yerini ölç'],
+        ['ol', [
+          'Cetvelle kâğıdın ortasından düz bir çizgi çiz ve levhayı çizgi üzerine dik olarak dikey koy. Bir yetişkin onu sabit tutsun ya da kıskaç ya da oyun hamuruyla desteklesin. Kenarları bantla sarılı bir levha kullan.',
+          'A parasını levhanın önüne, çizginin bir yanına koy ve çizgiden paraya olan uzaklığı ölç. Örneğin 6 cm.',
+          'A parasının olduğu tarafı aydınlık, levhanın arkasını loş yap. A parasına önden bak. Camda paranın bir görüntüsünü görürsün ve görüntü camın arkasındaymış gibi görünür.',
+          'Özdeş B parasını levhanın arkasına koy. Camdan bakıp B parasının A parasının görüntüsüyle aynı hizaya geldiği yeri bul. Başını biraz sola ve sağa oynattığında iki para aynı hizada kalıyorsa doğru yerdir.',
+          'Çizgiden B parasına olan uzaklığı ölç. 6 cm’ye çok yakın çıkar.',
+        ]],
+        ['note', '<strong>Güvenlik</strong>: Cam kırılabilir ve kenarları keskin olabilir. Onu bir yetişkin tutsun ve sen kenarları bantla sarılı bir levha kullan. Akrilik levha daha güvenlidir. Kırık cama dokunma; bir yetişkine haber ver.'],
+        ['h3', '2. Yazı neden ters görünür?'],
+        ['ol', [
+          'Bir kâğıda büyük harflerle “AMBULANCE” ya da adını yaz.',
+          'Bir aynayı duvara ya da masaya dayayarak dik tut. Kâğıdı yazı aynaya bakacak şekilde başının yanında tut ve aynaya bak. Yazı ters görünür.',
+          'Aynadaki yazıya dikkatle bak. Yalnızca soldan sağa mı değiştiğini, yoksa baş aşağı da mı olduğunu kontrol et. Bu şekilde tutunca yukarı ve aşağı aynı kalır.',
+        ]],
+
+        ['h2', 'Ne oldu?'],
+        ['p', 'Ayna ışığı <a href="/tr/learn/reflection/">yansıma</a> yasasına göre geri gönderir. Işık A parasının bir noktasından her yöne çıkar; bir kısmı aynaya çarpar ve yansıma açısı gelme açısına eşit olacak şekilde yansır, sonra gözüne girer. Gözlerin ve beynin ışığı geldiği yönden düz bir çizgi boyunca geriye doğru izler; bu yüzden yansıyan ışığın hepsi aynanın arkasındaki tek bir noktadan geliyormuş gibi görünür. Yansıyan ışınları aynanın arkasına doğru uzatırsan gerçekten bir noktada kesişirler ve o nokta <strong>görüntünün</strong> göründüğü yerdir.'],
+        ['p', 'O nokta, A parasının aynanın önünde olduğu kadar uzaklıkta aynanın arkasındadır. Bu yüzden 1. deneyde B parası, çizgiden aynı uzaklıkta görüntüyle aynı hizaya geldi. Görüntü ayrıca aynı boydadır ve diktir. Aynanın arkasından gerçekte hiç ışık gelmez; bu yüzden o noktaya bir kâğıt tutsan üzerinde görüntü oluşmaz. Böyle bir görüntüye <strong>sanal görüntü</strong> denir.'],
+        ['p', 'Yazı ters görünür, çünkü ayna, aynanın içine ve dışına doğru olan yönü ters çevirir. Aynaya bakan yüz aynada sana bakan bir yüz olarak görünür; sanki kâğıt döndürülmüş gibi. Bu yüzden yazı soldan sağa ters görünür. Bu şekilde tutunca yukarı ve aşağı aynı kalır. İngilizce konuşulan ülkelerde bir ambulansın önündeki ters “AMBULANCE” yazısı, öndeki sürücünün onu dikiz aynasında doğru okuyabilmesi için böyle yazılır.'],
+        ['h3', 'Sık yapılan bir karıştırma'],
+        ['p', 'İnsanlar sık sık aynanın sağı ve solu değiştirdiğini ama yukarıyı ve aşağıyı değiştirmediğini söyler. Daha doğrusu ayna, aynaya dik doğru boyunca ön ile arkayı değiştirir. Sağ elini kaldırırsan görüntü seninle aynı taraftaki elini kaldırır. Ama görüntü sana dönük bir kişi gibi görünür ve biz onu o kişinin sağ eli değil sol eli olarak okuruz. Sağın ve solun değiştiğini söylememizin nedeni budur.'],
+
+        ['h2', 'Nerede görürsün?'],
+        ['ul', [
+          '<strong>Banyo ve giysi mağazası aynaları</strong>: bütün vücudunu görmek için boyunun yarısı kadar bir ayna yeter. Daha yakın ya da daha uzak durmak görebildiklerini değiştirmez.',
+          '<strong>Ambulanslardaki yazılar</strong>: öndeki aracın dikiz aynasında doğru okunsun diye ters yazılır.',
+          '<strong>Arabaların dikiz aynaları</strong>: arkadaki arabalardan gelen ışık aynadan yansır ve gözlerine girer.',
+          '<strong>Periskoplar</strong>: iki ayna ışığı iki kez kırarak bir engelin üstünden görmeni sağlar.',
+        ]],
+
+        ['h2', 'Oyunda'],
+        ['p', 'A Driven’ın ışık bulmacası oyunu PRISM’de aynalar 1. bölüm “Reflect” (yansıt) bölümündedir. Her ayna bir karenin içinde çapraz durur ve dokunmak “/” şekli ile “\\” şekli arasında geçiş yapar. Işınlar yalnızca yukarı, aşağı, sola ya da sağa gider; bu yüzden aynaya her zaman 45 derecelik açıyla çarparlar ve dik açıyla dönerler. Oyun yalnızca ışığın yolunu çizer. Aynadaki bir görüntüyü ya da arkada gibi görünen herhangi bir şeyi asla göstermez.'],
+        ['p', 'Oyunda aynaların ışınları nasıl çevirdiği <a href="/tr/learn/reflection/">Işığın yansıması</a> sayfasındadır, görüntünün neden oluştuğu bu sayfada “Ne oldu?” altındadır ve aynaları <a href="/tr/daily/">günün bulmacası</a>nda kendin çevirebilirsin.'],
+      ],
+      check: [
+        {
+          q: 'Bir nesne düz aynanın 6 cm önünde. Görüntüsü nerede gibi görünür?',
+          a: 'Aynanın yaklaşık 6 cm arkasında. Görüntü, nesnenin aynanın önünde olduğu kadar uzaklıkta aynanın arkasındadır ve aynı boydadır.',
+        },
+        {
+          q: 'Düz aynadaki görüntüye neden sanal görüntü denir?',
+          a: 'Görüntünün olduğu sanılan, aynanın arkasındaki noktadan gerçekte hiç ışık gelmez. O, yansıyan ışınların geriye doğru uzatıldığında kesiştiği noktadır. Bu yüzden oraya kâğıt ya da perde tutmak hiçbir görüntü göstermez.',
+        },
+        {
+          q: 'Bir ambulansın önündeki sözcük neden ters yazılır?',
+          a: 'Ayna ön ile arkayı ters çevirir; bu yüzden öndeki aracın dikiz aynasında yazı doğru yönde okunur.',
+        },
+        {
+          q: 'Bütün vücudunu göstermesi için bir aynanın ne kadar uzun olması gerekir?',
+          a: 'Boyunun yarısı yeter; yeter ki üst kenarı gözlerin ile başının tepesi arasındaki orta noktanın hizasında ya da üstünde, alt kenarı da gözlerin ile ayaklarının arasındaki orta noktanın hizasında ya da altında olsun.',
+        },
+      ],
+      differs: [
+        'Oyun aynadaki bir görüntüyü asla göstermez. Yalnızca ışığın yolunu çizer; aynanın arkasında gibi görünen şeyi çizmez.',
+        'Oyundaki aynalar bir karenin içinde çapraz durur ve ışınlar yalnızca dört yönde gider; bu yüzden her zaman tam 90 derece dönerler. Düz bir ayna ışığı her açıdan, yansıma açısı gelme açısına eşit olacak şekilde yansıtır.',
+        'Oyundaki aynalar ışığı iki yüzden de yansıtır. Evdeki bir ayna, arkasında metal kaplama olan camdır; bu yüzden yalnızca bir yüzü ayna olarak çalışır.',
+        'Bu sayfa yalnızca düz aynaları ele alır. İçbükey ya da dışbükey aynalardaki görüntüleri ya da görüntü boyunun hesaplanmasını ele almaz.',
+      ],
     },
   },
 };

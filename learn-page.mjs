@@ -6,6 +6,7 @@
  * 학습 페이지에는 스토어 버튼을 직접 두지 않고 「해 보기」(체험판)로 보낸다.
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 대상 학년은 각 나라 학제로 옮겼다
  * (인도네시아 SD 5~6학년·SMP, 독일 Sekundarstufe I, 브라질 Ensino Fundamental 5~9학년).
+ * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 대상 학년 문구는 베트남 초등 5학년·THCS, 이탈리아 primaria 고학년·secondaria di primo grado, 터키 ilkokul 상급·ortaokul로 옮겼다.
  */
 
 import { ORIGIN, ORG, updatedLine, APP_ID, UI, CONCEPTS, CONCEPT_LANGS, esc, homeOf, learnPath, prefix } from './site.mjs';
@@ -177,6 +178,54 @@ const T = {
     nextH: 'Continue',
     worksheet: 'Atividade para imprimir',
     play: 'Jogue o capítulo 1 de PRISM no navegador',
+  },
+  vi: {
+    indexTitle: 'Tìm hiểu về ánh sáng',
+    indexDesc: 'Tìm hiểu các tính chất của ánh sáng, từ phản xạ đến phân cực, qua những thí nghiệm nhỏ và trò chơi giải đố ánh sáng PRISM. Các trang quang học dành cho học sinh lớp 5 tiểu học, học sinh THCS và giáo viên.',
+    indexLead: 'Chúng tôi giải thích từng tính chất của ánh sáng, mỗi tính chất kèm một thí nghiệm nhỏ mà bạn có thể thử ở nhà hoặc trên lớp. Bảy khái niệm đầu tiên theo thứ tự bảy chương của trò chơi PRISM, còn các khái niệm sau là kiến thức khoa học ở trường không có chương tương ứng trong trò chơi.',
+    soon: 'Sắp ra mắt',
+    guide: 'Xem cả bảy khái niệm cùng lúc: hướng dẫn cho giáo viên',
+    level: 'Dành cho',
+    minutes: 'Thời gian',
+    materials: 'Dụng cụ',
+    curriculum: 'Chương trình học',
+    checkH: 'Kiểm tra xem bạn đã hiểu chưa',
+    differsH: 'Chỗ trò chơi khác với ánh sáng thật',
+    nextH: 'Tiếp tục',
+    worksheet: 'Phiếu bài tập để in',
+    play: 'Chơi chương 1 của PRISM trên trình duyệt',
+  },
+  it: {
+    indexTitle: 'Capire la luce',
+    indexDesc: 'Scopri le proprietà della luce, dalla riflessione alla polarizzazione, con piccoli esperimenti e il gioco di puzzle di luce PRISM. Pagine di ottica per la scuola primaria (classi alte), la scuola secondaria di primo grado e gli insegnanti.',
+    indexLead: 'Spieghiamo le proprietà della luce una alla volta, ognuna con un piccolo esperimento che puoi fare a casa o in classe. I primi sette seguono i sette capitoli del gioco PRISM, mentre gli altri sono concetti di scienze della scuola che nel gioco non hanno un capitolo.',
+    soon: 'In arrivo',
+    guide: 'Tutti e sette i concetti in un colpo d’occhio: la guida per insegnanti',
+    level: 'Per',
+    minutes: 'Durata',
+    materials: 'Materiali',
+    curriculum: 'Programma',
+    checkH: 'Verifica quello che hai capito',
+    differsH: 'Dove il gioco è diverso dalla luce vera',
+    nextH: 'Continua',
+    worksheet: 'Scheda da stampare',
+    play: 'Gioca il capitolo 1 di PRISM nel browser',
+  },
+  tr: {
+    indexTitle: 'Işığı öğren',
+    indexDesc: 'Işığın özelliklerini yansımadan kutuplanmaya kadar küçük deneylerle ve ışık bulmacası oyunu PRISM ile öğren. İlkokul üst sınıfları, ortaokul öğrencileri ve öğretmenler için optik sayfaları.',
+    indexLead: 'Işığın özelliklerini tek tek anlatıyoruz; her birinde evde ya da sınıfta deneyebileceğin küçük bir deney var. İlk yedisi PRISM oyununun yedi bölümünü izler, sonrakiler ise oyunda bölümü olmayan okul fen konularıdır.',
+    soon: 'Yakında',
+    guide: 'Yedi kavramı bir arada gör: öğretmenler için kılavuz',
+    level: 'Kimler için',
+    minutes: 'Süre',
+    materials: 'Malzemeler',
+    curriculum: 'Öğretim programı',
+    checkH: 'Ne kadar anladığını kontrol et',
+    differsH: 'Oyunun gerçek ışıktan ayrıldığı yer',
+    nextH: 'Devam et',
+    worksheet: 'Yazdırılabilir çalışma kâğıdı',
+    play: 'PRISM’in 1. bölümünü tarayıcıda oyna',
   },
 };
 

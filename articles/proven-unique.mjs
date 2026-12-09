@@ -18,6 +18,7 @@
  * 숫자가 바뀌면 `prism` 저장소의 `tools/level-stats.ts`를 다시 돌려 고친다.
  * 2026-12-03: 스페인어·프랑스어를 더했다(요청에 따라). 한국어판 구조를 따랐고, 챕터 이름은 게임 화면의 영어 이름(Reflect 등)에 뜻을 괄호로 붙였다. 그림은 없다.
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. es·fr처럼 챕터 이름은 영어 이름에 뜻을 괄호로 붙였고, 「Perfect」도 영어 그대로 두었다. 소수점은 세 언어 모두 쉼표(2,6), 20만은 200.000으로 적었다.
+ * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 챕터 이름은 영어 이름에 뜻을 괄호로 붙였고 「Perfect」는 영어 그대로, 소수점 쉼표(2,6)·200.000. 따옴표 vi·tr “ ” it« ». 코드 블록 주석도 번역했다.
  */
 
 /** 글이 사는 경로. 언어별 규칙은 랜딩 페이지와 같다(한국어는 루트). */
@@ -1216,13 +1217,405 @@ for (let state = 0; state < total; state++) {
       ],
     ],
   },
+  vi: {
+    title: 'Tôi không làm các màn chơi bằng tay',
+    desc: 'Các màn chơi của PRISM được tạo ngược từ đáp án. Một bàn chơi chỉ được phát hành sau khi tìm kiếm vét cạn chứng minh nó có đúng một đáp án, và số lần chạm tối thiểu hiển thị là mức tối thiểu thật sự, tính bằng tìm kiếm theo chiều rộng.',
+    lead: 'Phần tốn kém nhất khi làm một trò chơi giải đố không phải là dựng bàn chơi, mà là <strong>xác minh rằng bàn chơi đó thật sự giải được</strong>. Với 240 bàn chơi, một người không thể làm nổi việc đó. Vì vậy tôi đảo ngược thứ tự.',
+    dateLabel: 'Ngày 22 tháng 9 năm 2026',
+    update: 'Bổ sung (ngày 12 tháng 11 năm 2026): phiên bản 1.5 có thêm chương thứ bảy, “Polarize” (phân cực), với thêm 60 bàn chơi, nên giờ có 300 bàn. Các bàn mới đi qua cùng một bộ tạo màn và cùng những bước kiểm tra. Phần dưới đây là bản ghi lại cách 240 bàn đầu tiên được làm ra.',
+    body: [
+      ['h2', 'Vấn đề: thứ làm bằng tay thì không kiểm chứng được'],
+      [
+        'p',
+        'PRISM chỉ có một luật. Chạm vào một mảnh, mảnh đó xoay 90 độ và ánh sáng tìm ngay đường đi mới. Nếu mọi tinh thể cùng lúc nhận đúng màu mà chúng yêu cầu thì bàn chơi được giải.',
+      ],
+      [
+        'p',
+        'Luật đơn giản không có nghĩa là dựng bàn chơi dễ. Để kiểm tra một cách sắp xếp các mảnh “có đáp án hay không”, rốt cuộc người ta phải tự giải nó, và nếu không giải được thì không có cách nào biết bàn chơi đó là <em>khó</em> hay <em>bất khả thi</em>. Không thể làm 240 bàn chơi theo cách này.',
+      ],
+
+      ['h2', 'Đảo ngược: bắt đầu từ đáp án'],
+      [
+        'p',
+        'Tôi dùng cách tiếp cận chuẩn của các bộ tạo câu đố xoay mảnh. Thay vì dựng một bàn chơi rồi tìm đáp án của nó, <strong>trước hết ta dựng đáp án, rồi sau đó xáo trộn nó.</strong>',
+      ],
+      [
+        'ol',
+        [
+          'Đặt các nguồn sáng và các mảnh, rồi cho ánh sáng chạy.',
+          'Đặt một tinh thể màu đó <strong>ở nơi ánh sáng thật sự tới</strong>. Lúc này, trạng thái đã giải được hoàn tất theo đúng cách dựng.',
+          'Xáo trộn bằng cách xoay các mảnh ngược lại đúng bằng số lần chạm mong muốn.',
+        ],
+      ],
+      [
+        'p',
+        'Như vậy, <strong>không thể có màn nào vô nghiệm</strong>, vì ta xuất phát từ đáp án. Hoàn tác các lần xoay khi xáo trộn chính là đáp án.',
+      ],
+
+      ['h2', '“Có đáp án” là chưa đủ'],
+      [
+        'p',
+        'Nếu dừng ở đó, sẽ có rất nhiều câu đố dở lọt vào, vì giữa chừng sẽ xuất hiện những bàn chơi có đáp án nhưng <strong>có hơn một</strong>. Với hai đáp án, logic không cho phép loại trừ các lựa chọn, và rốt cuộc bạn đúng chỉ nhờ xoay các mảnh ngẫu nhiên.',
+      ],
+      [
+        'p',
+        'Vì vậy mỗi ứng viên đều phải qua một bước kiểm tra vét cạn. Thử <strong>mọi tổ hợp</strong> của các mảnh có thể xoay và đếm xem có bao nhiêu trạng thái đã giải được. Nếu không đúng bằng 1, ứng viên đó bị loại.',
+      ],
+      [
+        'pre',
+        `let total = 1;
+for (let i = 0; i < n; i++) {
+  total *= radix[i];          // nhân số trạng thái xoay của từng mảnh
+  if (total > maxStates) return null;
+}
+for (let state = 0; state < total; state++) {
+  // giải state thành giá trị xoay của từng mảnh rồi
+  if (tracer.isSolved(scratch)) count++;
+}`,
+      ],
+      [
+        'p',
+        'Nếu không gian trạng thái vượt quá 200.000, việc đếm bị bỏ dở và <strong>ứng viên đó cũng bị loại.</strong> Không có gì được qua với câu “chắc là duy nhất”. Một bàn chơi không chứng minh được thì không được phát hành.',
+      ],
+      [
+        'p',
+        'Bước kiểm tra này có một tác dụng phụ mà tôi không ngờ tới: <strong>nó tự động loại bỏ những mảnh không làm gì cả.</strong> Một mảnh mà ánh sáng không chạm tới thì xoay thế nào cũng cho cùng một kết quả. Khi đó các trạng thái đã giải được nhân lên theo số cách xoay của nó, có từ 2 đáp án trở lên và bàn chơi bị loại. Mọi mảnh xoay được hiện trên màn hình đều được dùng, không có ngoại lệ.',
+      ],
+
+      ['h2', 'Số lần chạm tối thiểu không phải là một ước lượng'],
+      [
+        'p',
+        'Mỗi màn hiển thị một số lần chạm tối thiểu. Nếu bạn giải trong số lần đó, bạn nhận “Perfect” (hoàn hảo). Giá trị này không phải một mục tiêu đại khái, mà là <strong>mức tối thiểu thật sự</strong>.',
+      ],
+      [
+        'p',
+        'Ở đây, việc đáp án là duy nhất lại phát huy tác dụng. Nếu chỉ có một đáp án, tổng của “mỗi mảnh cần xoay thêm bao nhiêu lần để đến đáp án” chính là số lần chạm tối thiểu. Vì vậy bộ tạo màn không cần <em>ước lượng</em> con số này: nó có thể <strong>định ra</strong> nó. Chỉ cần chọn một mục tiêu rồi xoay ngược đúng chừng đó lần.',
+      ],
+      [
+        'p',
+        'Sau đó <strong>kiểm tra độc lập</strong> xem giá trị đã định có đúng không. Bàn chơi đã xáo trộn được giải lại từ đầu bằng tìm kiếm theo chiều rộng, và nếu độ dài ngắn nhất tìm được khác giá trị đã định, ứng viên đó bị loại. Nếu bộ tạo màn có lỗi, lỗi sẽ lộ ra ở đây.',
+      ],
+
+      ['h2', 'Phần lớn bị loại'],
+      [
+        'p',
+        'Qua được kiểm chứng cũng vô ích nếu bàn chơi không thú vị. Vì vậy còn có thêm các bộ lọc chất lượng. Bị loại là những bàn quá dễ, những bàn vừa bắt đầu đã giải xong, những bàn có ít tinh thể, những bàn mà ánh sáng không đổi hướng lấy một lần, và những bàn mà hiện tượng chương đó muốn dạy (tán sắc, trộn màu) rốt cuộc không xảy ra.',
+      ],
+      [
+        'p',
+        'Tỉ lệ đạt rất thấp. Ở các chương cuối có nhiều mảnh hơn, các ô trống để ánh sáng đi qua trở nên hiếm, và việc đặt các tinh thể tốn phần lớn số lần thử. <strong>Để lấp đầy 45 bàn chơi của chương 6 cần cỡ một triệu lần thử.</strong> Đó là một đoạn mã chạy một lần khi chuẩn bị mỗi phiên bản, nên kết quả quan trọng hơn thời gian.',
+      ],
+      [
+        'p',
+        'Bộ tạo màn đếm và hiển thị số ứng viên bị mỗi bộ lọc loại, vì đó là cơ sở duy nhất để chỉnh cấu hình của từng chương.',
+      ],
+
+      ['h2', 'Phép chứng minh được làm lại trên bản đã phát hành'],
+      [
+        'p',
+        'Việc bộ tạo màn chạy đúng và việc <strong>tệp đã phát hành đúng</strong> là hai sự thật khác nhau. Vì vậy các bước kiểm tra giống hệt được lặp lại trên dữ liệu màn chơi cuối cùng. Mỗi lần commit, ba điều được kiểm tra trên 240 bàn chơi: có đáp án hay không, chạm theo đường đi mà bộ giải đưa ra có thật sự giải được không, và đáp án có đúng một hay không.',
+      ],
+      [
+        'p',
+        'Vì thiếu bài kiểm tra này, đã từng có một sự cố. Một cải tiến về <em>kết xuất hình ảnh</em> cắt tia sáng ngắn lại một chút trước các mảnh hấp thụ ánh sáng khiến đầu mút của các đoạn sáng không còn là số nguyên, trong khi bộ lọc của bộ tạo màn quyết định “ánh sáng đã tới đây chưa?” dựa vào việc đầu mút có là số nguyên hay không. Từ đó, mọi màn có tường đều bị loại. Vậy mà mọi bài kiểm tra vẫn xanh, <strong>vì chúng chỉ kiểm tra các kết quả đã lưu trong commit, chứ không kiểm tra quy tắc tạo màn.</strong>',
+      ],
+      [
+        'p',
+        'Giờ đây việc ánh sáng có tới nơi hay không không còn được quyết định bằng tọa độ đầu mút, mà bằng <strong>vị trí và hướng truyền</strong>. Việc kết xuất rút ngắn tia sáng bao nhiêu không còn quan trọng nữa.',
+      ],
+
+      ['h2', 'Kết quả'],
+      [
+        'p',
+        '240 bàn chơi trong 6 chương. Số lần chạm tối thiểu trung bình tăng đều từ chương này sang chương khác.',
+      ],
+      [
+        'table',
+        [
+          ['Chương', 'Số bàn chơi', 'Số lần chạm tối thiểu', 'Trung bình'],
+          ['I “Reflect” (phản xạ)', '14', '1–4', '2,6'],
+          ['II “Split” (tách)', '32', '1–6', '3,7'],
+          ['III “Disperse” (tán sắc)', '44', '1–8', '5,1'],
+          ['IV “Mix” (trộn màu)', '52', '1–8', '5,7'],
+          ['V “Refine” (lọc)', '53', '1–11', '7,2'],
+          ['VI “Converge” (hội tụ)', '45', '2–11', '8,3'],
+        ],
+      ],
+      [
+        'p',
+        'Với người chơi, tất cả những điều này chỉ có một nghĩa: <strong>nếu bạn bị kẹt thì luôn có lý do.</strong> Không bàn chơi nào giải được nhờ may mắn, và số lần chạm hiển thị thật sự đạt được. Nếu có một bàn bạn không giải được, đó không phải lỗi, mà là một logic bạn chưa nhìn ra.',
+      ],
+    ],
+  },
+
+  it: {
+    title: 'Non ho costruito a mano i livelli del puzzle',
+    desc: 'I livelli di PRISM sono generati al contrario, a partire dalla soluzione. Un campo di gioco viene pubblicato solo dopo che una ricerca esaustiva ha dimostrato che ha esattamente una soluzione, e il numero minimo di tocchi mostrato è il minimo reale, calcolato con una ricerca in ampiezza.',
+    lead: 'La parte più costosa del realizzare un puzzle non è costruire il campo di gioco, ma <strong>verificare che quel campo sia davvero risolvibile</strong>. Con 240 campi di gioco non è una cosa che una persona possa fare. Così ho invertito l\'ordine.',
+    dateLabel: '22 settembre 2026',
+    update: 'Aggiunta (12 novembre 2026): la versione 1.5 ha portato un settimo capitolo, «Polarize» (polarizzazione), con altri 60 campi di gioco, quindi ora sono 300. I nuovi sono passati dallo stesso generatore e dalle stesse verifiche. Quello che segue è il resoconto di come sono stati fatti i primi 240.',
+    body: [
+      ['h2', 'Il problema: ciò che è fatto a mano non si può verificare'],
+      [
+        'p',
+        'PRISM ha una sola regola. Tocchi un pezzo, lui ruota di 90 gradi e la luce trova subito un nuovo percorso. Se tutti i cristalli ricevono contemporaneamente esattamente il colore che chiedono, il campo di gioco è risolto.',
+      ],
+      [
+        'p',
+        'Una regola semplice non significa che costruire campi di gioco sia facile. Per controllare se una disposizione di pezzi «ha una soluzione», alla fine una persona deve risolverla da sé, e se non ci riesce non c\'è modo di sapere se il campo è <em>difficile</em> o <em>impossibile</em>. Non si possono fare 240 campi di gioco così.',
+      ],
+
+      ['h2', 'Invertire: partire dalla soluzione'],
+      [
+        'p',
+        'Ho usato l\'approccio standard dei generatori di puzzle a rotazione. Invece di costruire un campo di gioco e cercarne la soluzione, <strong>si costruisce prima la soluzione e poi la si rimescola.</strong>',
+      ],
+      [
+        'ol',
+        [
+          'Si mettono le sorgenti di luce e i pezzi, e si lascia correre la luce.',
+          'Si mette un cristallo di quel colore <strong>dove la luce arriva davvero</strong>. A quel punto lo stato risolto è completo per costruzione.',
+          'Si rimescola ruotando i pezzi all\'indietro tante volte quanto è il numero di tocchi desiderato.',
+        ],
+      ],
+      [
+        'p',
+        'In questo modo <strong>non può esistere un livello senza soluzione</strong>, perché si è partiti dalla soluzione. Annullare le rotazioni del rimescolamento è proprio la soluzione.',
+      ],
+
+      ['h2', '«Ha una soluzione» non basta'],
+      [
+        'p',
+        'Se ti fermi qui, escono molti puzzle brutti, perché in mezzo entrano campi di gioco che hanno una soluzione, ma <strong>più di una</strong>. Con due soluzioni la logica non permette di eliminare le opzioni, e alla fine azzecchi la risposta solo ruotando pezzi a caso.',
+      ],
+      [
+        'p',
+        'Per questo ogni candidato passa una verifica esaustiva. Si provano <strong>tutte le combinazioni</strong> dei pezzi che possono ruotare e si conta quanti stati risolti esistono. Se non sono esattamente 1, il candidato viene scartato.',
+      ],
+      [
+        'pre',
+        `let total = 1;
+for (let i = 0; i < n; i++) {
+  total *= radix[i];          // moltiplica il numero di stati di rotazione di ogni pezzo
+  if (total > maxStates) return null;
+}
+for (let state = 0; state < total; state++) {
+  // scompone state nella rotazione di ogni pezzo e
+  if (tracer.isSolved(scratch)) count++;
+}`,
+      ],
+      [
+        'p',
+        'Se lo spazio degli stati supera 200.000, il conteggio viene abbandonato e <strong>anche quel candidato viene scartato.</strong> Niente passa con un «probabilmente è unica». Un campo di gioco che non si è potuto dimostrare non viene pubblicato.',
+      ],
+      [
+        'p',
+        'Questa verifica ha avuto un effetto collaterale che non mi aspettavo: <strong>elimina automaticamente i pezzi che non fanno niente.</strong> Un pezzo che la luce non raggiunge dà lo stesso risultato comunque lo si giri. Allora gli stati risolti si moltiplicano per il numero delle sue rotazioni, esistono 2 soluzioni o più e il campo di gioco viene eliminato. Tutti i pezzi girevoli che compaiono sullo schermo vengono usati, senza eccezioni.',
+      ],
+
+      ['h2', 'Il numero minimo di tocchi non è una stima'],
+      [
+        'p',
+        'Ogni livello mostra un numero minimo di tocchi. Se lo risolvi entro quel numero, ottieni «Perfect» (perfetto). Questo valore non è un obiettivo approssimativo, ma <strong>il minimo reale</strong>.',
+      ],
+      [
+        'p',
+        'Qui lavora di nuovo il fatto che la soluzione sia unica. Se c\'è una sola soluzione, la somma di «quante rotazioni in più serve a ogni pezzo per arrivare alla soluzione» è esattamente il numero minimo di tocchi. Per questo il generatore non ha bisogno di <em>stimare</em> questo numero: può <strong>stabilirlo</strong>. Basta scegliere un obiettivo e ruotare all\'indietro esattamente quel numero di volte.',
+      ],
+      [
+        'p',
+        'E poi <strong>si controlla in modo indipendente</strong> che il valore stabilito sia giusto. Il campo di gioco rimescolato viene risolto da zero con una ricerca in ampiezza e, se la lunghezza minima trovata è diversa dal valore stabilito, il candidato viene scartato. Se il generatore ha un bug, salta fuori qui.',
+      ],
+
+      ['h2', 'La maggior parte viene scartata'],
+      [
+        'p',
+        'Superare la dimostrazione non serve a niente se il campo di gioco non è divertente. Per questo ci sono altri filtri di qualità. Vengono scartati i campi troppo facili, quelli che partono già risolti, quelli con pochi cristalli, quelli in cui la luce non cambia direzione nemmeno una volta e quelli in cui il fenomeno che il capitolo vuole insegnare (dispersione, mescolanza dei colori) non avviene.',
+      ],
+      [
+        'p',
+        'Il tasso di approvazione è basso. Nei capitoli finali ci sono più pezzi, le caselle vuote dove la luce può passare diventano rare e posizionare i cristalli consuma la maggior parte dei tentativi. <strong>Riempire i 45 campi di gioco del capitolo 6 richiede circa un milione di tentativi.</strong> È uno script che gira una volta nella preparazione di ogni versione, quindi conta più il risultato che il tempo.',
+      ],
+      [
+        'p',
+        'Il generatore conta e mostra quanti candidati ha scartato ogni filtro, perché è l\'unica base per regolare la configurazione di ogni capitolo.',
+      ],
+
+      ['h2', 'La dimostrazione viene rifatta su ciò che è stato pubblicato'],
+      [
+        'p',
+        'Che il generatore abbia funzionato bene e che <strong>il file pubblicato sia corretto</strong> sono due fatti diversi. Per questo le stesse verifiche vengono ripetute sui dati finali dei livelli. A ogni commit si controllano tre cose sui 240 campi di gioco: se hanno una soluzione, se toccando seguendo il percorso dato dal risolutore si risolve davvero, e se la soluzione è esattamente una.',
+      ],
+      [
+        'p',
+        'Per mancanza di questo test, una volta c\'è stato un incidente. Un miglioramento del <em>rendering</em> che tagliava il raggio un po\' prima dei pezzi che assorbono la luce ha fatto sì che gli estremi dei segmenti di luce non fossero più numeri interi, e il filtro del generatore decideva «la luce è arrivata qui?» in base al fatto che l\'estremo fosse intero o no. Da lì in poi tutti i livelli con pareti sono stati scartati. Eppure tutti i test restavano verdi, <strong>perché controllavano solo i risultati già salvati nel commit, e non le regole di generazione.</strong>',
+      ],
+      [
+        'p',
+        'Oggi l\'arrivo della luce non è deciso dalle coordinate dell\'estremo, ma dalla <strong>posizione e dalla direzione di propagazione</strong>. Non importa più quanto il rendering accorci il raggio.',
+      ],
+
+      ['h2', 'Il risultato'],
+      [
+        'p',
+        '240 campi di gioco in 6 capitoli. Il numero minimo medio di tocchi cresce in modo monotono da un capitolo all\'altro.',
+      ],
+      [
+        'table',
+        [
+          ['Capitolo', 'Campi di gioco', 'Minimo di tocchi', 'Media'],
+          ['I «Reflect» (riflessione)', '14', '1–4', '2,6'],
+          ['II «Split» (divisione)', '32', '1–6', '3,7'],
+          ['III «Disperse» (dispersione)', '44', '1–8', '5,1'],
+          ['IV «Mix» (mescolanza)', '52', '1–8', '5,7'],
+          ['V «Refine» (filtraggio)', '53', '1–11', '7,2'],
+          ['VI «Converge» (convergenza)', '45', '2–11', '8,3'],
+        ],
+      ],
+      [
+        'p',
+        'Per chi gioca, tutto questo significa una cosa sola: <strong>se ti blocchi, c\'è sempre un motivo.</strong> Nessun campo di gioco si risolve per fortuna, e il numero di tocchi mostrato si può davvero raggiungere. Se c\'è un campo di gioco che non riesci a risolvere, non è un bug, ma una logica che non hai ancora visto.',
+      ],
+    ],
+  },
+
+  tr: {
+    title: 'Bulmaca seviyelerini elle yapmadım',
+    desc: 'PRISM\'in seviyeleri çözümden geriye doğru üretilir. Bir tahta, kapsamlı bir arama tam olarak bir çözümü olduğunu kanıtladıktan sonra yayımlanır ve gösterilen en az dokunuş sayısı, genişlik öncelikli aramayla hesaplanmış gerçek asgari sayıdır.',
+    lead: 'Bir bulmaca oyunu yapmanın en pahalı kısmı tahtayı kurmak değil, <strong>o tahtanın gerçekten çözülebildiğini kanıtlamaktır</strong>. 240 tahtada bu, bir insanın yapabileceği bir şey değil. Ben de sırayı tersine çevirdim.',
+    dateLabel: '22 Eylül 2026',
+    update: 'Ek (12 Kasım 2026): 1.5 sürümü yedinci bölümü, “Polarize” (kutuplanma), 60 tahta daha ekledi; yani artık 300 tahta var. Yeniler aynı üreteçten ve aynı kontrollerden geçti. Aşağıdakiler, ilk 240 tahtanın nasıl yapıldığının kaydıdır.',
+    body: [
+      ['h2', 'Sorun: elle yapılan şey doğrulanamaz'],
+      [
+        'p',
+        'PRISM\'in tek bir kuralı var. Bir parçaya dokunursun, parça 90 derece döner ve ışık hemen yeni yolunu bulur. Tüm kristaller aynı anda tam istedikleri rengi alırsa tahta çözülmüştür.',
+      ],
+      [
+        'p',
+        'Basit bir kural, tahta yapmanın kolay olduğu anlamına gelmez. Bir parça düzeninin “çözümü var mı” diye kontrol edilmesi için sonunda birinin onu kendisinin çözmesi gerekir; çözemezse tahtanın <em>zor</em> mu yoksa <em>imkânsız</em> mı olduğunu bilmenin yolu yoktur. 240 tahta bu şekilde yapılamaz.',
+      ],
+
+      ['h2', 'Tersine çevirmek: çözümden başlamak'],
+      [
+        'p',
+        'Döndürmeli bulmaca üreteçlerinin standart yaklaşımını kullandım. Bir tahta kurup çözümünü aramak yerine, <strong>önce çözüm kurulur, sonra karıştırılır.</strong>',
+      ],
+      [
+        'ol',
+        [
+          'Işık kaynakları ve parçalar yerleştirilir, ışık akmaya bırakılır.',
+          'O renkte bir kristal, <strong>ışığın gerçekten ulaştığı yere</strong> konur. Bu noktada çözülmüş durum, yapısı gereği tamamlanmıştır.',
+          'İstenen dokunuş sayısı kadar parçalar geriye doğru döndürülerek karıştırılır.',
+        ],
+      ],
+      [
+        'p',
+        'Böylece <strong>çözümsüz bir seviye olamaz</strong>, çünkü çözümden yola çıkılmıştır. Karıştırma sırasındaki dönüşleri geri almak, tam olarak çözümdür.',
+      ],
+
+      ['h2', '“Çözümü var” yetmez'],
+      [
+        'p',
+        'Burada dursan, çok sayıda kötü bulmaca çıkar; çünkü arada çözümü olan ama <strong>birden fazla</strong> çözümü olan tahtalar da girer. İki çözümle mantık seçenekleri elemene izin vermez ve sonunda parçaları rastgele döndürerek doğruyu bulursun.',
+      ],
+      [
+        'p',
+        'Bu yüzden her aday kapsamlı bir kontrolden geçer. Dönebilen parçaların <strong>tüm kombinasyonları</strong> denenir ve kaç tane çözülmüş durum olduğu sayılır. Tam olarak 1 değilse aday elenir.',
+      ],
+      [
+        'pre',
+        `let total = 1;
+for (let i = 0; i < n; i++) {
+  total *= radix[i];          // her parçanın dönüş durumu sayısını çarp
+  if (total > maxStates) return null;
+}
+for (let state = 0; state < total; state++) {
+  // state'i her parçanın dönüş değerine aç ve
+  if (tracer.isSolved(scratch)) count++;
+}`,
+      ],
+      [
+        'p',
+        'Durum uzayı 200.000\'i aşarsa sayım bırakılır ve <strong>o aday da elenir.</strong> Hiçbir şey “muhtemelen tektir” diyerek geçemez. Kanıtlanamayan bir tahta yayımlanmaz.',
+      ],
+      [
+        'p',
+        'Bu kontrolün beklemediğim bir yan etkisi oldu: <strong>hiçbir şey yapmayan parçaları kendiliğinden eliyor.</strong> Işığın ulaşmadığı bir parça, nasıl çevrilirse çevrilsin aynı sonucu verir. O zaman çözülmüş durumlar, onun dönüş sayısıyla çarpılır, 2 ya da daha fazla çözüm oluşur ve tahta elenir. Ekranda görünen tüm döndürülebilir parçalar, istisnasız, kullanılır.',
+      ],
+
+      ['h2', 'En az dokunuş sayısı bir tahmin değildir'],
+      [
+        'p',
+        'Her seviye bir en az dokunuş sayısı gösterir. Bu sayı içinde çözersen “Perfect” (kusursuz) alırsın. Bu değer yaklaşık bir hedef değil, <strong>gerçek asgari sayıdır</strong>.',
+      ],
+      [
+        'p',
+        'Burada çözümün tek olması yeniden işe yarar. Yalnızca bir çözüm varsa, “her parçanın çözüme ulaşmak için kaç dönüş daha gerektiği”nin toplamı tam olarak en az dokunuş sayısıdır. Bu yüzden üreteç bu sayıyı <em>tahmin etmek</em> zorunda değildir: onu <strong>belirleyebilir</strong>. Bir hedef seçip tam o kadar geriye doğru döndürmek yeter.',
+      ],
+      [
+        'p',
+        'Sonra belirlenen değerin doğru olup olmadığı <strong>bağımsız olarak kontrol edilir</strong>. Karıştırılmış tahta, genişlik öncelikli aramayla sıfırdan çözülür ve bulunan en kısa uzunluk belirlenen değerden farklıysa aday elenir. Üreteçte bir hata varsa burada ortaya çıkar.',
+      ],
+
+      ['h2', 'Çoğu elenir'],
+      [
+        'p',
+        'Kanıttan geçmek, tahta eğlenceli değilse hiçbir işe yaramaz. Bu yüzden başka kalite süzgeçleri de var. Fazla kolay olan tahtalar, baştan çözülmüş başlayanlar, kristali az olanlar, ışığın hiç yön değiştirmediği tahtalar ve bölümün öğretmek istediği olayın (dispersiyon, renk karışımı) gerçekleşmediği tahtalar elenir.',
+      ],
+      [
+        'p',
+        'Geçme oranı düşüktür. Son bölümlerde daha çok parça vardır, ışığın geçebileceği boş kareler azalır ve kristalleri yerleştirmek denemelerin çoğunu tüketir. <strong>6. bölümün 45 tahtasını doldurmak yaklaşık bir milyon deneme gerektirir.</strong> Bu, her sürümün hazırlığında bir kez çalışan bir betiktir; bu yüzden süreden çok sonuç önemlidir.',
+      ],
+      [
+        'p',
+        'Üreteç, her süzgecin kaç adayı elediğini sayar ve gösterir; çünkü her bölümün ayarını düzenlemek için tek dayanak budur.',
+      ],
+
+      ['h2', 'Kanıt, yayımlanan şey üzerinde yeniden yapılır'],
+      [
+        'p',
+        'Üretecin doğru çalışmış olması ile <strong>yayımlanan dosyanın doğru olması</strong> iki ayrı gerçektir. Bu yüzden aynı kontroller seviyelerin son verisi üzerinde tekrarlanır. Her commit\'te 240 tahta üzerinde üç şey denetlenir: çözümü olup olmadığı, çözücünün verdiği yolu izleyerek dokunmanın gerçekten çözüp çözmediği ve çözümün tam olarak bir tane olup olmadığı.',
+      ],
+      [
+        'p',
+        'Bu test eksik olduğu için bir kez kaza yaşandı. Işını, ışığı soğuran parçalardan biraz önce kesen bir <em>görüntüleme</em> iyileştirmesi, ışık parçalarının uç noktalarının artık tam sayı olmamasına yol açtı; üretecin süzgeci ise “ışık buraya ulaştı mı?” kararını uç noktanın tam sayı olup olmamasına göre veriyordu. O andan itibaren duvarlı tüm seviyeler elendi. Yine de bütün testler yeşil kalıyordu, <strong>çünkü yalnızca commit\'e kaydedilmiş sonuçları denetliyorlardı, üretim kurallarını değil.</strong>',
+      ],
+      [
+        'p',
+        'Bugün ışığın ulaşıp ulaşmadığına uç noktanın koordinatlarıyla değil, <strong>konumu ve yayılma yönüyle</strong> karar veriliyor. Görüntülemenin ışını ne kadar kısaltması artık önemli değil.',
+      ],
+
+      ['h2', 'Sonuç'],
+      [
+        'p',
+        '6 bölümde 240 tahta. Ortalama en az dokunuş sayısı bölümden bölüme tekdüze artar.',
+      ],
+      [
+        'table',
+        [
+          ['Bölüm', 'Tahta sayısı', 'En az dokunuş', 'Ortalama'],
+          ['I “Reflect” (yansıma)', '14', '1–4', '2,6'],
+          ['II “Split” (bölme)', '32', '1–6', '3,7'],
+          ['III “Disperse” (dispersiyon)', '44', '1–8', '5,1'],
+          ['IV “Mix” (karışım)', '52', '1–8', '5,7'],
+          ['V “Refine” (süzme)', '53', '1–11', '7,2'],
+          ['VI “Converge” (yakınsama)', '45', '2–11', '8,3'],
+        ],
+      ],
+      [
+        'p',
+        'Oynayan biri için tüm bunlar tek bir anlama gelir: <strong>takıldıysan her zaman bir sebep vardır.</strong> Hiçbir tahta şansla çözülmez ve gösterilen dokunuş sayısına gerçekten ulaşılabilir. Çözemediğin bir tahta varsa bu bir hata değil, henüz görmediğin bir mantıktır.',
+      ],
+    ],
+  },
 };
 
 export default {
   slug: SLUG,
   date: DATE,
   updated: UPDATED,
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   type: 'TechArticle',
   sources: SOURCES,
   text: TEXT,

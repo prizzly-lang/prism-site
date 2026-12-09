@@ -9,7 +9,7 @@
  * 게임의 언어: 페이지가 `<meta name="prism-lang">`으로 알려 주면 게임 설정이 「기기 설정」일 때
  * 그 언어로 뜬다(prism `src/game/i18n.ts`의 `pageLang`). 한국어 `/play/`에는 적지 않는다.
  * 예전 링크(스토어 설명, 글, 다른 언어 페이지)가 전부 `/play/`를 가리키므로 거기서는 예전처럼
- * 브라우저 언어를 따른다. 게임이 모르는 사이트 언어(스페인어·프랑스어·인도네시아어·독일어·포르투갈어(브라질))는 영어로 띄운다.
+ * 브라우저 언어를 따른다. 게임이 모르는 사이트 언어(스페인어·프랑스어·인도네시아어·독일어·포르투갈어(브라질)·베트남어·이탈리아어·터키어)는 영어로 띄운다.
  *
  * 배치: 머리말 아래를 게임이 꽉 채운다. 게임은 캔버스 크기를 부모 크기(clientWidth/Height)로
  * 재므로 `#app`을 화면 전체(fixed) 대신 머리말 아래 영역(absolute)에 둔다. 바닥글은 두지 않는다
@@ -17,6 +17,7 @@
  * 화면 밖에 둔다.
  *
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 셋 다 게임이 모르는 언어라 es·fr처럼 영어로 띄운다.
+ * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 같은 처리(영어로 띄움).
  */
 
 import { readdirSync } from 'node:fs';
@@ -76,6 +77,21 @@ const PLAY_TEXT = {
     title: 'Demo do PRISM: jogue 14 quebra-cabeças grátis no navegador',
     ogTitle: 'Demo do PRISM: 14 quebra-cabeças sem instalar nada',
     desc: 'Sem instalar nada, direto no navegador. Jogue de graça os 14 níveis do capítulo 1 do PRISM, um quebra-cabeça de uma regra só em que cada toque desvia a luz. O jogo está em inglês.',
+  },
+  vi: {
+    title: 'Bản thử PRISM: chơi miễn phí 14 câu đố ngay trên trình duyệt',
+    ogTitle: 'Bản thử PRISM: 14 câu đố, không cần cài đặt',
+    desc: 'Không cần cài đặt, chơi ngay trên trình duyệt. Chơi miễn phí 14 màn của chương 1 PRISM, trò chơi giải đố chỉ có một luật: mỗi lần chạm làm ánh sáng đổi hướng. Trò chơi bằng tiếng Anh.',
+  },
+  it: {
+    title: 'Demo di PRISM: gioca gratis 14 puzzle nel browser',
+    ogTitle: 'Demo di PRISM: 14 puzzle senza installare nulla',
+    desc: 'Senza installare nulla, direttamente nel browser. Gioca gratis i 14 livelli del capitolo 1 di PRISM, un puzzle con una sola regola in cui ogni tocco devia la luce. Il gioco è in inglese.',
+  },
+  tr: {
+    title: 'PRISM demosu: 14 bulmacayı tarayıcıda ücretsiz oyna',
+    ogTitle: 'PRISM demosu: kurulum gerektirmeyen 14 bulmaca',
+    desc: 'Kurulum yok, doğrudan tarayıcında. PRISM’in 1. bölümündeki 14 seviyeyi ücretsiz oyna: tek kuralı olan, her dokunuşun ışığı saptırdığı bir bulmaca. Oyun İngilizcedir.',
   },
 };
 

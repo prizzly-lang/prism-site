@@ -18,6 +18,7 @@
  *
  * 2026-12-03: 스페인어·프랑스어를 더했다. 한국어판 구조를 따랐고, 게임 이름은 화면에 뜨는 영어 이름(PRISM: Light Puzzle)으로 적었다. 그림은 없다.
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. es·fr과 같이 다른 게임의 이름·사실은 그대로, PRISM은 영어 이름으로.
+ * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 다른 게임의 이름·사실은 그대로, PRISM은 영어 이름으로. 인용부호 it« » tr“ ”. tr 「spektroskopi」는 괄호로 영어 계열 용어를 병기.
  * ItemList는 lang별 제목과 /<lang>/ 주소를 자동으로 쓰므로 langs만 늘렸다.
  */
 
@@ -577,13 +578,189 @@ const TEXT = {
       ],
     ],
   },
+  vi: {
+    title: 'Trò chơi giống Lazors và God of Light: 8 trò chơi giải đố phản xạ ánh sáng',
+    navTitle: 'Trò chơi ánh sáng giống Lazors',
+    desc: 'Tuyển chọn các trò chơi giải đố mà bạn dẫn ánh sáng bằng gương và lăng kính, như Lazors và God of Light. Một bảng so sánh nền tảng, luật chơi và trò nào hợp với ai. Bài này do A Driven, studio làm ra PRISM, viết.',
+    lead: 'Nếu bạn thích những câu đố cho tia laser hay tia sáng nảy qua các gương cho đến khi trúng đích, thì có khá nhiều lựa chọn. Đây là những trò chơi có thể chơi trên điện thoại và máy tính. <strong>Bài này do A Driven, studio làm ra trò chơi giải đố ánh sáng PRISM, viết.</strong> Trò chơi của chúng tôi cũng nằm trong danh sách, nhưng chúng tôi nói thẳng khi một trò khác hợp với bạn hơn.',
+    dateLabel: 'Ngày 24 tháng 11 năm 2026',
+    body: [
+      ['h2', 'Tóm tắt'],
+      [
+        'table',
+        [
+          ['Trò chơi', 'Nhà làm', 'Nền tảng', 'Phù hợp với'],
+          ['Lazors', 'Pyrosphere', 'iPhone, iPad, Android, PC (Steam)', 'Trò kinh điển: di chuyển các khối để tia laser trúng mọi mục tiêu'],
+          ['God of Light', 'Playmous', 'iPhone, iPad, Android, Switch và Xbox (Remastered)', 'Câu đố ánh sáng có cốt truyện và không khí riêng'],
+          ['Chromatron', 'Silver Spaceship Software', 'Windows', 'Câu đố PC cổ điển: đưa tia sáng màu đến mục tiêu cùng màu'],
+          ['Laser Puzzle: Mirror & Light', 'Bohush', 'Android', 'Xoay gương, với số màn rất lớn'],
+          ['Prism Out', 'Vibe Inc.', 'Android', 'Tách ánh sáng trắng và trúng mục tiêu theo màu'],
+          ['Prism Riddle', 'prismriddle.com', 'Trình duyệt web', 'Câu đố quang học trên trình duyệt, có cả thấu kính và khúc xạ'],
+          ['Lumear', 'lumear.app', 'Trình duyệt web', 'Mỗi ngày một câu đố laser, có kính lọc màu'],
+          ['PRISM: Light Puzzle', 'A Driven (tác giả của bài này)', 'iPhone, iPad, Android', 'Mỗi bàn chơi chỉ có một đáp án, các chương theo đúng thứ tự của quang học'],
+        ],
+      ],
+      ['h2', 'Lazors'],
+      ['p', `Bạn di chuyển các khối để tia laser phản xạ, và màn chơi hoàn thành khi ánh sáng trúng mọi mục tiêu. Có hơn một trăm màn, cùng một câu đố mỗi ngày. Nếu bạn tìm “trò chơi giống Lazors” thì đây chính là luật chơi được lấy làm chuẩn. Có trên <a href="${LAZORS}">App Store</a>, Google Play và Steam.`],
+      ['h2', 'God of Light'],
+      ['p', `Bạn giúp một tinh linh ánh sáng tên “Shiny” đưa các chùm sáng đến đích bằng gương, lăng kính, bộ tách tia và kính lọc. Hợp với bạn nếu ngoài câu đố, bạn còn quan tâm đến không khí và diễn biến của trò chơi. Có <a href="${GOL}">bản cho điện thoại</a> và bản Remastered cho Switch và Xbox.`],
+      ['h2', 'Chromatron'],
+      ['p', 'Một trò kinh điển trên Windows do Sean Barrett làm. Bạn đặt gương và bộ tách tia để đưa tia sáng màu đến mục tiêu cùng màu. Cả bốn phần được phát hành miễn phí vào năm 2007. Nếu bạn thích các câu đố tách và trộn màu, cội nguồn của chúng nằm ở đây.'],
+      ['h2', 'Laser Puzzle: Mirror & Light'],
+      ['p', 'Một trò giải đố trên Android, bạn chạm vào gương để xoay chúng và dẫn tia laser đến đích. Theo mô tả trên cửa hàng, có hơn 300 màn làm thủ công. Đáng chọn nếu điều bạn quan tâm nhất là có thật nhiều màn.'],
+      ['h2', 'Prism Out và Prism Riddle (tên giống nhau, trò chơi khác nhau)'],
+      ['p', 'Có nhiều trò giải đố ánh sáng mang tên “Prism”. Prism Out là trò Android, trong đó bạn tách ánh sáng trắng bằng gương, lăng kính và thấu kính để trúng mục tiêu theo màu, còn Prism Riddle là trò chơi trên trình duyệt có đề cập đến cả thấu kính và khúc xạ. Cả hai đều không phải PRISM của A Driven.'],
+      ['h2', 'Lumear'],
+      ['p', 'Một câu đố laser trên trình duyệt, mỗi ngày một câu. Dùng gương, lăng kính và kính lọc màu. Hợp để chơi một lúc ngắn mà không cần cài gì.'],
+      ['h2', 'PRISM: Light Puzzle'],
+      ['p', `Một trò chơi giải đố ánh sáng cho iPhone, iPad và Android do A Driven (tác giả của trang này) làm. Chạm vào một mảnh, mảnh đó xoay 90 độ và ánh sáng tìm ngay đường đi mới; bàn chơi hoàn thành khi mỗi tinh thể nhận đúng màu mà nó yêu cầu. Có 300 bàn chơi trong bảy chương, và ba điều dưới đây làm nó khác với các trò khác. Có trên <a href="${APPSTORE}">App Store</a> và <a href="${PLAYSTORE}">Google Play</a>, và 14 bàn chơi của chương 1 có thể <a href="/play/">chơi ngay trên trình duyệt</a> (bằng tiếng Anh).`],
+      [
+        'ul',
+        [
+          '<strong>Mỗi bàn chơi chỉ có một đáp án duy nhất.</strong> Cả 300 bàn đều được chứng minh bằng cách tìm kiếm vét cạn, và số lần chạm tối thiểu được hiển thị là mức tối thiểu thật sự (<a href="/vi/proven-unique/">cách chúng tôi làm ra chúng</a>).',
+          '<strong>Các chương theo đúng thứ tự của quang học.</strong> Phản xạ, gương bán mờ, tán sắc, trộn màu cộng, kính lọc, quang phổ học và phân cực. Mỗi chương có một thẻ về nguyên lý vật lí, nên cũng được dùng trong lớp học (<a href="/vi/optics/">hướng dẫn cho giáo viên</a>).',
+          '<strong>Bạn vẫn chơi hết được dù không phân biệt được màu.</strong> Trên mỗi tinh thể, màu còn được thể hiện bằng hình dạng (đỏ hình tam giác, xanh lá hình vuông, xanh dương hình tròn). Không có quảng cáo, và chơi được khi không có mạng.',
+        ],
+      ],
+      ['p', '<a href="/vi/">Về PRISM và các liên kết đến cửa hàng ứng dụng</a>'],
+      ['h2', 'Cách chọn'],
+      [
+        'ul',
+        [
+          'Muốn thêm thật nhiều trò giống hệt Lazors: Laser Puzzle: Mirror & Light, Lumear',
+          'Không khí và cốt truyện: God of Light',
+          'Câu đố tách và trộn màu: Chromatron, Prism Out, PRISM',
+          'Chơi cùng trẻ nhỏ, hoặc vừa chơi vừa học cách ánh sáng hoạt động: PRISM',
+          'Nếu bạn bị mù màu: PRISM (màu cũng được hiển thị bằng hình dạng)',
+        ],
+      ],
+    ],
+  },
+
+  it: {
+    title: 'Giochi come Lazors e God of Light: 8 puzzle in cui rifletti la luce',
+    navTitle: 'Giochi di luce come Lazors',
+    desc: 'Una selezione di puzzle in cui guidi la luce con specchi e prismi, come Lazors e God of Light. Una tabella confronta piattaforme, regole e a chi si adatta ogni gioco. Questo articolo è scritto da A Driven, lo studio che crea PRISM.',
+    lead: 'Se ti piacciono i rompicapo in cui fai rimbalzare un laser o un raggio di luce sugli specchi fino a centrare il bersaglio, hai parecchio da scegliere. Ecco i giochi per smartphone e PC. <strong>Questo articolo è scritto da A Driven, lo studio che crea il puzzle di luce PRISM.</strong> Anche il nostro gioco è nell\'elenco, ma ti diciamo con franchezza quando un altro gioco fa più al caso tuo.',
+    dateLabel: '24 novembre 2026',
+    body: [
+      ['h2', 'In breve'],
+      [
+        'table',
+        [
+          ['Gioco', 'Sviluppatore', 'Piattaforme', 'Ideale per'],
+          ['Lazors', 'Pyrosphere', 'iPhone, iPad, Android, PC (Steam)', 'Il classico: spostare blocchi perché il laser colpisca tutti i bersagli'],
+          ['God of Light', 'Playmous', 'iPhone, iPad, Android, Switch e Xbox (Remastered)', 'Puzzle di luce con una storia e un\'atmosfera'],
+          ['Chromatron', 'Silver Spaceship Software', 'Windows', 'Puzzle classici per PC: mandare raggi colorati ai bersagli dello stesso colore'],
+          ['Laser Puzzle: Mirror & Light', 'Bohush', 'Android', 'Girare specchi, con un numero enorme di livelli'],
+          ['Prism Out', 'Vibe Inc.', 'Android', 'Scomporre la luce bianca e colpire i bersagli per colore'],
+          ['Prism Riddle', 'prismriddle.com', 'Browser web', 'Puzzle di ottica nel browser, fino a lenti e rifrazione'],
+          ['Lumear', 'lumear.app', 'Browser web', 'Un puzzle laser al giorno, con filtri colorati'],
+          ['PRISM: Light Puzzle', 'A Driven (autrice di questo articolo)', 'iPhone, iPad, Android', 'Una sola soluzione per campo di gioco, capitoli nell\'ordine reale dell\'ottica'],
+        ],
+      ],
+      ['h2', 'Lazors'],
+      ['p', `Sposti blocchi per far rimbalzare un laser, e il livello è risolto quando la luce raggiunge tutti i bersagli. Oltre cento livelli, più un puzzle del giorno. Se cerchi «giochi come Lazors», queste sono le regole di riferimento. Lo trovi su <a href="${LAZORS}">App Store</a>, Google Play e Steam.`],
+      ['h2', 'God of Light'],
+      ['p', `Aiuti uno spirito di luce chiamato «Shiny» a portare i raggi a destinazione con specchi, prismi, divisori di fascio e filtri. Fa per te se, oltre ai puzzle, ti importano atmosfera e sviluppo del gioco. C'è una <a href="${GOL}">versione per smartphone</a> e un'edizione Remastered per Switch e Xbox.`],
+      ['h2', 'Chromatron'],
+      ['p', 'Un classico per Windows di Sean Barrett. Posizioni specchi e divisori di fascio per mandare raggi colorati ai bersagli dello stesso colore. Tutti e quattro i giochi sono stati liberati gratuitamente nel 2007. Se ti piacciono i puzzle in cui si separano e si mescolano i colori, le radici sono qui.'],
+      ['h2', 'Laser Puzzle: Mirror & Light'],
+      ['p', 'Un puzzle per Android in cui tocchi gli specchi per girarli e guidare un laser a destinazione. Secondo la descrizione sullo store, ha oltre 300 livelli fatti a mano. Vale la pena se per te conta soprattutto avere tanti livelli.'],
+      ['h2', 'Prism Out e Prism Riddle (nomi simili, giochi diversi)'],
+      ['p', 'Ci sono vari puzzle di luce chiamati «Prism». Prism Out è un gioco per Android in cui scomponi la luce bianca con specchi, prismi e lenti per colpire i bersagli per colore, mentre Prism Riddle è un gioco da browser che arriva a trattare lenti e rifrazione. Nessuno dei due è il PRISM di A Driven.'],
+      ['h2', 'Lumear'],
+      ['p', 'Un puzzle laser nel browser, uno al giorno. Usa specchi, prismi e filtri colorati. Buono per una partita veloce senza installare nulla.'],
+      ['h2', 'PRISM: Light Puzzle'],
+      ['p', `Un puzzle di luce per iPhone, iPad e Android di A Driven (l'autrice di questa pagina). Tocchi un pezzo, lui ruota di 90 gradi e la luce trova subito il nuovo percorso; il campo di gioco è risolto quando ogni cristallo riceve esattamente il colore che chiede. Ci sono 300 campi di gioco in sette capitoli, e tre cose lo distinguono dagli altri, qui sotto. Lo trovi su <a href="${APPSTORE}">App Store</a> e <a href="${PLAYSTORE}">Google Play</a>, e i 14 campi di gioco del capitolo 1 si possono <a href="/play/">provare subito nel browser</a> (in inglese).`],
+      [
+        'ul',
+        [
+          '<strong>Ogni campo di gioco ha una sola soluzione.</strong> Tutti e 300 sono stati dimostrati con una ricerca esaustiva, e il numero minimo di tocchi mostrato è il minimo reale (<a href="/it/proven-unique/">come li abbiamo creati</a>).',
+          '<strong>I capitoli seguono l\'ordine reale dell\'ottica.</strong> Riflessione, specchi semiriflettenti, dispersione, mescolanza additiva dei colori, filtri, spettroscopia e polarizzazione. Ogni capitolo ha una carta con il principio fisico, per questo viene usato anche in classe (<a href="/it/optics/">guida per gli insegnanti</a>).',
+          '<strong>Puoi finirlo anche se non distingui i colori.</strong> Su ogni cristallo il colore compare anche come forma (rosso triangolo, verde quadrato, blu cerchio). Niente pubblicità, e funziona senza connessione.',
+        ],
+      ],
+      ['p', '<a href="/it/">Su PRISM e link agli store</a>'],
+      ['h2', 'Come scegliere'],
+      [
+        'ul',
+        [
+          'Vuoi più roba proprio come Lazors: Laser Puzzle: Mirror & Light, Lumear',
+          'Atmosfera e storia: God of Light',
+          'Puzzle in cui si separano e si mescolano i colori: Chromatron, Prism Out, PRISM',
+          'Giocare con un bambino, o imparare come funziona la luce: PRISM',
+          'Se hai il daltonismo: PRISM (i colori compaiono anche come forme)',
+        ],
+      ],
+    ],
+  },
+
+  tr: {
+    title: 'Lazors ve God of Light gibi oyunlar: ışığı yansıttığın 8 bulmaca oyunu',
+    navTitle: 'Lazors gibi ışık oyunları',
+    desc: 'Lazors ve God of Light gibi, ışığı aynalar ve prizmalarla yönlendirdiğin bulmaca oyunlarından bir seçki. Bir tablo platformları, kuralları ve hangi oyunun kime uygun olduğunu karşılaştırıyor. Bu yazıyı PRISM\'i yapan stüdyo A Driven yazdı.',
+    lead: 'Bir lazeri ya da ışık demetini aynalardan sektirip hedefe ulaştırdığın bulmacaları seviyorsan, seçeneğin epeyce var. Telefonda ve bilgisayarda oynayabileceğin oyunlar burada. <strong>Bu yazıyı ışık bulmacası PRISM\'i yapan stüdyo A Driven yazdı.</strong> Bizim oyunumuz da listede, ama başka bir oyun sana daha uygunsa bunu açıkça söylüyoruz.',
+    dateLabel: '24 Kasım 2026',
+    body: [
+      ['h2', 'Kısaca'],
+      [
+        'table',
+        [
+          ['Oyun', 'Yapımcı', 'Platformlar', 'Kimlere uygun'],
+          ['Lazors', 'Pyrosphere', 'iPhone, iPad, Android, PC (Steam)', 'Klasik: lazer tüm hedefleri vursun diye blokları kaydır'],
+          ['God of Light', 'Playmous', 'iPhone, iPad, Android, Switch ve Xbox (Remastered)', 'Hikâyesi ve atmosferi olan ışık bulmacaları'],
+          ['Chromatron', 'Silver Spaceship Software', 'Windows', 'Klasik PC bulmacaları: renkli ışınları aynı renkteki hedeflere gönder'],
+          ['Laser Puzzle: Mirror & Light', 'Bohush', 'Android', 'Ayna çevirme, çok sayıda seviyeyle'],
+          ['Prism Out', 'Vibe Inc.', 'Android', 'Beyaz ışığı ayır ve hedefleri renklerine göre vur'],
+          ['Prism Riddle', 'prismriddle.com', 'Web tarayıcısı', 'Tarayıcıda optik bulmacaları; mercek ve kırılmaya kadar uzanıyor'],
+          ['Lumear', 'lumear.app', 'Web tarayıcısı', 'Günde bir lazer bulmacası, renk filtreleriyle'],
+          ['PRISM: Light Puzzle', 'A Driven (bu yazının yazarı)', 'iPhone, iPad, Android', 'Tahta başına tek çözüm, bölümler optiğin gerçek sırasını izliyor'],
+        ],
+      ],
+      ['h2', 'Lazors'],
+      ['p', `Bir lazeri sektirmek için blokları kaydırırsın; ışık tüm hedeflere ulaşınca seviye çözülür. Yüzden fazla seviye ve bir de günlük bulmaca var. “Lazors gibi oyunlar” arıyorsan, kastedilen kurallar bunlar. <a href="${LAZORS}">App Store</a>, Google Play ve Steam'de var.`],
+      ['h2', 'God of Light'],
+      ['p', `“Shiny” adlı bir ışık ruhuna, ışınları aynalar, prizmalar, ışın bölücüler ve filtrelerle hedefe ulaştırmasında yardım edersin. Bulmacaların yanında atmosfer ve oyunun gidişatı da senin için önemliyse sana uygun. <a href="${GOL}">Telefon sürümü</a> ve Switch ile Xbox için bir Remastered sürümü var.`],
+      ['h2', 'Chromatron'],
+      ['p', 'Sean Barrett\'ın yaptığı klasik bir Windows oyunu. Renkli ışınları aynı renkteki hedeflere göndermek için ayna ve ışın bölücü yerleştirirsin. Dört oyunun hepsi 2007\'de ücretsiz olarak yayımlandı. Renkleri ayırıp karıştırdığın bulmacaları seviyorsan, kökleri burada.'],
+      ['h2', 'Laser Puzzle: Mirror & Light'],
+      ['p', 'Aynalara dokunup çevirerek bir lazeri hedefe yönlendirdiğin bir Android bulmaca oyunu. Mağaza açıklamasına göre elle yapılmış 300\'den fazla seviyesi var. Senin için en önemlisi çok sayıda seviye olması ise denemeye değer.'],
+      ['h2', 'Prism Out ve Prism Riddle (benzer adlar, farklı oyunlar)'],
+      ['p', 'Adı “Prism” olan birkaç ışık bulmacası var. Prism Out, beyaz ışığı aynalar, prizmalar ve mercekle ayırıp hedefleri renklerine göre vurduğun bir Android oyunu; Prism Riddle ise mercek ve kırılmaya kadar uzanan bir tarayıcı oyunu. İkisi de A Driven\'ın PRISM\'i değil.'],
+      ['h2', 'Lumear'],
+      ['p', 'Tarayıcıda oynanan bir lazer bulmacası, günde bir tane. Ayna, prizma ve renk filtreleri kullanıyor. Hiçbir şey kurmadan kısa bir tur için iyi.'],
+      ['h2', 'PRISM: Light Puzzle'],
+      ['p', `A Driven'ın (bu sayfanın yazarı) iPhone, iPad ve Android için yaptığı bir ışık bulmacası. Bir parçaya dokunursun, parça 90 derece döner ve ışık hemen yeni yolunu bulur; her kristal tam istediği rengi alınca tahta çözülür. Yedi bölümde 300 tahta var ve onu diğerlerinden ayıran üç şey aşağıda. <a href="${APPSTORE}">App Store</a> ve <a href="${PLAYSTORE}">Google Play</a>'de var; 1. bölümün 14 tahtası <a href="/play/">doğrudan tarayıcıda denenebilir</a> (İngilizce).`],
+      [
+        'ul',
+        [
+          '<strong>Her tahtanın tek bir çözümü var.</strong> 300 tahtanın hepsi kapsamlı bir aramayla kanıtlandı ve gösterilen en az dokunuş sayısı gerçek asgari sayıdır (<a href="/tr/proven-unique/">onları nasıl yaptık</a>).',
+          '<strong>Bölümler optiğin gerçek sırasını izliyor.</strong> Yansıma, yarı geçirgen aynalar, dispersiyon, toplamsal renk karışımı, filtreler, spektroskopi ve kutuplanma. Her bölümde fizik ilkesini anlatan bir kart var; bu yüzden sınıfta da kullanılıyor (<a href="/tr/optics/">öğretmen kılavuzu</a>).',
+          '<strong>Renkleri ayırt edemesen de bitirebilirsin.</strong> Her kristalde renk ayrıca bir şekille de gösterilir (kırmızı üçgen, yeşil kare, mavi daire). Reklam yok ve internetsiz de çalışır.',
+        ],
+      ],
+      ['p', '<a href="/tr/">PRISM hakkında ve mağaza bağlantıları</a>'],
+      ['h2', 'Nasıl seçmeli'],
+      [
+        'ul',
+        [
+          'Tam Lazors gibi daha fazlasını istiyorsan: Laser Puzzle: Mirror & Light, Lumear',
+          'Atmosfer ve hikâye: God of Light',
+          'Renkleri ayırıp karıştıran bulmacalar: Chromatron, Prism Out, PRISM',
+          'Bir çocukla oynamak ya da ışığın nasıl çalıştığını öğrenmek: PRISM',
+          'Renk körlüğün varsa: PRISM (renkler şekil olarak da gösterilir)',
+        ],
+      ],
+    ],
+  },
 };
 
 export default {
   slug: SLUG,
   date: DATE,
   updated: UPDATED,
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   type: 'Article',
   text: TEXT,
   // 표의 여덟 게임을 같은 순서로 기계가 읽는 목록으로도 낸다. 주소는 위 「확인한 곳」의 것만 쓴다(Chromatron은 공식 주소를 확인하지 않아 이름만).

@@ -3,6 +3,7 @@
  * 그래서 링크는 전부 절대 경로이고, 어느 언어에서 왔는지 모르니 사이트의 모든 언어로 한 줄씩 쓴다.
  * 2026-12-03: 스페인어·프랑스어 줄을 더했다.
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다.
+ * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다.
  * 색인하지 않는다.
  */
 
@@ -19,6 +20,9 @@ const LINE = {
   id: ['Halaman tidak ditemukan', 'Alamatnya sudah berubah atau halamannya tidak ada.', 'Ke beranda PRISM'],
   de: ['Seite nicht gefunden', 'Die Adresse hat sich geändert oder die Seite gibt es nicht.', 'Zur PRISM-Startseite'],
   'pt-BR': ['Página não encontrada', 'O endereço mudou ou a página não existe.', 'Ir para a página inicial do PRISM'],
+  vi: ['Không tìm thấy trang', 'Địa chỉ đã thay đổi hoặc trang này không tồn tại.', 'Về trang chủ PRISM'],
+  it: ['Pagina non trovata', 'L’indirizzo è cambiato o la pagina non esiste.', 'Vai alla home page di PRISM'],
+  tr: ['Sayfa bulunamadı', 'Adres değişmiş ya da bu sayfa yok.', 'PRISM ana sayfasına git'],
 };
 
 export function notFoundPage() {

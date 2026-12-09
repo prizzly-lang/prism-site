@@ -37,6 +37,7 @@
  *   보지 않기, 모은 빛은 태운다, 어른과 함께). 제목은 id는 모양 이름(cembung dan cekung), de·pt-BR은 교과서 용어
  *   (Sammellinsen/Zerstreuungslinsen, convergentes e divergentes)로 하고 본문에서 konvex/konkav, convexa/côncava를 괄호로 적었다.
  *   교육과정은 id IPA SMP fase D(cahaya, lensa), de Physik Sek I Optik(Bundesland마다 다름), pt-BR BNCC Ciências anos finais(luz)로 일반 수준만.
+ * - 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 교육과정은 GDPT 2018·Indicazioni nazionali·MEB Fen Bilimleri에 일반적인 수준으로만 이었다. 렌즈: thấu kính hội tụ(lồi)/phân kì(lõm), lente convergente/divergente, yakınsak/ıraksak mercek.
  */
 export default {
   slug: 'lenses',
@@ -44,7 +45,7 @@ export default {
   chapter: null,
   date: '2026-12-07',
   updated: '2026-12-08',
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   worksheet: null,
   text: {
     ko: {
@@ -701,6 +702,225 @@ export default {
         'No jogo, o feixe de luz avança em linha reta pelas casas e só em quatro direções. Ele só muda de direção, segundo uma regra fixa, em peças como um espelho, um espelho semitransparente ou um prisma, e nunca se curva suavemente para se reunir como a luz numa lente.',
         'No jogo, o feixe de luz só avança como uma linha que liga casas, e não há nenhum cálculo que reúna num ponto um feixe de luz largo e espalhado.',
         'Esta página explica com palavras por que as lentes reúnem e espalham a luz. Não trata da equação das lentes para calcular a posição e o aumento da imagem.',
+      ],
+    },
+
+    vi: {
+      title: 'Thấu kính hội tụ và thấu kính phân kì',
+      seoTitle: 'Thấu kính hội tụ và thấu kính phân kì: vì sao kính lúp gom ánh sáng Mặt Trời | PRISM',
+      subtitle: 'Thí nghiệm với kính lúp và giọt nước · kiến thức khoa học',
+      desc: 'Thấu kính hội tụ và thấu kính phân kì khác nhau thế nào? Qua thí nghiệm dùng kính lúp gom ánh sáng Mặt Trời về một điểm và thí nghiệm dùng giọt nước phóng to chữ, hãy tìm hiểu cách thấu kính hoạt động và cách chúng được dùng trong kính mắt và máy ảnh, giải thích một cách đơn giản.',
+      definition: 'Thấu kính hội tụ (lồi) dày ở giữa hơn ở rìa và gom chùm sáng tới song song về một điểm, gọi là tiêu điểm; thấu kính phân kì (lõm) mỏng ở giữa hơn ở rìa và làm ánh sáng tỏa ra. Cả hai hoạt động như vậy vì ánh sáng bị khúc xạ tại các mặt cong của thấu kính.',
+      level: 'Từ lớp 5 trở lên',
+      minutes: '20 phút',
+      materials: 'Một chiếc kính lúp (thấu kính hội tụ), một tờ giấy trắng, một cây thước, một ngày nắng đẹp trời quang (khi trời nhiều mây hoặc vào mùa đông, vệt sáng có thể mờ), kính râm hoặc một chiếc mũ có vành, một mảnh nhựa trong suốt hoặc màng bọc thực phẩm, nước và một ống nhỏ giọt (hoặc đầu một chiếc thìa), một tờ giấy có in chữ và một người lớn.',
+      curriculum: 'Liên quan đến Chương trình giáo dục phổ thông 2018: ở THCS, môn Khoa học tự nhiên học về ánh sáng và các hiện tượng của nó, trong đó có khúc xạ, giải thích cách thấu kính hoạt động.',
+      body: [
+        ['h2', 'Một thí nghiệm nhỏ'],
+        ['p', 'Chúng ta sẽ làm hai việc. Trước tiên, dùng kính lúp gom ánh sáng Mặt Trời về một điểm trên tờ giấy; sau đó xem một giọt nước làm chữ trông to hơn như thế nào.'],
+        ['h3', '1. Tạo một vệt sáng chói trên giấy bằng kính lúp'],
+        ['ol', [
+          'Cùng một người lớn, đặt tờ giấy trắng dưới nắng, ngoài trời, ở nơi không bắt lửa được, như nền xi măng hoặc nền đất. Dọn cỏ khô và lá rụng, và kiểm tra trước rằng gần đó không có gì dễ cháy. Đeo kính râm hoặc đội mũ.',
+          'Cầm kính lúp phía trên tờ giấy sao cho ánh sáng Mặt Trời xuyên qua thấu kính. Nếu bạn từ từ nâng lên hạ xuống kính lúp, vòng sáng trên giấy sẽ to ra và nhỏ lại.',
+          'Khi tìm được độ cao mà vòng sáng nhỏ nhất, hãy giữ kính lúp ở độ cao đó trong lúc người lớn dùng thước đo khoảng cách từ thấu kính đến tờ giấy. Khoảng cách đó là tiêu cự của chiếc kính lúp này. Đo xong, hãy lập tức đưa kính lúp ra xa hoặc che nó lại.',
+        ]],
+        ['note', '<strong>An toàn</strong>: không bao giờ nhìn thẳng vào Mặt Trời qua kính lúp. Mắt bạn có thể bị tổn thương nghiêm trọng. Ánh sáng Mặt Trời được gom lại có thể làm cháy giấy hoặc vải và cũng làm bỏng da. Giấy trắng không dễ cháy, nhưng giấy đen và vải có thể bốc cháy. Không rọi ánh sáng đã gom vào tay hay quần áo của bạn, vào người hay động vật, hoặc vào bất cứ thứ gì dễ cháy, và khi không dùng thấu kính thì hãy che nó lại hoặc cất ở nơi không có nắng. Một giọt nước cũng có thể gây cháy dưới nắng, nên hãy làm thí nghiệm 2 dưới đây ở chỗ râm và đừng để giọt nước ở nơi có nắng chiếu vào. Luôn làm cùng một người lớn.'],
+        ['h3', '2. Nhìn chữ to hơn bằng một giọt nước'],
+        ['ol', [
+          'Căng thật phẳng một mảnh nhựa trong suốt hoặc màng bọc thực phẩm lên một tờ giấy có chữ.',
+          'Dùng ống nhỏ giọt hoặc đầu thìa, nhỏ một giọt nước lên tấm nhựa. Giọt nước phải tròn, phồng lên phía trên.',
+          'Ở chỗ râm, cúi xuống phía giọt nước và nhìn những chữ nằm dưới nó. So sánh kích thước với những chữ nằm ngoài giọt. Hãy thử cả giọt nhỏ hơn hoặc to hơn và xem chữ có trông khác đi không. Một giọt nhỏ và phồng hơn làm chữ trông to hơn.',
+        ]],
+
+        ['h2', 'Chuyện gì đã xảy ra?'],
+        ['p', 'Kính lúp là một <strong>thấu kính hội tụ</strong> (lồi). Nó dày ở giữa hơn ở rìa. Ánh sáng Mặt Trời, vì ở rất xa, tới gần như song song; khi đi qua thấu kính hội tụ, nó bị lệch vào trong và gặp nhau tại một điểm. Điểm đó là <strong>tiêu điểm</strong>. Khi vệt sáng trên giấy nhỏ nhất, tờ giấy đang ở tiêu điểm, và vì ánh sáng Mặt Trời được gom lại ở đó nên vệt sáng vừa chói vừa nóng.'],
+        ['p', 'Ánh sáng bị lệch là do <a href="/vi/learn/refraction/">sự khúc xạ ánh sáng</a>. Tại mặt cong của thấu kính, ánh sáng đổi hướng khi đi từ không khí vào thủy tinh (hoặc nhựa), và lại đổi hướng khi đi ra. Vì thấu kính hội tụ dày ở giữa, mọi ánh sáng song song đi qua nó đều bị lệch vào trong, về phía trục của thấu kính.'],
+        ['p', '<strong>Thấu kính phân kì</strong> (lõm) thì ngược lại: nó mỏng ở giữa hơn ở rìa. Ánh sáng tới song song tỏa ra ngoài khi đi qua nó, nên không gặp nhau tại một điểm được. Nếu bạn kéo dài ngược các tia tỏa ra, có vẻ như chúng xuất phát từ cùng một điểm. Vì vậy không thể tạo ra vệt sáng chói trên giấy bằng thấu kính phân kì.'],
+        ['p', 'Ở thí nghiệm thứ hai, giọt nước phồng lên ở phía trên, nên nó hoạt động như một thấu kính hội tụ nhỏ. Vì vậy những chữ nằm dưới nó trông to hơn. Điều tương tự xảy ra khi bạn nhìn chữ qua kính lúp.'],
+        ['h3', 'Trang này không nói về điều gì'],
+        ['p', 'Chúng tôi không nói về công thức thấu kính, dùng để tính ảnh hiện ra ở đâu và được phóng đại bao nhiêu lần tùy theo khoảng cách giữa vật và thấu kính. Ở đây chúng tôi chỉ giải thích thấu kính nào gom ánh sáng và thấu kính nào làm nó tỏa ra, và vì sao.'],
+
+        ['h2', 'Thấu kính được dùng ở đâu?'],
+        ['ul', [
+          '<strong>Kính mắt</strong>: cận thị, khi vật ở xa trông nhòe, được chỉnh bằng kính có thấu kính phân kì, còn viễn thị, khi vật ở gần trông nhòe, bằng kính có thấu kính hội tụ.',
+          '<strong>Máy ảnh</strong>: một thấu kính hội tụ gom ánh sáng từ một vật và tạo ra ảnh bên trong máy ảnh.',
+          '<strong>Kính hiển vi</strong>: nhờ các thấu kính hội tụ, những vật rất nhỏ trông to ra.',
+          '<strong>Thể thủy tinh của mắt</strong>: thể thủy tinh, bên trong mắt, hoạt động như một thấu kính: nó gom ánh sáng đi vào và tạo ra ảnh trên võng mạc, ở đáy mắt.',
+        ]],
+
+        ['h2', 'Một cảnh trong trò chơi'],
+        ['p', 'Trò chơi giải đố ánh sáng PRISM của A Driven không có thấu kính. Tia sáng đi thẳng qua các ô và khi gặp một mảnh như gương, gương bán mờ hay lăng kính, nó đổi hướng, chia làm hai hoặc tách thành các màu theo một quy tắc cố định.'],
+        ['p', 'Trong trò chơi, tia sáng không hội tụ về một điểm cũng không tỏa ra. Việc gom và làm tỏa ánh sáng chỉ do các thấu kính thật mà ta đã thấy ở trang này làm được. Bạn có thể xem trò chơi làm lệch một tia sáng thế nào ở trang về <a href="/vi/learn/reflection/">sự phản xạ ánh sáng</a>, và mảnh lăng kính ở trang về <a href="/vi/learn/dispersion/">sự tán sắc ánh sáng</a>. Hãy thử cả <a href="/vi/daily/">câu đố ánh sáng mỗi ngày</a>.'],
+      ],
+      check: [
+        {
+          q: 'Thấu kính hội tụ và thấu kính phân kì khác nhau thế nào về hình dạng và về tác dụng với ánh sáng?',
+          a: 'Thấu kính hội tụ dày ở giữa hơn ở rìa và gom chùm sáng tới song song về một điểm, gọi là tiêu điểm. Thấu kính phân kì mỏng ở giữa hơn ở rìa và làm ánh sáng tỏa ra.',
+        },
+        {
+          q: 'Vì sao một thấu kính có thể gom hoặc làm tỏa ánh sáng?',
+          a: 'Vì ánh sáng bị khúc xạ tại các mặt cong của thấu kính. Ánh sáng đổi hướng khi đi từ không khí vào thấu kính và lại đổi hướng khi đi ra, và tùy hình dạng của thấu kính mà nó hội tụ hoặc tỏa ra.',
+        },
+        {
+          q: 'Vì sao cần chú ý an toàn khi dùng kính lúp gom ánh sáng Mặt Trời lên một tờ giấy?',
+          a: 'Khi một thấu kính hội tụ gom ánh sáng Mặt Trời về một điểm, điểm đó rất chói và rất nóng, có thể làm cháy giấy hoặc vải và cũng làm bỏng da. Nhìn thẳng vào Mặt Trời qua kính lúp cũng có thể gây tổn thương nghiêm trọng cho mắt, vì vậy phải làm thí nghiệm cùng một người lớn và không bao giờ nhìn Mặt Trời qua thấu kính.',
+        },
+        {
+          q: 'Người bị cận thị và người bị viễn thị dùng loại thấu kính nào trong kính mắt?',
+          a: 'Người cận thị dùng kính có thấu kính phân kì, còn người viễn thị dùng kính có thấu kính hội tụ.',
+        },
+      ],
+      differs: [
+        'Trò chơi không có mảnh thấu kính nào. Trong trò chơi, ánh sáng không bao giờ hội tụ về một điểm hay tỏa ra.',
+        'Trong trò chơi, tia sáng đi thẳng qua các ô và chỉ theo bốn hướng. Nó chỉ đổi hướng, theo một quy tắc cố định, ở các mảnh như gương, gương bán mờ hay lăng kính, và không bao giờ cong dần để hội tụ như ánh sáng trong một thấu kính.',
+        'Trong trò chơi, tia sáng chỉ đi như một đường nối các ô, và không có phép tính nào gom một chùm sáng rộng, tỏa ra về một điểm.',
+        'Trang này giải thích bằng lời vì sao thấu kính gom và làm tỏa ánh sáng. Nó không nói về công thức thấu kính để tính vị trí và độ phóng đại của ảnh.',
+      ],
+    },
+
+    it: {
+      title: 'Lenti convergenti e divergenti',
+      seoTitle: 'Lenti convergenti e divergenti: perché una lente d’ingrandimento concentra la luce del sole | PRISM',
+      subtitle: 'Esperimento con una lente d’ingrandimento e una goccia d’acqua · concetto di scienze',
+      desc: 'Qual è la differenza tra una lente convergente e una lente divergente? Con un esperimento in cui una lente d’ingrandimento concentra la luce del sole in un punto e un altro in cui una goccia d’acqua ingrandisce le lettere, scopri come funzionano le lenti e come si usano negli occhiali e nelle fotocamere, spiegato in modo semplice.',
+      definition: 'Una lente convergente (convessa) è più spessa al centro che ai bordi e riunisce in un punto, il fuoco, la luce che arriva in raggi paralleli; una lente divergente (concava) è più sottile al centro che ai bordi e disperde la luce. Entrambe funzionano così perché la luce si rifrange sulle superfici curve della lente.',
+      level: 'Dalla classe quinta della primaria in su',
+      minutes: '20 minuti',
+      materials: 'Una lente d’ingrandimento (lente convergente), un foglio di carta bianca, un righello, una giornata limpida e di sole (con il cielo nuvoloso o d’inverno il punto luminoso può essere debole), occhiali da sole o un cappello con la visiera, un pezzo di plastica trasparente o di pellicola trasparente, acqua e un contagocce (o la punta di un cucchiaio), un foglio con del testo stampato e un adulto.',
+      curriculum: 'Si collega alle Indicazioni nazionali: in scienze, nella scuola secondaria di primo grado, si studiano la luce e i suoi fenomeni, tra cui la rifrazione, che spiega come funzionano le lenti.',
+      body: [
+        ['h2', 'Un piccolo esperimento'],
+        ['p', 'Faremo due cose. Prima concentreremo la luce del sole in un punto di un foglio di carta con una lente d’ingrandimento; poi vedremo come una goccia d’acqua fa sembrare le lettere più grandi.'],
+        ['h3', '1. Fare un punto luminoso sulla carta con una lente d’ingrandimento'],
+        ['ol', [
+          'Insieme a un adulto, metti il foglio bianco al sole, all’aperto, in un posto dove non può prendere fuoco, come un pavimento di cemento o di terra. Togli l’erba secca e le foglie cadute, e controlla prima che nei dintorni non ci sia niente di facilmente infiammabile. Usa occhiali da sole o un cappello.',
+          'Tieni la lente d’ingrandimento sopra la carta in modo che la luce del sole attraversi la lente. Se alzi e abbassi lentamente la lente, il cerchio luminoso sulla carta diventa più grande e più piccolo.',
+          'Quando trovi l’altezza alla quale il cerchio luminoso è più piccolo, mantieni la lente a quell’altezza mentre l’adulto misura con il righello la distanza tra la lente e la carta. Quella distanza è la distanza focale di questa lente. Dopo aver misurato, allontana o copri subito la lente.',
+        ]],
+        ['note', '<strong>Sicurezza</strong>: non guardare mai direttamente il Sole attraverso una lente d’ingrandimento. I tuoi occhi possono riportare gravi lesioni. La luce del sole concentrata può bruciare carta o stoffa e anche ustionare la pelle. La carta bianca non brucia facilmente, ma la carta nera e la stoffa possono prendere fuoco. Non puntare la luce concentrata sulle tue mani o sui tuoi vestiti, su persone o animali, né su niente che prenda fuoco facilmente, e quando non usi la lente copri la lente o riponila in un posto senza sole. Anche una goccia d’acqua può provocare un incendio sotto il sole, quindi fai l’esperimento 2, qui sotto, all’ombra e non lasciare la goccia in un posto dove batte il sole. Fallo sempre con un adulto.'],
+        ['h3', '2. Vedere le lettere più grandi con una goccia d’acqua'],
+        ['ol', [
+          'Appoggia ben teso un pezzo di plastica trasparente o di pellicola trasparente su un foglio con del testo.',
+          'Con il contagocce o con la punta di un cucchiaio, fai cadere una goccia d’acqua sulla plastica. La goccia deve restare tonda, bombata verso l’alto.',
+          'All’ombra, chinati sulla goccia e guarda le lettere che stanno sotto. Confronta la dimensione con quella delle lettere fuori dalla goccia. Prova anche con una goccia più piccola o più grande e vedi se le lettere sembrano diverse. Una goccia piccola e più bombata fa sembrare le lettere più grandi.',
+        ]],
+
+        ['h2', 'Che cosa è successo?'],
+        ['p', 'Una lente d’ingrandimento è una <strong>lente convergente</strong> (convessa). È più spessa al centro che ai bordi. La luce del Sole, che è lontanissimo, arriva in raggi quasi paralleli; attraversando una lente convergente, devia verso l’interno e si riunisce in un punto. Quel punto è il <strong>fuoco</strong>. Quando il punto luminoso sulla carta è più piccolo, la carta si trova nel fuoco, e poiché lì la luce del sole è concentrata, il punto è luminoso e caldo.'],
+        ['p', 'La luce devia a causa della <a href="/it/learn/refraction/">rifrazione della luce</a>. Sulla superficie curva della lente la luce cambia direzione passando dall’aria al vetro (o alla plastica), e di nuovo quando esce. Poiché la lente convergente è spessa al centro, tutta la luce parallela che la attraversa devia verso l’interno, in direzione dell’asse della lente.'],
+        ['p', 'Una <strong>lente divergente</strong> (concava) è il contrario: è più sottile al centro che ai bordi. La luce che arriva in raggi paralleli si disperde verso l’esterno attraversandola, perciò non riesce a riunirsi in un punto. Se prolunghi all’indietro i raggi che si disperdono, sembra che escano da uno stesso punto. Per questo con una lente divergente non è possibile fare un punto luminoso sulla carta.'],
+        ['p', 'Nel secondo esperimento la goccia d’acqua è bombata sopra, quindi funziona come una piccola lente convergente. Per questo le lettere sotto di essa sembrano più grandi. La stessa cosa succede quando guardi delle lettere con una lente d’ingrandimento.'],
+        ['h3', 'Di che cosa non tratta questa pagina'],
+        ['p', 'Non trattiamo l’equazione delle lenti, che serve a calcolare dove si forma l’immagine e quante volte è ingrandita a seconda della distanza tra l’oggetto e la lente. Qui spieghiamo soltanto quale lente riunisce la luce e quale la disperde, e perché.'],
+
+        ['h2', 'Dove si usano le lenti?'],
+        ['ul', [
+          '<strong>Occhiali</strong>: la miopia, in cui le cose lontane appaiono sfocate, si corregge con occhiali a lenti divergenti, e l’ipermetropia, in cui le cose vicine appaiono sfocate, con occhiali a lenti convergenti.',
+          '<strong>Fotocamere</strong>: una lente convergente riunisce la luce che viene da un oggetto e forma un’immagine dentro la fotocamera.',
+          '<strong>Microscopi</strong>: con lenti convergenti, le cose molto piccole si vedono grandi.',
+          '<strong>Il cristallino dell’occhio</strong>: il cristallino, dentro l’occhio, funziona come una lente: riunisce la luce che entra e forma un’immagine sulla retina, in fondo all’occhio.',
+        ]],
+
+        ['h2', 'Una scena del gioco'],
+        ['p', 'Il puzzle di luce PRISM di A Driven non ha lenti. Il raggio di luce avanza in linea retta attraverso le caselle e, quando incontra un pezzo come uno specchio, uno specchio semiriflettente o un prisma, cambia direzione, si divide in due o si separa nei colori secondo una regola fissa.'],
+        ['p', 'Nel gioco il raggio di luce non si riunisce in un punto né si disperde. Riunire e disperdere la luce è qualcosa che fanno solo le lenti vere che abbiamo visto in questa pagina. Puoi vedere come il gioco devia un raggio di luce nella pagina sulla <a href="/it/learn/reflection/">riflessione della luce</a>, e il pezzo del prisma nella pagina sulla <a href="/it/learn/dispersion/">dispersione della luce</a>. Prova anche gli <a href="/it/daily/">enigmi del giorno</a>.'],
+      ],
+      check: [
+        {
+          q: 'In che cosa si distinguono le lenti convergenti e divergenti per la forma e per quello che fanno alla luce?',
+          a: 'La lente convergente è più spessa al centro che ai bordi e riunisce in un punto, il fuoco, la luce che arriva in raggi paralleli. La lente divergente è più sottile al centro che ai bordi e disperde la luce.',
+        },
+        {
+          q: 'Perché una lente riesce a riunire o a disperdere la luce?',
+          a: 'Perché la luce si rifrange sulle superfici curve della lente. La luce cambia direzione entrando nella lente dall’aria e di nuovo uscendone, e a seconda della forma della lente si riunisce o si disperde.',
+        },
+        {
+          q: 'Perché bisogna fare attenzione alla sicurezza quando si concentra la luce del sole su un foglio con una lente d’ingrandimento?',
+          a: 'Quando una lente convergente concentra la luce del sole in un punto, quel punto diventa molto luminoso e molto caldo e può bruciare carta o stoffa e anche ustionare la pelle. Guardare direttamente il Sole attraverso una lente d’ingrandimento può inoltre causare gravi lesioni agli occhi, perciò bisogna fare l’esperimento con un adulto e non guardare mai il Sole attraverso la lente.',
+        },
+        {
+          q: 'Che tipo di lenti usano negli occhiali le persone miopi e le persone ipermetropi?',
+          a: 'Le persone miopi usano occhiali a lenti divergenti, e le persone ipermetropi occhiali a lenti convergenti.',
+        },
+      ],
+      differs: [
+        'Il gioco non ha nessun pezzo lente. Nel gioco la luce non si riunisce mai in un punto né si disperde.',
+        'Nel gioco il raggio di luce avanza in linea retta attraverso le caselle e solo in quattro direzioni. Cambia direzione, secondo una regola fissa, solo in pezzi come uno specchio, uno specchio semiriflettente o un prisma, e non si curva mai dolcemente per riunirsi come la luce in una lente.',
+        'Nel gioco il raggio di luce avanza soltanto come una linea che collega le caselle, e non c’è nessun calcolo che riunisca in un punto un fascio di luce largo e disperso.',
+        'Questa pagina spiega a parole perché le lenti riuniscono e disperdono la luce. Non tratta l’equazione delle lenti per calcolare la posizione e l’ingrandimento dell’immagine.',
+      ],
+    },
+
+    tr: {
+      title: 'Yakınsak ve ıraksak mercekler',
+      seoTitle: 'Yakınsak ve ıraksak mercekler: büyüteç güneş ışığını neden toplar | PRISM',
+      subtitle: 'Büyüteç ve su damlasıyla deney · fen kavramı',
+      desc: 'Yakınsak mercek ile ıraksak mercek arasındaki fark nedir? Büyüteçle güneş ışığını bir noktada toplama ve su damlasıyla harfleri büyütme deneyleriyle merceklerin nasıl çalıştığını ve gözlüklerde ve kameralarda nasıl kullanıldığını basitçe öğren.',
+      definition: 'Yakınsak (tümsek) mercek ortada kenarlarından daha kalındır ve paralel gelen ışığı bir noktada, odak noktasında toplar; ıraksak (çukur) mercek ortada kenarlarından daha incedir ve ışığı dağıtır. İkisi de böyle çalışır, çünkü ışık merceğin eğri yüzeylerinde kırılır.',
+      level: '5. sınıf ve üzeri',
+      minutes: '20 dakika',
+      materials: 'Bir büyüteç (yakınsak mercek), bir beyaz kâğıt, bir cetvel, güneşli ve açık bir gün (bulutlu havada ya da kışın parlak nokta soluk olabilir), güneş gözlüğü ya da siperli bir şapka, bir parça şeffaf plastik ya da streç film, su ve bir damlalık (ya da bir kaşığın ucu), üzerinde yazı olan bir kâğıt ve bir yetişkin.',
+      curriculum: 'MEB Fen Bilimleri Dersi Öğretim Programı ile ilgilidir: ortaokulda Fen Bilimleri dersinde ışık ve olayları işlenir; bunların arasında merceklerin nasıl çalıştığını açıklayan kırılma da vardır.',
+      body: [
+        ['h2', 'Küçük bir deney'],
+        ['p', 'İki şey yapacağız. Önce bir büyüteçle güneş ışığını bir kâğıdın üzerindeki bir noktada toplayacağız; sonra bir su damlasının harfleri nasıl büyük gösterdiğine bakacağız.'],
+        ['h3', '1. Büyüteçle kâğıtta parlak bir nokta oluşturmak'],
+        ['ol', [
+          'Bir yetişkinle birlikte beyaz kâğıdı güneşte, açık havada, yangın çıkmayacak bir yere, örneğin beton ya da toprak bir zemine koy. Kuru otları ve dökülmüş yaprakları kaldır ve çevrede kolay tutuşan bir şey olmadığını önceden kontrol et. Güneş gözlüğü tak ya da şapka giy.',
+          'Büyüteci kâğıdın üzerinde, güneş ışığı merceğin içinden geçecek şekilde tut. Büyüteci yavaşça yukarı aşağı oynatırsan kâğıttaki parlak daire büyür ve küçülür.',
+          'Parlak dairenin en küçük olduğu yüksekliği bulduğunda yetişkin cetvelle mercekle kâğıt arasındaki uzaklığı ölçerken büyüteci o yükseklikte tut. Bu uzaklık bu büyütecin odak uzaklığıdır. Ölçtükten sonra büyüteci hemen uzaklaştır ya da kapat.',
+        ]],
+        ['note', '<strong>Güvenlik</strong>: Güneş’e hiçbir zaman büyüteçle doğrudan bakma. Gözlerin ciddi şekilde zarar görebilir. Toplanmış güneş ışığı kâğıdı ya da kumaşı yakabilir ve cildi de yakar. Beyaz kâğıt kolay yanmaz, ama siyah kâğıt ve kumaş alev alabilir. Toplanmış ışığı ellerine ya da giysilerine, insanlara ya da hayvanlara, ya da kolay yanan hiçbir şeye tutma ve mercek kullanmadığında onu kapat ya da güneş almayan bir yere koy. Bir su damlası da güneşte yangına neden olabilir; bu yüzden aşağıdaki 2. deneyi gölgede yap ve damlayı güneş gören bir yerde bırakma. Her zaman bir yetişkinle yap.'],
+        ['h3', '2. Su damlasıyla harfleri büyük görmek'],
+        ['ol', [
+          'Şeffaf bir plastik ya da streç film parçasını yazılı bir kâğıdın üzerine gergin şekilde koy.',
+          'Damlalıkla ya da bir kaşığın ucuyla plastiğin üzerine bir damla su damlat. Damla yuvarlak, yukarıya doğru bombeli kalmalı.',
+          'Gölgede damlanın üzerine eğil ve altındaki harflere bak. Boyutu damlanın dışındaki harflerle karşılaştır. Daha küçük ya da daha büyük bir damla da dene ve harflerin farklı görünüp görünmediğine bak. Küçük ve daha bombeli bir damla harfleri daha büyük gösterir.',
+        ]],
+
+        ['h2', 'Ne oldu?'],
+        ['p', 'Büyüteç bir <strong>yakınsak mercek</strong>tir (tümsek). Ortada kenarlarından daha kalındır. Çok uzaktaki Güneş’in ışığı neredeyse paralel gelir; yakınsak bir merceğin içinden geçerken içeri doğru sapar ve bir noktada toplanır. Bu nokta <strong>odak noktasıdır</strong>. Kâğıttaki parlak nokta en küçük olduğunda kâğıt odak noktasındadır ve güneş ışığı orada toplandığı için nokta hem parlak hem sıcaktır.'],
+        ['p', 'Işık, <a href="/tr/learn/refraction/">ışığın kırılması</a> nedeniyle sapar. Merceğin eğri yüzeyinde ışık havadan cama (ya da plastiğe) geçerken yön değiştirir, çıkarken de yine yön değiştirir. Yakınsak mercek ortada kalın olduğu için içinden geçen bütün paralel ışık içeri, merceğin eksenine doğru sapar.'],
+        ['p', '<strong>Iraksak mercek</strong> (çukur) bunun tersidir: ortada kenarlarından daha incedir. Paralel gelen ışık içinden geçerken dışarı doğru dağılır, bu yüzden bir noktada toplanamaz. Dağılan ışınları geriye doğru uzatırsan hepsi aynı noktadan çıkıyormuş gibi görünür. Bu yüzden ıraksak bir mercekle kâğıtta parlak bir nokta oluşturmak mümkün değildir.'],
+        ['p', 'İkinci deneyde su damlasının üstü bombelidir, bu yüzden küçük bir yakınsak mercek gibi çalışır. Altındaki harflerin daha büyük görünmesinin nedeni budur. Harflere büyüteçle baktığında da aynı şey olur.'],
+        ['h3', 'Bu sayfanın ele almadığı şey'],
+        ['p', 'Cisimle mercek arasındaki uzaklığa göre görüntünün nerede oluştuğunu ve kaç kat büyüdüğünü hesaplamaya yarayan mercek denklemini ele almıyoruz. Burada yalnızca hangi merceğin ışığı topladığını, hangisinin dağıttığını ve nedenini açıklıyoruz.'],
+
+        ['h2', 'Mercekler nerelerde kullanılır?'],
+        ['ul', [
+          '<strong>Gözlükler</strong>: uzaktaki şeylerin bulanık göründüğü miyopi ıraksak mercekli gözlüklerle, yakındaki şeylerin bulanık göründüğü hipermetropi ise yakınsak mercekli gözlüklerle düzeltilir.',
+          '<strong>Kameralar</strong>: yakınsak bir mercek bir cisimden gelen ışığı toplar ve kameranın içinde bir görüntü oluşturur.',
+          '<strong>Mikroskoplar</strong>: yakınsak mercekler sayesinde çok küçük şeyler büyük görünür.',
+          '<strong>Gözün merceği</strong>: gözün içindeki mercek bir mercek gibi çalışır: giren ışığı toplar ve gözün dibindeki ağ tabaka (retina) üzerinde bir görüntü oluşturur.',
+        ]],
+
+        ['h2', 'Oyundan bir sahne'],
+        ['p', 'A Driven’ın ışık bulmacası PRISM’de mercek yoktur. Işık ışını karelerde düz ilerler ve ayna, yarı geçirgen ayna ya da prizma gibi bir parçayla karşılaştığında sabit bir kurala göre yön değiştirir, ikiye ayrılır ya da renklerine ayrılır.'],
+        ['p', 'Oyunda ışık ışını ne bir noktada toplanır ne de dağılır. Işığı toplamak ve dağıtmak yalnızca bu sayfada gördüğümüz gerçek merceklerin yaptığı bir şeydir. Oyunun bir ışık ışınını nasıl saptırdığını <a href="/tr/learn/reflection/">ışığın yansıması</a> sayfasında, prizma parçasını ise <a href="/tr/learn/dispersion/">ışığın dispersiyonu</a> sayfasında görebilirsin. <a href="/tr/daily/">Günün bulmacasını</a> da dene.'],
+      ],
+      check: [
+        {
+          q: 'Yakınsak ve ıraksak mercekler biçim ve ışığa yaptıkları etki bakımından nasıl ayrılır?',
+          a: 'Yakınsak mercek ortada kenarlarından daha kalındır ve paralel gelen ışığı bir noktada, odak noktasında toplar. Iraksak mercek ortada kenarlarından daha incedir ve ışığı dağıtır.',
+        },
+        {
+          q: 'Bir mercek ışığı neden toplayabilir ya da dağıtabilir?',
+          a: 'Çünkü ışık merceğin eğri yüzeylerinde kırılır. Işık havadan merceğe girerken yön değiştirir, çıkarken de yine yön değiştirir; merceğin biçimine göre toplanır ya da dağılır.',
+        },
+        {
+          q: 'Büyüteçle güneş ışığını bir kâğıtta toplarken güvenliğe neden dikkat etmek gerekir?',
+          a: 'Yakınsak bir mercek güneş ışığını bir noktada topladığında o nokta çok parlak ve çok sıcak olur; kâğıdı ya da kumaşı yakabilir ve cildi de yakar. Güneş’e büyüteçle doğrudan bakmak da gözlerde ciddi hasara yol açabilir; bu yüzden deney bir yetişkinle yapılmalı ve Güneş’e hiçbir zaman mercekten bakılmamalıdır.',
+        },
+        {
+          q: 'Miyop olanlar ve hipermetrop olanlar gözlüklerinde hangi tür mercek kullanır?',
+          a: 'Miyop olanlar ıraksak mercekli, hipermetrop olanlar yakınsak mercekli gözlük kullanır.',
+        },
+      ],
+      differs: [
+        'Oyunda hiç mercek parçası yoktur. Oyunda ışık hiçbir zaman bir noktada toplanmaz ya da dağılmaz.',
+        'Oyunda ışık ışını karelerde düz ve yalnızca dört yönde ilerler. Yalnızca ayna, yarı geçirgen ayna ya da prizma gibi parçalarda sabit bir kurala göre yön değiştirir ve bir mercekteki ışık gibi toplanmak için hiçbir zaman yumuşakça kıvrılmaz.',
+        'Oyunda ışık ışını yalnızca kareleri birbirine bağlayan bir çizgi olarak ilerler ve geniş, dağınık bir ışık demetini bir noktada toplayan hiçbir hesap yoktur.',
+        'Bu sayfa merceklerin ışığı neden topladığını ve dağıttığını sözcüklerle açıklar. Görüntünün konumunu ve büyütmesini hesaplamak için mercek denklemini ele almaz.',
       ],
     },
   },

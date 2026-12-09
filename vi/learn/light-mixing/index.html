@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trộn ánh sáng màu: đỏ, xanh lá và xanh dương tạo ra màu trắng thế nào | PRISM</title>
+    <meta name="description" content="Vì sao chồng ánh sáng đỏ, xanh lá và xanh dương lên nhau lại ra màu vàng, đỏ tươi (magenta), xanh lơ (cyan) và trắng? Tìm hiểu qua thí nghiệm đèn pin, ba loại tế bào nón trong mắt, màu sắc của màn hình và chương 4 của trò chơi giải đố ánh sáng PRISM." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/vi/learn/light-mixing/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/light-mixing/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/light-mixing/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/light-mixing/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/light-mixing/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/light-mixing/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/light-mixing/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/light-mixing/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/light-mixing/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/light-mixing/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/light-mixing/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/light-mixing/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/light-mixing/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/light-mixing/" />
+    <meta property="og:title" content="Trộn ánh sáng màu: đỏ, xanh lá và xanh dương tạo ra màu trắng thế nào | PRISM" />
+    <meta property="og:description" content="Vì sao chồng ánh sáng đỏ, xanh lá và xanh dương lên nhau lại ra màu vàng, đỏ tươi (magenta), xanh lơ (cyan) và trắng? Tìm hiểu qua thí nghiệm đèn pin, ba loại tế bào nón trong mắt, màu sắc của màn hình và chương 4 của trò chơi giải đố ánh sáng PRISM." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:url" content="https://prism.adriven.co/vi/learn/light-mixing/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Bàn chơi PRISM: ánh sáng trắng tán sắc qua lăng kính thành đỏ và xanh lá, làm sáng hai tinh thể" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "Trộn ánh sáng màu",
+      "description": "Vì sao chồng ánh sáng đỏ, xanh lá và xanh dương lên nhau lại ra màu vàng, đỏ tươi (magenta), xanh lơ (cyan) và trắng? Tìm hiểu qua thí nghiệm đèn pin, ba loại tế bào nón trong mắt, màu sắc của màn hình và chương 4 của trò chơi giải đố ánh sáng PRISM.",
+      "inLanguage": "vi",
+      "url": "https://prism.adriven.co/vi/learn/light-mixing/",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-12-03",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "Trộn ánh sáng màu",
+        "description": "Trộn ánh sáng màu là chồng các ánh sáng khác màu lên nhau để mắt thấy một màu mới: chồng hai trong ba ánh sáng đỏ, xanh lá, xanh dương sẽ được màu vàng, đỏ tươi (magenta) hoặc xanh lơ (cyan), còn chồng cả ba thì nhìn gần như màu trắng."
+      },
+      "teaches": "Trộn ánh sáng màu",
+      "educationalLevel": "THCS (học sinh tiểu học lớp trên có thể làm thí nghiệm)",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/light-mixing-vi.svg",
+        "https://prism.adriven.co/img/optics/en-ch4.webp"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Học",
+          "item": "https://prism.adriven.co/vi/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Trộn ánh sáng màu"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Chuyển đến nội dung chính</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/vi/">PRISM</a>
+        <nav class="site-nav" aria-label="Menu chính">
+          <ul>
+          <li><a href="/vi/learn/" aria-current="true">Học</a></li>
+          <li><a href="/vi/worksheets/">Phiếu bài tập</a></li>
+          <li><a href="/vi/daily/">Câu đố mỗi ngày</a></li>
+          <li><a href="/vi/play/">Chơi</a></li>
+          <li><a href="/vi/">Ứng dụng</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Ngôn ngữ"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="vi">Tiếng Việt</span></summary><ul><li><a href="/learn/light-mixing/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/light-mixing/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/light-mixing/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/light-mixing/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/light-mixing/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/light-mixing/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/light-mixing/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/light-mixing/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/light-mixing/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/light-mixing/" hreflang="vi" lang="vi" aria-current="true">Tiếng Việt</a></li><li><a href="/it/learn/light-mixing/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/light-mixing/" hreflang="tr" lang="tr">Türkçe</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="Bạn đang ở đây"><ol><li><a href="/vi/">PRISM</a></li><li><a href="/vi/learn/">Học</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>Danh sách khái niệm · 4 / 11 Trộn ánh sáng màu</summary>
+          <nav aria-label="Danh sách khái niệm"><ol><li><a href="/vi/learn/reflection/">Phản xạ ánh sáng</a></li><li><a href="/vi/learn/beam-splitter/">Gương bán mờ (bộ tách tia)</a></li><li><a href="/vi/learn/dispersion/">Tán sắc ánh sáng</a></li><li><a href="/vi/learn/light-mixing/" aria-current="page">Trộn ánh sáng màu</a></li><li><a href="/vi/learn/color-filters/">Kính lọc màu</a></li><li><a href="/vi/learn/spectroscopy/">Quang phổ học</a></li><li><a href="/vi/learn/polarization/">Phân cực ánh sáng</a></li><li><a href="/vi/learn/straight-light/">Ánh sáng truyền thẳng và bóng</a></li><li><a href="/vi/learn/refraction/">Khúc xạ ánh sáng</a></li><li><a href="/vi/learn/lenses/">Thấu kính hội tụ và phân kì</a></li><li><a href="/vi/learn/plane-mirror/">Ảnh tạo bởi gương phẳng</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">4 / 11</p>
+          <h1>Trộn ánh sáng màu</h1>
+          <p class="page-head__sub">PRISM, chương 4 “Mix” (trộn màu)</p>
+          <p class="page-head__date">Cập nhật lần cuối <time datetime="2026-12-03">3 tháng 12, 2026</time> · A Driven Inc.</p>
+          <p class="definition">Trộn ánh sáng màu là chồng các ánh sáng khác màu lên nhau để mắt thấy một màu mới: chồng hai trong ba ánh sáng đỏ, xanh lá, xanh dương sẽ được màu vàng, đỏ tươi (magenta) hoặc xanh lơ (cyan), còn chồng cả ba thì nhìn gần như màu trắng.</p>
+          <dl class="meta"><dt>Dành cho</dt><dd>THCS (học sinh tiểu học lớp trên có thể làm thí nghiệm)</dd><dt>Thời gian</dt><dd>10 phút</dd><dt>Dụng cụ</dt><dd>Ba chiếc đèn pin, giấy bóng kính màu đỏ, xanh lá và xanh dương (hoặc màng nhựa trong có màu), dây thun, một bức tường trắng hoặc tờ giấy trắng và một căn phòng tối.</dd><dt>Chương trình học</dt><dd>Trong Chương trình Giáo dục phổ thông 2018 của Việt Nam, ánh sáng được học ở môn Khoa học (tiểu học) và môn Khoa học tự nhiên (THCS, chủ đề ánh sáng). Trang này liên quan đến nội dung về ánh sáng và màu sắc đó: phần thí nghiệm có thể dùng ở tiểu học, còn các mục “Điều gì đã xảy ra?” và “Ánh sáng vàng có thật sự là màu vàng không?” hợp với THCS như phần mở rộng về sự trộn ánh sáng và cách mắt nhìn màu.</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>Một thí nghiệm nhỏ</h2>
+        <p>Dùng giấy bóng kính đỏ, xanh lá và xanh dương che phía trước ba chiếc đèn pin, mỗi đèn một màu, rồi cố định bằng dây thun. Trong phòng tối, chiếu ba đèn pin vào bức tường trắng. Đầu tiên bật từng đèn một, sau đó bật hai đèn cùng lúc, cuối cùng chồng cả ba lên nhau.</p>
+        <ol><li>Bật từng đèn pin một. Trên tường sẽ có một vệt sáng đỏ, một vệt xanh lá và một vệt xanh dương.</li><li>Chiếu đèn đỏ và đèn xanh lá vào cùng một chỗ rồi xem màu tạo thành. Làm tương tự với đỏ và xanh dương, xanh lá và xanh dương.</li><li>Chồng cả ba đèn pin lên cùng một chỗ rồi xem màu. Đặt đèn pin cách tường khoảng 1 m, kê trên sách hoặc dán băng dính để dễ chồng các vệt sáng. Chỉ dùng một lớp giấy bóng kính (hai lớp làm ánh sáng tối đi nhiều). Dù không ra trắng hoàn toàn, chỉ cần vệt sáng nhìn gần như trắng là thành công.</li></ol>
+        <div class="callout callout--note"><p><strong>An toàn</strong>: không chiếu đèn pin thẳng vào mắt ai. Không dùng bút laser. Để giấy bóng kính không bị nóng, hãy dùng đèn pin ít tỏa nhiệt như đèn LED.</p></div>
+        <h2>Điều gì đã xảy ra?</h2>
+        <p>Chỗ đỏ và xanh lá chồng lên nhau, bạn thấy màu <strong>vàng</strong>. Đỏ và xanh dương cho màu <strong>đỏ tươi (magenta)</strong> (một màu hồng pha tím), còn xanh lá và xanh dương cho màu <strong>xanh lơ (cyan)</strong> (một màu xanh dương pha xanh lá). Khi chồng cả ba, màu nhìn gần như <strong>trắng</strong>. Đỏ, xanh lá và xanh dương được gọi là <strong>ba màu cơ bản của ánh sáng</strong>.</p>
+        <figure class="figure"><img src="/img/learn/light-mixing-vi.svg" alt="Hình minh họa: Ba vòng tròn ánh sáng đỏ, xanh lá và xanh dương chồng lên nhau trên nền tối. Chỗ đỏ và xanh lá chồng lên nhau có màu vàng, xanh lá và xanh dương cho màu xanh lơ, đỏ và xanh dương cho màu đỏ tươi, còn ở giữa, nơi cả ba chồng lên nhau, là màu trắng." width="640" height="380" loading="lazy" decoding="async" /></figure>
+        <p>Cách trộn này ngược với trộn màu vẽ. Màu vẽ càng trộn càng tối, còn ánh sáng càng chồng lên nhau càng sáng. Kiểu trộn cộng các ánh sáng lại với nhau này gọi là “trộn cộng” (tổng hợp cộng). Nếu <a href="/vi/learn/dispersion/">sự tán sắc ánh sáng</a> mà ta đã xem trước đó tách ánh sáng trắng thành các màu, thì trộn cộng lại gom các màu ấy về thành ánh sáng trắng.</p>
+        <h3>Ánh sáng vàng có thật sự là màu vàng không?</h3>
+        <p>Màu vàng trên tường không phải do có một ánh sáng mới với bước sóng vàng. Võng mạc của mắt người có ba loại <strong>tế bào nón</strong>, là những tế bào phân biệt màu; mỗi loại phản ứng mạnh nhất với ánh sáng vùng đỏ, vùng xanh lá hoặc vùng xanh dương, và các vùng này chồng lấn lên nhau. Khi ánh sáng đỏ và xanh lá cùng đến và kích thích hai loại tế bào nón cùng lúc, não sẽ hiểu tín hiệu đó là màu vàng. Vì vậy, cùng một màu vàng có thể là một ánh sáng bước sóng vàng, hoặc là tổng của đỏ và xanh lá.</p>
+        <h2>Trộn ánh sáng được dùng ở đâu?</h2>
+        <ul><li><strong>Màn hình tivi, điện thoại và máy tính</strong>: tạo ra mọi màu bằng cách điều chỉnh độ sáng của ba loại chấm nhỏ màu đỏ, xanh lá và xanh dương. Nếu soi màn hình bằng kính lúp, bạn sẽ thấy những chấm này.</li><li><strong>Ánh sáng sân khấu</strong>: thay đổi độ sáng của các đèn đỏ, xanh lá và xanh dương để có ánh sáng đúng màu mong muốn.</li><li><strong>Máy in và màu vẽ</strong> hoạt động theo nguyên lý khác. Các màu hấp thụ ánh sáng, nên trộn lại thì tối hơn. Nội dung này được nối tiếp ở khái niệm sau, “Kính lọc màu”.</li></ul>
+        <h2>Một cảnh trong trò chơi</h2>
+        <p>Trò chơi giải đố ánh sáng PRISM của A Driven xoay quanh các tinh thể màu vàng, đỏ tươi và xanh lơ ở chương 4, “Mix” (trộn màu). Mỗi tinh thể có một màu mục tiêu cần được thắp sáng. Tinh thể đỏ cần ánh sáng đỏ chiếu tới, còn tinh thể vàng cần <strong>ánh sáng đỏ và xanh lá cùng lúc</strong>.</p>
+        <figure class="figure"><img src="/img/optics/en-ch4.webp" alt="Thẻ nguyên lý của chương 4 PRISM, “Mixing” (trộn màu), chữ trên thẻ bằng tiếng Anh như trong trò chơi. Ở bàn chơi bên trái, trước khi chạm, tia đỏ từ nguồn sáng bên trái đi sang phải tới một tinh thể vàng, nhưng tia xanh lá từ phía dưới bên phải bị một chiếc gương làm lệch xuống dưới và không tới tinh thể, nên tinh thể vẫn tắt. Ở bàn chơi bên phải, sau khi chạm, chiếc gương đã xoay và tia xanh lá đi lên tới cùng tinh thể đó, tinh thể sáng lên. Bên dưới là phần giải thích về trộn ánh sáng và luật chơi." width="680" height="1144" loading="lazy" decoding="async" /></figure>
+        <p>Có hai luật. Thứ nhất, các tia sáng không trộn với nhau giữa không khí. Màu chỉ được cộng lại khi ánh sáng tới tinh thể. Thứ hai, tinh thể chỉ sáng khi màu sau khi cộng <strong>đúng bằng</strong> màu mục tiêu của nó. Nếu tinh thể vàng chỉ nhận ánh sáng đỏ thì còn thiếu màu nên nó vẫn tắt; nếu nhận cả đỏ, xanh lá và xanh dương thì kết quả là trắng chứ không phải vàng, nên nó cũng vẫn tắt.</p>
+        <p>Vì thế, ở chương 4 bạn phải giải cùng lúc hai câu hỏi: “mình gửi ánh sáng màu nào tới mỗi tinh thể?” và “cái gì chặn những màu không được tới tinh thể này?”. Nếu bạn chia một tia bằng <a href="/vi/learn/beam-splitter/">gương bán mờ (bộ tách tia)</a>, bạn có thể gửi cùng một màu tới hai tinh thể, nên khái niệm trước đó cũng được dùng lại ở đây. Trong <a href="/vi/daily/">câu đố mỗi ngày</a> thường xuất hiện các tinh thể có màu. Trên lớp, trước khi chạm vào bất cứ thứ gì, hãy yêu cầu học sinh nói trước: “tinh thể này cần ánh sáng màu nào và những màu nào không được tới nó?”.</p>
+          <h2>Kiểm tra xem bạn đã hiểu chưa</h2>
+          <div><details class="disclosure"><summary>Chồng ánh sáng đỏ và xanh lá lên nhau thì được màu gì? Còn xanh dương và xanh lá thì sao?</summary><div class="disclosure__body"><p>Đỏ và xanh lá cho màu vàng, xanh lá và xanh dương cho màu xanh lơ (cyan, một màu xanh dương pha xanh lá). Đỏ và xanh dương cho màu đỏ tươi (magenta, một màu hồng pha tím).</p></div></details><details class="disclosure"><summary>Trộn ánh sáng khác trộn màu vẽ ở điểm nào?</summary><div class="disclosure__body"><p>Màu vẽ càng trộn càng hấp thụ nhiều ánh sáng hơn, nên càng tối. Ánh sáng thì càng chồng lên nhau càng sáng. Vì vậy chồng ba màu cơ bản của ánh sáng không được màu tối mà được ánh sáng trắng.</p></div></details><details class="disclosure"><summary>Trong PRISM, nếu ánh sáng đỏ, xanh lá và xanh dương cùng tới một tinh thể vàng thì nó có sáng không?</summary><div class="disclosure__body"><p>Không sáng. Ba màu cộng lại thành màu trắng, khác với màu vàng mục tiêu. Tinh thể chỉ sáng khi màu sau khi cộng đúng bằng màu mục tiêu của nó.</p></div></details></div>
+          <h2>Chỗ trò chơi khác với ánh sáng thật</h2>
+          <ul><li>Trong trò chơi chỉ có đỏ, xanh lá, xanh dương và bốn cách kết hợp của chúng (vàng, đỏ tươi, xanh lơ và trắng). Ánh sáng thật có vô số bước sóng và mức sáng.</li><li>Trong trò chơi, mỗi màu chỉ có bật hoặc tắt, không có mức sáng. Ngoài đời, nếu thay đổi cường độ của ba ánh sáng, bạn có thể tạo ra nhiều màu hơn nữa, như cam, hồng hay xanh lá nhạt.</li><li>Trong trò chơi, các tia sáng không trộn với nhau giữa không khí mà chỉ cộng lại ở tinh thể. Ngoài đời, các tia sáng cũng không trộn với nhau giữa không khí: chúng đi xuyên qua nhau rồi tiếp tục đường của mình. Nhưng khi hai ánh sáng rọi vào cùng một bức tường hoặc cùng đi vào một con mắt, ở đó ta mới thấy màu đã cộng. Trong trò chơi, tinh thể đóng vai trò của chỗ đó.</li><li>Tinh thể trong trò chơi chỉ sáng khi màu cộng lại đúng hoàn toàn. Mắt thật đôi khi coi hai màu gần giống nhau là cùng một màu.</li></ul>
+          <h2>Tiếp tục</h2>
+          <ul>
+            
+            <li><a href="/vi/play/">Chơi chương 1 của PRISM trên trình duyệt</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="Khái niệm trước và sau"><a class="pager__prev" href="/vi/learn/dispersion/"><span>Trước</span>Tán sắc ánh sáng</a><a class="pager__next" href="/vi/learn/color-filters/"><span>Tiếp</span>Kính lọc màu</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/vi/learn/">Học</a></li><li><a href="/vi/worksheets/">Phiếu bài tập</a></li><li><a href="/vi/daily/">Câu đố mỗi ngày</a></li><li><a href="/vi/play/">Chơi</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-vi-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-vi-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="Bài đọc">
+            <h2>Bài đọc</h2>
+            <ul><li><a href="/vi/optics/">Học về ánh sáng bằng một trò chơi giải đố: bảy chương của PRISM</a></li><li><a href="/vi/teach-reflection/">Phản xạ ánh sáng: bài học 20 phút</a></li><li><a href="/vi/proven-unique/">Tôi không làm các màn chơi bằng tay</a></li><li><a href="/vi/light-beam-games/">Trò chơi ánh sáng giống Lazors</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/vi/about/">Giới thiệu A Driven</a></li><li><a href="/vi/support.html">Hỗ trợ và liên hệ</a></li><li><a href="/vi/privacy.html">Chính sách quyền riêng tư</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="Các trang web của gia đình A Driven">
+          <h2>Các trang web của gia đình A Driven</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Phiếu bài tập tính toán miễn phí, mỗi lần một bộ mới và vừa sức từng em, lớp 1 đến lớp 6</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Ứng dụng đóng dấu thói quen đơn giản, dùng ngay mà không cần đăng ký</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">Bản đồ chùa chiền Hàn Quốc, check-in và hành hương (bằng tiếng Anh)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Đo và chẩn đoán cách thương hiệu xuất hiện trong câu trả lời của AI, từ ChatGPT, Gemini đến Naver AI Briefing</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">Trò chơi thẻ bài hóa học mà mỗi lá bài là một nguyên tố, kèm câu hỏi hằng ngày và phiếu bài tập (bằng tiếng Anh)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Bản đồ lịch sử miễn phí: xem biên giới các nước thay đổi từ năm 5000 TCN đến nay bằng thanh trượt năm và quả địa cầu</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">Trang web công ty: tiếp thị dựa trên dữ liệu do chính người dùng chọn chia sẻ</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="Thông tin công ty">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>Người đại diện</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>Số đăng ký kinh doanh (Hàn Quốc)</dt><dd>150-87-01606</dd></div><div><dt>Số đăng ký bán hàng từ xa (Hàn Quốc)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>Địa chỉ</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>Điện thoại</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>Liên hệ</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="Chứng nhận"><li>Chứng nhận Main-Biz (doanh nghiệp vừa và nhỏ đổi mới quản trị, Hàn Quốc)</li><li>Chứng nhận Inno-Biz (doanh nghiệp vừa và nhỏ đổi mới công nghệ, Hàn Quốc)</li><li>Chứng nhận ISO 9001:2015 (hệ thống quản lý chất lượng)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015, chứng chỉ số QSC6320 · Korea International Standards Certification (KIC) · có hiệu lực từ ngày 2 tháng 11 năm 2026 đến ngày 1 tháng 11 năm 2029 · phạm vi: phát triển và cung cấp dịch vụ giải pháp AI và ứng dụng tiếp thị</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

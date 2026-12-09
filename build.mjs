@@ -25,6 +25,8 @@
  *
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 게임은 세 언어를 지원하지 않아
  * es·fr처럼 영어 영상(site.mjs appLang)을 쓰고, llms.txt의 「언어」 줄은 게임이 지원하는 네 언어 그대로 둔다.
+ *
+ * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 같은 방식이고, 안드로이드 문답은 현재 ko를 옮겼다(옛 「같은 가격」 문구 아님).
  */
 
 import { mkdirSync, writeFileSync, readFileSync, readdirSync } from 'node:fs';
@@ -71,7 +73,7 @@ const SITE_UPDATED = '2026-12-09';
   `requestAnimationFrame`이 그런 환경에서 제대로 안 돌아 애니메이션이 얼어붙은
   채로 찍히기 때문이다(자세한 경위는 prism 저장소 `docs/SITE-TODO.md` 참고).
 */
-// 영상 길이(초, 반올림). 영상을 바꾸면 ffprobe로 다시 재서 고친다. 게임이 지원하지 않는 사이트 언어(es·fr·id·de·pt-BR)는 영어 영상을 쓴다(site.mjs appLang).
+// 영상 길이(초, 반올림). 영상을 바꾸면 ffprobe로 다시 재서 고친다. 게임이 지원하지 않는 사이트 언어(es·fr·id·de·pt-BR·vi·it·tr)는 영어 영상을 쓴다(site.mjs appLang).
 const VIDEO_SEC = { ko: 28, en: 26, ja: 27, 'zh-Hans': 27 };
 
 const L = {
@@ -751,6 +753,228 @@ const L = {
       ['É o mesmo jogo que outros quebra-cabeças chamados Prism?', 'Não. PRISM, da A Driven, tem 300 níveis em 7 capítulos. O nome oficial deste jogo é «PRISM: Light Puzzle», e ele é feito pela A Driven Inc., uma empresa da Coreia. O ID na App Store é 6803019903 e no Google Play, co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out e Prismlight são outros jogos de quebra-cabeça de luz, de outras empresas.'],
     ],
   },
+
+  /*
+    2026-12-09: 사용자 요청(「2차 언어」)으로 베트남어·이탈리아어·터키어를 더했다. id·de·pt-BR과 같은 방식이다.
+    게임은 세 언어를 지원하지 않아 화면·영상·체험판이 영어로 뜨므로 챕터 이름은 화면의 영어 이름을 두고
+    설명 앞에 뜻을 붙였고, 언어 절과 영상 설명에서 게임이 영어로 보인다는 것을 밝힌다. 안드로이드 문답은
+    지금의 ko를 옮겼다(1.6부터 두 스토어의 값이 다르다. 예전의 「같은 가격」 문구가 아니다).
+  */
+  vi: {
+    title: 'PRISM: Light Puzzle · Bẻ cong ánh sáng, thắp sáng tinh thể',
+    desc: 'Chạm một cái, ánh sáng đổi hướng. Trò chơi giải đố tối giản chỉ có một luật. 300 màn, mỗi màn chỉ có một lời giải. Không quảng cáo, không đăng ký gói, chỉ trả một lần là mở khóa tất cả.',
+    tagline: 'Bẻ cong ánh sáng, thắp sáng tinh thể',
+    what: 'Trò chơi giải đố ánh sáng cho iPhone, iPad và Android. Trên iPhone và iPad, bạn tải miễn phí kèm chương 1, rồi trả một lần để mở phần còn lại; trên Android, bạn mua một lần.',
+    videoPlay: 'Phát video',
+    videoPause: 'Tạm dừng video',
+    heroAlt: 'Một bàn chơi đã giải xong: ánh sáng trắng đi qua lăng kính, tách thành đỏ và xanh lá rồi thắp sáng hai tinh thể, trong khi ba người bạn tinh thể reo mừng phía trên',
+    cta: 'Tải trên App Store',
+    ctaAndroid: 'Tải trên Google Play',
+    ctaDemo: 'Chơi thử 14 màn trước (bằng tiếng Anh)',
+    ruleH: 'Chỉ có một luật',
+    lead: 'Chạm vào một mảnh, mảnh đó xoay 90°, và ánh sáng lập tức tìm ra đường đi mới. Khi mọi tinh thể cùng lúc nhận đúng màu mà chúng yêu cầu, bàn chơi được giải xong. Luật chỉ có vậy, và không có sách hướng dẫn: chính các màn chơi sẽ dạy bạn.',
+    videoH: 'Chỉ 30 giây là bạn hiểu đây là trò chơi gì',
+    videoCap: 'Cảnh chơi thật (trò chơi hiển thị bằng tiếng Anh). Không có âm thanh.',
+    h1Sub: 'Trò chơi giải đố ánh sáng',
+    maker: 'Do A Driven Inc. ở Seoul tạo ra.',
+    videoDesc: '30 giây chơi PRISM thật (bằng tiếng Anh): chạm vào gương và lăng kính để đưa ánh sáng tới các tinh thể. Không có âm thanh.',
+    offerDesc: 'Tải miễn phí kèm chương 1 (14 màn); chỉ cần một lần thanh toán trong ứng dụng là mở khóa cả 300 màn.',
+    faqGuide: 'hướng dẫn cho giáo viên',
+    opticsMore: 'Xem từng nguyên lý ánh sáng được giải thích bằng hình vẽ',
+    ruleCap: 'Màn đầu tiên. Chạm vào gương một lần là giải xong.',
+    facts: [
+      '<strong>300</strong> câu đố trong bảy chương',
+      'Mỗi câu đố chỉ có <strong>một lời giải</strong>',
+      'Số lần chạm tối thiểu được hiển thị là <strong>mức tối thiểu thật sự, đã được chứng minh bằng tìm kiếm vét cạn</strong>',
+      'Không quảng cáo · không đăng ký gói · không cần đăng ký tài khoản',
+      'Không dùng mạng, trừ khi bạn thanh toán',
+    ],
+    stats: [
+      ['300', 'câu đố'],
+      ['7', 'chương'],
+      ['1', 'lời giải mỗi bàn chơi'],
+      ['0', 'quảng cáo · gói đăng ký · đăng ký'],
+    ],
+    chaptersH: 'Bảy chương',
+    chaptersLead: 'Các màn chơi dạy quang học theo thứ tự. Mỗi chương chỉ đưa vào đúng một mảnh mới. Tên chương hiển thị bằng tiếng Anh, giống như trong trò chơi.',
+    chapters: [
+      ['Reflect', 'Phản xạ: gương làm ánh sáng đổi hướng 90 độ'],
+      ['Split', 'Tách: gương bán mờ cho ánh sáng đi qua và đồng thời phản xạ nó'],
+      ['Disperse', 'Tán sắc: lăng kính tách ánh sáng trắng thành đỏ, xanh lá và xanh dương'],
+      ['Mix', 'Trộn: hai chùm sáng gặp nhau ở một tinh thể tạo thành một màu mới'],
+      ['Refine', 'Lọc: kính lọc màu chỉ giữ lại thành phần bạn muốn'],
+      ['Converge', 'Hội tụ: mọi thứ bạn đã học gặp nhau trên một bàn chơi, giống như các bộ phận của một máy quang phổ thật'],
+      ['Polarize', 'Phân cực: hai kính phân cực có vân đan chéo nhau sẽ xóa sạch ánh sáng'],
+    ],
+    opticsH: 'Quang học thật sự',
+    opticsP: 'Góc phản xạ của gương, sự tán sắc qua lăng kính, sự trộn màu cộng của ánh sáng và hiện tượng ánh sáng biến mất giữa hai kính phân cực đan chéo nhau đều là vật lí thật. Mỗi chương mở ra một thẻ nguyên lý, cho thấy bàn chơi trước và sau một lần chạm trong hai hình đặt cạnh nhau (trong trò chơi, các thẻ bằng tiếng Anh). Thẻ được viết để học sinh tiểu học cũng đọc được. Chúng tôi cũng nêu rõ chỗ trò chơi khác với vật lí thực tế.',
+    a11yH: 'Vẫn chơi đến cùng được dù bạn khó phân biệt màu',
+    a11yP: 'Mỗi tinh thể còn được khắc màu yêu cầu dưới dạng hình dạng. Với màu pha trộn, các hình của thành phần nằm cạnh nhau: một tinh thể vàng mang cả hình tam giác lẫn hình vuông. Dù bạn hoàn toàn không nhìn thấy màu, bạn vẫn giải được cả 300 câu đố.',
+    a11yMore: [
+      'Bạn có thể chọn cỡ chữ: bình thường, lớn hoặc rất lớn',
+      'Nếu bạn bật «Giảm chuyển động» trên thiết bị, hiệu ứng trên màn hình sẽ ít hơn',
+      'Nếu bạn chạm lệch một chút, mảnh gần nhất vẫn xoay',
+    ],
+    mixCap: 'Gửi đỏ và xanh lá cùng lúc, bạn sẽ được màu vàng. Đó là lí do tinh thể mang cả hình tam giác lẫn hình vuông.',
+    glyphs: [['đỏ', 'tam giác'], ['xanh lá', 'hình vuông'], ['xanh dương', 'hình tròn']],
+    langsH: 'Trò chơi có bốn ngôn ngữ',
+    langsP: 'Trò chơi có bốn ngôn ngữ: tiếng Hàn, tiếng Anh, tiếng Nhật và tiếng Trung giản thể. Trò chơi không có tiếng Việt: trên thiết bị đặt ngôn ngữ tiếng Việt, trò chơi hiển thị bằng tiếng Anh. Bạn cũng có thể chọn ngôn ngữ trong phần Cài đặt.',
+    faqH: 'Những câu hỏi thường gặp',
+    faq: [
+      ['Thật sự không có quảng cáo sao?', 'Không có. Không có gói đăng ký, không cần đăng ký tài khoản, cũng không cần đăng nhập. Trên iPhone và iPad, bạn tải miễn phí: chơi chương 1 (14 màn), rồi trả một lần để mở 286 màn còn lại. Trên Android, bạn trả một lần khi tải, và cả 300 màn đã mở sẵn từ đầu. Nếu bạn đang tìm một trò chơi giải đố không quảng cáo, đó chính là lí do trò chơi này ra đời.'],
+      ['Có chơi được khi không có internet không?', 'Có. Trò chơi chỉ kết nối mạng khi bạn thanh toán. Trò chơi vẫn chạy trên máy bay, trong tàu điện ngầm, ở bất cứ nơi nào không có sóng. Tiến trình của bạn chỉ lưu trên thiết bị này và không được gửi đi đâu cả.'],
+      ['Tôi bị mù màu thì có chơi được không?', 'Được. Mỗi tinh thể còn mang màu yêu cầu dưới dạng hình dạng (đỏ là hình tam giác, xanh lá là hình vuông, xanh dương là hình tròn), nên bạn có thể giải cả 300 bàn chơi mà hoàn toàn không cần phân biệt màu.'],
+      ['Có bao nhiêu màn, và khó đến mức nào?', 'Bảy chương, 300 bàn chơi. Mỗi bàn chơi chỉ có đúng một lời giải, nên không có gì được giải nhờ may mắn, và nếu bạn bị kẹt thì luôn có lí do. Số lần chạm tối thiểu được hiển thị là mức tối thiểu thật sự, đã được chứng minh bằng tìm kiếm vét cạn.'],
+      ['Có phiên bản Android không?', 'Có. Cũng 300 bàn chơi như vậy, và dù ở nền tảng nào bạn cũng chỉ trả một lần: trên iOS, bạn tải miễn phí rồi mở khóa trong ứng dụng, còn trên Android, bạn trả khi tải.'],
+      ['Dung lượng bao nhiêu?', 'Dưới 5 MB, vì bên trong không có một tệp hình ảnh nào. Ánh sáng và các hình trên màn hình đều được vẽ bằng mã.'],
+      ['Có dùng để dạy học được không?', 'Được. Bảy chương lần lượt nói về phản xạ, tách chùm sáng, tán sắc qua lăng kính, các màu cơ bản của ánh sáng, kính lọc màu, quang phổ học và phân cực, và đầu mỗi chương có một thẻ giải thích vật lí thực tế cùng những điều trò chơi đã đơn giản hóa. Trên trang web này có hướng dẫn cho giáo viên, tóm tắt nguyên lý của từng chương kèm các câu hỏi để hỏi học sinh.'],
+      ['Đây có phải cùng một trò chơi với các trò giải đố khác tên Prism không?', 'Không. Tên chính thức của trò chơi này là «PRISM: Light Puzzle», do A Driven Inc., một công ty Hàn Quốc, tạo ra. ID trên App Store là 6803019903 và ID trên Google Play là co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out và Prismlight là những trò giải đố ánh sáng khác của các nhà làm game khác.'],
+    ],
+  },
+
+  it: {
+    title: 'PRISM: Light Puzzle · Piega la luce, accendi i cristalli',
+    desc: 'Tocca, e la luce cambia direzione. Un puzzle minimalista con una sola regola. 300 livelli, ognuno con una sola soluzione. Senza pubblicità e senza abbonamento, un solo acquisto sblocca tutto.',
+    tagline: 'Piega la luce, accendi i cristalli',
+    what: 'Un gioco di puzzle di luce per iPhone, iPad e Android. Su iPhone e iPad lo scarichi gratis con il capitolo 1, e un solo acquisto sblocca il resto; su Android lo compri una volta sola.',
+    videoPlay: 'Riproduci il video',
+    videoPause: 'Metti in pausa il video',
+    heroAlt: 'Un campo di gioco risolto: la luce bianca attraversa un prisma, si divide in rosso e verde e accende due cristalli, mentre in alto tre amici cristallo esultano',
+    cta: 'Scarica su App Store',
+    ctaAndroid: 'Disponibile su Google Play',
+    ctaDemo: 'Prova prima 14 livelli (in inglese)',
+    ruleH: 'C’è una sola regola',
+    lead: 'Tocca un pezzo e lui ruota di 90°; la luce trova subito una nuova strada. Quando tutti i cristalli ricevono nello stesso momento esattamente il colore che chiedono, il campo di gioco è risolto. La regola è tutta qui, e non c’è nessun manuale: a insegnarla sono i livelli.',
+    videoH: 'In 30 secondi capisci di che gioco si tratta',
+    videoCap: 'Partita vera (il gioco appare in inglese). Senza audio.',
+    h1Sub: 'Gioco di puzzle di luce',
+    maker: 'Creato da A Driven Inc. a Seul.',
+    videoDesc: '30 secondi di partita vera a PRISM (in inglese): si toccano specchi e prismi per portare la luce fino ai cristalli. Senza audio.',
+    offerDesc: 'Download gratuito con il capitolo 1 (14 livelli); un solo acquisto in-app sblocca tutti i 300 livelli.',
+    faqGuide: 'guida per insegnanti',
+    opticsMore: 'Vedi ogni principio della luce spiegato con i disegni',
+    ruleCap: 'Il primo livello. Basta toccare lo specchio una volta.',
+    facts: [
+      '<strong>300</strong> puzzle in sette capitoli',
+      'Ogni puzzle ha <strong>una sola soluzione</strong>',
+      'Il numero minimo di tocchi mostrato è il <strong>vero minimo, dimostrato con una ricerca esaustiva</strong>',
+      'Senza pubblicità · senza abbonamento · senza registrazione',
+      'Usa la rete solo per effettuare un acquisto',
+    ],
+    stats: [
+      ['300', 'puzzle'],
+      ['7', 'capitoli'],
+      ['1', 'soluzione per campo di gioco'],
+      ['0', 'pubblicità · abbonamenti · registrazioni'],
+    ],
+    chaptersH: 'Sette capitoli',
+    chaptersLead: 'I livelli insegnano l’ottica in ordine. Ogni capitolo introduce un solo pezzo nuovo. I nomi appaiono in inglese, come nel gioco.',
+    chapters: [
+      ['Reflect', 'Riflettere: uno specchio devia la luce di 90 gradi'],
+      ['Split', 'Dividere: uno specchio semiriflettente lascia passare la luce e allo stesso tempo la riflette'],
+      ['Disperse', 'Disperdere: un prisma separa la luce bianca in rosso, verde e blu'],
+      ['Mix', 'Mescolare: due raggi che si incontrano in un cristallo formano un colore nuovo'],
+      ['Refine', 'Raffinare: un filtro lascia solo la componente che vuoi'],
+      ['Converge', 'Convergere: tutto ciò che hai imparato si incontra in un solo campo di gioco, come i pezzi di un vero spettroscopio'],
+      ['Polarize', 'Polarizzare: due polarizzatori con le strisce incrociate cancellano la luce'],
+    ],
+    opticsH: 'Ottica vera',
+    opticsP: 'L’angolo di riflessione di uno specchio, la dispersione in un prisma, la miscela additiva della luce e la luce che sparisce tra due polarizzatori incrociati sono fisica vera. Ogni capitolo apre una carta del principio che mostra il campo di gioco prima e dopo un tocco, in due immagini affiancate (nel gioco le carte sono in inglese). È scritta in modo che la possa leggere anche un bambino della scuola primaria. Spieghiamo anche dove il gioco si discosta dalla fisica reale.',
+    a11yH: 'Si può finire anche se fai fatica a distinguere i colori',
+    a11yP: 'Ogni cristallo riporta, oltre al colore richiesto, anche una forma. Nei colori misti le forme dei componenti compaiono affiancate: un cristallo giallo porta insieme un triangolo e un quadrato. Anche se non vedi i colori per niente, puoi risolvere tutti i 300 puzzle.',
+    a11yMore: [
+      'Puoi scegliere la dimensione del testo: normale, grande o molto grande',
+      'Se attivi «Riduci movimento» sul dispositivo, gli effetti sullo schermo diminuiscono',
+      'Se il tocco sbaglia di poco, ruota comunque il pezzo più vicino',
+    ],
+    mixCap: 'Invia rosso e verde insieme e ottieni il giallo. Per questo il cristallo porta insieme un triangolo e un quadrato.',
+    glyphs: [['rosso', 'triangolo'], ['verde', 'quadrato'], ['blu', 'cerchio']],
+    langsH: 'Il gioco in quattro lingue',
+    langsP: 'Il gioco è disponibile in quattro lingue: coreano, inglese, giapponese e cinese semplificato. Non è disponibile in italiano: su un dispositivo impostato in italiano appare in inglese. Puoi anche scegliere la lingua nelle Impostazioni.',
+    faqH: 'Domande frequenti',
+    faq: [
+      ['Davvero non c’è pubblicità?', 'Non c’è. Non c’è nemmeno un abbonamento, una registrazione o un login. Su iPhone e iPad lo scarichi gratis: giochi il capitolo 1 (14 livelli), e un solo acquisto sblocca gli altri 286. Su Android paghi una volta sola quando lo scarichi, e tutti i 300 sono aperti fin dall’inizio. Se cercavi un gioco di puzzle senza pubblicità, è per questo che esiste questo.'],
+      ['Funziona senza internet?', 'Sì. Si collega alla rete solo per effettuare un acquisto. Funziona in aereo, in metropolitana, ovunque non ci sia segnale. I tuoi progressi sono salvati solo su questo dispositivo e non vengono inviati da nessuna parte.'],
+      ['Posso giocare se sono daltonico?', 'Sì. Ogni cristallo riporta il colore richiesto anche come forma (il rosso è un triangolo, il verde un quadrato, il blu un cerchio), quindi puoi risolvere tutti i 300 campi di gioco senza distinguere affatto i colori.'],
+      ['Quanti livelli ci sono e quanto sono difficili?', 'Sette capitoli, 300 campi di gioco. Ogni campo di gioco ha una sola soluzione, quindi niente si risolve per fortuna, e se ti blocchi c’è sempre un motivo. Il numero minimo di tocchi mostrato è il vero minimo, dimostrato con una ricerca esaustiva.'],
+      ['Esiste una versione per Android?', 'Sì. Gli stessi 300 campi di gioco, e in entrambi i casi paghi una volta sola: su iOS lo scarichi gratis e lo sblocchi nell’app, su Android paghi quando lo scarichi.'],
+      ['Quanto spazio occupa?', 'Meno di 5 MB, perché non contiene nemmeno un file immagine. La luce e le forme sullo schermo sono tutte disegnate con il codice.'],
+      ['Si può usare per insegnare?', 'Sì. I sette capitoli trattano uno alla volta la riflessione, la divisione di un raggio, la dispersione in un prisma, i colori primari della luce, i filtri colorati, la spettroscopia e la polarizzazione, e all’inizio di ogni capitolo una carta spiega la fisica reale e che cosa il gioco semplifica. Su questo sito trovi una guida per insegnanti con il principio di ogni capitolo e domande da fare agli studenti.'],
+      ['È lo stesso gioco di altri puzzle chiamati Prism?', 'No. Il nome ufficiale di questo gioco è «PRISM: Light Puzzle», ed è creato da A Driven Inc., un’azienda coreana. Il suo ID su App Store è 6803019903 e il suo ID su Google Play è co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out e Prismlight sono altri giochi di puzzle di luce, di altri sviluppatori.'],
+    ],
+  },
+
+  tr: {
+    title: 'PRISM: Light Puzzle · Işığı bük, kristalleri yak',
+    desc: 'Dokun, ışık yön değiştirsin. Tek kuralı olan minimalist bir bulmaca. 300 seviye, her birinin tek bir çözümü var. Reklamsız, aboneliksiz; tek seferlik ödeme her şeyi açar.',
+    tagline: 'Işığı bük, kristalleri yak',
+    what: 'iPhone, iPad ve Android için bir ışık bulmacası oyunu. iPhone ve iPad’de 1. bölümle birlikte ücretsiz indirirsin, tek seferlik bir ödeme geri kalanını açar; Android’de bir kez satın alırsın.',
+    videoPlay: 'Videoyu oynat',
+    videoPause: 'Videoyu duraklat',
+    heroAlt: 'Çözülmüş bir tahta: beyaz ışık bir prizmadan geçip kırmızı ve yeşile ayrılıyor ve iki kristali yakıyor; üstte üç kristal arkadaş sevinç çığlığı atıyor',
+    cta: 'App Store’dan indir',
+    ctaAndroid: 'Google Play’den indir',
+    ctaDemo: 'Önce 14 seviyeyi dene (İngilizce)',
+    ruleH: 'Tek bir kural var',
+    lead: 'Bir parçaya dokun, parça 90° döner; ışık hemen yeni bir yol bulur. Tüm kristaller aynı anda tam olarak istedikleri rengi alınca tahta çözülür. Kural bundan ibaret, kılavuz da yok: seviyeler öğretir.',
+    videoH: '30 saniyede bunun nasıl bir oyun olduğunu anlarsın',
+    videoCap: 'Gerçek oyun (oyun İngilizce görünür). Sessiz.',
+    h1Sub: 'Işık bulmacası oyunu',
+    maker: 'Seul’deki A Driven Inc. yapıyor.',
+    videoDesc: 'Gerçek PRISM oyunundan 30 saniye (İngilizce): ışığı kristallere ulaştırmak için aynalara ve prizmalara dokunuluyor. Sessiz.',
+    offerDesc: '1. bölümle (14 seviye) birlikte ücretsiz indir; uygulama içindeki tek seferlik bir ödeme 300 seviyenin hepsini açar.',
+    faqGuide: 'öğretmenler için kılavuz',
+    opticsMore: 'Işığın her ilkesini çizimlerle anlatılmış olarak gör',
+    ruleCap: 'İlk seviye. Aynaya bir kez dokunmak yeter.',
+    facts: [
+      'Yedi bölümde <strong>300</strong> bulmaca',
+      'Her bulmacanın <strong>tek bir çözümü</strong> var',
+      'Gösterilen en az dokunuş sayısı, <strong>kapsamlı aramayla kanıtlanmış gerçek en küçük değerdir</strong>',
+      'Reklam yok · abonelik yok · kayıt yok',
+      'Ağı yalnızca bir satın alma yapmak için kullanır',
+    ],
+    stats: [
+      ['300', 'bulmaca'],
+      ['7', 'bölüm'],
+      ['1', 'tahta başına çözüm'],
+      ['0', 'reklam · abonelik · kayıt'],
+    ],
+    chaptersH: 'Yedi bölüm',
+    chaptersLead: 'Seviyeler optiği sırayla öğretir. Her bölüm tam olarak bir yeni parça getirir. Adlar, oyundaki gibi İngilizce görünür.',
+    chapters: [
+      ['Reflect', 'Yansıtmak: bir ayna ışığı 90 derece döndürür'],
+      ['Split', 'Bölmek: yarı geçirgen ayna ışığı hem geçirir hem de yansıtır'],
+      ['Disperse', 'Ayrıştırmak: bir prizma beyaz ışığı kırmızı, yeşil ve maviye ayırır'],
+      ['Mix', 'Karıştırmak: bir kristalde buluşan iki ışın yeni bir renk oluşturur'],
+      ['Refine', 'Arıtmak: bir filtre yalnızca istediğin bileşeni bırakır'],
+      ['Converge', 'Birleştirmek: öğrendiğin her şey tek bir tahtada buluşur, tıpkı gerçek bir spektroskobun parçaları gibi'],
+      ['Polarize', 'Kutuplamak: çizgileri çapraz iki polarizör ışığı yok eder'],
+    ],
+    opticsH: 'Gerçek optik',
+    opticsP: 'Bir aynanın yansıma açısı, prizmadaki dispersiyon, ışığın toplamsal renk karışımı ve çapraz iki polarizör arasında ışığın kaybolması gerçek fiziktir. Her bölüm, tahtayı bir dokunuştan önce ve sonra yan yana iki resimle gösteren bir ilke kartı açar (oyunda kartlar İngilizcedir). Kart, bir ilkokul çocuğunun okuyabileceği şekilde yazılmıştır. Oyunun gerçek fizikten nerede ayrıldığını da anlatıyoruz.',
+    a11yH: 'Renkleri ayırt etmekte zorlansan da sonuna kadar oynanır',
+    a11yP: 'Her kristalde istenen renk bir şekil olarak da işlenmiştir. Karışık renklerde bileşenlerin şekilleri yan yana durur: sarı bir kristalde hem üçgen hem kare birlikte bulunur. Hiç renk göremesen bile 300 bulmacanın hepsini çözebilirsin.',
+    a11yMore: [
+      'Yazı boyutunu normal, büyük veya çok büyük olarak seçebilirsin',
+      'Cihazında «Hareketi Azalt»ı açarsan ekrandaki efektler azalır',
+      'Dokunuşun biraz kaçsa bile en yakın parça yine de döner',
+    ],
+    mixCap: 'Kırmızı ve yeşili birlikte gönder, sarı elde edersin. Kristalin hem üçgen hem kare taşımasının nedeni budur.',
+    glyphs: [['kırmızı', 'üçgen'], ['yeşil', 'kare'], ['mavi', 'daire']],
+    langsH: 'Oyun dört dilde',
+    langsP: 'Oyun dört dilde var: Korece, İngilizce, Japonca ve Basitleştirilmiş Çince. Türkçe yok: Türkçe ayarlı bir cihazda oyun İngilizce görünür. Dili Ayarlar’dan da seçebilirsin.',
+    faqH: 'Sık sorulan sorular',
+    faq: [
+      ['Gerçekten reklam yok mu?', 'Yok. Abonelik, kayıt ya da giriş de yok. iPhone ve iPad’de ücretsiz indirirsin: 1. bölümü (14 seviye) oynarsın, tek seferlik bir ödeme kalan 286 seviyeyi açar. Android’de indirirken bir kez ödersin ve 300 seviyenin hepsi baştan açıktır. Reklamsız bir bulmaca oyunu arıyorsan, bu oyun tam da bu yüzden var.'],
+      ['İnternet olmadan çalışır mı?', 'Evet. Yalnızca bir satın alma yapmak için internete bağlanır. Uçakta, metroda, sinyal olmayan her yerde çalışır. İlerlemen yalnızca bu cihazda saklanır ve hiçbir yere gönderilmez.'],
+      ['Renk körüysem oynayabilir miyim?', 'Evet. Her kristal istenen rengi bir şekil olarak da taşır (kırmızı üçgen, yeşil kare, mavi daire), bu yüzden renkleri hiç ayırt etmeden 300 tahtanın hepsini çözebilirsin.'],
+      ['Kaç seviye var, ne kadar zor?', 'Yedi bölüm, 300 tahta. Her tahtanın tek bir çözümü var, yani hiçbir şey şansla çözülmez ve takılırsan mutlaka bir nedeni vardır. Gösterilen en az dokunuş sayısı, kapsamlı aramayla kanıtlanmış gerçek en küçük değerdir.'],
+      ['Android sürümü var mı?', 'Var. Aynı 300 tahta ve her iki durumda da yalnızca bir kez ödersin: iOS’ta ücretsiz indirirsin ve uygulama içinde açarsın, Android’de indirirken ödersin.'],
+      ['Ne kadar yer kaplıyor?', '5 MB’tan az, çünkü içinde tek bir resim dosyası bile yok. Ekrandaki ışık ve şekillerin hepsi kodla çizilir.'],
+      ['Derste kullanılabilir mi?', 'Evet. Yedi bölüm sırayla yansımayı, ışın bölmeyi, prizmada dispersiyonu, ışığın temel renklerini, renk filtrelerini, tayf bilimini ve kutuplanmayı ele alır; her bölümün başında gerçek fiziği ve oyunun neyi basitleştirdiğini anlatan bir kart bulunur. Bu sitede, her bölümün ilkesini ve öğrencilere sorulacak soruları özetleyen bir öğretmen kılavuzu var.'],
+      ['Prism adlı diğer bulmaca oyunlarıyla aynı mı?', 'Hayır. Bu oyunun resmî adı «PRISM: Light Puzzle», yapımcısı Koreli bir şirket olan A Driven Inc. App Store kimliği 6803019903, Google Play kimliği co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out ve Prismlight, başka yapımcıların başka ışık bulmacası oyunlarıdır.'],
+    ],
+  },
 };
 
 /** 도형 범례. 색은 CSS(glyph--r 등)가 토큰으로 칠한다. 앱의 palette.ts와 같은 색이다. */
@@ -781,7 +1005,7 @@ const DESC_LEAD = {
   'zh-Hans': '光线解谜游戏 PRISM：用镜子和棱镜让光拐弯，点亮所有目标。',
 };
 /*
-  라틴 문자 언어(en·es·fr·id·de·pt-BR)는 앞머리 + L[lang].desc를 붙이면 170~300자가 되어 검색 결과에서 잘린다
+  라틴 문자 언어(en·es·fr·id·de·pt-BR·vi·it·tr)는 앞머리 + L[lang].desc를 붙이면 170~300자가 되어 검색 결과에서 잘린다
   (2026-12-07 점검). 그래서 meta description을 통째로 따로 쓴다. 160자 안. en은 x-default라
   해외 검색·답변 엔진이 기본으로 읽는 문장이다. 가격 문구를 바꿀 때 여기도 같이 본다.
 */
@@ -792,6 +1016,9 @@ const META_DESC = {
   id: 'PRISM adalah gim teka-teki cahaya: putar cermin dan prisma untuk membelokkan cahaya ke kristal. 300 level, satu solusi masing-masing. Tanpa iklan, sekali bayar.',
   de: 'PRISM ist ein Lichträtselspiel: Dreh Spiegel und Prismen, um das Licht zu den Kristallen zu lenken. 300 Level, je eine Lösung. Ohne Werbung und Abo, ein Kauf.',
   'pt-BR': 'PRISM é um jogo de quebra-cabeça de luz: gire espelhos e prismas para levar a luz aos cristais. 300 níveis, uma solução cada. Sem anúncios, um só pagamento.',
+  vi: 'PRISM là trò chơi giải đố ánh sáng: xoay gương và lăng kính để đưa ánh sáng tới các tinh thể. 300 màn, mỗi màn một lời giải. Không quảng cáo, trả một lần.',
+  it: 'PRISM è un gioco di puzzle di luce: ruota specchi e prismi per portare la luce ai cristalli. 300 livelli, una soluzione ciascuno. Senza pubblicità, un solo acquisto.',
+  tr: 'PRISM bir ışık bulmacası oyunu: aynaları ve prizmaları döndürüp ışığı kristallere ulaştır. 300 seviye, her birinin tek çözümü var. Reklamsız, tek seferlik ödeme.',
 };
 /** ja·zh-Hans는 문장 사이를 띄우지 않는다(「照らします。 タップ」처럼 공백이 끼던 것). */
 const metaDescOf = (lang) => META_DESC[lang] ?? `${DESC_LEAD[lang]}${lang === 'ja' || lang === 'zh-Hans' ? '' : ' '}${L[lang].desc}`;

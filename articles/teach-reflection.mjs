@@ -17,6 +17,8 @@
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 교육과정은 인도네시아 Kurikulum Merdeka(IPAS fase C·IPA fase D),
  * 독일 Sachunterricht·Physik Sek. I(주마다 다르다고 밝힘), 브라질 BNCC Ciências(코드 없이)로 「관련」 수준. 「중학교」 표시는 id SMP, de Sek. I,
  * pt-BR Anos finais. 학습지 링크 제목은 같은 날 다른 작업이 옮기는 학습지 제목과 다를 수 있다(이 글을 쓸 때 아직 없었다). id 따옴표는 “ ”.
+ * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 교육과정은 베트남 GDPT 2018(Khoa học·Khoa học tự nhiên), 이탈리아 Indicazioni nazionali(scienze), 튀르키예 MEB Fen Bilimleri(ışık)로 코드 없이 「관련」 수준.
+ *   학습지 링크 제목은 vi·it·tr 학습지가 아직 없어 용어집 번역을 썼다(vi 「Dẫn ánh sáng bằng gương」, it 「Guida la luce con gli specchi」, tr 「Işığı aynalarla yönlendir」 등). 인용부호 vi“ ” it« » tr“ ”.
  */
 
 const SLUG = 'teach-reflection';
@@ -498,13 +500,171 @@ const TEXT = {
       ]],
     ],
   },
+  vi: {
+    title: 'Dạy phản xạ ánh sáng bằng một trò chơi: giáo án 20 phút',
+    navTitle: 'Phản xạ ánh sáng: bài học 20 phút',
+    desc: '5 phút làm thí nghiệm với gương cầm tay, 8 phút dự đoán hướng của tia sáng phản xạ bằng một trò chơi giải đố ánh sáng, 5 phút tóm tắt bằng hình vẽ và 2 phút kiểm tra. Giáo án về phản xạ ánh sáng cho học sinh tiểu học lớp 5 và THCS lớp 6–7, có dụng cụ cần chuẩn bị, câu hỏi gợi mở và những quan niệm sai thường gặp.',
+    lead: 'Phản xạ ánh sáng rất dễ hiểu khi tự tay làm thí nghiệm, nhưng <strong>dự đoán</strong> tia sáng phản xạ sẽ đi đâu thì cần luyện tập. Giáo án này cho học sinh lặp lại việc dự đoán đó nhiều lần bằng một trò chơi. Trò chơi là chương 1 của PRISM, một trò chơi giải đố ánh sáng do A Driven làm, mở ngay trên trình duyệt, không cần cài đặt và không cần đăng ký (trò chơi hiển thị bằng tiếng Anh).',
+    dateLabel: 'Ngày 24 tháng 11 năm 2026',
+    body: [
+      ['h2', 'Tóm tắt'],
+      ['table', [
+        ['Mục', 'Nội dung'],
+        ['Đối tượng', 'Mở đầu bài về ánh sáng và tính chất của ánh sáng ở lớp 5 và lớp 6–7 (liên quan đến Chương trình GDPT 2018: môn Khoa học ở tiểu học, môn Khoa học tự nhiên ở THCS, phần ánh sáng)'],
+        ['Thời gian', '20 phút (trong một tiết học hoặc làm 20 phút đầu của tiết)'],
+        ['Mục tiêu', 'Biết rằng ánh sáng truyền theo đường thẳng và đổi hướng khi gặp gương, và dự đoán được hướng của tia sáng phản xạ từ hướng đặt của gương'],
+        ['Dụng cụ', 'Mỗi nhóm: một gương cầm tay, một chiếc đèn pin và một máy tính bảng hoặc máy tính (có trình duyệt); phiếu học tập in sẵn'],
+      ]],
+      ['h2', 'Diễn tiến bài học'],
+      ['table', [
+        ['Thời gian', 'Hoạt động', 'Giáo viên làm gì'],
+        ['0 đến 5 phút', 'Thí nghiệm với gương: đặt gương nằm ngang, chiếu đèn pin vào gương và tìm điểm sáng trên trần nhà. Nghiêng đèn pin, rồi nghiêng gương', 'Trước mỗi bước, hỏi: “Vì sao xuất hiện một điểm sáng?” “Nếu nghiêng gương thì điểm sáng sẽ đi đâu?”'],
+        ['5 đến 13 phút', 'Dự đoán bằng trò chơi: làm việc theo cặp, giải chương 1 của PRISM. Trước khi một bạn chạm, bạn kia nói “tia sáng sẽ rẽ lên” hoặc “rẽ xuống”', 'Cho các cặp đếm số lần đoán đúng. Với cặp bị kẹt, chỉ nói: “Hãy dùng ngón tay lần theo tia sáng. Bây giờ nó dừng ở đâu?”'],
+        ['13 đến 18 phút', 'Tóm tắt bằng hình vẽ: trên một bàn chơi ở mặt trước phiếu học tập, dùng bút chì vẽ đường đi của ánh sáng. Với học sinh lớp lớn, vẽ pháp tuyến và ghi góc tới, góc phản xạ', 'Chiếu hình vẽ của hai hoặc ba nhóm lên bảng và cùng nhau phát biểu thành lời: “Ánh sáng đi thẳng và chỉ đổi hướng ở gương”'],
+        ['18 đến 20 phút', 'Kiểm tra: viết đáp án cho một câu hỏi cuối giờ', 'Viết lên bảng một trong các “Câu hỏi cuối giờ” bên dưới'],
+      ]],
+      ['h2', 'Chuẩn bị'],
+      ['ul', [
+        'Hãy mở trước <a href="/play/">bản chơi thử PRISM</a>. Bản này có đủ 14 bàn chơi của chương 1, bàn dễ nhất ở đầu. Bốn hoặc năm bàn đầu là đủ cho bài học này.',
+        'Dùng phiếu học tập <a href="/vi/worksheets/reflection-basics/">“Dẫn ánh sáng bằng gương” (tiểu học, có đáp án)</a>. Dù in bằng máy in đen trắng vẫn phân biệt được màu ánh sáng, vì các màu còn được đánh dấu bằng hình dạng.',
+        'Nếu cần giải thích thêm về khái niệm, <a href="/vi/learn/reflection/">trang về phản xạ ánh sáng</a> có thí nghiệm với gương cầm tay, định luật phản xạ và các câu hỏi kiểm tra.',
+      ]],
+      ['note', '<strong>An toàn</strong>: trước khi bắt đầu, hãy thống nhất rằng không ai được chiếu đèn pin, hay ánh sáng phản xạ từ gương, vào mắt người khác. Không dùng gương bị nứt.'],
+      ['h2', 'Vì sao dùng trò chơi?'],
+      ['p', 'Thí nghiệm với gương cho thấy “phản xạ có xảy ra”, nhưng làm một lần là xong. Trong trò chơi, mỗi lần chạm vào gương thì đường đi của ánh sáng đổi ngay lập tức, nên học sinh có thể “dự đoán rồi kiểm tra” hàng chục lần chỉ trong vài phút. Mỗi bàn chơi chỉ có một đáp án duy nhất, nên không có gì được giải ra nhờ may mắn, và nếu đoán sai thì màn hình cho thấy chính xác ánh sáng đã đi lệch ở đâu.'],
+      ['p', 'Trò chơi đơn giản hơn thực tế. Ánh sáng chỉ đi lên, xuống, sang trái hoặc sang phải, và một chiếc gương chỉ có hai vị trí, “/” và “\\”, nên ánh sáng luôn rẽ đúng 90°. Cuối buổi, nhớ nhấn mạnh rằng “một chiếc gương thật phản xạ ánh sáng đến từ bất kì góc nào, với góc phản xạ bằng góc tới”.'],
+      ['h2', 'Những quan niệm sai thường gặp và cách đáp lại'],
+      ['ul', [
+        '<strong>“Ánh sáng đi vào trong gương”</strong>: lấy tay che gương thì điểm sáng trên trần nhà biến mất. Ánh sáng bật trở lại từ bề mặt gương.',
+        '<strong>“Có thứ gì đó phát ra từ mắt nên ta nhìn thấy vật”</strong>: ta nhìn thấy vật vì ánh sáng phản xạ từ vật đi vào mắt ta. Bằng chứng: tắt đèn thì ta không thấy chúng.',
+        '<strong>(Lớp lớn) “Các góc được đo từ mặt gương”</strong>: góc tới và góc phản xạ được đo từ pháp tuyến, không phải từ mặt gương. Cho học sinh vẽ pháp tuyến trước trên phiếu học tập sẽ giúp tránh lỗi này.',
+      ]],
+      ['h2', 'Câu hỏi cuối giờ'],
+      ['ol', [
+        'Nếu em chiếu đèn pin thẳng (vuông góc) vào một chiếc gương, tia sáng phản xạ đi đâu? (Đáp án: quay lại đúng đường nó đã đến)',
+        'Trong trò chơi, một tia sáng đang đi sang phải gặp gương “/”. Nó đi về đâu? (Đáp án: lên trên)',
+        '(Lớp lớn) Nếu góc tới là 40°, góc phản xạ bằng bao nhiêu? (Đáp án: 40°)',
+      ]],
+      ['h2', 'Mở rộng'],
+      ['ul', [
+        'Nhóm làm nhanh: các bàn chơi cuối của chương 1 trong bản chơi thử, hoặc phiếu học tập <a href="/vi/worksheets/reflection-two-mirrors/">“Đổi hướng ánh sáng bằng hai gương”</a> (nguyên lý của kính tiềm vọng).',
+        'Bài tiếp theo: chuỗi bài với gương bán mờ và lăng kính nằm trong <a href="/vi/optics/">hướng dẫn cho giáo viên (bảy chương)</a>.',
+      ]],
+    ],
+  },
+
+  it: {
+    title: 'Insegnare la riflessione della luce con un gioco: una lezione di 20 minuti',
+    navTitle: 'Riflessione della luce: lezione di 20 minuti',
+    desc: '5 minuti di esperimento con lo specchietto, 8 minuti per prevedere la direzione della luce riflessa con un gioco puzzle di luce, 5 minuti per riassumere con un disegno e 2 minuti di verifica. Una lezione sulla riflessione della luce per la scuola primaria (classi quarta e quinta) e per la scuola secondaria di primo grado, con materiali, domande da porre e gli errori concettuali più comuni.',
+    lead: 'La riflessione della luce si capisce in fretta quando la si prova con le mani, ma <strong>prevedere</strong> dove andrà la luce riflessa richiede esercizio. Questa lezione fa ripetere quella previsione molte volte con un gioco. Il gioco è il capitolo 1 di PRISM, un puzzle di luce creato da A Driven, che si apre direttamente nel browser, senza installare nulla e senza registrazione (il gioco è in inglese).',
+    dateLabel: '24 novembre 2026',
+    body: [
+      ['h2', 'In breve'],
+      ['table', [
+        ['Voce', 'Dettagli'],
+        ['Destinatari', 'Introduzione alla luce e alle sue proprietà nelle classi quarta e quinta della primaria e alla luce nella scuola secondaria di primo grado (si collega alle Indicazioni nazionali per le scienze, scuola primaria e scuola secondaria di primo grado, sul tema della luce)'],
+        ['Durata', '20 minuti (dentro una lezione o come primi 20 minuti)'],
+        ['Obiettivo', 'Sapere che la luce si propaga in linea retta e cambia direzione su uno specchio, e prevedere la direzione della luce riflessa a partire dall\'orientamento dello specchio'],
+        ['Occorrente', 'Per gruppo: uno specchietto, una torcia e un tablet o un computer (con browser); schede di lavoro stampate'],
+      ]],
+      ['h2', 'Svolgimento'],
+      ['table', [
+        ['Tempo', 'Attività', 'Cosa fa l\'insegnante'],
+        ['da 0 a 5 min', 'Esperimento con lo specchio: appoggiare lo specchio in piano, illuminarlo con la torcia e cercare il punto luminoso sul soffitto. Inclinare la torcia, poi lo specchio', 'Prima di ogni passaggio, chiedere: «Perché compare un punto luminoso?» «Se inclino lo specchio, dove va il punto?»'],
+        ['da 5 a 13 min', 'Prevedere con il gioco: a coppie, risolvere il capitolo 1 di PRISM. Prima che uno tocchi, l\'altro dice «il raggio girerà verso l\'alto» oppure «verso il basso»', 'Far contare le previsioni corrette. A una coppia in difficoltà, dire solo: «Segui il raggio con il dito. Dove si ferma adesso?»'],
+        ['da 13 a 18 min', 'Riassumere con un disegno: su un campo di gioco del fronte della scheda, tracciare a matita il percorso della luce. Gli alunni più grandi disegnano la normale e segnano l\'angolo di incidenza e quello di riflessione', 'Proiettare i disegni di due o tre gruppi e formulare insieme a parole: «La luce va dritta e gira solo su uno specchio»'],
+        ['da 18 a 20 min', 'Verificare: scrivere la risposta a una domanda di uscita', 'Scrivere alla lavagna una delle «Domande di uscita» qui sotto'],
+      ]],
+      ['h2', 'Preparazione'],
+      ['ul', [
+        'Apri prima la <a href="/play/">demo di PRISM</a>. Ha tutti i 14 campi di gioco del capitolo 1, dai più facili in poi. I primi quattro o cinque bastano per questa lezione.',
+        'Usa la scheda di lavoro <a href="/it/worksheets/reflection-basics/">«Guida la luce con gli specchi» (primaria, con soluzioni)</a>. Anche stampata in bianco e nero, i colori della luce si distinguono perché sono segnati anche con delle forme.',
+        'Se ti serve spiegare meglio il concetto, la <a href="/it/learn/reflection/">pagina sulla riflessione della luce</a> ha l\'esperimento con lo specchietto, la legge della riflessione e le domande di verifica.',
+      ]],
+      ['note', '<strong>Sicurezza</strong>: prima di iniziare, mettetevi d\'accordo che nessuno punti la luce della torcia, né quella riflessa da uno specchio, negli occhi di un\'altra persona. Non usare specchi incrinati.'],
+      ['h2', 'Perché usare un gioco?'],
+      ['p', 'L\'esperimento con lo specchio mostra che «la riflessione avviene», ma una volta fatto è finito. Nel gioco, a ogni tocco su uno specchio il percorso della luce cambia subito, quindi si può «prevedere e controllare» decine di volte in pochi minuti. Ogni campo di gioco ha una sola soluzione, quindi niente si risolve per caso, e se sbagli lo schermo mostra esattamente dove è andata la luce.'],
+      ['p', 'Il gioco è più semplice della realtà. La luce va solo verso l\'alto, verso il basso, a sinistra o a destra, e uno specchio ha solo due posizioni, «/» e «\\», quindi la luce gira sempre di esattamente 90°. A fine lezione non dimenticare di sottolineare che «uno specchio vero riflette la luce che arriva da qualsiasi angolo, con un angolo di riflessione uguale a quello di incidenza».'],
+      ['h2', 'Errori concettuali comuni e cosa rispondere'],
+      ['ul', [
+        '<strong>«La luce entra nello specchio»</strong>: copri lo specchio con la mano e il punto luminoso sul soffitto sparisce. La luce rimbalza dalla superficie dello specchio.',
+        '<strong>«Dagli occhi esce qualcosa e per questo vediamo gli oggetti»</strong>: vediamo perché la luce riflessa dagli oggetti entra nei nostri occhi. La prova: se spegniamo la luce, non li vediamo.',
+        '<strong>(Alunni più grandi) «Gli angoli si misurano a partire dallo specchio»</strong>: l\'angolo di incidenza e quello di riflessione si misurano a partire dalla normale, non dalla superficie dello specchio. Far disegnare prima la normale sulla scheda aiuta a evitare questo errore.',
+      ]],
+      ['h2', 'Domande di uscita'],
+      ['ol', [
+        'Se punti la torcia dritta (perpendicolarmente) su uno specchio, dove va la luce riflessa? (Risposta: torna indietro lungo lo stesso percorso da cui è arrivata)',
+        'Nel gioco, un raggio che va verso destra incontra uno specchio «/». Dove va? (Risposta: verso l\'alto)',
+        '(Alunni più grandi) Se l\'angolo di incidenza è di 40°, quanto misura l\'angolo di riflessione? (Risposta: 40°)',
+      ]],
+      ['h2', 'Per andare oltre'],
+      ['ul', [
+        'Gruppi veloci: gli ultimi campi di gioco del capitolo 1 della demo, oppure la scheda di lavoro <a href="/it/worksheets/reflection-two-mirrors/">«Devia la luce con due specchi»</a> (il principio del periscopio).',
+        'Prossima lezione: la sequenza con specchi semiriflettenti e prismi è nella <a href="/it/optics/">guida per gli insegnanti (i sette capitoli)</a>.',
+      ]],
+    ],
+  },
+
+  tr: {
+    title: 'Işığın yansımasını bir oyunla öğretmek: 20 dakikalık ders planı',
+    navTitle: 'Işığın yansıması: 20 dakikalık ders',
+    desc: 'El aynasıyla 5 dakikalık deney, bir ışık bulmacası oyunuyla yansıyan ışığın yönünü tahmin etme için 8 dakika, çizimle özetleme için 5 dakika ve 2 dakikalık kontrol. İlkokul üst sınıfları ile ortaokul 5., 6. ve 7. sınıflar için ışığın yansıması dersi; gerekli malzemeler, sorulacak sorular ve en sık görülen kavram yanılgıları da içinde.',
+    lead: 'Işığın yansıması, onu elinle denediğinde çabuk anlaşılır; ama yansıyan ışığın nereye gideceğini <strong>tahmin etmek</strong> alıştırma ister. Bu ders planı, bu tahmini bir oyunla defalarca tekrarlatır. Oyun, A Driven\'ın yaptığı bir ışık bulmacası olan PRISM\'in 1. bölümüdür; tarayıcıda hemen açılır, kurulum ve kayıt gerekmez (oyun İngilizce).',
+    dateLabel: '24 Kasım 2026',
+    body: [
+      ['h2', 'Kısaca'],
+      ['table', [
+        ['Başlık', 'Ayrıntı'],
+        ['Kimler için', 'Işık ve ışığın özellikleri konusuna giriş; ilkokul üst sınıfları ile ortaokul 5., 6. ve 7. sınıf (MEB Fen Bilimleri Dersi Öğretim Programı\'ndaki ışık konusuyla ilişkilidir)'],
+        ['Süre', '20 dakika (bir ders saatinin içinde ya da ilk 20 dakikası olarak)'],
+        ['Amaç', 'Işığın doğrusal yayıldığını ve ayna yüzeyinde yön değiştirdiğini bilmek, aynanın duruşuna bakarak yansıyan ışığın yönünü tahmin etmek'],
+        ['Gerekenler', 'Grup başına: bir el aynası, bir el feneri ve bir tablet ya da bilgisayar (tarayıcılı); basılı çalışma kâğıtları'],
+      ]],
+      ['h2', 'Ders akışı'],
+      ['table', [
+        ['Süre', 'Etkinlik', 'Öğretmen ne yapar'],
+        ['0–5 dk', 'Ayna deneyi: aynayı yatay koy, el fenerini aynaya tut ve tavandaki ışık lekesini bul. Önce feneri, sonra aynayı eğ', 'Her adımdan önce sor: “Neden bir ışık lekesi oluşuyor?” “Aynayı eğersek leke nereye gider?”'],
+        ['5–13 dk', 'Oyunla tahmin: ikişerli çalışarak PRISM\'in 1. bölümünü çöz. Biri dokunmadan önce diğeri “ışın yukarı dönecek” ya da “aşağı dönecek” der', 'Çiftlerden doğru tahminleri saymalarını iste. Takılan bir çifte yalnızca şunu söyle: “Işını parmağınla izle. Şimdi nerede duruyor?”'],
+        ['13–18 dk', 'Çizimle özetleme: çalışma kâğıdının ön yüzündeki bir tahtada ışığın yolunu kurşun kalemle çiz. Büyük sınıflar normali çizip gelme ve yansıma açılarını işaretler', 'İki üç grubun çizimini sınıfa yansıt ve birlikte sözle ifade edin: “Işık doğru gider ve yalnızca aynada yön değiştirir”'],
+        ['18–20 dk', 'Kontrol: bir çıkış sorusunun yanıtını yaz', 'Aşağıdaki “Çıkış soruları”ndan birini tahtaya yaz'],
+      ]],
+      ['h2', 'Hazırlık'],
+      ['ul', [
+        'Önceden <a href="/play/">PRISM demosunu</a> aç. Demoda 1. bölümün 14 tahtasının hepsi var, en kolayı başta. Bu ders için ilk dört beş tahta yeter.',
+        '<a href="/tr/worksheets/reflection-basics/">“Işığı aynalarla yönlendir” (ilkokul, cevap anahtarlı)</a> çalışma kâğıdını kullan. Siyah beyaz basılsa bile ışık renkleri ayırt edilir, çünkü renkler şekillerle de işaretlenmiştir.',
+        'Kavramı daha çok açıklaman gerekirse, <a href="/tr/learn/reflection/">ışığın yansıması sayfasında</a> el aynasıyla deney, yansıma yasası ve kontrol soruları var.',
+      ]],
+      ['note', '<strong>Güvenlik</strong>: başlamadan önce kimsenin el fenerinin ışığını ya da aynadan yansıyan ışığı bir başkasının gözüne tutmayacağı konusunda anlaşın. Çatlak ayna kullanma.'],
+      ['h2', 'Neden oyun kullanmalı?'],
+      ['p', 'Ayna deneyi yansımanın gerçekten olduğunu gösterir, ama bir kez yapıldıktan sonra biter. Oyunda aynaya her dokunuşta ışığın yolu anında değişir; böylece birkaç dakikada onlarca kez “tahmin et ve kontrol et” yapılabilir. Her tahtanın tek bir çözümü vardır, yani hiçbir şey şansla çözülmez; yanlış tahmin ettiysen ekran ışığın tam olarak nereye saptığını gösterir.'],
+      ['p', 'Oyun, gerçek ışıktan daha basittir. Işık yalnızca yukarı, aşağı, sola ya da sağa gider ve bir aynanın yalnızca iki konumu vardır, “/” ve “\\”; bu yüzden ışık her zaman tam 90° döner. Dersin sonunda “gerçek bir ayna, her açıdan gelen ışığı, yansıma açısı gelme açısına eşit olacak şekilde yansıtır” demeyi unutma.'],
+      ['h2', 'Sık görülen kavram yanılgıları ve ne söylenmeli'],
+      ['ul', [
+        '<strong>“Işık aynanın içine giriyor”</strong>: aynayı elinle kapat, tavandaki ışık lekesi kaybolur. Işık ayna yüzeyinden geri döner.',
+        '<strong>“Gözümüzden bir şey çıkıyor, bu yüzden cisimleri görüyoruz”</strong>: cisimleri, onlardan yansıyan ışık gözümüze girdiği için görürüz. Kanıt: ışığı kapatırsak onları göremeyiz.',
+        '<strong>(Büyük sınıflar) “Açılar aynadan ölçülür”</strong>: gelme açısı ve yansıma açısı normalden ölçülür, ayna yüzeyinden değil. Çalışma kâğıdında önce normali çizdirmek bu hatayı önlemeye yardım eder.',
+      ]],
+      ['h2', 'Çıkış soruları'],
+      ['ol', [
+        'El fenerini bir aynaya dosdoğru (dik) tutarsan yansıyan ışık nereye gider? (Yanıt: geldiği yoldan geri döner)',
+        'Oyunda sağa giden bir ışın “/” aynasına rastlıyor. Nereye gider? (Yanıt: yukarı)',
+        '(Büyük sınıflar) Gelme açısı 40° ise yansıma açısı kaç derecedir? (Yanıt: 40°)',
+      ]],
+      ['h2', 'Daha ileriye'],
+      ['ul', [
+        'Hızlı gruplar: demonun 1. bölümünün son tahtaları ya da <a href="/tr/worksheets/reflection-two-mirrors/">“Işığı iki aynayla yönlendir”</a> çalışma kâğıdı (periskopun ilkesi).',
+        'Sonraki ders: yarı geçirgen aynalar ve prizmalarla devam eden sıra <a href="/tr/optics/">öğretmen kılavuzunda (yedi bölüm)</a>.',
+      ]],
+    ],
+  },
 };
 
 export default {
   slug: SLUG,
   date: DATE,
   updated: UPDATED,
-  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR'],
+  langs: ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'],
   type: 'Article',
   ld: () => ({
     learningResourceType: 'lesson plan',
