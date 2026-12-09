@@ -6,7 +6,7 @@
     <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
   </defs>
   <rect width="640" height="380" fill="#f4f0e8"/>
-  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif">
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'PingFang TC', 'Noto Sans CJK JP', 'Noto Sans CJK TC', 'Thonburi', 'Noto Sans Thai', sans-serif">
 <clipPath id="cR"><circle cx="266" cy="146" r="108"/></clipPath><clipPath id="cG"><circle cx="374" cy="146" r="108"/></clipPath>
     <rect x="120" y="14" width="400" height="352" rx="18" fill="#111"/>
     <circle cx="266" cy="146" r="108" fill="#ff2a2a"/>

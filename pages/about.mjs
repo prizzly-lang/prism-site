@@ -9,6 +9,7 @@
  * 2026-12-03: 스페인어·프랑스어를 더했다. 프랑스어는 「연락처 :」처럼 쌍점 앞에 줄바꿈 없는 공백을 둔다.
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 세 언어는 쌍점 앞에 공백을 두지 않는다.
  * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 세 언어도 쌍점 앞에 공백을 두지 않는다.
+ * 2026-12-09: 사용자 요청(「3차 언어」)으로 zh-Hant·th·ru를 더했다. 세 언어도 쌍점 앞에 공백을 두지 않는다(「:」는 그대로 반각).
  */
 
 import { ORIGIN, ORG, COMPANY, LANGS, UI, EMAIL, FAMILY, esc, homeOf, aboutPath, familyName, familyNameLang, familyHref } from '../site.mjs';
@@ -148,6 +149,39 @@ const T = {
     current: 'Şu an buradasın',
     contactH: 'İletişim',
     contact: 'PRISM hakkında sorular',
+  },
+  'zh-Hant': {
+    title: 'A Driven',
+    sub: '製作 PRISM 的公司',
+    desc: 'A Driven Inc.（에이드리븐）是製作光線解謎遊戲 PRISM 的公司。這裡介紹 A Driven 製作並營運的服務。',
+    intro: 'A Driven Inc.（에이드리븐）是製作 PRISM 的公司。以下是 A Driven 製作並營運的服務。選擇名稱即可前往該服務的網站。',
+    servicesH: 'A Driven 的服務',
+    prismDesc: '折轉光線、點亮水晶的解謎遊戲，以及學習光的教材',
+    current: '你正在瀏覽的網站',
+    contactH: '聯絡',
+    contact: '關於 PRISM 的問題',
+  },
+  th: {
+    title: 'A Driven',
+    sub: 'บริษัทผู้สร้าง PRISM',
+    desc: 'A Driven Inc. (에이드리븐) คือบริษัทที่สร้าง PRISM เกมปริศนาแสง ต่อไปนี้คือบริการที่ A Driven สร้างและดำเนินการ',
+    intro: 'A Driven Inc. (에이드리븐) คือบริษัทเกาหลีที่สร้าง PRISM ต่อไปนี้คือบริการที่ A Driven สร้างและดำเนินการ เลือกชื่อเพื่อไปยังเว็บไซต์ของบริการนั้น',
+    servicesH: 'บริการของ A Driven',
+    prismDesc: 'เกมปริศนาแสงและสื่อสำหรับเรียนรู้เรื่องแสง',
+    current: 'เว็บไซต์ที่กำลังเปิดอยู่',
+    contactH: 'ติดต่อ',
+    contact: 'คำถามเกี่ยวกับ PRISM',
+  },
+  ru: {
+    title: 'A Driven',
+    sub: 'Компания, которая делает PRISM',
+    desc: 'A Driven Inc. (에이드리븐) – компания, которая делает PRISM, игру-головоломку со светом. Здесь рассказано о сервисах, которые A Driven создаёт и ведёт.',
+    intro: 'A Driven Inc. (에이드리븐) – корейская компания, которая делает PRISM. Ниже перечислены сервисы, которые A Driven создаёт и ведёт. Выберите название, чтобы перейти на сайт сервиса.',
+    servicesH: 'Сервисы A Driven',
+    prismDesc: 'Игра-головоломка со светом и материалы, чтобы изучать свет',
+    current: 'Вы сейчас на этом сайте',
+    contactH: 'Связь',
+    contact: 'Вопросы о PRISM',
   },
 };
 

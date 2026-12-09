@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-labelledby="t d" xml:lang="zh-Hant">
+  <title id="t">半透鏡（分光鏡）把一束光分成兩束</title>
+  <desc id="d">從左邊射來的一束光照到斜放 45 度的半透鏡上，分成兩束：一部分穿過鏡子繼續向右前進，一部分被反射向上轉。分出的兩束光畫得比入射光細。</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+    <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+  </defs>
+  <rect width="640" height="300" fill="#f4f0e8"/>
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'PingFang TC', 'Noto Sans CJK JP', 'Noto Sans CJK TC', 'Thonburi', 'Noto Sans Thai', sans-serif">
+<line x1="30" y1="170" x2="320" y2="170" stroke="#e0a800" stroke-width="9" stroke-linecap="round"/><line x1="30" y1="170" x2="189.5" y2="170" stroke="none" marker-end="url(#mid)"/>
+    <line x1="320" y1="170" x2="610" y2="170" stroke="#e0a800" stroke-width="5" stroke-linecap="round"/><line x1="320" y1="170" x2="479.5" y2="170" stroke="none" marker-end="url(#mid)"/>
+    <line x1="320" y1="170" x2="320" y2="24" stroke="#e0a800" stroke-width="5" stroke-linecap="round"/><line x1="320" y1="170" x2="320" y2="89.69999999999999" stroke="none" marker-end="url(#mid)"/>
+    <line x1="272" y1="218" x2="368" y2="122" stroke="#7fa6b5" stroke-width="10" stroke-opacity="0.75" stroke-linecap="round"/>
+    <line x1="272" y1="218" x2="368" y2="122" stroke="#1d1d1b" stroke-width="1.5"/>
+    <text x="40" y="152" font-size="18" text-anchor="start" fill="#1d1d1b">入射的光</text>
+    <text x="604" y="136" font-size="18" text-anchor="end" fill="#1d1d1b"><tspan x="604" dy="0">穿透的光</tspan><tspan x="604" dy="22.5">（一部分）</tspan></text>
+    <text x="334" y="44" font-size="18" text-anchor="start" fill="#1d1d1b">反射的光（一部分）</text>
+    <text x="354" y="242" font-size="18" text-anchor="start" fill="#1d1d1b">半透鏡</text>
+  </g>
+</svg>

@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>用解謎遊戲學光學：PRISM 的七個章節與真實的光 | PRISM</title>
+    <meta name="description" content="A Driven 出品的光線謎題遊戲 PRISM，每章講一個光學原理：反射、分束器、稜鏡色散、光的三原色、濾色鏡、光譜分析和偏振。本文依章節整理了原理、生活中的例子、可以拿來問學生的問題，以及遊戲在哪些地方簡化了真實的光學，供老師和家長參考。" />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/zh-Hant/optics/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/optics/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/optics/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/optics/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/optics/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/optics/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/optics/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/optics/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/optics/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/optics/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/optics/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/optics/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/optics/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/optics/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/optics/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/optics/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/optics/" />
+    <meta property="og:title" content="用解謎遊戲學光學：PRISM 的七個章節與真實的光 | PRISM" />
+    <meta property="og:description" content="A Driven 出品的光線謎題遊戲 PRISM，每章講一個光學原理：反射、分束器、稜鏡色散、光的三原色、濾色鏡、光譜分析和偏振。本文依章節整理了原理、生活中的例子、可以拿來問學生的問題，以及遊戲在哪些地方簡化了真實的光學，供老師和家長參考。" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/zh-Hant/optics/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="白光經過稜鏡分成紅色和綠色、點亮兩顆水晶的 PRISM 棋盤" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": [
+        "Article",
+        "LearningResource"
+      ],
+      "headline": "用解謎遊戲學光學：PRISM 的七個章節與真實的光",
+      "description": "A Driven 出品的光線謎題遊戲 PRISM，每章講一個光學原理：反射、分束器、稜鏡色散、光的三原色、濾色鏡、光譜分析和偏振。本文依章節整理了原理、生活中的例子、可以拿來問學生的問題，以及遊戲在哪些地方簡化了真實的光學，供老師和家長參考。",
+      "inLanguage": "zh-Hant",
+      "url": "https://prism.adriven.co/zh-Hant/optics/",
+      "datePublished": "2026-11-12",
+      "dateModified": "2026-11-12",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "about": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM",
+        "url": "https://prism.adriven.co/zh-Hant/"
+      },
+      "isAccessibleForFree": true,
+      "image": [
+        "https://prism.adriven.co/img/optics/en-ch1.webp",
+        "https://prism.adriven.co/img/optics/en-ch2.webp",
+        "https://prism.adriven.co/img/optics/en-ch3.webp",
+        "https://prism.adriven.co/img/optics/en-ch4.webp",
+        "https://prism.adriven.co/img/optics/en-ch5.webp",
+        "https://prism.adriven.co/img/optics/en-ch6.webp",
+        "https://prism.adriven.co/img/optics/en-ch7.webp"
+      ],
+      "teaches": [
+        "光的反射",
+        "分光鏡",
+        "稜鏡色散",
+        "光的加色混合",
+        "濾色鏡",
+        "光譜分析",
+        "偏振"
+      ],
+      "learningResourceType": "teacher guide",
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "teacher"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/zh-Hant/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "用解謎遊戲學光學：PRISM 的七個章節與真實的光"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要內容</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/zh-Hant/">PRISM</a>
+        <nav class="site-nav" aria-label="主選單">
+          <ul>
+          <li><a href="/zh-Hant/learn/">學習</a></li>
+          <li><a href="/zh-Hant/worksheets/">學習單</a></li>
+          <li><a href="/zh-Hant/daily/">每日謎題</a></li>
+          <li><a href="/zh-Hant/play/">試玩</a></li>
+          <li><a href="/zh-Hant/">應用程式</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="語言"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="zh-Hant">繁體中文</span></summary><ul><li><a href="/optics/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/optics/" hreflang="en" lang="en">English</a></li><li><a href="/ja/optics/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/optics/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/optics/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/optics/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/optics/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/optics/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/optics/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/optics/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/optics/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/optics/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/optics/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li><li><a href="/th/optics/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/optics/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="目前位置"><ol><li><a href="/zh-Hant/">PRISM</a></li></ol></nav>
+    <main id="main" class="page" tabindex="-1">
+      <article>
+        <header class="page-head">
+          <h1>用解謎遊戲學光學：PRISM 的七個章節與真實的光</h1>
+          <p class="page-head__date"><time datetime="2026-11-12">2026年11月12日</time> · A Driven Inc.</p>
+          <p class="lead">PRISM 是 A Driven 為 iOS 和 Android 製作的光線謎題遊戲。點一下零件讓它旋轉，改變光的路徑；當每顆水晶都恰好收到它要求的顏色時，這一關就過了。<strong>七個章節各引入一個真實的光學原理，</strong>第一次進入某一章時，會跳出一張說明該原理的卡片。本文把這七張卡片集中在一起，並為每一章配了一個可以在課堂上提出的問題。遊戲沒有繁體中文版：畫面和卡片都以英文顯示。</p>
+        </header>
+        <div class="prose">
+        <h2>一覽</h2>
+        <div class="table-wrap" tabindex="0"><table>
+          <thead><tr><th scope="col">章節</th><th scope="col">原理</th><th scope="col">關卡數</th><th scope="col">生活中的例子</th></tr></thead>
+          <tbody><tr><td>1 「Reflect」（反射）</td><td>鏡面反射</td><td>14</td><td>撞牆彈回的球</td></tr><tr><td>2 「Split」（分光）</td><td>半透鏡（分光鏡）</td><td>32</td><td>重力波偵測器 LIGO</td></tr><tr><td>3 「Disperse」（色散）</td><td>稜鏡把白光分開</td><td>44</td><td>牛頓的稜鏡實驗</td></tr><tr><td>4 「Mix」（混色）</td><td>光的加色混合（三原色）</td><td>52</td><td>手機螢幕</td></tr><tr><td>5 「Refine」（濾色）</td><td>濾色鏡（做減法）</td><td>53</td><td>紅色玻璃紙</td></tr><tr><td>6 「Converge」（匯聚）</td><td>把零件串起來的光譜儀</td><td>45</td><td>從星光裡找元素</td></tr><tr><td>7 「Polarize」（偏振）</td><td>偏光片</td><td>60</td><td>偏光太陽眼鏡、液晶螢幕</td></tr></tbody>
+        </table></div>
+        <p>前面章節學到的零件，後面會繼續出現。第 6 章沒有新零件，要在一個棋盤上用上之前學過的全部內容。</p>
+        <h2>第 1 章 反射</h2>
+        <figure class="figure"><img src="/img/optics/en-ch1.webp" alt="PRISM 應用程式第 1 章「Reflection」的原理卡片（英文，與遊戲中相同）：點一下前後的棋盤、真實的物理和遊戲規則" width="680" height="1084" loading="lazy" decoding="async" /></figure>
+        <p>把球斜著丟向牆壁，它會以同樣的角度彈開。光碰到鏡子也是這樣。這就叫反射。</p>
+        <p><strong>在遊戲裡：</strong> 點一下鏡子，它傾斜的方向就會反過來。光線一律轉九十度。</p>
+        <p><strong>想一想：</strong> 光水平射向一面傾斜 45 度的鏡子，會往哪個方向射出？</p>
+        <p>與入射方向成直角，依傾斜方向朝上或朝下。因為入射角和反射角都是 45 度。遊戲裡光線總是轉九十度，原因就在這裡。</p>
+        <h2>第 2 章 分束</h2>
+        <figure class="figure"><img src="/img/optics/en-ch2.webp" alt="PRISM 應用程式第 2 章「Splitting」的原理卡片（英文，與遊戲中相同）：點一下前後的棋盤、真實的物理和遊戲規則" width="680" height="1052" loading="lazy" decoding="async" /></figure>
+        <p>在玻璃上鍍一層極薄的銀，就會發生奇妙的事：一半的光直接穿過去，另一半像碰到鏡子一樣彈回來。這是實驗室裡真正使用的器材。</p>
+        <p><strong>在遊戲裡：</strong> 半透鏡同時做兩件事：讓光通過，也讓光反射。一道光變成兩道。</p>
+        <p>第一次偵測到重力波的 LIGO，核心零件就是這種分光鏡。它把光分送進兩條 4 公里長的臂，再合在一起，讀出時空被拉伸的痕跡。</p>
+        <p><strong>想一想：</strong> 光連續直直穿過兩片半透鏡後，亮度是原來的多少？</p>
+        <p>四分之一。不考慮吸收的話，每穿過一片只剩一半。遊戲不計算亮度，只在意光走的路徑。</p>
+        <h2>第 3 章 色散</h2>
+        <figure class="figure"><img src="/img/optics/en-ch3.webp" alt="PRISM 應用程式第 3 章「Dispersion」的原理卡片（英文，與遊戲中相同）：點一下前後的棋盤、真實的物理和遊戲規則" width="680" height="1052" loading="lazy" decoding="async" /></figure>
+        <p>白光其實是很多種顏色疊在一起。光穿過玻璃時，每種顏色彎折的程度都不一樣，所以經過稜鏡之後顏色就分開了——藍色彎得最多，紅色最少。</p>
+        <p><strong>在遊戲裡：</strong> 稜鏡把白光分成紅、綠、藍三束。本來就帶有顏色的光會直接穿過去。</p>
+        <p>牛頓用稜鏡證明了白光是多種顏色的混合。在那之前，人們以為顏色是稜鏡「造」出來的。</p>
+        <p><strong>想一想：</strong> 只取稜鏡射出的紅光，再送進第二個稜鏡，會發生什麼事？</p>
+        <p>方向會再次彎折，但不會再分開，出來的仍然是紅光。這正是牛頓做過的實驗，證明稜鏡只是把顏色分開，而不是製造顏色。遊戲連彎折也省略了，所以帶有顏色的光會直接穿過稜鏡。</p>
+        <h2>第 4 章 混色</h2>
+        <figure class="figure"><img src="/img/optics/en-ch4.webp" alt="PRISM 應用程式第 4 章「Mixing」的原理卡片（英文，與遊戲中相同）：點一下前後的棋盤、真實的物理和遊戲規則" width="680" height="1144" loading="lazy" decoding="async" /></figure>
+        <p>顏料越混越暗，光正好相反，越混越亮。紅加綠是黃，紅加藍是洋紅，綠加藍是青。三種全疊在一起就是白。</p>
+        <p><strong>在遊戲裡：</strong> 兩道光照到同一顆水晶上，顏色就會相加。黃色水晶需要紅和綠，洋紅色水晶需要紅和藍。</p>
+        <p>並不會憑空出現一種「黃色的波長」。人眼裡只有三種感色細胞，紅和綠同時受到刺激，大腦就把它讀成黃色。螢幕也是用同樣的方法造出所有顏色——你正在看的這些字，也只是紅、綠、藍三種小點。</p>
+        <p><strong>想一想：</strong> 黃色顏料加藍色顏料會變成綠色。那麼黃光和藍光疊在一起是什麼顏色？</p>
+        <p>白色。黃光是紅光加綠光，再加上藍光，三種顏色就齊了。這個問題很適合用來說明顏料和光的混合方向正好相反。</p>
+        <h2>第 5 章 濾色</h2>
+        <figure class="figure"><img src="/img/optics/en-ch5.webp" alt="PRISM 應用程式第 5 章「Filtering」的原理卡片（英文，與遊戲中相同）：點一下前後的棋盤、真實的物理和遊戲規則" width="680" height="1052" loading="lazy" decoding="async" /></figure>
+        <p>把紅色玻璃紙放到眼前，整個世界都變紅了。玻璃紙並不是在製造紅色，而是把別的顏色都吞掉，只留下紅色。所以把藍光送進紅色濾色鏡，什麼也出不來。</p>
+        <p><strong>在遊戲裡：</strong> 濾色鏡只放行屬於自己顏色的成分。要是什麼都不剩，光就消失了。</p>
+        <p>這就是濾色鏡越疊越暗的原因。濾色鏡只會做減法，從不做加法。</p>
+        <p><strong>想一想：</strong> 把黃光送進紅色濾色鏡，會出來什麼？換成藍色濾色鏡呢？</p>
+        <p>紅色濾色鏡只放出紅光，因為黃光裡只有紅色成分能留下。藍色濾色鏡什麼也放不出來，因為黃光裡沒有藍色成分。</p>
+        <h2>第 6 章 匯聚</h2>
+        <figure class="figure"><img src="/img/optics/en-ch6.webp" alt="PRISM 應用程式第 6 章「Convergence」的原理卡片（英文，與遊戲中相同）：點一下前後的棋盤、真實的物理和遊戲規則" width="680" height="1188" loading="lazy" decoding="async" /></figure>
+        <p>真正的光學儀器，就是把前面這些零件一個接一個串起來。研究星光的儀器先把光束收窄，再用稜鏡把顏色分開，然後量出每種顏色有多強。你一路用過的每個零件，都是真實的元件。</p>
+        <p><strong>在遊戲裡：</strong> 這裡沒有新零件。你要在一個棋盤上把學過的全用上——把白光分開，把分開的顏色再合起來，把不需要的成分濾掉。</p>
+        <p>我們怎麼知道恆星是由什麼構成的？答案就在這個結構裡。用稜鏡把星光分開，會發現某些顏色缺了一道黑線，缺口告訴我們是哪種元素吞掉了那段光。氦在地球上被發現之前，先在太陽的光譜裡被找到。</p>
+        <p><strong>想一想：</strong> 用稜鏡分開星光，發現有幾處顏色變成了黑線。這說明了什麼？</p>
+        <p>說明光經過的恆星大氣裡，有吞掉這些顏色的元素。每種元素吞掉的顏色位置是固定的，所以看缺口就能認出元素。這和第 5 章濾色鏡減去顏色是同一個道理。</p>
+        <h2>第 7 章 偏振</h2>
+        <figure class="figure"><img src="/img/optics/en-ch7.webp" alt="PRISM 應用程式第 7 章「Polarization」的原理卡片（英文，與遊戲中相同）：點一下前後的棋盤、真實的物理和遊戲規則" width="680" height="1144" loading="lazy" decoding="async" /></figure>
+        <p>光一邊振動一邊前進。陽光朝各個方向振動，而偏光片只放行朝一個方向振動的光。偏光太陽眼鏡能消除水面反光，靠的就是這個原理。</p>
+        <p><strong>在遊戲裡：</strong> 偏光片只放行和條紋方向一致的光。碰到交叉條紋的光會消失。帶條紋的光源發出的光，一開始就只朝一個方向振動。</p>
+        <p>手機螢幕裡也有偏光片。液晶螢幕在兩片偏光片之間扭轉光的振動方向，以此調節亮度。3D 電影眼鏡也替左右眼各配了不同的偏光片。</p>
+        <p><strong>想一想：</strong> 把兩副偏光太陽眼鏡疊在一起，只把其中一副轉 90 度，會看到什麼？</p>
+        <p>幾乎一片漆黑。穿過第一片的光只朝一個方向振動，而第二片只放行與之垂直的方向。這和遊戲裡光碰到交叉條紋就消失是一樣的。</p>
+        <h2>遊戲與真實光學的不同之處</h2>
+        <p>為了做成遊戲，有些地方做了簡化。應用程式裡的「How light works」（光的原理）頁面也列出了同樣的內容。和學生討論「遊戲為什麼這樣設計」，本身就是一堂好課。</p>
+        <ul><li>真實的光可以朝任意角度前進。為了配合格線，本遊戲只保留上、下、左、右四個方向。</li><li>真實的稜鏡會把顏色展開成連續的彩虹。本遊戲把它切成紅、綠、藍三束——和螢幕造色用的三種一樣。</li><li>必須與水晶要求的顏色<strong>完全</strong>一致才會亮起，這是遊戲規則。真實的物體多受一點光，只會更亮而已。</li><li>這裡的光束交叉時互不影響。真實的光會產生干涉條紋。</li><li>真實的偏光片斜著轉時只放行一部分光，未偏振的光穿過後會暗一半。本遊戲的偏光片只有兩個方向，光要麼全部通過、要麼全部被擋住，亮度也不變。</li></ul>
+        <h2>在課堂或家裡使用</h2>
+        <ul><li>第 1 章的 14 關不用安裝，可以在<a href="/zh-Hant/play/">瀏覽器試玩版</a>裡玩（遊戲為英文）。適合上課前先看一看。</li><li>第 1 到第 4 章的四個棋盤做成了<a href="/zh-Hant/worksheets/path-of-light/">可列印的學習單「光的路徑」</a>。黑白列印也能做，另有獨立的解答頁。</li><li>沒有廣告，不用註冊。遊玩過程中不需要連網。</li><li>分不清顏色也能全部通關。每顆水晶上都刻有代表顏色的圖形（紅是三角形，綠是正方形，藍是圓形；黃色水晶上同時有三角形和正方形）。</li><li>文字大小可調三檔，並遵循裝置的「減少動態效果」設定。</li><li>原理卡片在第一次進入章節時出現，之後隨時可以在應用程式的「How light works」頁面重看。LIGO、牛頓、氦等補充故事也在那個頁面裡。</li><li>遊戲提供英語、韓語、日語和簡體中文（沒有繁體中文）。每一關都只有唯一解，卡住時沒辦法靠運氣過關，只能重新思考光的路徑。</li></ul>
+        </div>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/zh-Hant/learn/">學習</a></li><li><a href="/zh-Hant/worksheets/">學習單</a></li><li><a href="/zh-Hant/daily/">每日謎題</a></li><li><a href="/zh-Hant/play/">試玩</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-zh-hant-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-zh-hant-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="文章">
+            <h2>文章</h2>
+            <ul><li><a href="/zh-Hant/optics/">用解謎遊戲學光學：PRISM 的七個章節與真實的光</a></li><li><a href="/zh-Hant/teach-reflection/">光的反射 20 分鐘教案</a></li><li><a href="/zh-Hant/proven-unique/">我沒有手工設計謎題關卡</a></li><li><a href="/zh-Hant/light-beam-games/">類似 Lazors 的遊戲</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/zh-Hant/about/">關於 A Driven</a></li><li><a href="/zh-Hant/support.html">支援與聯絡</a></li><li><a href="/zh-Hant/privacy.html">隱私權政策</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="A Driven 旗下網站">
+          <h2>A Driven 旗下網站</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">每次為孩子重新出題、依程度調整的免費計算練習單（國小 1 至 6 年級）</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">不用註冊就能馬上使用的簡單習慣蓋章應用程式</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">韓國寺院地圖、打卡與巡禮(英文)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">衡量品牌在 ChatGPT、Gemini、Naver AI 簡報等 AI 回答中如何被提及，並提供診斷的平台</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">每張卡都是一種元素的化學卡牌遊戲，另有每日化學題與學習單(英文)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">免費歷史地圖：用年份滑桿和地球儀查看西元前 5000 年至今各國疆域的變遷</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">公司網站：運用使用者主動提供的資料進行行銷</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="公司資訊">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>代表人</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>企業登記號碼（韓國）</dt><dd>150-87-01606</dd></div><div><dt>通信販賣業申報號碼（韓國）</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>地址</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>電話</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>洽詢</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="認證"><li>Main-Biz 認證（韓國經營創新型中小企業）</li><li>Inno-Biz 認證（韓國技術創新型中小企業）</li><li>ISO 9001:2015 認證（品質管理系統）</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 證書編號 QSC6320 · 韓國國際規格認證院（KIC） · 有效期 2026年11月2日至2029年11月1日 · 範圍：AI 解決方案及行銷應用程式的開發與服務</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

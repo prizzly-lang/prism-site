@@ -33,6 +33,15 @@
     word-break: keep-all;
   }
 
+  /* 2026-12-09: 3차 언어 zh-Hant·th·ru 글꼴·자간 규칙. 태국어는 띄어쓰기가 없어 브라우저 사전으로 줄을 바꾼다. */
+  :lang(th) body {
+    word-break: normal;
+    line-break: auto;
+  }
+  :lang(th) h1 {
+    letter-spacing: 0;
+  }
+
   h1,
   h2 {
     font-family: var(--serif);
@@ -73,7 +82,9 @@
   */
   :lang(ko) em,
   :lang(ja) em,
-  :lang(zh-Hans) em {
+  :lang(zh-Hans) em,
+  :lang(zh-Hant) em,
+  :lang(th) em {
     font-style: normal;
     font-weight: 600;
     color: var(--ink);

@@ -6,7 +6,7 @@
     <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
   </defs>
   <rect width="640" height="320" fill="#f4f0e8"/>
-  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif">
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'PingFang TC', 'Noto Sans CJK JP', 'Noto Sans CJK TC', 'Thonburi', 'Noto Sans Thai', sans-serif">
 <defs><linearGradient id="sp" x1="50" x2="590" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.000" stop-color="#4b1d8f"/><stop offset="0.088" stop-color="#6a2fb8"/><stop offset="0.176" stop-color="#3a3fd6"/><stop offset="0.265" stop-color="#2a64d6"/><stop offset="0.324" stop-color="#19a7c9"/><stop offset="0.412" stop-color="#2e9a43"/><stop offset="0.529" stop-color="#9ac21a"/><stop offset="0.588" stop-color="#e8c21a"/><stop offset="0.647" stop-color="#ef7d1a"/><stop offset="0.765" stop-color="#d7262b"/><stop offset="0.941" stop-color="#a3161c"/><stop offset="1.000" stop-color="#6e0f12"/></linearGradient></defs>
     <text x="50" y="40" font-size="16" text-anchor="start" fill="#1d1d1b">Cahaya putih (Matahari, lampu) diuraikan: semua warna tanpa putus</text>
     <rect x="50" y="52" width="540" height="64" fill="url(#sp)" stroke="#1d1d1b" stroke-width="1.5"/>

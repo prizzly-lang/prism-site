@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>濾色鏡的原理：透過玻璃紙看，為什麼只看得到那個顏色 | PRISM</title>
+    <meta name="description" content="透過紅色玻璃紙看，為什麼世界會變紅？用手電筒和玻璃紙的實驗，了解濾色鏡過濾光的原理、為什麼疊越多越暗，以及光線謎題 PRISM 第 5 章。" />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/zh-Hant/learn/color-filters/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/color-filters/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/color-filters/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/color-filters/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/color-filters/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/color-filters/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/color-filters/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/color-filters/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/color-filters/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/color-filters/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/color-filters/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/color-filters/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/color-filters/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/color-filters/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/color-filters/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/color-filters/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/color-filters/" />
+    <meta property="og:title" content="濾色鏡的原理：透過玻璃紙看，為什麼只看得到那個顏色 | PRISM" />
+    <meta property="og:description" content="透過紅色玻璃紙看，為什麼世界會變紅？用手電筒和玻璃紙的實驗，了解濾色鏡過濾光的原理、為什麼疊越多越暗，以及光線謎題 PRISM 第 5 章。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/zh-Hant/learn/color-filters/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="白光經過稜鏡分成紅色和綠色、點亮兩顆水晶的 PRISM 棋盤" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "濾色鏡",
+      "description": "透過紅色玻璃紙看，為什麼世界會變紅？用手電筒和玻璃紙的實驗，了解濾色鏡過濾光的原理、為什麼疊越多越暗，以及光線謎題 PRISM 第 5 章。",
+      "inLanguage": "zh-Hant",
+      "url": "https://prism.adriven.co/zh-Hant/learn/color-filters/",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-12-03",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "濾色鏡",
+        "description": "濾色鏡是一種透明材料，只讓光中和自己同色的成分通過，其餘大多被吸收，所以白光通過紅色濾色鏡後只剩紅光，藍光則無法通過紅色濾色鏡。"
+      },
+      "teaches": "濾色鏡",
+      "educationalLevel": "國小高年級到國中",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/color-filter-zh-Hant.svg",
+        "https://prism.adriven.co/img/optics/en-ch5.webp"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/zh-Hant/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "學習",
+          "item": "https://prism.adriven.co/zh-Hant/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "濾色鏡"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要內容</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/zh-Hant/">PRISM</a>
+        <nav class="site-nav" aria-label="主選單">
+          <ul>
+          <li><a href="/zh-Hant/learn/" aria-current="true">學習</a></li>
+          <li><a href="/zh-Hant/worksheets/">學習單</a></li>
+          <li><a href="/zh-Hant/daily/">每日謎題</a></li>
+          <li><a href="/zh-Hant/play/">試玩</a></li>
+          <li><a href="/zh-Hant/">應用程式</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="語言"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="zh-Hant">繁體中文</span></summary><ul><li><a href="/learn/color-filters/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/color-filters/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/color-filters/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/color-filters/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/color-filters/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/color-filters/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/color-filters/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/color-filters/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/color-filters/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/color-filters/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/learn/color-filters/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/color-filters/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/learn/color-filters/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li><li><a href="/th/learn/color-filters/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/learn/color-filters/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="目前位置"><ol><li><a href="/zh-Hant/">PRISM</a></li><li><a href="/zh-Hant/learn/">學習</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>概念列表 · 5 / 11 濾色鏡</summary>
+          <nav aria-label="概念列表"><ol><li><a href="/zh-Hant/learn/reflection/">光的反射</a></li><li><a href="/zh-Hant/learn/beam-splitter/">半透鏡(分光鏡)</a></li><li><a href="/zh-Hant/learn/dispersion/">光的色散</a></li><li><a href="/zh-Hant/learn/light-mixing/">色光的混合</a></li><li><a href="/zh-Hant/learn/color-filters/" aria-current="page">濾色鏡</a></li><li><a href="/zh-Hant/learn/spectroscopy/">分光</a></li><li><a href="/zh-Hant/learn/polarization/">偏振</a></li><li><a href="/zh-Hant/learn/straight-light/">光的直線前進與影子</a></li><li><a href="/zh-Hant/learn/refraction/">光的折射</a></li><li><a href="/zh-Hant/learn/lenses/">凸透鏡與凹透鏡</a></li><li><a href="/zh-Hant/learn/plane-mirror/">平面鏡成像</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">5 / 11</p>
+          <h1>濾色鏡</h1>
+          <p class="page-head__sub">PRISM 第 5 章「過濾」</p>
+          <p class="page-head__date">最後更新 <time datetime="2026-12-03">2026年12月3日</time> · A Driven Inc.</p>
+          <p class="definition">濾色鏡是一種透明材料，只讓光中和自己同色的成分通過，其餘大多被吸收，所以白光通過紅色濾色鏡後只剩紅光，藍光則無法通過紅色濾色鏡。</p>
+          <dl class="meta"><dt>適合對象</dt><dd>國小高年級到國中</dd><dt>時間</dt><dd>10 分鐘</dd><dt>準備材料</dt><dd>白光 LED 手電筒 1 支、紅色・綠色・藍色玻璃紙（有黃色和青色的話更好）、橡皮筋、白牆或白紙、幾樣有顏色的物品（紅色杯子、綠色葉子等）、昏暗的房間。</dd><dt>課程綱要</dt><dd>這一頁和臺灣 108 課綱自然科學領域（國小・國中）的「光與影像」、「光的反射與折射」等主題相關。濾色鏡本身不是獨立的學習內容，可以當作延伸活動；它和「物體的顏色取決於光被吸收或反射的方式」這個觀念也能連結起來。</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>小實驗</h2>
+        <p>用紅色玻璃紙蓋住白光手電筒的前端，用橡皮筋固定，在昏暗的房間裡照向白牆。手電筒發出的是白光，牆上卻出現紅色的光點。換不同的玻璃紙，依序做下面的步驟。</p>
+        <ol><li>用一層紅色玻璃紙照向牆壁，看看牆上有沒有出現紅色光點。綠色、藍色玻璃紙也試試看。</li><li>在紅色玻璃紙上再疊一層綠色玻璃紙，蓋住手電筒照過去。看看牆上的光點有多亮，和只有一層的時候比較。玻璃紙並不完美，所以可能不會完全變黑，但會明顯變暗。</li><li>關掉手電筒，把房間弄亮，把紅色玻璃紙放在眼前，看看紅色的東西和綠色的東西。說說看哪一個看起來比較亮，哪一個比較暗。</li><li>（進階）如果有黃色和青色的玻璃紙，把兩張疊在一起照向白牆。你會看到接近綠色的顏色。</li></ol>
+        <div class="callout callout--note"><p><strong>安全</strong>：不要把手電筒的光直接照向別人的眼睛。不要使用雷射筆。為了避免玻璃紙受熱，請使用 LED 手電筒這類發熱較少的手電筒。</p></div>
+        <h2>發生了什麼事</h2>
+        <p>白光裡混合了許多顏色的光（就像在<a href="/zh-Hant/learn/dispersion/">光的色散</a>中看到的，稜鏡能把這些顏色分開）。紅色玻璃紙會<strong>讓紅光通過，吸收其餘的顏色</strong>，所以牆上只剩下紅色。玻璃紙並不是製造了紅色，而是把其他顏色濾掉了。</p>
+        <figure class="figure"><img src="/img/learn/color-filter-zh-Hant.svg" alt="圖：上圖：白光通過紅色濾色鏡後，只剩紅光透出來。下圖：藍光被紅色濾色鏡吸收，無法通過。" width="640" height="310" loading="lazy" decoding="async" /></figure>
+        <p>第二個實驗中疊上綠色玻璃紙會變暗，原因也一樣。通過紅色玻璃紙的光幾乎只剩紅色，而綠色玻璃紙會吸收紅色。每多疊一層，通過的光只會減少，不會增加，所以濾色鏡疊越多就越暗。黃色玻璃紙讓紅光和綠光通過，青色玻璃紙讓綠光和藍光通過，所以把兩張疊起來，只剩下兩者都能通過的綠色。</p>
+        <p>這和<a href="/zh-Hant/learn/light-mixing/">光的混合</a>是相反的方向。混合是把顏色加上去，所以變亮；濾色鏡是把顏色減掉，所以變暗。這種把光減掉的混合稱為「減色混合」。顏料和印表機的墨水越混越暗，也是同一類的現象。</p>
+        <h3>物體的顏色也是類似的想法嗎</h3>
+        <p>第三個實驗中，透過紅色玻璃紙看，紅色的東西看起來亮，綠色的東西看起來暗。這是因為紅色的東西能把紅光反射得很好，而綠色的東西幾乎不反射紅光。物體的顏色，同樣來自「反射哪些顏色的光、吸收哪些顏色的光」。</p>
+        <h2>濾色鏡用在哪裡</h2>
+        <ul><li><strong>攝影和電影</strong>：在鏡頭前裝上濾色鏡，可以改變氣氛，或減少不需要的顏色。</li><li><strong>舞臺燈光</strong>：在白色燈前夾上彩色濾片，就能做出紅色、藍色等顏色的燈光。</li><li><strong>紅綠燈</strong>：彩色的燈罩只讓燈光中特定顏色的光透出去。</li></ul>
+        <h2>遊戲裡的場景</h2>
+        <p>A Driven 的光線謎題 PRISM，濾色鏡零件在第 5 章「過濾」第一次出現。濾色鏡不會讓光轉彎，而是讓光直直通過，但<strong>只留下濾色鏡那個顏色的成分</strong>。白光通過紅色濾色鏡會變成紅光，藍光照到紅色濾色鏡則什麼也不剩，光就在那個地方結束。遊戲裡的濾色鏡有紅、綠、藍三種。</p>
+        <figure class="figure"><img src="/img/optics/en-ch5.webp" alt="PRISM 第 5 章「Filtering」（過濾）的原理卡，文字和遊戲裡一樣是英文。左邊「點一下之前」的棋盤上，左邊光源發出的白光被鏡子往下反射，離開了紅色濾色鏡和紅色水晶。右邊「點一下之後」的棋盤上，鏡子轉了方向，白光向上走，通過紅色濾色鏡後只剩紅光，紅色水晶亮了起來。下方是濾色鏡的說明和遊戲規則。" width="680" height="1052" loading="lazy" decoding="async" /></figure>
+        <p>就像第 4 章學到的，水晶只有在合起來的顏色和目標<strong>完全相同</strong>時才會亮。白光直接照到紅色水晶，裡面有紅、綠、藍全部的顏色，所以不會亮。必須先通過一次紅色濾色鏡，只留下紅色，水晶才會亮。濾色鏡就是「擋住不該照到這顆水晶的顏色的裝置」。</p>
+        <p>原理卡上只有一個濾色鏡，但第 5 章的每一關都要用<a href="/zh-Hant/learn/dispersion/">稜鏡</a>把白光分成各種顏色，用<a href="/zh-Hant/learn/beam-splitter/">半透鏡（分光鏡）</a>把光束分開，再用濾色鏡挑出需要的顏色，送到各個水晶。濾色鏡在第 6 章也會出現，在<a href="/zh-Hant/daily/">每日謎題</a>裡也能遇到。上課時，請學生在點下去之前，先說說看：「這道光通過濾色鏡後會剩下什麼顏色？如果什麼都不剩，光會在哪裡結束？」</p>
+          <h2>檢查你懂了嗎</h2>
+          <div><details class="disclosure"><summary>白光照到紅色濾色鏡，會透出什麼顏色的光？藍光照上去會怎麼樣？</summary><div class="disclosure__body"><p>白光只剩紅色，所以透出紅光。藍光被紅色濾色鏡吸收，幾乎什麼也透不出來。</p></div></details><details class="disclosure"><summary>為什麼濾色鏡疊越多，光就越暗？</summary><div class="disclosure__body"><p>濾色鏡只會吸收不是自己顏色的光，把它濾掉，不會製造新的光。每多疊一層，通過的光只會減少，所以越來越暗。</p></div></details><details class="disclosure"><summary>在 PRISM 裡，白光直接照到紅色水晶，水晶會亮嗎？要讓它亮，需要什麼？</summary><div class="disclosure__body"><p>不會亮。白光含有紅、綠、藍全部的顏色，和目標色紅色不同。必須先讓光通過紅色濾色鏡，只留下紅色再送過去。</p></div></details></div>
+          <h2>遊戲和真實的光在這些地方不一樣</h2>
+          <ul><li>遊戲裡的濾色鏡有紅、綠、藍三種，自己的顏色原封不動，其餘完全去除。真實的濾色鏡連自己顏色的光也會吸收一點，所以會稍微變暗，也會讓一點其他顏色通過。</li><li>遊戲裡的光沒有亮度，顏色只有亮或不亮。實際上，光每通過一次濾色鏡，強度就會減弱。</li><li>遊戲裡沒有黃色或青色的濾色鏡。真實的黃色濾色鏡會讓紅光和綠光一起通過。</li><li>真實的濾色鏡讓通過的不是單一顏色，而是一段相當寬的波長範圍。遊戲把它簡化成紅、綠、藍三種。</li></ul>
+          <h2>接著試試</h2>
+          <ul>
+            
+            <li><a href="/zh-Hant/play/">在瀏覽器裡玩 PRISM 第 1 章</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="上一個與下一個概念"><a class="pager__prev" href="/zh-Hant/learn/light-mixing/"><span>上一個</span>色光的混合</a><a class="pager__next" href="/zh-Hant/learn/spectroscopy/"><span>下一個</span>分光</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/zh-Hant/learn/">學習</a></li><li><a href="/zh-Hant/worksheets/">學習單</a></li><li><a href="/zh-Hant/daily/">每日謎題</a></li><li><a href="/zh-Hant/play/">試玩</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-zh-hant-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-zh-hant-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="文章">
+            <h2>文章</h2>
+            <ul><li><a href="/zh-Hant/optics/">用解謎遊戲學光學：PRISM 的七個章節與真實的光</a></li><li><a href="/zh-Hant/teach-reflection/">光的反射 20 分鐘教案</a></li><li><a href="/zh-Hant/proven-unique/">我沒有手工設計謎題關卡</a></li><li><a href="/zh-Hant/light-beam-games/">類似 Lazors 的遊戲</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/zh-Hant/about/">關於 A Driven</a></li><li><a href="/zh-Hant/support.html">支援與聯絡</a></li><li><a href="/zh-Hant/privacy.html">隱私權政策</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="A Driven 旗下網站">
+          <h2>A Driven 旗下網站</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">每次為孩子重新出題、依程度調整的免費計算練習單（國小 1 至 6 年級）</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">不用註冊就能馬上使用的簡單習慣蓋章應用程式</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">韓國寺院地圖、打卡與巡禮(英文)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">衡量品牌在 ChatGPT、Gemini、Naver AI 簡報等 AI 回答中如何被提及，並提供診斷的平台</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">每張卡都是一種元素的化學卡牌遊戲，另有每日化學題與學習單(英文)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">免費歷史地圖：用年份滑桿和地球儀查看西元前 5000 年至今各國疆域的變遷</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">公司網站：運用使用者主動提供的資料進行行銷</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="公司資訊">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>代表人</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>企業登記號碼（韓國）</dt><dd>150-87-01606</dd></div><div><dt>通信販賣業申報號碼（韓國）</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>地址</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>電話</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>洽詢</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="認證"><li>Main-Biz 認證（韓國經營創新型中小企業）</li><li>Inno-Biz 認證（韓國技術創新型中小企業）</li><li>ISO 9001:2015 認證（品質管理系統）</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 證書編號 QSC6320 · 韓國國際規格認證院（KIC） · 有效期 2026年11月2日至2029年11月1日 · 範圍：AI 解決方案及行銷應用程式的開發與服務</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

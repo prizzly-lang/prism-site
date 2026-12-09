@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" role="img" aria-labelledby="t d" xml:lang="zh-Hant">
+  <title id="t">兩片偏光片正交疊放時為什麼擋住了光</title>
+  <desc id="d">左邊的光朝各個方向振動。通過垂直的偏光片後，只剩下朝垂直方向振動的光。那道光幾乎無法通過水平的偏光片，所以兩片交錯疊在一起時看起來是暗的。</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+    <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+  </defs>
+  <rect width="640" height="310" fill="#f4f0e8"/>
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'PingFang TC', 'Noto Sans CJK JP', 'Noto Sans CJK TC', 'Thonburi', 'Noto Sans Thai', sans-serif">
+<line x1="30" y1="150" x2="230" y2="150" stroke="#e0a800" stroke-width="10" stroke-opacity="0.55"/>
+    <line x1="230" y1="150" x2="440" y2="150" stroke="#e0a800" stroke-width="6" stroke-opacity="0.55"/>
+    <line x1="95.0" y1="150.0" x2="125.0" y2="150.0" stroke="#1d1d1b" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/><line x1="99.4" y1="139.4" x2="120.6" y2="160.6" stroke="#1d1d1b" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/><line x1="110.0" y1="135.0" x2="110.0" y2="165.0" stroke="#1d1d1b" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/><line x1="120.6" y1="139.4" x2="99.4" y2="160.6" stroke="#1d1d1b" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+    <rect x="208" y="84" width="44" height="132" rx="4" fill="#cfd8dc" fill-opacity="0.8" stroke="#1d1d1b" stroke-width="2"/><g stroke="#55656b" stroke-width="1.5"><line x1="212" y1="88" x2="212" y2="212"/><line x1="218" y1="88" x2="218" y2="212"/><line x1="224" y1="88" x2="224" y2="212"/><line x1="230" y1="88" x2="230" y2="212"/><line x1="236" y1="88" x2="236" y2="212"/><line x1="242" y1="88" x2="242" y2="212"/><line x1="248" y1="88" x2="248" y2="212"/></g>
+    <line x1="335.0" y1="130.0" x2="335.0" y2="170.0" stroke="#1d1d1b" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+    <rect x="418" y="84" width="44" height="132" rx="4" fill="#cfd8dc" fill-opacity="0.8" stroke="#1d1d1b" stroke-width="2"/><g stroke="#55656b" stroke-width="1.5"><line x1="420" y1="96" x2="460" y2="96"/><line x1="420" y1="114" x2="460" y2="114"/><line x1="420" y1="132" x2="460" y2="132"/><line x1="420" y1="150" x2="460" y2="150"/><line x1="420" y1="168" x2="460" y2="168"/><line x1="420" y1="186" x2="460" y2="186"/><line x1="420" y1="204" x2="460" y2="204"/></g>
+    <text x="110" y="54" font-size="18" text-anchor="middle" fill="#1d1d1b"><tspan x="110" dy="0">朝各個方向</tspan><tspan x="110" dy="22.5">振動的光</tspan></text>
+    <text x="335" y="54" font-size="18" text-anchor="middle" fill="#1d1d1b"><tspan x="335" dy="0">只朝一個方向</tspan><tspan x="335" dy="22.5">振動的光</tspan></text>
+    <text x="230" y="248" font-size="18" text-anchor="middle" fill="#1d1d1b"><tspan x="230" dy="0">偏光片</tspan><tspan x="230" dy="22.5">（垂直）</tspan></text>
+    <text x="440" y="248" font-size="18" text-anchor="middle" fill="#1d1d1b"><tspan x="440" dy="0">偏光片</tspan><tspan x="440" dy="22.5">（水平）</tspan></text>
+    <text x="540" y="142" font-size="18" text-anchor="middle" fill="#1d1d1b"><tspan x="540" dy="0">光幾乎</tspan><tspan x="540" dy="22.5">無法通過</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PRISM: Light Puzzle · Изгибайте свет, зажигайте кристаллы</title>
+    <meta name="description" content="PRISM – головоломка со светом: поворачивайте зеркала и призмы, чтобы направить свет на кристаллы. 300 уровней, по одному решению. Без рекламы, один платёж." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/ru/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/" />
+    <meta property="og:title" content="PRISM: Light Puzzle · Изгибайте свет, зажигайте кристаллы" />
+    <meta property="og:description" content="PRISM – головоломка со светом: поворачивайте зеркала и призмы, чтобы направить свет на кристаллы. 300 уровней, по одному решению. Без рекламы, один платёж." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:url" content="https://prism.adriven.co/ru/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Поле PRISM: белый свет в призме расщепляется на красный и зелёный и зажигает два кристалла" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prism.adriven.co/#website",
+      "name": "PRISM",
+      "alternateName": "PRISM by A Driven",
+      "url": "https://prism.adriven.co/",
+      "inLanguage": [
+        "ko",
+        "en",
+        "ja",
+        "zh-Hans",
+        "es",
+        "fr",
+        "id",
+        "de",
+        "pt-BR",
+        "vi",
+        "it",
+        "tr",
+        "zh-Hant",
+        "th",
+        "ru"
+      ],
+      "publisher": {
+        "@id": "https://adriven.co/#org"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://prism.adriven.co/#app",
+      "name": "PRISM",
+      "sameAs": [
+        "https://apps.apple.com/app/id6803019903",
+        "https://play.google.com/store/apps/details?id=co.adriven.prism"
+      ],
+      "alternateName": [
+        "PRISM: Light Puzzle",
+        "PRISM: Light Puzzle · Изгибайте свет, зажигайте кристаллы"
+      ],
+      "description": "Нажмите, и свет изменит направление. Минималистичная головоломка с единственным правилом. 300 уровней, у каждого одно решение. Без рекламы и подписки, один платёж открывает всё.",
+      "url": "https://prism.adriven.co/ru/",
+      "inLanguage": "ru",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "PuzzleGame",
+      "operatingSystem": "iOS 16.0 or later, Android 7.0 or later",
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6803019903",
+        "https://play.google.com/store/apps/details?id=co.adriven.prism"
+      ],
+      "installUrl": [
+        "https://apps.apple.com/app/id6803019903",
+        "https://play.google.com/store/apps/details?id=co.adriven.prism"
+      ],
+      "fileSize": "5MB",
+      "softwareVersion": "1.7",
+      "availableOnDevice": [
+        "iPhone",
+        "iPad",
+        "Android"
+      ],
+      "datePublished": "2026-08-27",
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/app/id6803019903",
+          "description": "Бесплатная загрузка с 1-й главой (14 уровней); один платёж в приложении открывает все 300 уровней."
+        }
+      ],
+      "author": {
+        "@id": "https://adriven.co/#org"
+      },
+      "publisher": {
+        "@id": "https://adriven.co/#org"
+      },
+      "video": {
+        "@id": "https://prism.adriven.co/ru/#video"
+      },
+      "screenshot": [
+        "https://prism.adriven.co/img/board-prism.png",
+        "https://prism.adriven.co/img/board-rule.png",
+        "https://prism.adriven.co/img/board-mixing.png"
+      ],
+      "featureList": [
+        "300 головоломок в семи главах",
+        "У каждой головоломки одно решение",
+        "Показанное минимальное число нажатий – это настоящий минимум, доказанный полным перебором",
+        "Без рекламы · без подписки · без регистрации",
+        "Сеть используется только для покупки"
+      ],
+      "accessibilityFeature": [
+        "highContrastDisplay",
+        "largePrint",
+        "reducedMotion"
+      ],
+      "accessibilityHazard": [
+        "noFlashingHazard",
+        "noMotionSimulationHazard",
+        "noSoundHazard"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ru",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Рекламы правда нет?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Нет ни подписки, ни регистрации, ни входа в аккаунт. На iPhone и iPad игру можно скачать бесплатно: вы проходите 1-ю главу (14 уровней), а один платёж открывает остальные 286 уровней. На Android платёж делается один раз при скачивании, и все 300 уровней открыты сразу. Если вы искали головоломку без рекламы, игра создана именно для этого."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Работает ли без интернета?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. К сети игра обращается только при покупке. Она работает в самолёте, в метро и везде, где нет сигнала. Ваш прогресс хранится только на этом устройстве и никуда не отправляется."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Смогу ли я играть, если у меня нарушено цветовосприятие?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. На каждом кристалле нужный цвет ещё и изображён фигурой (красный – треугольник, зелёный – квадрат, синий – круг), поэтому все 300 полей можно решить, совсем не различая цвета."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько уровней и насколько они сложные?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Семь глав, 300 полей. У каждого поля одно решение, поэтому ничего не решается по везению, а если вы застряли, у этого всегда есть причина. Показанное минимальное число нажатий – это настоящий минимум, доказанный полным перебором."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Есть ли версия для Android?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Есть. Те же 300 полей, и в обоих случаях платёж делается только один раз: на iOS игру скачивают бесплатно и открывают в приложении, на Android платят при скачивании."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько места занимает игра?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Меньше 5 МБ, потому что внутри нет ни одного файла с картинкой. Весь свет и все фигуры на экране рисуются кодом."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли использовать игру на уроках?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Семь глав по очереди посвящены отражению, делению луча, дисперсии в призме, основным цветам света, цветным светофильтрам, спектроскопии и поляризации; в начале каждой главы есть карточка о настоящей физике и о том, что игра упрощает. На этом сайте есть руководство для учителей: в нём собраны принцип каждой главы и вопросы, которые можно задать ученикам."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Это та же игра, что и другие головоломки под названием Prism?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Официальное название этой игры – «PRISM: Light Puzzle», её делает корейская компания A Driven Inc. ID в App Store – 6803019903, ID в Google Play – co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out и Prismlight – это другие головоломки со светом от других разработчиков."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://prism.adriven.co/ru/#video",
+      "name": "За 30 секунд станет понятно, что это за игра",
+      "description": "30 секунд настоящей игры PRISM (на английском): нажимая на зеркала и призмы, нужно направить свет на кристаллы. Без звука.",
+      "thumbnailUrl": "https://prism.adriven.co/media/preview-en.jpg",
+      "contentUrl": "https://prism.adriven.co/media/preview-en.mp4",
+      "uploadDate": "2026-12-07T12:00:00+09:00",
+      "publisher": {
+        "@id": "https://adriven.co/#org"
+      },
+      "duration": "PT26S",
+      "inLanguage": "en"
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/ru/" aria-current="page">PRISM</a>
+        <nav class="site-nav" aria-label="Главное меню">
+          <ul>
+          <li><a href="/ru/learn/">Учиться</a></li>
+          <li><a href="/ru/worksheets/">Рабочие листы</a></li>
+          <li><a href="/ru/daily/">Головоломка дня</a></li>
+          <li><a href="/ru/play/">Попробовать</a></li>
+          <li><a href="/ru/" aria-current="page">Приложение</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Язык"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="ru">Русский</span></summary><ul><li><a href="/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/th/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/" hreflang="ru" lang="ru" aria-current="true">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <main id="main" class="page" tabindex="-1">
+      <header class="hero">
+        <img class="hero__board" src="/img/board-prism.png" alt="Решённое поле: белый свет проходит через призму, разделяется на красный и зелёный и зажигает два кристалла, а три кристалла-друга наверху радуются" width="720" height="720" fetchpriority="high" />
+        <!-- h1에 장르를 넣는다. 브랜드명 하나뿐이면 검색·답변 엔진이 무엇에 관한 페이지인지 h1에서 못 읽는다(2026-12-07 점검). -->
+        <h1>PRISM <span class="hero__genre">Головоломка со светом</span></h1>
+        <p class="tagline">Изгибайте свет, зажигайте кристаллы</p>
+        <p class="hero__what">Головоломка со светом для iPhone, iPad и Android. На iPhone и iPad игру можно скачать бесплатно вместе с 1-й главой, а один платёж откроет остальное; на Android игра покупается один раз. Создана компанией A Driven Inc. в Сеуле. В PRISM от A Driven 300 уровней в 7 главах.</p>
+        <p class="store-links">
+          <a class="button" href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-ru-home-top&mt=8">Загрузить в App Store</a>
+          <a class="button button--secondary" href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-ru-home-top">Загрузить в Google Play</a>
+        </p>
+        <!--
+          체험판 링크. 설치도 결제도 없이 브라우저에서 바로 돌아간다. 스토어 버튼 아래에
+          밑줄 링크로 둔다. 살 사람의 길이 먼저 보여야 하고, 체험판은 그 길을 지나친 사람에게만 필요하다.
+        -->
+        <p class="hero__demo"><a href="/ru/play/">Сначала попробовать 14 уровней (на английском)</a></p>
+        <!-- 숫자 넷으로 제품 전체를 말한다. 답변 엔진이 인용할 때 집는 것도 이 숫자들이다. -->
+        <ul class="stats">
+          <li><b>300</b><span>головоломок</span></li>
+          <li><b>7</b><span>глав</span></li>
+          <li><b>1</b><span>решение на поле</span></li>
+          <li><b>0</b><span>рекламы · подписок · регистраций</span></li>
+        </ul>
+      </header>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>За 30 секунд станет понятно, что это за игра</h2>
+        <!--
+          영상: 소리 없이 저절로 돌지만 멈출 수 있어야 한다(WCAG 2.2.2). 「동작 줄이기」를 켠
+          방문자에게는 저절로 틀지 않는다. 스크립트가 없으면 기본 컨트롤을 그대로 보인다.
+        -->
+        <figure class="video-preview">
+          <video src="/media/preview-en.mp4" poster="/media/preview-en.jpg" width="540" height="856" muted loop playsinline preload="metadata" controls></video>
+          <button class="video-preview__toggle" type="button" hidden data-play="Воспроизвести видео" data-pause="Приостановить видео"></button>
+          <figcaption>Настоящая игра (игра отображается на английском). Без звука.</figcaption>
+        </figure>
+        <script>
+          (function () {
+            var f = document.currentScript.previousElementSibling;
+            var v = f.querySelector('video');
+            var b = f.querySelector('button');
+            var label = function () { b.textContent = v.paused ? b.dataset.play : b.dataset.pause; };
+            v.removeAttribute('controls');
+            b.hidden = false;
+            b.onclick = function () { v.paused ? v.play() : v.pause(); };
+            v.onplay = v.onpause = label;
+            label();
+            if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            // 화면에 들어올 때 튼다. 첫 화면 아래에 있어 로드 직후 영상 전체를 받을 까닭이 없다.
+            if (!('IntersectionObserver' in window)) { v.play().catch(label); return; }
+            var seen = false;
+            new IntersectionObserver(function (es) {
+              if (seen || !es[0].isIntersecting) return;
+              seen = true;
+              v.play().catch(label);
+            }, { rootMargin: '200px' }).observe(v);
+          })();
+        </script>
+      </section>
+
+      <section class="section">
+        <h2>Правило всего одно</h2>
+        <p class="lead">Нажмите на элемент, и он повернётся на 90°, а свет сразу найдёт новый путь. Когда все кристаллы одновременно получают ровно тот цвет, который им нужен, поле решено. Правило одно, и никакой инструкции нет: научат сами уровни.</p>
+        <figure class="board-figure">
+          <img src="/img/board-rule.png" alt="Первый уровень. Достаточно один раз нажать на зеркало." width="720" height="720" loading="lazy" />
+          <figcaption>Первый уровень. Достаточно один раз нажать на зеркало.</figcaption>
+        </figure>
+        <ul class="facts">
+          <li><strong>300</strong> головоломок в семи главах</li>
+          <li>У каждой головоломки <strong>одно решение</strong></li>
+          <li>Показанное минимальное число нажатий – это <strong>настоящий минимум, доказанный полным перебором</strong></li>
+          <li>Без рекламы · без подписки · без регистрации</li>
+          <li>Сеть используется только для покупки</li>
+        </ul>
+      </section>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>Семь глав</h2>
+        <p>Уровни последовательно знакомят с оптикой. В каждой главе появляется ровно один новый элемент. Названия отображаются на английском, как в игре.</p>
+        <ol class="chapters">
+          <li class="chapter chapter--1"><span class="chapter__num">I</span><strong class="chapter__name">Reflect</strong><span class="chapter__desc">Отражение: зеркало поворачивает свет на 90 градусов</span></li>
+          <li class="chapter chapter--2"><span class="chapter__num">II</span><strong class="chapter__name">Split</strong><span class="chapter__desc">Разделение: полупрозрачное зеркало и пропускает свет, и отражает его</span></li>
+          <li class="chapter chapter--3"><span class="chapter__num">III</span><strong class="chapter__name">Disperse</strong><span class="chapter__desc">Дисперсия: призма разделяет белый свет на красный, зелёный и синий</span></li>
+          <li class="chapter chapter--4"><span class="chapter__num">IV</span><strong class="chapter__name">Mix</strong><span class="chapter__desc">Смешение: два луча, встретившиеся на кристалле, дают новый цвет</span></li>
+          <li class="chapter chapter--5"><span class="chapter__num">V</span><strong class="chapter__name">Refine</strong><span class="chapter__desc">Фильтрация: цветной светофильтр оставляет только нужную составляющую</span></li>
+          <li class="chapter chapter--6"><span class="chapter__num">VI</span><strong class="chapter__name">Converge</strong><span class="chapter__desc">Объединение: всё, чему вы научились, встречается на одном поле, как детали настоящего спектроскопа</span></li>
+          <li class="chapter chapter--7"><span class="chapter__num">VII</span><strong class="chapter__name">Polarize</strong><span class="chapter__desc">Поляризация: два поляризатора со скрещёнными полосами гасят свет</span></li>
+        </ol>
+      </section>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>Настоящая оптика</h2>
+        <p>Угол отражения от зеркала, дисперсия в призме, аддитивное смешение света и исчезновение света между двумя скрещёнными поляризаторами – это настоящая физика. В каждой главе открывается карточка с принципом: поле до и после одного нажатия показано двумя рисунками рядом (в игре карточки на английском). Она написана так, чтобы её мог прочитать младший школьник. Мы также рассказываем, где игра упрощает настоящую физику.</p>
+        <p><a href="/ru/learn/">Посмотреть, как каждый принцип света объясняется на рисунках</a></p>
+      </section>
+
+      <section class="section">
+        <h2>Пройти игру можно, даже если трудно различать цвета</h2>
+        <p>На каждом кристалле нужный цвет ещё и выгравирован в виде фигуры. У смешанных цветов фигуры составляющих стоят рядом: на жёлтом кристалле есть и треугольник, и квадрат. Даже если вы совсем не видите цвета, можно решить все 300 головоломок.</p>
+        <ul class="shape-legend">
+          <li><svg class="glyph glyph--r" viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,3 18,17 2,17" /></svg>красный = треугольник</li>
+          <li><svg class="glyph glyph--g" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2" /></svg>зелёный = квадрат</li>
+          <li><svg class="glyph glyph--b" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" /></svg>синий = круг</li>
+        </ul>
+        <figure class="board-figure">
+          <img src="/img/board-mixing.png" alt="Отправьте красный и зелёный вместе, и получится жёлтый. Поэтому на кристалле есть и треугольник, и квадрат." width="720" height="720" loading="lazy" />
+          <figcaption>Отправьте красный и зелёный вместе, и получится жёлтый. Поэтому на кристалле есть и треугольник, и квадрат.</figcaption>
+        </figure>
+        <ul class="facts">
+          <li>Размер текста можно выбрать: обычный, большой или очень большой</li>
+          <li>Если включить на устройстве «Уменьшение движения», эффектов на экране станет меньше</li>
+          <li>Если нажать чуть мимо, ближайший элемент всё равно повернётся</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Игра на четырёх языках</h2>
+        <p>Игра есть на четырёх языках: корейском, английском, японском и упрощённом китайском. Русского нет: на устройстве с русским языком игра отображается на английском. Язык можно выбрать и в настройках.</p>
+      </section>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>Частые вопросы</h2>
+        <!-- 접어 둔다. 첫 문답만 열어 무엇이 접혀 있는지 보이게 한다. 답은 DOM에 그대로 있다. -->
+        <div><details class="disclosure" open><summary>Рекламы правда нет?</summary><div class="disclosure__body"><p>Нет. Нет ни подписки, ни регистрации, ни входа в аккаунт. На iPhone и iPad игру можно скачать бесплатно: вы проходите 1-ю главу (14 уровней), а один платёж открывает остальные 286 уровней. На Android платёж делается один раз при скачивании, и все 300 уровней открыты сразу. Если вы искали головоломку без рекламы, игра создана именно для этого.</p></div></details><details class="disclosure"><summary>Работает ли без интернета?</summary><div class="disclosure__body"><p>Да. К сети игра обращается только при покупке. Она работает в самолёте, в метро и везде, где нет сигнала. Ваш прогресс хранится только на этом устройстве и никуда не отправляется.</p></div></details><details class="disclosure"><summary>Смогу ли я играть, если у меня нарушено цветовосприятие?</summary><div class="disclosure__body"><p>Да. На каждом кристалле нужный цвет ещё и изображён фигурой (красный – треугольник, зелёный – квадрат, синий – круг), поэтому все 300 полей можно решить, совсем не различая цвета.</p></div></details><details class="disclosure"><summary>Сколько уровней и насколько они сложные?</summary><div class="disclosure__body"><p>Семь глав, 300 полей. У каждого поля одно решение, поэтому ничего не решается по везению, а если вы застряли, у этого всегда есть причина. Показанное минимальное число нажатий – это настоящий минимум, доказанный полным перебором.</p></div></details><details class="disclosure"><summary>Есть ли версия для Android?</summary><div class="disclosure__body"><p>Есть. Те же 300 полей, и в обоих случаях платёж делается только один раз: на iOS игру скачивают бесплатно и открывают в приложении, на Android платят при скачивании.</p></div></details><details class="disclosure"><summary>Сколько места занимает игра?</summary><div class="disclosure__body"><p>Меньше 5 МБ, потому что внутри нет ни одного файла с картинкой. Весь свет и все фигуры на экране рисуются кодом.</p></div></details><details class="disclosure"><summary>Можно ли использовать игру на уроках?</summary><div class="disclosure__body"><p>Да. Семь глав по очереди посвящены отражению, делению луча, дисперсии в призме, основным цветам света, цветным светофильтрам, спектроскопии и поляризации; в начале каждой главы есть карточка о настоящей физике и о том, что игра упрощает. На этом сайте есть <a href="/ru/optics/">руководство для учителей</a>: в нём собраны принцип каждой главы и вопросы, которые можно задать ученикам.</p></div></details><details class="disclosure"><summary>Это та же игра, что и другие головоломки под названием Prism?</summary><div class="disclosure__body"><p>Нет. Официальное название этой игры – «PRISM: Light Puzzle», её делает корейская компания A Driven Inc. ID в App Store – 6803019903, ID в Google Play – co.adriven.prism. Prism Riddle, Prism - Daily Light Puzzle, Prism Out и Prismlight – это другие головоломки со светом от других разработчиков.</p></div></details></div>
+      </section>
+
+      <section class="closer">
+        <p class="closer__line">Изгибайте свет, зажигайте кристаллы</p>
+        <p class="store-links store-links--lg">
+          <a class="button" href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-ru-home-end&mt=8">Загрузить в App Store</a>
+          <a class="button button--secondary" href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-ru-home-end">Загрузить в Google Play</a>
+        </p>
+        <p class="page-head__date">Последнее обновление <time datetime="2026-12-09">9 декабря 2026 г.</time> · A Driven Inc.</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/ru/learn/">Учиться</a></li><li><a href="/ru/worksheets/">Рабочие листы</a></li><li><a href="/ru/daily/">Головоломка дня</a></li><li><a href="/ru/play/">Попробовать</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-ru-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-ru-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="Статьи">
+            <h2>Статьи</h2>
+            <ul><li><a href="/ru/optics/">Изучаем свет с помощью головоломки: семь глав PRISM</a></li><li><a href="/ru/teach-reflection/">Отражение света: урок на 20 минут</a></li><li><a href="/ru/proven-unique/">Уровни этой головоломки я не делал вручную</a></li><li><a href="/ru/light-beam-games/">Игры со светом вроде Lazors</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/ru/about/">О компании A Driven</a></li><li><a href="/ru/support.html">Поддержка и связь</a></li><li><a href="/ru/privacy.html">Политика конфиденциальности</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="Сайты семейства A Driven">
+          <h2>Сайты семейства A Driven</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(только на корейском)</span><span class="family__desc">Бесплатные листы с примерами на счёт, которые каждый раз создаются заново под ребёнка (1–6 классы)</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(только на корейском)</span><span class="family__desc">Простое приложение со штампами для привычек: можно пользоваться сразу, без регистрации</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">Карта храмов Кореи, отметки посещений и паломничества (на английском)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(только на корейском)</span><span class="family__desc">Платформа, которая измеряет и оценивает, как бренды упоминаются в ответах ИИ: от ChatGPT и Gemini до Naver AI Briefing</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">Карточная игра по химии, где каждая карта – химический элемент, а также ежедневные вопросы и рабочие листы (на английском)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(только на корейском)</span><span class="family__desc">Бесплатная историческая карта: изменения границ государств с 5000 года до н. э. до наших дней с ползунком года и глобусом</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">Сайт компании: маркетинг на данных, которыми люди делятся по собственному желанию</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="Сведения о компании">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>Руководитель</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>Регистрационный номер предприятия (Корея)</dt><dd>150-87-01606</dd></div><div><dt>Номер уведомления о дистанционной торговле (Корея)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>Адрес</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>Телефон</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>Связь</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="Сертификаты"><li>Сертификат Main-Biz (малое и среднее предприятие с инновациями в управлении, Корея)</li><li>Сертификат Inno-Biz (малое и среднее предприятие с технологическими инновациями, Корея)</li><li>Сертификат ISO 9001:2015 (система менеджмента качества)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015, сертификат № QSC6320 · Korea International Standards Certification (KIC) · действует с 2 ноября 2026 года по 1 ноября 2029 года · область сертификации: разработка и обслуживание ИИ-решений и маркетинговых приложений</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

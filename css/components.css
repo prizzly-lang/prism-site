@@ -4,6 +4,7 @@
   상태와 화면 모양이 어긋나지 않는다. 견본은 /design/.
 */
 
+/* 2026-12-09: 3차 언어 zh-Hant·th·ru 글꼴·자간 규칙. */
 @layer components {
   /* ── 건너뛰기 링크: 첫 포커스. 포커스를 받을 때만 보인다. ───────────── */
   .skip-link {
@@ -1014,6 +1015,13 @@
     .with-sidebar {
       display: block;
     }
+  }
+}
+
+/* 태국어는 자간을 벌리지 않는다(글자 부호가 떨어져 읽기 어렵다). */
+@layer components {
+  :lang(th) .site-logo {
+    letter-spacing: 0;
   }
 }
 

@@ -5,6 +5,7 @@
  * 근거와 규격: prism 저장소 docs/SITE-UX-PLAN.md 2·3절.
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. 게임은 이 셋을 지원하지 않아 APP_LANGS에는 넣지 않는다.
  * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. 게임이 아직 이 셋을 내놓지 않아 id·de·pt-BR과 같이 다룬다(APP_LANGS 그대로). 대소문자 변환 코드는 이 파일에 없다.
+ * 2026-12-09: 사용자 요청(「3차 언어」)으로 zh-Hant·th·ru를 더했다. appLang은 APP_LANGS 포함 여부만 보므로(접두어 검사 없음) zh-Hant는 zh-Hans 앱 그림이 아니라 영어판으로 간다. 태국어 날짜는 th-TH-u-ca-gregory로 서기를 유지한다.
  */
 
 export const ORIGIN = 'https://prism.adriven.co';
@@ -69,11 +70,11 @@ export const ORG_NODE = {
 };
 
 /** 화면에 보이는 「최종 수정」 날짜와 글쓴이. JSON-LD의 dateModified·author와 같은 값을 사람에게도 보인다. */
-const UPDATED_LABEL = { ko: '최종 수정', en: 'Last updated', ja: '最終更新', 'zh-Hans': '最后更新', es: 'Última actualización', fr: 'Dernière mise à jour', id: 'Terakhir diperbarui', de: 'Zuletzt aktualisiert', 'pt-BR': 'Última atualização', vi: 'Cập nhật lần cuối', it: 'Ultimo aggiornamento', tr: 'Son güncelleme' };
+const UPDATED_LABEL = { ko: '최종 수정', en: 'Last updated', ja: '最終更新', 'zh-Hans': '最后更新', es: 'Última actualización', fr: 'Dernière mise à jour', id: 'Terakhir diperbarui', de: 'Zuletzt aktualisiert', 'pt-BR': 'Última atualização', vi: 'Cập nhật lần cuối', it: 'Ultimo aggiornamento', tr: 'Son güncelleme', 'zh-Hant': '最後更新', th: 'อัปเดตล่าสุด', ru: 'Последнее обновление' };
 const fmtDate = (lang, d) => {
   const [y, m, day] = d.split('-').map(Number);
   if (lang === 'ko') return `${y}년 ${m}월 ${day}일`;
-  const LOCALE = { en: 'en-US', es: 'es-ES', fr: 'fr-FR', id: 'id-ID', de: 'de-DE', 'pt-BR': 'pt-BR', vi: 'vi-VN', it: 'it-IT', tr: 'tr-TR' };
+  const LOCALE = { en: 'en-US', es: 'es-ES', fr: 'fr-FR', id: 'id-ID', de: 'de-DE', 'pt-BR': 'pt-BR', vi: 'vi-VN', it: 'it-IT', tr: 'tr-TR', 'zh-Hant': 'zh-Hant-TW', th: 'th-TH-u-ca-gregory', ru: 'ru-RU' };
   if (LOCALE[lang]) return new Date(Date.UTC(y, m - 1, day)).toLocaleDateString(LOCALE[lang], { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
   return `${y}年${m}月${day}日`;
 };
@@ -88,9 +89,9 @@ export const updatedLine = (lang, d) =>
  * 2026-12-08 사용자 요청(「언어 최대한 확장」)으로 id(인도네시아어)·de(독일어)·pt-BR(브라질 포르투갈어)을
  * 더했다. 이 셋도 게임이 지원하지 않아 es·fr과 같이 다룬다(APP_LANGS에 넣지 않는다).
  */
-export const LANGS = ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'];
-export const LANG_NAME = { ko: '한국어', en: 'English', ja: '日本語', 'zh-Hans': '简体中文', es: 'Español', fr: 'Français', id: 'Bahasa Indonesia', de: 'Deutsch', 'pt-BR': 'Português (Brasil)', vi: 'Tiếng Việt', it: 'Italiano', tr: 'Türkçe' };
-const OG_LOCALE = { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP', 'zh-Hans': 'zh_CN', es: 'es_ES', fr: 'fr_FR', id: 'id_ID', de: 'de_DE', 'pt-BR': 'pt_BR', vi: 'vi_VN', it: 'it_IT', tr: 'tr_TR' };
+export const LANGS = ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr', 'zh-Hant', 'th', 'ru'];
+export const LANG_NAME = { ko: '한국어', en: 'English', ja: '日本語', 'zh-Hans': '简体中文', es: 'Español', fr: 'Français', id: 'Bahasa Indonesia', de: 'Deutsch', 'pt-BR': 'Português (Brasil)', vi: 'Tiếng Việt', it: 'Italiano', tr: 'Türkçe', 'zh-Hant': '繁體中文', th: 'ไทย', ru: 'Русский' };
+const OG_LOCALE = { ko: 'ko_KR', en: 'en_US', ja: 'ja_JP', 'zh-Hans': 'zh_CN', es: 'es_ES', fr: 'fr_FR', id: 'id_ID', de: 'de_DE', 'pt-BR': 'pt_BR', vi: 'vi_VN', it: 'it_IT', tr: 'tr_TR', 'zh-Hant': 'zh_TW', th: 'th_TH', ru: 'ru_RU' };
 /** 앱(게임)이 지원하는 언어. 그 밖의 사이트 언어는 앱 화면(원리 카드 그림, 영상)을 영어판으로 보인다. */
 export const APP_LANGS = ['ko', 'en', 'ja', 'zh-Hans'];
 export const appLang = (l) => (APP_LANGS.includes(l) ? l : 'en');
@@ -444,6 +445,90 @@ export const UI = {
     prev: 'Önceki',
     next: 'Sonraki',
   },
+  'zh-Hant': {
+    skip: '跳到主要內容',
+    mainNav: '主選單',
+    langNav: '語言',
+    crumbs: '目前位置',
+    home: 'PRISM',
+    learn: '學習',
+    worksheets: '學習單',
+    daily: '每日謎題',
+    play: '試玩',
+    app: '應用程式',
+    footerSite: 'PRISM',
+    footerRead: '文章',
+    footerCompany: 'A Driven',
+    about: '關於 A Driven',
+    privacy: '隱私權政策',
+    support: '支援與聯絡',
+    family: 'A Driven 旗下網站',
+    koOnly: '僅限韓語',
+    appStore: 'App Store',
+    googlePlay: 'Google Play',
+    getIos: '在 App Store 下載',
+    getAndroid: '在 Google Play 下載',
+    conceptList: '概念列表',
+    pager: '上一個與下一個概念',
+    prev: '上一個',
+    next: '下一個',
+  },
+  th: {
+    skip: 'ข้ามไปยังเนื้อหาหลัก',
+    mainNav: 'เมนูหลัก',
+    langNav: 'ภาษา',
+    crumbs: 'ตำแหน่งปัจจุบัน',
+    home: 'PRISM',
+    learn: 'เรียนรู้',
+    worksheets: 'ใบงาน',
+    daily: 'ปริศนาประจำวัน',
+    play: 'ลองเล่น',
+    app: 'แอป',
+    footerSite: 'PRISM',
+    footerRead: 'บทความ',
+    footerCompany: 'A Driven',
+    about: 'เกี่ยวกับ A Driven',
+    privacy: 'นโยบายความเป็นส่วนตัว',
+    support: 'ฝ่ายสนับสนุนและติดต่อ',
+    family: 'เว็บไซต์ในเครือ A Driven',
+    koOnly: 'ภาษาเกาหลีเท่านั้น',
+    appStore: 'App Store',
+    googlePlay: 'Google Play',
+    getIos: 'ดาวน์โหลดบน App Store',
+    getAndroid: 'ดาวน์โหลดบน Google Play',
+    conceptList: 'รายการหัวข้อ',
+    pager: 'หัวข้อก่อนหน้าและถัดไป',
+    prev: 'ก่อนหน้า',
+    next: 'ถัดไป',
+  },
+  ru: {
+    skip: 'Перейти к основному содержимому',
+    mainNav: 'Главное меню',
+    langNav: 'Язык',
+    crumbs: 'Вы здесь',
+    home: 'PRISM',
+    learn: 'Учиться',
+    worksheets: 'Рабочие листы',
+    daily: 'Головоломка дня',
+    play: 'Попробовать',
+    app: 'Приложение',
+    footerSite: 'PRISM',
+    footerRead: 'Статьи',
+    footerCompany: 'A Driven',
+    about: 'О компании A Driven',
+    privacy: 'Политика конфиденциальности',
+    support: 'Поддержка и связь',
+    family: 'Сайты семейства A Driven',
+    koOnly: 'только на корейском',
+    appStore: 'App Store',
+    googlePlay: 'Google Play',
+    getIos: 'Загрузить в App Store',
+    getAndroid: 'Загрузить в Google Play',
+    conceptList: 'Список тем',
+    pager: 'Предыдущая и следующая тема',
+    prev: 'Назад',
+    next: 'Далее',
+  },
 };
 
 /**
@@ -451,31 +536,31 @@ export const UI = {
  * 게임 챕터 이름은 각 페이지의 부제로 내린다. `learn/<slug>.mjs`가 있는 것만 링크가 된다.
  */
 export const CONCEPTS = [
-  { slug: 'reflection', ko: '빛의 반사', en: 'Reflection of light', ja: '光の反射', 'zh-Hans': '光的反射', es: 'Reflexión de la luz', fr: 'Réflexion de la lumière', id: 'Pemantulan cahaya', de: 'Reflexion des Lichts', 'pt-BR': 'Reflexão da luz', vi: 'Phản xạ ánh sáng', it: 'Riflessione della luce', tr: 'Işığın yansıması' },
-  { slug: 'beam-splitter', ko: '반투명 거울', en: 'Beam splitters', ja: 'ハーフミラー', 'zh-Hans': '半透镜', es: 'Espejos semitransparentes', fr: 'Miroirs semi-réfléchissants', id: 'Cermin setengah tembus', de: 'Halbdurchlässige Spiegel', 'pt-BR': 'Espelhos semitransparentes', vi: 'Gương bán mờ (bộ tách tia)', it: 'Specchi semiriflettenti (divisori di fascio)', tr: 'Yarı geçirgen aynalar (ışın bölücüler)' },
-  { slug: 'dispersion', ko: '빛의 분산', en: 'Dispersion of light', ja: '光の分散', 'zh-Hans': '光的色散', es: 'Dispersión de la luz', fr: 'Dispersion de la lumière', id: 'Dispersi cahaya', de: 'Dispersion des Lichts', 'pt-BR': 'Dispersão da luz', vi: 'Tán sắc ánh sáng', it: 'Dispersione della luce', tr: 'Işığın dispersiyonu' },
-  { slug: 'light-mixing', ko: '빛의 합성', en: 'Mixing colored light', ja: '光の混色', 'zh-Hans': '色光的混合', es: 'Mezcla de luces de colores', fr: 'Synthèse additive des couleurs', id: 'Pencampuran cahaya berwarna', de: 'Farbiges Licht mischen', 'pt-BR': 'Mistura de luzes coloridas', vi: 'Trộn ánh sáng màu', it: 'Mescolare luci colorate', tr: 'Renkli ışıkları karıştırma' },
-  { slug: 'color-filters', ko: '색 필터', en: 'Color filters', ja: '色フィルター', 'zh-Hans': '滤色片', es: 'Filtros de color', fr: 'Filtres colorés', id: 'Filter warna', de: 'Farbfilter', 'pt-BR': 'Filtros de cor', vi: 'Kính lọc màu', it: 'Filtri colorati', tr: 'Renk filtreleri' },
-  { slug: 'spectroscopy', ko: '분광', en: 'Spectroscopy', ja: '分光', 'zh-Hans': '分光', es: 'Espectroscopia', fr: 'Spectroscopie', id: 'Spektroskopi', de: 'Spektroskopie', 'pt-BR': 'Espectroscopia', vi: 'Quang phổ học', it: 'Spettroscopia', tr: 'Spektroskopi' },
-  { slug: 'polarization', ko: '편광', en: 'Polarization', ja: '偏光', 'zh-Hans': '偏振', es: 'Polarización', fr: 'Polarisation', id: 'Polarisasi', de: 'Polarisation', 'pt-BR': 'Polarização', vi: 'Phân cực ánh sáng', it: 'Polarizzazione', tr: 'Polarizasyon' },
-  { slug: 'straight-light', ko: '빛의 직진과 그림자', en: 'Straight-line light and shadows', ja: '光の直進と影', 'zh-Hans': '光的直线传播与影子', es: 'Propagación rectilínea de la luz y sombras', fr: 'Propagation rectiligne de la lumière et ombres', id: 'Perambatan lurus cahaya dan bayangan', de: 'Geradlinige Ausbreitung des Lichts und Schatten', 'pt-BR': 'Propagação retilínea da luz e sombras', vi: 'Ánh sáng truyền thẳng và bóng', it: 'Propagazione rettilinea della luce e ombre', tr: 'Işığın doğrusal yayılması ve gölgeler' },
-  { slug: 'refraction', ko: '빛의 굴절', en: 'Refraction of light', ja: '光の屈折', 'zh-Hans': '光的折射', es: 'Refracción de la luz', fr: 'Réfraction de la lumière', id: 'Pembiasan cahaya', de: 'Brechung des Lichts', 'pt-BR': 'Refração da luz', vi: 'Khúc xạ ánh sáng', it: 'Rifrazione della luce', tr: 'Işığın kırılması' },
-  { slug: 'lenses', ko: '볼록·오목 렌즈', en: 'Convex and concave lenses', ja: '凸レンズと凹レンズ', 'zh-Hans': '凸透镜与凹透镜', es: 'Lentes convexas y cóncavas', fr: 'Lentilles convexes et concaves', id: 'Lensa cembung dan cekung', de: 'Sammel- und Zerstreuungslinsen', 'pt-BR': 'Lentes convergentes e divergentes', vi: 'Thấu kính hội tụ và phân kì', it: 'Lenti convergenti e divergenti', tr: 'Yakınsak ve ıraksak mercekler' },
-  { slug: 'plane-mirror', ko: '평면거울의 상', en: 'Images in a plane mirror', ja: '平面鏡の像', 'zh-Hans': '平面镜成像', es: 'Imágenes en un espejo plano', fr: 'Image dans un miroir plan', id: 'Bayangan pada cermin datar', de: 'Bilder im ebenen Spiegel', 'pt-BR': 'Imagens no espelho plano', vi: 'Ảnh tạo bởi gương phẳng', it: 'Immagini in uno specchio piano', tr: 'Düz aynada görüntü' },
+  { slug: 'reflection', ko: '빛의 반사', en: 'Reflection of light', ja: '光の反射', 'zh-Hans': '光的反射', es: 'Reflexión de la luz', fr: 'Réflexion de la lumière', id: 'Pemantulan cahaya', de: 'Reflexion des Lichts', 'pt-BR': 'Reflexão da luz', vi: 'Phản xạ ánh sáng', it: 'Riflessione della luce', tr: 'Işığın yansıması', 'zh-Hant': '光的反射', th: 'การสะท้อนของแสง', ru: 'Отражение света' },
+  { slug: 'beam-splitter', ko: '반투명 거울', en: 'Beam splitters', ja: 'ハーフミラー', 'zh-Hans': '半透镜', es: 'Espejos semitransparentes', fr: 'Miroirs semi-réfléchissants', id: 'Cermin setengah tembus', de: 'Halbdurchlässige Spiegel', 'pt-BR': 'Espelhos semitransparentes', vi: 'Gương bán mờ (bộ tách tia)', it: 'Specchi semiriflettenti (divisori di fascio)', tr: 'Yarı geçirgen aynalar (ışın bölücüler)', 'zh-Hant': '半透鏡(分光鏡)', th: 'กระจกกึ่งสะท้อน (ตัวแยกลำแสง)', ru: 'Полупрозрачные зеркала (светоделители)' },
+  { slug: 'dispersion', ko: '빛의 분산', en: 'Dispersion of light', ja: '光の分散', 'zh-Hans': '光的色散', es: 'Dispersión de la luz', fr: 'Dispersion de la lumière', id: 'Dispersi cahaya', de: 'Dispersion des Lichts', 'pt-BR': 'Dispersão da luz', vi: 'Tán sắc ánh sáng', it: 'Dispersione della luce', tr: 'Işığın dispersiyonu', 'zh-Hant': '光的色散', th: 'การกระจายแสง', ru: 'Дисперсия света' },
+  { slug: 'light-mixing', ko: '빛의 합성', en: 'Mixing colored light', ja: '光の混色', 'zh-Hans': '色光的混合', es: 'Mezcla de luces de colores', fr: 'Synthèse additive des couleurs', id: 'Pencampuran cahaya berwarna', de: 'Farbiges Licht mischen', 'pt-BR': 'Mistura de luzes coloridas', vi: 'Trộn ánh sáng màu', it: 'Mescolare luci colorate', tr: 'Renkli ışıkları karıştırma', 'zh-Hant': '色光的混合', th: 'การผสมแสงสี', ru: 'Смешение цветного света' },
+  { slug: 'color-filters', ko: '색 필터', en: 'Color filters', ja: '色フィルター', 'zh-Hans': '滤色片', es: 'Filtros de color', fr: 'Filtres colorés', id: 'Filter warna', de: 'Farbfilter', 'pt-BR': 'Filtros de cor', vi: 'Kính lọc màu', it: 'Filtri colorati', tr: 'Renk filtreleri', 'zh-Hant': '濾色鏡', th: 'ฟิลเตอร์สี', ru: 'Цветные светофильтры' },
+  { slug: 'spectroscopy', ko: '분광', en: 'Spectroscopy', ja: '分光', 'zh-Hans': '分光', es: 'Espectroscopia', fr: 'Spectroscopie', id: 'Spektroskopi', de: 'Spektroskopie', 'pt-BR': 'Espectroscopia', vi: 'Quang phổ học', it: 'Spettroscopia', tr: 'Spektroskopi', 'zh-Hant': '分光', th: 'สเปกโทรสโกปี', ru: 'Спектроскопия' },
+  { slug: 'polarization', ko: '편광', en: 'Polarization', ja: '偏光', 'zh-Hans': '偏振', es: 'Polarización', fr: 'Polarisation', id: 'Polarisasi', de: 'Polarisation', 'pt-BR': 'Polarização', vi: 'Phân cực ánh sáng', it: 'Polarizzazione', tr: 'Polarizasyon', 'zh-Hant': '偏振', th: 'โพลาไรเซชันของแสง', ru: 'Поляризация света' },
+  { slug: 'straight-light', ko: '빛의 직진과 그림자', en: 'Straight-line light and shadows', ja: '光の直進と影', 'zh-Hans': '光的直线传播与影子', es: 'Propagación rectilínea de la luz y sombras', fr: 'Propagation rectiligne de la lumière et ombres', id: 'Perambatan lurus cahaya dan bayangan', de: 'Geradlinige Ausbreitung des Lichts und Schatten', 'pt-BR': 'Propagação retilínea da luz e sombras', vi: 'Ánh sáng truyền thẳng và bóng', it: 'Propagazione rettilinea della luce e ombre', tr: 'Işığın doğrusal yayılması ve gölgeler', 'zh-Hant': '光的直線前進與影子', th: 'แสงเคลื่อนที่เป็นเส้นตรงและเงา', ru: 'Прямолинейное распространение света и тени' },
+  { slug: 'refraction', ko: '빛의 굴절', en: 'Refraction of light', ja: '光の屈折', 'zh-Hans': '光的折射', es: 'Refracción de la luz', fr: 'Réfraction de la lumière', id: 'Pembiasan cahaya', de: 'Brechung des Lichts', 'pt-BR': 'Refração da luz', vi: 'Khúc xạ ánh sáng', it: 'Rifrazione della luce', tr: 'Işığın kırılması', 'zh-Hant': '光的折射', th: 'การหักเหของแสง', ru: 'Преломление света' },
+  { slug: 'lenses', ko: '볼록·오목 렌즈', en: 'Convex and concave lenses', ja: '凸レンズと凹レンズ', 'zh-Hans': '凸透镜与凹透镜', es: 'Lentes convexas y cóncavas', fr: 'Lentilles convexes et concaves', id: 'Lensa cembung dan cekung', de: 'Sammel- und Zerstreuungslinsen', 'pt-BR': 'Lentes convergentes e divergentes', vi: 'Thấu kính hội tụ và phân kì', it: 'Lenti convergenti e divergenti', tr: 'Yakınsak ve ıraksak mercekler', 'zh-Hant': '凸透鏡與凹透鏡', th: 'เลนส์นูนและเลนส์เว้า', ru: 'Собирающие и рассеивающие линзы' },
+  { slug: 'plane-mirror', ko: '평면거울의 상', en: 'Images in a plane mirror', ja: '平面鏡の像', 'zh-Hans': '平面镜成像', es: 'Imágenes en un espejo plano', fr: 'Image dans un miroir plan', id: 'Bayangan pada cermin datar', de: 'Bilder im ebenen Spiegel', 'pt-BR': 'Imagens no espelho plano', vi: 'Ảnh tạo bởi gương phẳng', it: 'Immagini in uno specchio piano', tr: 'Düz aynada görüntü', 'zh-Hant': '平面鏡成像', th: 'ภาพในกระจกเงาราบ', ru: 'Изображение в плоском зеркале' },
 ];
 
 /**
  * 학습지·오늘의 퍼즐 섹션이 있는 언어. 2026-12-03 사용자 요청(「일본어 중국어는 없는 것들도 있네. 채워」)으로
  * 일본어·중국어를, 같은 날 「스페인어, 프랑스어」 요청으로 es·fr을 더했다. 학습지는 `text`에 그 언어가 있는 것만 만든다(worksheet-page.mjs `wsLangsOf`).
  */
-export const LEARN_LANGS = ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'];
+export const LEARN_LANGS = ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr', 'zh-Hant', 'th', 'ru'];
 
 /**
  * 개념 페이지(`/learn/`)가 있는 언어.
  * 일본어·중국어는 2026-11-24 AI 답변 기록에서 「光の反射 わかりやすく」「光的反射 简单解释」에 우리 페이지가
  * 없어서 개념 페이지부터 연다. 개념마다 `learn/<slug>.mjs`의 `langs`에 있는 언어만 만든다.
  */
-export const CONCEPT_LANGS = ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr'];
+export const CONCEPT_LANGS = ['ko', 'en', 'ja', 'zh-Hans', 'es', 'fr', 'id', 'de', 'pt-BR', 'vi', 'it', 'tr', 'zh-Hant', 'th', 'ru'];
 
 export const learnPath = (l, slug) => `${prefix(l)}/learn/${slug ? `${slug}/` : ''}`;
 export const worksheetsPath = (l, slug) => `${prefix(l)}/worksheets/${slug ? `${slug}/` : ''}`;
@@ -536,6 +621,9 @@ export const FAMILY = [
       vi: 'Phiếu bài tập tính toán miễn phí, mỗi lần một bộ mới và vừa sức từng em, lớp 1 đến lớp 6',
       it: 'Schede di calcolo gratuite, nuove ogni volta e su misura per ogni bambino, dalla prima alla quinta primaria e alla prima media',
       tr: 'Her seferinde yeniden hazırlanan, her çocuğa göre ayarlanmış ücretsiz hesaplama çalışma kâğıtları (1. sınıftan 6. sınıfa)',
+      'zh-Hant': '每次為孩子重新出題、依程度調整的免費計算練習單（國小 1 至 6 年級）',
+      th: 'ใบงานฝึกคิดเลขฟรี ที่สร้างใหม่ทุกครั้งให้เหมาะกับเด็กแต่ละคน (ป.1–ป.6)',
+      ru: 'Бесплатные листы с примерами на счёт, которые каждый раз создаются заново под ребёнка (1–6 классы)',
     },
   },
   {
@@ -557,13 +645,16 @@ export const FAMILY = [
       vi: 'Ứng dụng đóng dấu thói quen đơn giản, dùng ngay mà không cần đăng ký',
       it: 'Una semplice app di timbri per le abitudini, da usare senza registrarsi',
       tr: 'Kayıt olmadan hemen kullanabileceğin basit bir alışkanlık damgası uygulaması',
+      'zh-Hant': '不用註冊就能馬上使用的簡單習慣蓋章應用程式',
+      th: 'แอปสะสมแสตมป์นิสัยแบบเรียบง่าย ใช้ได้ทันทีโดยไม่ต้องสมัครสมาชิก',
+      ru: 'Простое приложение со штампами для привычек: можно пользоваться сразу, без регистрации',
     },
   },
   {
     key: 'templo',
-    name: { ko: '템플로', en: 'Templo', ja: 'Templo', 'zh-Hans': 'Templo', es: 'Templo', fr: 'Templo', id: 'Templo', de: 'Templo', 'pt-BR': 'Templo', vi: 'Templo', it: 'Templo', tr: 'Templo' },
+    name: { ko: '템플로', en: 'Templo', ja: 'Templo', 'zh-Hans': 'Templo', es: 'Templo', fr: 'Templo', id: 'Templo', de: 'Templo', 'pt-BR': 'Templo', vi: 'Templo', it: 'Templo', tr: 'Templo', 'zh-Hant': 'Templo', th: 'Templo', ru: 'Templo' },
     host: 'templo.kr',
-    url: (l) => `https://templo.kr/${{ ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-CN', es: 'en', fr: 'en', id: 'en', de: 'en', 'pt-BR': 'en', vi: 'en', it: 'en', tr: 'en' }[l]}`,
+    url: (l) => `https://templo.kr/${{ ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-CN', es: 'en', fr: 'en', id: 'en', de: 'en', 'pt-BR': 'en', vi: 'en', it: 'en', tr: 'en', 'zh-Hant': 'en', th: 'en', ru: 'en' }[l]}`,
     koOnly: false,
     desc: {
       ko: '한국 사찰 지도 · 체크인 · 순례',
@@ -578,6 +669,9 @@ export const FAMILY = [
       vi: 'Bản đồ chùa chiền Hàn Quốc, check-in và hành hương (bằng tiếng Anh)',
       it: 'Mappa dei templi della Corea, check-in e pellegrinaggi (in inglese)',
       tr: 'Kore tapınakları haritası, check-in’ler ve hac yolculukları (İngilizce)',
+      'zh-Hant': '韓國寺院地圖、打卡與巡禮(英文)',
+      th: 'แผนที่วัดในเกาหลี การเช็กอิน และการจาริกแสวงบุญ (ภาษาอังกฤษ)',
+      ru: 'Карта храмов Кореи, отметки посещений и паломничества (на английском)',
     },
   },
   {
@@ -599,11 +693,14 @@ export const FAMILY = [
       vi: 'Đo và chẩn đoán cách thương hiệu xuất hiện trong câu trả lời của AI, từ ChatGPT, Gemini đến Naver AI Briefing',
       it: 'Misura come compaiono i marchi nelle risposte delle IA, da ChatGPT e Gemini a Naver AI Briefing',
       tr: 'Markaların ChatGPT ve Gemini’den Naver AI Briefing’e kadar yapay zekâ yanıtlarında nasıl yer aldığını ölçer',
+      'zh-Hant': '衡量品牌在 ChatGPT、Gemini、Naver AI 簡報等 AI 回答中如何被提及，並提供診斷的平台',
+      th: 'วัดและวิเคราะห์ว่าแบรนด์ถูกกล่าวถึงอย่างไรในคำตอบของ AI ตั้งแต่ ChatGPT และ Gemini ไปจนถึง Naver AI Briefing',
+      ru: 'Платформа, которая измеряет и оценивает, как бренды упоминаются в ответах ИИ: от ChatGPT и Gemini до Naver AI Briefing',
     },
   },
   {
     key: 'valence',
-    name: { ko: 'Valence', en: 'Valence', ja: 'Valence', 'zh-Hans': 'Valence', es: 'Valence', fr: 'Valence', id: 'Valence', de: 'Valence', 'pt-BR': 'Valence', vi: 'Valence', it: 'Valence', tr: 'Valence' },
+    name: { ko: 'Valence', en: 'Valence', ja: 'Valence', 'zh-Hans': 'Valence', es: 'Valence', fr: 'Valence', id: 'Valence', de: 'Valence', 'pt-BR': 'Valence', vi: 'Valence', it: 'Valence', tr: 'Valence', 'zh-Hant': 'Valence', th: 'Valence', ru: 'Valence' },
     host: 'valence-2b95b.web.app',
     url: () => 'https://valence-2b95b.web.app/',
     koOnly: false,
@@ -620,6 +717,9 @@ export const FAMILY = [
       vi: 'Trò chơi thẻ bài hóa học mà mỗi lá bài là một nguyên tố, kèm câu hỏi hằng ngày và phiếu bài tập (bằng tiếng Anh)',
       it: 'Gioco di carte di chimica in cui ogni carta è un elemento, con domande quotidiane e schede (in inglese)',
       tr: 'Her kartın bir element olduğu kimya kart oyunu; günlük sorular ve çalışma kâğıtları da var (İngilizce)',
+      'zh-Hant': '每張卡都是一種元素的化學卡牌遊戲，另有每日化學題與學習單(英文)',
+      th: 'เกมการ์ดเคมีที่การ์ดแต่ละใบคือธาตุหนึ่งชนิด พร้อมโจทย์เคมีรายวันและใบงาน (ภาษาอังกฤษ)',
+      ru: 'Карточная игра по химии, где каждая карта – химический элемент, а также ежедневные вопросы и рабочие листы (на английском)',
     },
   },
   {
@@ -641,11 +741,14 @@ export const FAMILY = [
       vi: 'Bản đồ lịch sử miễn phí: xem biên giới các nước thay đổi từ năm 5000 TCN đến nay bằng thanh trượt năm và quả địa cầu',
       it: 'Mappa storica gratuita: i cambiamenti dei confini dal 5000 a.C. a oggi, con cursore degli anni e globo',
       tr: 'Ücretsiz tarih haritası: M.Ö. 5000’den bugüne sınırların değişimini yıl çubuğu ve küreyle izle',
+      'zh-Hant': '免費歷史地圖：用年份滑桿和地球儀查看西元前 5000 年至今各國疆域的變遷',
+      th: 'แผนที่ประวัติศาสตร์ฟรี ดูการเปลี่ยนแปลงอาณาเขตของประเทศต่าง ๆ ตั้งแต่ 5000 ปีก่อน ค.ศ. จนถึงปัจจุบัน ด้วยแถบเลื่อนปีและลูกโลก',
+      ru: 'Бесплатная историческая карта: изменения границ государств с 5000 года до н. э. до наших дней с ползунком года и глобусом',
     },
   },
   {
     key: 'adriven',
-    name: { ko: '에이드리븐', en: 'A Driven', ja: 'A Driven', 'zh-Hans': 'A Driven', es: 'A Driven', fr: 'A Driven', id: 'A Driven', de: 'A Driven', 'pt-BR': 'A Driven', vi: 'A Driven', it: 'A Driven', tr: 'A Driven' },
+    name: { ko: '에이드리븐', en: 'A Driven', ja: 'A Driven', 'zh-Hans': 'A Driven', es: 'A Driven', fr: 'A Driven', id: 'A Driven', de: 'A Driven', 'pt-BR': 'A Driven', vi: 'A Driven', it: 'A Driven', tr: 'A Driven', 'zh-Hant': 'A Driven', th: 'A Driven', ru: 'A Driven' },
     host: 'adriven.co',
     url: () => 'https://adriven.co/',
     koOnly: false,
@@ -662,6 +765,9 @@ export const FAMILY = [
       vi: 'Trang web công ty: tiếp thị dựa trên dữ liệu do chính người dùng chọn chia sẻ',
       it: 'Sito dell’azienda: marketing basato sui dati che le persone scelgono di condividere',
       tr: 'Şirket sitesi: insanların kendi isteğiyle paylaştığı verilerle pazarlama',
+      'zh-Hant': '公司網站：運用使用者主動提供的資料進行行銷',
+      th: 'เว็บไซต์ของบริษัท: การตลาดจากข้อมูลที่ผู้ใช้เลือกแบ่งปันเอง',
+      ru: 'Сайт компании: маркетинг на данных, которыми люди делятся по собственному желанию',
     },
   },
 ];
@@ -685,7 +791,7 @@ export const familyHref = (f, l, content) =>
   항목 이름만 그 언어로 쓰고, 값에는 lang="ko"를 단다.
 */
 export const COMPANY = {
-  name: { ko: '에이드리븐 주식회사', en: 'A Driven Inc.', ja: 'A Driven Inc.', 'zh-Hans': 'A Driven Inc.', es: 'A Driven Inc.', fr: 'A Driven Inc.', id: 'A Driven Inc.', de: 'A Driven Inc.', 'pt-BR': 'A Driven Inc.', vi: 'A Driven Inc.', it: 'A Driven Inc.', tr: 'A Driven Inc.' },
+  name: { ko: '에이드리븐 주식회사', en: 'A Driven Inc.', ja: 'A Driven Inc.', 'zh-Hans': 'A Driven Inc.', es: 'A Driven Inc.', fr: 'A Driven Inc.', id: 'A Driven Inc.', de: 'A Driven Inc.', 'pt-BR': 'A Driven Inc.', vi: 'A Driven Inc.', it: 'A Driven Inc.', tr: 'A Driven Inc.', 'zh-Hant': 'A Driven Inc.', th: 'A Driven Inc.', ru: 'A Driven Inc.' },
   ceo: '김완림',
   bizNo: '150-87-01606',
   mailOrderNo: '제2022-서울강남-06176호',
@@ -712,6 +818,9 @@ export const COMPANY = {
       vi: 'Chứng nhận Main-Biz (doanh nghiệp vừa và nhỏ đổi mới quản trị, Hàn Quốc)',
       it: 'Certificazione Main-Biz (PMI innovativa nella gestione, Corea)',
       tr: 'Main-Biz sertifikalı (yönetim yeniliği odaklı KOBİ, Kore)',
+      'zh-Hant': 'Main-Biz 認證（韓國經營創新型中小企業）',
+      th: 'ได้รับการรับรอง Main-Biz (SME ด้านนวัตกรรมการบริหาร เกาหลี)',
+      ru: 'Сертификат Main-Biz (малое и среднее предприятие с инновациями в управлении, Корея)',
     },
     {
       key: 'innobiz',
@@ -727,6 +836,9 @@ export const COMPANY = {
       vi: 'Chứng nhận Inno-Biz (doanh nghiệp vừa và nhỏ đổi mới công nghệ, Hàn Quốc)',
       it: 'Certificazione Inno-Biz (PMI innovativa nella tecnologia, Corea)',
       tr: 'Inno-Biz sertifikalı (teknoloji yeniliği odaklı KOBİ, Kore)',
+      'zh-Hant': 'Inno-Biz 認證（韓國技術創新型中小企業）',
+      th: 'ได้รับการรับรอง Inno-Biz (SME ด้านนวัตกรรมเทคโนโลยี เกาหลี)',
+      ru: 'Сертификат Inno-Biz (малое и среднее предприятие с технологическими инновациями, Корея)',
     },
     {
       key: 'iso9001',
@@ -742,6 +854,9 @@ export const COMPANY = {
       vi: 'Chứng nhận ISO 9001:2015 (hệ thống quản lý chất lượng)',
       it: 'Certificazione ISO 9001:2015 (sistema di gestione per la qualità)',
       tr: 'ISO 9001:2015 sertifikalı (kalite yönetim sistemi)',
+      'zh-Hant': 'ISO 9001:2015 認證（品質管理系統）',
+      th: 'ได้รับการรับรอง ISO 9001:2015 (ระบบการจัดการคุณภาพ)',
+      ru: 'Сертификат ISO 9001:2015 (система менеджмента качества)',
       /** 인증 세부. 바닥글에 작은 글씨로, JSON-LD Certification에 그대로. 인증번호 칸은 `certNo`다(`id`는 인도네시아어 이름 칸과 겹친다, 2026-12-08). */
       certNo: 'QSC6320',
       issuer: { ko: '한국국제규격인증원(KIC)', en: 'Korea International Standards Certification (KIC)' },
@@ -764,6 +879,9 @@ export const COMPANY = {
         vi: 'ISO 9001:2015, chứng chỉ số QSC6320 · Korea International Standards Certification (KIC) · có hiệu lực từ ngày 2 tháng 11 năm 2026 đến ngày 1 tháng 11 năm 2029 · phạm vi: phát triển và cung cấp dịch vụ giải pháp AI và ứng dụng tiếp thị',
         it: 'ISO 9001:2015, certificato n. QSC6320 · Korea International Standards Certification (KIC) · valido dal 2 novembre 2026 al 1º novembre 2029 · ambito: sviluppo ed erogazione di soluzioni di IA e applicazioni di marketing',
         tr: 'ISO 9001:2015, sertifika no. QSC6320 · Korea International Standards Certification (KIC) · geçerlilik: 2 Kasım 2026 – 1 Kasım 2029 · kapsam: yapay zekâ çözümlerinin ve pazarlama uygulamalarının geliştirilmesi ve hizmete sunulması',
+        'zh-Hant': 'ISO 9001:2015 證書編號 QSC6320 · 韓國國際規格認證院（KIC） · 有效期 2026年11月2日至2029年11月1日 · 範圍：AI 解決方案及行銷應用程式的開發與服務',
+        th: 'ISO 9001:2015 เลขที่ใบรับรอง QSC6320 · Korea International Standards Certification (KIC) · มีผลตั้งแต่ 2 พฤศจิกายน 2026 ถึง 1 พฤศจิกายน 2029 · ขอบเขต: การพัฒนาและให้บริการโซลูชัน AI และแอปพลิเคชันการตลาด',
+        ru: 'ISO 9001:2015, сертификат № QSC6320 · Korea International Standards Certification (KIC) · действует с 2 ноября 2026 года по 1 ноября 2029 года · область сертификации: разработка и обслуживание ИИ-решений и маркетинговых приложений',
       },
     },
   ],
@@ -783,4 +901,7 @@ export const COMPANY_UI = {
   vi: { info: 'Thông tin công ty', ceo: 'Người đại diện', bizNo: 'Số đăng ký kinh doanh (Hàn Quốc)', mailOrderNo: 'Số đăng ký bán hàng từ xa (Hàn Quốc)', address: 'Địa chỉ', phone: 'Điện thoại', email: 'Liên hệ', ftc: '', certs: 'Chứng nhận' },
   it: { info: 'Informazioni sull’azienda', ceo: 'Amministratore delegato', bizNo: 'N. di registrazione dell’impresa (Corea)', mailOrderNo: 'N. di registrazione per la vendita a distanza (Corea)', address: 'Indirizzo', phone: 'Telefono', email: 'Contatti', ftc: '', certs: 'Certificazioni' },
   tr: { info: 'Şirket bilgileri', ceo: 'Genel müdür', bizNo: 'İşletme kayıt no. (Kore)', mailOrderNo: 'Uzaktan satış kayıt no. (Kore)', address: 'Adres', phone: 'Telefon', email: 'İletişim', ftc: '', certs: 'Sertifikalar' },
+  'zh-Hant': { info: '公司資訊', ceo: '代表人', bizNo: '企業登記號碼（韓國）', mailOrderNo: '通信販賣業申報號碼（韓國）', address: '地址', phone: '電話', email: '洽詢', ftc: '', certs: '認證' },
+  th: { info: 'ข้อมูลบริษัท', ceo: 'ผู้แทนบริษัท', bizNo: 'เลขทะเบียนธุรกิจ (เกาหลี)', mailOrderNo: 'เลขที่จดแจ้งธุรกิจขายทางไกล (เกาหลี)', address: 'ที่อยู่', phone: 'โทรศัพท์', email: 'ติดต่อ', ftc: '', certs: 'การรับรอง' },
+  ru: { info: 'Сведения о компании', ceo: 'Руководитель', bizNo: 'Регистрационный номер предприятия (Корея)', mailOrderNo: 'Номер уведомления о дистанционной торговле (Корея)', address: 'Адрес', phone: 'Телефон', email: 'Связь', ftc: '', certs: 'Сертификаты' },
 };

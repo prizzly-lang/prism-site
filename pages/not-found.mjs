@@ -4,6 +4,7 @@
  * 2026-12-03: 스페인어·프랑스어 줄을 더했다.
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다.
  * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다.
+ * 2026-12-09: 사용자 요청(「3차 언어」)으로 zh-Hant·th·ru를 더했다.
  * 색인하지 않는다.
  */
 
@@ -23,6 +24,9 @@ const LINE = {
   vi: ['Không tìm thấy trang', 'Địa chỉ đã thay đổi hoặc trang này không tồn tại.', 'Về trang chủ PRISM'],
   it: ['Pagina non trovata', 'L’indirizzo è cambiato o la pagina non esiste.', 'Vai alla home page di PRISM'],
   tr: ['Sayfa bulunamadı', 'Adres değişmiş ya da bu sayfa yok.', 'PRISM ana sayfasına git'],
+  'zh-Hant': ['找不到頁面', '網址已變更，或這個頁面不存在。', '前往 PRISM 首頁'],
+  th: ['ไม่พบหน้านี้', 'ที่อยู่เว็บเปลี่ยนไปหรือไม่มีหน้านี้อยู่', 'ไปที่หน้าแรกของ PRISM'],
+  ru: ['Страница не найдена', 'Адрес изменился, или такой страницы нет.', 'Перейти на главную страницу PRISM'],
 };
 
 export function notFoundPage() {

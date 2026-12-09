@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PRISM: Light Puzzle · เบนแสง จุดคริสตัลให้สว่าง</title>
+    <meta name="description" content="PRISM เกมปริศนาแสง: หมุนกระจกและปริซึมเพื่อเบนแสงไปยังคริสตัล 300 ด่าน แต่ละด่านมีคำตอบเดียว ไม่มีโฆษณา จ่ายครั้งเดียว" />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/th/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/" />
+    <meta property="og:title" content="PRISM: Light Puzzle · เบนแสง จุดคริสตัลให้สว่าง" />
+    <meta property="og:description" content="PRISM เกมปริศนาแสง: หมุนกระจกและปริซึมเพื่อเบนแสงไปยังคริสตัล 300 ด่าน แต่ละด่านมีคำตอบเดียว ไม่มีโฆษณา จ่ายครั้งเดียว" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="th_TH" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/th/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="กระดาน PRISM ที่แสงสีขาวผ่านปริซึมแยกเป็นสีแดงและสีเขียว แล้วทำให้คริสตัลสองอันสว่างขึ้น" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://prism.adriven.co/#website",
+      "name": "PRISM",
+      "alternateName": "PRISM by A Driven",
+      "url": "https://prism.adriven.co/",
+      "inLanguage": [
+        "ko",
+        "en",
+        "ja",
+        "zh-Hans",
+        "es",
+        "fr",
+        "id",
+        "de",
+        "pt-BR",
+        "vi",
+        "it",
+        "tr",
+        "zh-Hant",
+        "th",
+        "ru"
+      ],
+      "publisher": {
+        "@id": "https://adriven.co/#org"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://prism.adriven.co/#app",
+      "name": "PRISM",
+      "sameAs": [
+        "https://apps.apple.com/app/id6803019903",
+        "https://play.google.com/store/apps/details?id=co.adriven.prism"
+      ],
+      "alternateName": [
+        "PRISM: Light Puzzle",
+        "PRISM: Light Puzzle · เบนแสง จุดคริสตัลให้สว่าง"
+      ],
+      "description": "แตะหนึ่งครั้ง แสงก็เปลี่ยนทิศ เกมปริศนาแนวมินิมอลที่มีกติกาข้อเดียว 300 ด่าน แต่ละด่านมีคำตอบเดียว ไม่มีโฆษณา ไม่มีการสมัครสมาชิก จ่ายครั้งเดียวปลดล็อกทั้งหมด",
+      "url": "https://prism.adriven.co/th/",
+      "inLanguage": "th",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "PuzzleGame",
+      "operatingSystem": "iOS 16.0 or later, Android 7.0 or later",
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6803019903",
+        "https://play.google.com/store/apps/details?id=co.adriven.prism"
+      ],
+      "installUrl": [
+        "https://apps.apple.com/app/id6803019903",
+        "https://play.google.com/store/apps/details?id=co.adriven.prism"
+      ],
+      "fileSize": "5MB",
+      "softwareVersion": "1.7",
+      "availableOnDevice": [
+        "iPhone",
+        "iPad",
+        "Android"
+      ],
+      "datePublished": "2026-08-27",
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW",
+          "availability": "https://schema.org/InStock",
+          "url": "https://apps.apple.com/app/id6803019903",
+          "description": "ดาวน์โหลดฟรีพร้อมบทที่ 1 (14 ด่าน) แล้วจ่ายครั้งเดียวในแอปเพื่อปลดล็อกครบทั้ง 300 ด่าน"
+        }
+      ],
+      "author": {
+        "@id": "https://adriven.co/#org"
+      },
+      "publisher": {
+        "@id": "https://adriven.co/#org"
+      },
+      "video": {
+        "@id": "https://prism.adriven.co/th/#video"
+      },
+      "screenshot": [
+        "https://prism.adriven.co/img/board-prism.png",
+        "https://prism.adriven.co/img/board-rule.png",
+        "https://prism.adriven.co/img/board-mixing.png"
+      ],
+      "featureList": [
+        "ปริศนา 300 ข้อ แบ่งเป็นเจ็ดบท",
+        "ปริศนาทุกข้อมีคำตอบเดียว",
+        "จำนวนการแตะขั้นต่ำที่แสดงคือค่าต่ำสุดที่แท้จริงซึ่งพิสูจน์ด้วยการค้นหาทุกความเป็นไปได้",
+        "ไม่มีโฆษณา · ไม่มีการสมัครสมาชิก · ไม่ต้องลงทะเบียน",
+        "ใช้เครือข่ายเฉพาะตอนซื้อเท่านั้น"
+      ],
+      "accessibilityFeature": [
+        "highContrastDisplay",
+        "largePrint",
+        "reducedMotion"
+      ],
+      "accessibilityHazard": [
+        "noFlashingHazard",
+        "noMotionSimulationHazard",
+        "noSoundHazard"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "th",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ไม่มีโฆษณาจริงหรือ",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "จริง ไม่มีทั้งการสมัครสมาชิก การลงทะเบียน และการเข้าสู่ระบบ บน iPhone และ iPad ดาวน์โหลดฟรีแล้วเล่นบทที่ 1 (14 ด่าน) ได้เลย จ่ายครั้งเดียวก็ปลดล็อกอีก 286 ด่านที่เหลือ บน Android จ่ายครั้งเดียวตอนดาวน์โหลด แล้ว 300 ด่านเปิดให้เล่นตั้งแต่แรก หากกำลังมองหาเกมปริศนาที่ไม่มีโฆษณา นี่คือเหตุผลที่เกมนี้ถูกสร้างขึ้น"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เล่นได้โดยไม่ต้องใช้อินเทอร์เน็ตไหม",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ได้ เกมเชื่อมต่อเครือข่ายเฉพาะตอนซื้อเท่านั้น ใช้งานได้บนเครื่องบิน บนรถไฟใต้ดิน หรือที่ใดก็ตามที่ไม่มีสัญญาณ ความคืบหน้าเก็บไว้ในอุปกรณ์เครื่องนี้เท่านั้น และไม่ถูกส่งไปที่ไหน"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ถ้าตาบอดสีจะเล่นได้ไหม",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ได้ คริสตัลทุกก้อนมีสีที่ต้องการเป็นรูปร่างด้วย (แดงเป็นสามเหลี่ยม เขียวเป็นสี่เหลี่ยมจัตุรัส น้ำเงินเป็นวงกลม) จึงแก้ได้ครบทั้ง 300 กระดานแม้มองไม่เห็นสีเลย"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "มีกี่ด่าน และยากแค่ไหน",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "เจ็ดบท 300 กระดาน กระดานทุกอันมีคำตอบเดียว จึงไม่มีอะไรที่แก้ได้ด้วยโชค และเมื่อติดอยู่ก็ต้องมีเหตุผลเสมอ จำนวนการแตะขั้นต่ำที่แสดงคือค่าต่ำสุดที่แท้จริงซึ่งพิสูจน์ด้วยการค้นหาทุกความเป็นไปได้"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "มีเวอร์ชัน Android ไหม",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "มี เป็นกระดาน 300 อันเหมือนกัน และไม่ว่าฝั่งไหนก็จ่ายครั้งเดียว: บน iOS ดาวน์โหลดฟรีแล้วปลดล็อกในแอป บน Android จ่ายตอนดาวน์โหลด"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ใช้พื้นที่เท่าไร",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่ถึง 5 MB เพราะข้างในไม่มีไฟล์รูปภาพแม้แต่ไฟล์เดียว แสงและรูปร่างบนหน้าจอทั้งหมดวาดด้วยโค้ด"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ใช้สอนในชั้นเรียนได้ไหม",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ได้ เจ็ดบทว่าด้วยการสะท้อน การแยกลำแสง การกระจายแสงในปริซึม สีหลักของแสง ฟิลเตอร์สี สเปกโทรสโกปี และโพลาไรเซชันไปตามลำดับ ต้นบททุกบทมีการ์ดอธิบายฟิสิกส์จริงและสิ่งที่เกมทำให้ง่ายขึ้น เว็บไซต์นี้มีคู่มือสำหรับครูที่สรุปหลักการของแต่ละบทและคำถามที่ถามนักเรียนได้"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เป็นเกมเดียวกับเกมปริศนาอื่นที่ชื่อ Prism ไหม",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่ใช่ ชื่ออย่างเป็นทางการของเกมนี้คือ «PRISM: Light Puzzle» สร้างโดย A Driven Inc. บริษัทจากเกาหลี App Store ID คือ 6803019903 และ Google Play ID คือ co.adriven.prism ส่วน Prism Riddle, Prism - Daily Light Puzzle, Prism Out และ Prismlight เป็นเกมปริศนาแสงอื่นของผู้พัฒนารายอื่น"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://prism.adriven.co/th/#video",
+      "name": "ดู 30 วินาทีก็รู้ว่าเป็นเกมแบบไหน",
+      "description": "ภาพการเล่น PRISM จริง 30 วินาที (ภาษาอังกฤษ): แตะกระจกและปริซึมเพื่อนำแสงไปยังคริสตัล ไม่มีเสียง",
+      "thumbnailUrl": "https://prism.adriven.co/media/preview-en.jpg",
+      "contentUrl": "https://prism.adriven.co/media/preview-en.mp4",
+      "uploadDate": "2026-12-07T12:00:00+09:00",
+      "publisher": {
+        "@id": "https://adriven.co/#org"
+      },
+      "duration": "PT26S",
+      "inLanguage": "en"
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/th/" aria-current="page">PRISM</a>
+        <nav class="site-nav" aria-label="เมนูหลัก">
+          <ul>
+          <li><a href="/th/learn/">เรียนรู้</a></li>
+          <li><a href="/th/worksheets/">ใบงาน</a></li>
+          <li><a href="/th/daily/">ปริศนาประจำวัน</a></li>
+          <li><a href="/th/play/">ลองเล่น</a></li>
+          <li><a href="/th/" aria-current="page">แอป</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="ภาษา"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="th">ไทย</span></summary><ul><li><a href="/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/th/" hreflang="th" lang="th" aria-current="true">ไทย</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <main id="main" class="page" tabindex="-1">
+      <header class="hero">
+        <img class="hero__board" src="/img/board-prism.png" alt="กระดานที่แก้เสร็จแล้ว: แสงสีขาวผ่านปริซึมแยกเป็นสีแดงกับสีเขียว แล้วทำให้คริสตัลสองก้อนสว่างขึ้น ขณะที่เพื่อนคริสตัลสามตัวด้านบนส่งเสียงเฉลิมฉลอง" width="720" height="720" fetchpriority="high" />
+        <!-- h1에 장르를 넣는다. 브랜드명 하나뿐이면 검색·답변 엔진이 무엇에 관한 페이지인지 h1에서 못 읽는다(2026-12-07 점검). -->
+        <h1>PRISM <span class="hero__genre">เกมปริศนาแสง</span></h1>
+        <p class="tagline">เบนแสง จุดคริสตัลให้สว่าง</p>
+        <p class="hero__what">เกมปริศนาแสงสำหรับ iPhone, iPad และ Android บน iPhone และ iPad ดาวน์โหลดฟรีพร้อมบทที่ 1 แล้วจ่ายครั้งเดียวเพื่อปลดล็อกส่วนที่เหลือ ส่วนบน Android ซื้อครั้งเดียวตอนดาวน์โหลด สร้างโดย A Driven Inc. ในกรุงโซล PRISM ของ A Driven มี 300 ด่านใน 7 บท</p>
+        <p class="store-links">
+          <a class="button" href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-th-home-top&mt=8">ดาวน์โหลดบน App Store</a>
+          <a class="button button--secondary" href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-th-home-top">ดาวน์โหลดบน Google Play</a>
+        </p>
+        <!--
+          체험판 링크. 설치도 결제도 없이 브라우저에서 바로 돌아간다. 스토어 버튼 아래에
+          밑줄 링크로 둔다. 살 사람의 길이 먼저 보여야 하고, 체험판은 그 길을 지나친 사람에게만 필요하다.
+        -->
+        <p class="hero__demo"><a href="/th/play/">ลองเล่น 14 ด่านก่อน (ภาษาอังกฤษ)</a></p>
+        <!-- 숫자 넷으로 제품 전체를 말한다. 답변 엔진이 인용할 때 집는 것도 이 숫자들이다. -->
+        <ul class="stats">
+          <li><b>300</b><span>ปริศนา</span></li>
+          <li><b>7</b><span>บท</span></li>
+          <li><b>1</b><span>คำตอบต่อกระดาน</span></li>
+          <li><b>0</b><span>โฆษณา · การสมัครสมาชิก · การลงทะเบียน</span></li>
+        </ul>
+      </header>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>ดู 30 วินาทีก็รู้ว่าเป็นเกมแบบไหน</h2>
+        <!--
+          영상: 소리 없이 저절로 돌지만 멈출 수 있어야 한다(WCAG 2.2.2). 「동작 줄이기」를 켠
+          방문자에게는 저절로 틀지 않는다. 스크립트가 없으면 기본 컨트롤을 그대로 보인다.
+        -->
+        <figure class="video-preview">
+          <video src="/media/preview-en.mp4" poster="/media/preview-en.jpg" width="540" height="856" muted loop playsinline preload="metadata" controls></video>
+          <button class="video-preview__toggle" type="button" hidden data-play="เล่นวิดีโอ" data-pause="หยุดวิดีโอชั่วคราว"></button>
+          <figcaption>ภาพการเล่นจริง (เกมแสดงเป็นภาษาอังกฤษ) ไม่มีเสียง</figcaption>
+        </figure>
+        <script>
+          (function () {
+            var f = document.currentScript.previousElementSibling;
+            var v = f.querySelector('video');
+            var b = f.querySelector('button');
+            var label = function () { b.textContent = v.paused ? b.dataset.play : b.dataset.pause; };
+            v.removeAttribute('controls');
+            b.hidden = false;
+            b.onclick = function () { v.paused ? v.play() : v.pause(); };
+            v.onplay = v.onpause = label;
+            label();
+            if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            // 화면에 들어올 때 튼다. 첫 화면 아래에 있어 로드 직후 영상 전체를 받을 까닭이 없다.
+            if (!('IntersectionObserver' in window)) { v.play().catch(label); return; }
+            var seen = false;
+            new IntersectionObserver(function (es) {
+              if (seen || !es[0].isIntersecting) return;
+              seen = true;
+              v.play().catch(label);
+            }, { rootMargin: '200px' }).observe(v);
+          })();
+        </script>
+      </section>
+
+      <section class="section">
+        <h2>กติกามีข้อเดียว</h2>
+        <p class="lead">แตะชิ้นส่วนหนึ่ง ชิ้นส่วนนั้นจะหมุน 90° และแสงจะหาเส้นทางใหม่ทันที เมื่อคริสตัลทุกก้อนได้รับสีที่ต้องการพอดีในเวลาเดียวกัน กระดานก็ผ่าน กติกามีเท่านี้ ไม่มีคู่มือ เพราะด่านต่างๆ จะสอนเอง</p>
+        <figure class="board-figure">
+          <img src="/img/board-rule.png" alt="ด่านแรก แตะกระจกครั้งเดียวก็ผ่าน" width="720" height="720" loading="lazy" />
+          <figcaption>ด่านแรก แตะกระจกครั้งเดียวก็ผ่าน</figcaption>
+        </figure>
+        <ul class="facts">
+          <li>ปริศนา <strong>300</strong> ข้อ แบ่งเป็นเจ็ดบท</li>
+          <li>ปริศนาทุกข้อมี<strong>คำตอบเดียว</strong></li>
+          <li>จำนวนการแตะขั้นต่ำที่แสดงคือ<strong>ค่าต่ำสุดที่แท้จริงซึ่งพิสูจน์ด้วยการค้นหาทุกความเป็นไปได้</strong></li>
+          <li>ไม่มีโฆษณา · ไม่มีการสมัครสมาชิก · ไม่ต้องลงทะเบียน</li>
+          <li>ใช้เครือข่ายเฉพาะตอนซื้อเท่านั้น</li>
+        </ul>
+      </section>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>เจ็ดบท</h2>
+        <p>ด่านต่างๆ สอนทัศนศาสตร์ไปตามลำดับ แต่ละบทเพิ่มชิ้นส่วนใหม่เพียงชิ้นเดียว ชื่อบทแสดงเป็นภาษาอังกฤษเหมือนในเกม</p>
+        <ol class="chapters">
+          <li class="chapter chapter--1"><span class="chapter__num">I</span><strong class="chapter__name">Reflect</strong><span class="chapter__desc">การสะท้อน: กระจกเบนแสงไป 90 องศา</span></li>
+          <li class="chapter chapter--2"><span class="chapter__num">II</span><strong class="chapter__name">Split</strong><span class="chapter__desc">การแยกแสง: กระจกกึ่งสะท้อนปล่อยให้แสงผ่านและสะท้อนแสงไปพร้อมกัน</span></li>
+          <li class="chapter chapter--3"><span class="chapter__num">III</span><strong class="chapter__name">Disperse</strong><span class="chapter__desc">การกระจายแสง: ปริซึมแยกแสงสีขาวเป็นสีแดง สีเขียว และสีน้ำเงิน</span></li>
+          <li class="chapter chapter--4"><span class="chapter__num">IV</span><strong class="chapter__name">Mix</strong><span class="chapter__desc">การผสม: แสงสองลำที่มาพบกันที่คริสตัลจะกลายเป็นสีใหม่</span></li>
+          <li class="chapter chapter--5"><span class="chapter__num">V</span><strong class="chapter__name">Refine</strong><span class="chapter__desc">การกรอง: ฟิลเตอร์สีเหลือไว้เฉพาะองค์ประกอบที่ต้องการ</span></li>
+          <li class="chapter chapter--6"><span class="chapter__num">VI</span><strong class="chapter__name">Converge</strong><span class="chapter__desc">การรวมกัน: ทุกอย่างที่เรียนมาพบกันบนกระดานเดียว เหมือนชิ้นส่วนของเครื่องสเปกโทรสโคปจริง</span></li>
+          <li class="chapter chapter--7"><span class="chapter__num">VII</span><strong class="chapter__name">Polarize</strong><span class="chapter__desc">การโพลาไรซ์: แผ่นโพลาไรซ์สองแผ่นที่ลายตัดกันทำให้แสงหายไป</span></li>
+        </ol>
+      </section>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>ทัศนศาสตร์ของจริง</h2>
+        <p>มุมสะท้อนของกระจก การกระจายแสงในปริซึม การผสมแสงสีแบบบวก และแสงที่หายไประหว่างแผ่นโพลาไรซ์สองแผ่นที่ไขว้กัน ล้วนเป็นฟิสิกส์จริง แต่ละบทจะเปิดการ์ดหลักการที่แสดงกระดานก่อนและหลังการแตะหนึ่งครั้งเป็นภาพคู่กัน (การ์ดในเกมเป็นภาษาอังกฤษ) เขียนให้เด็กประถมอ่านเข้าใจได้ และเรายังบอกด้วยว่าเกมทำให้ฟิสิกส์จริงง่ายขึ้นตรงไหนบ้าง</p>
+        <p><a href="/th/learn/">ดูหลักการของแสงแต่ละข้อที่อธิบายด้วยภาพประกอบ</a></p>
+      </section>
+
+      <section class="section">
+        <h2>เล่นจนจบได้แม้แยกสีได้ยาก</h2>
+        <p>คริสตัลทุกก้อนมีสีที่ต้องการสลักเป็นรูปร่างด้วย สีผสมจะแสดงรูปร่างขององค์ประกอบเรียงข้างกัน เช่น คริสตัลสีเหลืองมีทั้งสามเหลี่ยมและสี่เหลี่ยมจัตุรัส แม้มองไม่เห็นสีเลย ก็แก้ปริศนาได้ครบทั้ง 300 ข้อ</p>
+        <ul class="shape-legend">
+          <li><svg class="glyph glyph--r" viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,3 18,17 2,17" /></svg>แดง = สามเหลี่ยม</li>
+          <li><svg class="glyph glyph--g" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2" /></svg>เขียว = สี่เหลี่ยมจัตุรัส</li>
+          <li><svg class="glyph glyph--b" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" /></svg>น้ำเงิน = วงกลม</li>
+        </ul>
+        <figure class="board-figure">
+          <img src="/img/board-mixing.png" alt="ส่งแสงสีแดงกับสีเขียวไปพร้อมกัน จะได้สีเหลือง นี่คือเหตุผลที่คริสตัลมีทั้งสามเหลี่ยมและสี่เหลี่ยมจัตุรัส" width="720" height="720" loading="lazy" />
+          <figcaption>ส่งแสงสีแดงกับสีเขียวไปพร้อมกัน จะได้สีเหลือง นี่คือเหตุผลที่คริสตัลมีทั้งสามเหลี่ยมและสี่เหลี่ยมจัตุรัส</figcaption>
+        </figure>
+        <ul class="facts">
+          <li>เลือกขนาดตัวอักษรได้ 3 ระดับ คือปกติ ใหญ่ และใหญ่มาก</li>
+          <li>หากเปิด «ลดการเคลื่อนไหว» ในอุปกรณ์ เอฟเฟกต์บนหน้าจอจะลดลง</li>
+          <li>ถ้าแตะพลาดไปนิดหน่อย ชิ้นส่วนที่อยู่ใกล้ที่สุดก็ยังหมุน</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>เกมมีสี่ภาษา</h2>
+        <p>เกมมีสี่ภาษา คือเกาหลี อังกฤษ ญี่ปุ่น และจีนตัวย่อ ไม่มีภาษาไทย: บนอุปกรณ์ที่ตั้งเป็นภาษาไทย เกมจะแสดงเป็นภาษาอังกฤษ เลือกภาษาได้เองในการตั้งค่า</p>
+      </section>
+
+      <hr class="rule" />
+
+      <section class="section">
+        <h2>คำถามที่พบบ่อย</h2>
+        <!-- 접어 둔다. 첫 문답만 열어 무엇이 접혀 있는지 보이게 한다. 답은 DOM에 그대로 있다. -->
+        <div><details class="disclosure" open><summary>ไม่มีโฆษณาจริงหรือ</summary><div class="disclosure__body"><p>จริง ไม่มีทั้งการสมัครสมาชิก การลงทะเบียน และการเข้าสู่ระบบ บน iPhone และ iPad ดาวน์โหลดฟรีแล้วเล่นบทที่ 1 (14 ด่าน) ได้เลย จ่ายครั้งเดียวก็ปลดล็อกอีก 286 ด่านที่เหลือ บน Android จ่ายครั้งเดียวตอนดาวน์โหลด แล้ว 300 ด่านเปิดให้เล่นตั้งแต่แรก หากกำลังมองหาเกมปริศนาที่ไม่มีโฆษณา นี่คือเหตุผลที่เกมนี้ถูกสร้างขึ้น</p></div></details><details class="disclosure"><summary>เล่นได้โดยไม่ต้องใช้อินเทอร์เน็ตไหม</summary><div class="disclosure__body"><p>ได้ เกมเชื่อมต่อเครือข่ายเฉพาะตอนซื้อเท่านั้น ใช้งานได้บนเครื่องบิน บนรถไฟใต้ดิน หรือที่ใดก็ตามที่ไม่มีสัญญาณ ความคืบหน้าเก็บไว้ในอุปกรณ์เครื่องนี้เท่านั้น และไม่ถูกส่งไปที่ไหน</p></div></details><details class="disclosure"><summary>ถ้าตาบอดสีจะเล่นได้ไหม</summary><div class="disclosure__body"><p>ได้ คริสตัลทุกก้อนมีสีที่ต้องการเป็นรูปร่างด้วย (แดงเป็นสามเหลี่ยม เขียวเป็นสี่เหลี่ยมจัตุรัส น้ำเงินเป็นวงกลม) จึงแก้ได้ครบทั้ง 300 กระดานแม้มองไม่เห็นสีเลย</p></div></details><details class="disclosure"><summary>มีกี่ด่าน และยากแค่ไหน</summary><div class="disclosure__body"><p>เจ็ดบท 300 กระดาน กระดานทุกอันมีคำตอบเดียว จึงไม่มีอะไรที่แก้ได้ด้วยโชค และเมื่อติดอยู่ก็ต้องมีเหตุผลเสมอ จำนวนการแตะขั้นต่ำที่แสดงคือค่าต่ำสุดที่แท้จริงซึ่งพิสูจน์ด้วยการค้นหาทุกความเป็นไปได้</p></div></details><details class="disclosure"><summary>มีเวอร์ชัน Android ไหม</summary><div class="disclosure__body"><p>มี เป็นกระดาน 300 อันเหมือนกัน และไม่ว่าฝั่งไหนก็จ่ายครั้งเดียว: บน iOS ดาวน์โหลดฟรีแล้วปลดล็อกในแอป บน Android จ่ายตอนดาวน์โหลด</p></div></details><details class="disclosure"><summary>ใช้พื้นที่เท่าไร</summary><div class="disclosure__body"><p>ไม่ถึง 5 MB เพราะข้างในไม่มีไฟล์รูปภาพแม้แต่ไฟล์เดียว แสงและรูปร่างบนหน้าจอทั้งหมดวาดด้วยโค้ด</p></div></details><details class="disclosure"><summary>ใช้สอนในชั้นเรียนได้ไหม</summary><div class="disclosure__body"><p>ได้ เจ็ดบทว่าด้วยการสะท้อน การแยกลำแสง การกระจายแสงในปริซึม สีหลักของแสง ฟิลเตอร์สี สเปกโทรสโกปี และโพลาไรเซชันไปตามลำดับ ต้นบททุกบทมีการ์ดอธิบายฟิสิกส์จริงและสิ่งที่เกมทำให้ง่ายขึ้น เว็บไซต์นี้มี<a href="/th/optics/">คู่มือสำหรับครู</a>ที่สรุปหลักการของแต่ละบทและคำถามที่ถามนักเรียนได้</p></div></details><details class="disclosure"><summary>เป็นเกมเดียวกับเกมปริศนาอื่นที่ชื่อ Prism ไหม</summary><div class="disclosure__body"><p>ไม่ใช่ ชื่ออย่างเป็นทางการของเกมนี้คือ «PRISM: Light Puzzle» สร้างโดย A Driven Inc. บริษัทจากเกาหลี App Store ID คือ 6803019903 และ Google Play ID คือ co.adriven.prism ส่วน Prism Riddle, Prism - Daily Light Puzzle, Prism Out และ Prismlight เป็นเกมปริศนาแสงอื่นของผู้พัฒนารายอื่น</p></div></details></div>
+      </section>
+
+      <section class="closer">
+        <p class="closer__line">เบนแสง จุดคริสตัลให้สว่าง</p>
+        <p class="store-links store-links--lg">
+          <a class="button" href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-th-home-end&mt=8">ดาวน์โหลดบน App Store</a>
+          <a class="button button--secondary" href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-th-home-end">ดาวน์โหลดบน Google Play</a>
+        </p>
+        <p class="page-head__date">อัปเดตล่าสุด <time datetime="2026-12-09">9 ธันวาคม 2026</time> · A Driven Inc.</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/th/learn/">เรียนรู้</a></li><li><a href="/th/worksheets/">ใบงาน</a></li><li><a href="/th/daily/">ปริศนาประจำวัน</a></li><li><a href="/th/play/">ลองเล่น</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-th-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-th-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="บทความ">
+            <h2>บทความ</h2>
+            <ul><li><a href="/th/optics/">เรียนรู้เรื่องแสงผ่านเกมปริศนา: เจ็ดบทของ PRISM</a></li><li><a href="/th/teach-reflection/">การสะท้อนของแสง แผนการสอน 20 นาที</a></li><li><a href="/th/proven-unique/">ด่านปริศนาไม่ได้ทำด้วยมือ</a></li><li><a href="/th/light-beam-games/">เกมแสงแนว Lazors</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/th/about/">เกี่ยวกับ A Driven</a></li><li><a href="/th/support.html">ฝ่ายสนับสนุนและติดต่อ</a></li><li><a href="/th/privacy.html">นโยบายความเป็นส่วนตัว</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="เว็บไซต์ในเครือ A Driven">
+          <h2>เว็บไซต์ในเครือ A Driven</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(ภาษาเกาหลีเท่านั้น)</span><span class="family__desc">ใบงานฝึกคิดเลขฟรี ที่สร้างใหม่ทุกครั้งให้เหมาะกับเด็กแต่ละคน (ป.1–ป.6)</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(ภาษาเกาหลีเท่านั้น)</span><span class="family__desc">แอปสะสมแสตมป์นิสัยแบบเรียบง่าย ใช้ได้ทันทีโดยไม่ต้องสมัครสมาชิก</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">แผนที่วัดในเกาหลี การเช็กอิน และการจาริกแสวงบุญ (ภาษาอังกฤษ)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(ภาษาเกาหลีเท่านั้น)</span><span class="family__desc">วัดและวิเคราะห์ว่าแบรนด์ถูกกล่าวถึงอย่างไรในคำตอบของ AI ตั้งแต่ ChatGPT และ Gemini ไปจนถึง Naver AI Briefing</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">เกมการ์ดเคมีที่การ์ดแต่ละใบคือธาตุหนึ่งชนิด พร้อมโจทย์เคมีรายวันและใบงาน (ภาษาอังกฤษ)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(ภาษาเกาหลีเท่านั้น)</span><span class="family__desc">แผนที่ประวัติศาสตร์ฟรี ดูการเปลี่ยนแปลงอาณาเขตของประเทศต่าง ๆ ตั้งแต่ 5000 ปีก่อน ค.ศ. จนถึงปัจจุบัน ด้วยแถบเลื่อนปีและลูกโลก</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">เว็บไซต์ของบริษัท: การตลาดจากข้อมูลที่ผู้ใช้เลือกแบ่งปันเอง</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="ข้อมูลบริษัท">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>ผู้แทนบริษัท</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>เลขทะเบียนธุรกิจ (เกาหลี)</dt><dd>150-87-01606</dd></div><div><dt>เลขที่จดแจ้งธุรกิจขายทางไกล (เกาหลี)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>ที่อยู่</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>โทรศัพท์</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>ติดต่อ</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="การรับรอง"><li>ได้รับการรับรอง Main-Biz (SME ด้านนวัตกรรมการบริหาร เกาหลี)</li><li>ได้รับการรับรอง Inno-Biz (SME ด้านนวัตกรรมเทคโนโลยี เกาหลี)</li><li>ได้รับการรับรอง ISO 9001:2015 (ระบบการจัดการคุณภาพ)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 เลขที่ใบรับรอง QSC6320 · Korea International Standards Certification (KIC) · มีผลตั้งแต่ 2 พฤศจิกายน 2026 ถึง 1 พฤศจิกายน 2029 · ขอบเขต: การพัฒนาและให้บริการโซลูชัน AI และแอปพลิเคชันการตลาด</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

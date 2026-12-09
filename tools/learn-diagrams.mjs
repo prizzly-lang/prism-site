@@ -18,6 +18,11 @@
  *
  * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. desc는 개념 페이지 그림 alt와 같은 문장이어야 한다(alt 앞에
  * 「Hình: 」「Figura: 」「Şekil: 」). 빛의 합성 이름은 xanh lơ·đỏ tươi / ciano·magenta / camgöbeği·magenta, 분산 그림은 세 언어 모두 redY.
+ *
+ * 2026-12-09: 사용자 요청(「3차 언어」)으로 zh-Hant·th·ru를 더했다. desc는 개념 페이지 그림 alt와 같은 문장(alt 앞에 「圖：」「ภาพ: 」「Рисунок: 」).
+ * 반사·합성·필터 그림의 desc는 learn/*.mjs의 th·ru·zh-Hant alt에서 그대로 옮겼고, 나머지 네 그림(반투명 거울·편광·스펙트럼·분산)은
+ * 개념 페이지 alt가 이 파일 desc와 같은 문장인지 확인할 것. 글꼴 목록에 PingFang TC·Noto Sans CJK TC·Thonburi·Noto Sans Thai를 더했다.
+ * 러시아어·태국어 글자는 상자에 맞게 짧게 줄였다(스펙트럼 두 줄 설명은 한 줄 540px 이내, 분산은 redY로 빛줄기 위에 올림).
  */
 import { writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
@@ -28,8 +33,8 @@ const OUT = join(ROOT, 'img/learn');
 
 const INK = '#1d1d1b';
 const BG = '#f4f0e8';
-const FONT = "Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif";
-const LANG_ATTR = { ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-Hans', es: 'es', fr: 'fr', id: 'id', de: 'de', 'pt-BR': 'pt-BR', vi: 'vi', it: 'it', tr: 'tr' };
+const FONT = "Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'PingFang TC', 'Noto Sans CJK JP', 'Noto Sans CJK TC', 'Thonburi', 'Noto Sans Thai', sans-serif";
+const LANG_ATTR = { ko: 'ko', en: 'en', ja: 'ja', 'zh-Hans': 'zh-Hans', es: 'es', fr: 'fr', id: 'id', de: 'de', 'pt-BR': 'pt-BR', vi: 'vi', it: 'it', tr: 'tr', 'zh-Hant': 'zh-Hant', th: 'th', ru: 'ru' };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -95,6 +100,12 @@ const REFLECTION = {
     desc: 'Un raggio di luce arriva inclinato su uno specchio piano e viene riflesso. La linea tratteggiata perpendicolare allo specchio, nel punto in cui arriva la luce, è la normale. L’angolo tra il raggio incidente e la normale è l’angolo di incidenza; l’angolo tra il raggio riflesso e la normale è l’angolo di riflessione. I due angoli sono uguali.' },
   tr: { title: 'Yansıma yasası: gelme açısı ve yansıma açısı', mirror: 'ayna', normal: 'normal', inRay: 'gelen ışın', outRay: 'yansıyan ışın', i: ['gelme', 'açısı'], r: ['yansıma', 'açısı'], law: 'gelme açısı = yansıma açısı',
     desc: 'Bir ışık ışını düz bir aynaya eğik gelir ve yansır. Işığın değdiği noktada aynaya dik olan kesikli çizgi normaldir. Gelen ışınla normal arasındaki açı gelme açısı, yansıyan ışınla normal arasındaki açı yansıma açısıdır. İki açı eşittir.' },
+  'zh-Hant': { title: '光的反射定律：入射角與反射角', mirror: '鏡面', normal: '法線', inRay: '入射光線', outRay: '反射光線', i: ['入射角'], r: ['反射角'], law: '反射角 = 入射角',
+    desc: '一束光斜著照到平面鏡上並被反射。在入射點垂直於鏡面的虛線是法線。入射光線與法線的夾角是入射角，反射光線與法線的夾角是反射角，兩個角相等。' },
+  th: { title: 'กฎการสะท้อนของแสง: มุมตกกระทบและมุมสะท้อน', mirror: 'กระจก', normal: 'เส้นปกติ', inRay: 'รังสีตกกระทบ', outRay: 'รังสีสะท้อน', i: ['มุม', 'ตกกระทบ'], r: ['มุม', 'สะท้อน'], law: 'มุมตกกระทบ = มุมสะท้อน',
+    desc: 'แสงลำหนึ่งตกกระทบกระจกเงาราบอย่างเอียงแล้วสะท้อนออกไป เส้นประที่ตั้งฉากกับผิวกระจกตรงจุดที่แสงตกกระทบคือเส้นปกติ มุมระหว่างรังสีตกกระทบกับเส้นปกติคือมุมตกกระทบ มุมระหว่างรังสีสะท้อนกับเส้นปกติคือมุมสะท้อน และมุมทั้งสองเท่ากัน' },
+  ru: { title: 'Закон отражения света: угол падения и угол отражения', mirror: 'зеркало', normal: 'нормаль', inRay: 'падающий луч', outRay: 'отражённый луч', i: ['угол', 'падения'], r: ['угол', 'отражения'], law: 'угол падения = угол отражения',
+    desc: 'Луч света падает под углом на плоское зеркало и отражается. Пунктирная линия, перпендикулярная поверхности зеркала в точке падения, — это нормаль. Угол между падающим лучом и нормалью — угол падения, угол между отражённым лучом и нормалью — угол отражения; эти два угла равны.' },
 };
 
 function reflection(lang) {
@@ -154,6 +165,12 @@ const SPLIT = {
     desc: 'Un fascio di luce arriva da sinistra e colpisce uno specchio semiriflettente messo a 45 gradi. Una parte della luce lo attraversa in linea retta e prosegue verso destra; un’altra parte viene riflessa e gira verso l’alto. I due fasci in uscita sono disegnati più sottili del fascio in arrivo.' },
   tr: { title: 'Bir ışık demetini ikiye bölen yarı geçirgen ayna (ışın bölücü)', inc: 'gelen ışık', thru: ['geçen ışık', '(bir kısmı)'], refl: 'yansıyan ışık (bir kısmı)', part: 'yarı geçirgen ayna',
     desc: 'Soldan gelen bir ışık demeti, 45 derece eğik duran yarı geçirgen aynaya çarpar. Işığın bir kısmı aynadan düz geçip sağa doğru ilerler; bir kısmı yansıyıp yukarı döner. Çıkan iki demet, gelen demetten daha ince çizilmiştir.' },
+  'zh-Hant': { title: '半透鏡（分光鏡）把一束光分成兩束', inc: '入射的光', thru: ['穿透的光', '（一部分）'], refl: '反射的光（一部分）', part: '半透鏡',
+    desc: '從左邊射來的一束光照到斜放 45 度的半透鏡上，分成兩束：一部分穿過鏡子繼續向右前進，一部分被反射向上轉。分出的兩束光畫得比入射光細。' },
+  th: { title: 'กระจกกึ่งสะท้อน (ตัวแยกลำแสง) แยกแสงหนึ่งลำเป็นสองลำ', inc: 'แสงที่เข้ามา', thru: ['แสงที่ผ่านไป', '(บางส่วน)'], refl: 'แสงที่สะท้อน (บางส่วน)', part: 'กระจกกึ่งสะท้อน',
+    desc: 'ลำแสงที่เข้ามาจากทางซ้ายตกกระทบกระจกกึ่งสะท้อนที่วางเอียง 45 องศา แล้วแยกเป็นสองลำ ส่วนหนึ่งผ่านกระจกไปทางขวาตรง ๆ อีกส่วนหนึ่งสะท้อนแล้วหักเลี้ยวขึ้นด้านบน ลำแสงสองลำที่แยกออกมาวาดให้เล็กกว่าลำแสงที่เข้ามา' },
+  ru: { title: 'Полупрозрачное зеркало (светоделитель) делит один луч на два', inc: 'входящий свет', thru: ['прошедший свет', '(часть)'], refl: 'отражённый свет (часть)', part: 'полупрозрачное зеркало',
+    desc: 'пучок света, пришедший слева, попадает на полупрозрачное зеркало, поставленное под углом 45 градусов, и разделяется на два пучка. Часть света проходит сквозь зеркало и идёт дальше вправо по прямой, а часть отражается и поворачивает вверх. Два получившихся пучка нарисованы тоньше, чем падающий.' },
 };
 
 function beamSplitter(lang) {
@@ -200,6 +217,12 @@ const MIX = {
     desc: 'Tre cerchi di luce rossa, verde e blu si sovrappongono su uno sfondo scuro. Dove si incrociano il rosso e il verde, la luce è gialla; il verde e il blu danno il ciano; il rosso e il blu danno il magenta, e al centro, dove si sovrappongono tutti e tre, è bianca.' },
   tr: { title: 'Renkli ışıkların karışımı: üst üste binen kırmızı, yeşil ve mavi', names: ['kırmızı', 'yeşil', 'mavi', 'sarı', 'camgöbeği', 'magenta', 'beyaz'],
     desc: 'Koyu bir zemin üzerinde kırmızı, yeşil ve mavi ışıktan üç daire üst üste biner. Kırmızıyla yeşilin kesiştiği yerde ışık sarıdır; yeşille mavi camgöbeği verir; kırmızıyla mavi magenta verir; üçünün üst üste bindiği merkez ise beyazdır.' },
+  'zh-Hant': { title: '色光的混合：紅、綠、藍光疊在一起', names: ['紅', '綠', '藍', '黃', '青', '洋紅', '白'],
+    desc: '在深色背景上，紅、綠、藍光的三個圓互相重疊。紅與綠重疊的地方是黃，綠與藍重疊的地方是青，紅與藍重疊的地方是洋紅，三個圓全部重疊的中央是白。' },
+  th: { title: 'การผสมแสงสี: แสงสีแดง เขียว และน้ำเงินซ้อนกัน', names: ['แดง', 'เขียว', 'น้ำเงิน', 'เหลือง', 'ฟ้าไซแอน', 'แมเจนตา', 'ขาว'],
+    desc: 'บนพื้นหลังสีเข้ม วงกลมแสงสีแดง เขียว และน้ำเงินสามวงซ้อนกัน ตรงที่สีแดงกับเขียวซ้อนกันเป็นสีเหลือง เขียวกับน้ำเงินเป็นฟ้าไซแอน แดงกับน้ำเงินเป็นแมเจนตา และตรงกลางที่ทั้งสามวงซ้อนกันเป็นสีขาว' },
+  ru: { title: 'Смешение цветных лучей: красный, зелёный и синий свет накладываются друг на друга', names: ['красный', 'зелёный', 'синий', 'жёлтый', 'голубой', 'пурпурный', 'белый'],
+    desc: 'На тёмном фоне три круга света — красный, зелёный и синий — частично накладываются друг на друга. Где красный и зелёный накладываются, получается жёлтый, зелёный и синий дают голубой, красный и синий дают пурпурный, а в центре, где накладываются все три, — белый.' },
 };
 
 function lightMixing(lang) {
@@ -249,6 +272,12 @@ const FILTER = {
     desc: 'In alto: la luce bianca attraversa un filtro rosso ed esce solo luce rossa. In basso: la luce blu viene assorbita dal filtro rosso e non passa.' },
   tr: { title: 'Kırmızı bir renk filtresi ışığın yalnızca bir kısmını nasıl geçirir', white: 'beyaz ışık', blue: 'mavi ışık', filter: 'kırmızı renk filtresi', pass: ['yalnızca kırmızı', 'ışık geçer'], stop: ['geçmez', '(soğurulur)'],
     desc: 'Üstte: beyaz ışık kırmızı bir renk filtresinden geçer ve yalnızca kırmızı ışık çıkar. Altta: mavi ışık kırmızı renk filtresi tarafından soğurulur ve geçemez.' },
+  'zh-Hant': { title: '紅色濾色鏡怎樣濾掉光', white: '白光', blue: '藍光', filter: '紅色濾色鏡', pass: ['只有紅光', '能穿透'], stop: ['過不去', '（被吸收）'],
+    desc: '上圖：白光通過紅色濾色鏡後，只剩紅光透出來。下圖：藍光被紅色濾色鏡吸收，無法通過。' },
+  th: { title: 'ฟิลเตอร์สีแดงกรองแสงอย่างไร', white: 'แสงขาว', blue: 'แสงสีน้ำเงิน', filter: 'ฟิลเตอร์สีแดง', pass: ['มีเพียงแสงสีแดง', 'ที่ผ่านได้'], stop: ['ผ่านไม่ได้', '(ถูกดูดกลืน)'],
+    desc: 'ด้านบน แสงขาวผ่านฟิลเตอร์สีแดงแล้วเหลือเพียงแสงสีแดงออกมา ด้านล่าง แสงสีน้ำเงินถูกฟิลเตอร์สีแดงดูดกลืนไว้และผ่านไปไม่ได้' },
+  ru: { title: 'Как красный цветной светофильтр задерживает свет', white: 'белый свет', blue: 'синий свет', filter: 'красный цветной светофильтр', pass: ['проходит только', 'красный свет'], stop: ['не проходит', '(поглощается)'],
+    desc: 'Вверху: белый свет проходит через красный светофильтр, и выходит только красный свет. Внизу: синий свет поглощается красным светофильтром и пройти не может.' },
 };
 
 function colorFilter(lang) {
@@ -296,6 +325,12 @@ const POL = {
     desc: 'A sinistra la luce vibra in tutte le direzioni. Dopo un polarizzatore verticale resta solo la luce che vibra dall’alto verso il basso. Questa luce non riesce quasi ad attraversare un polarizzatore orizzontale, per questo due polarizzatori incrociati appaiono scuri.' },
   tr: { title: 'İki çapraz polarizör ışığı neden engeller', un: ['her yönde', 'titreşen ışık'], pol: ['tek yönde', 'titreşen ışık'], p1: ['polarizör', '(dikey)'], p2: ['polarizör', '(yatay)'], dark: ['neredeyse hiç', 'ışık geçmez'],
     desc: 'Solda ışık her yönde titreşir. Dikey bir polarizörden sonra yalnızca yukarıdan aşağıya titreşen ışık kalır. Bu ışık yatay bir polarizörden neredeyse hiç geçemez; bu yüzden çapraz duran iki polarizör karanlık görünür.' },
+  'zh-Hant': { title: '兩片偏光片正交疊放時為什麼擋住了光', un: ['朝各個方向', '振動的光'], pol: ['只朝一個方向', '振動的光'], p1: ['偏光片', '（垂直）'], p2: ['偏光片', '（水平）'], dark: ['光幾乎', '無法通過'],
+    desc: '左邊的光朝各個方向振動。通過垂直的偏光片後，只剩下朝垂直方向振動的光。那道光幾乎無法通過水平的偏光片，所以兩片交錯疊在一起時看起來是暗的。' },
+  th: { title: 'ทำไมแผ่นโพลาไรซ์สองแผ่นที่วางตั้งฉากกันจึงกั้นแสง', un: ['แสงสั่นไป', 'ทุกทิศทาง'], pol: ['แสงสั่นไป', 'ทางเดียว'], p1: ['แผ่นโพลาไรซ์', '(แนวตั้ง)'], p2: ['แผ่นโพลาไรซ์', '(แนวนอน)'], dark: ['แทบไม่มีแสง', 'ผ่านไปได้'],
+    desc: 'แสงทางซ้ายสั่นในทุกทิศทาง เมื่อผ่านแผ่นโพลาไรซ์แนวตั้งจะเหลือแต่แสงที่สั่นในแนวตั้ง แสงนั้นแทบผ่านแผ่นโพลาไรซ์แนวนอนไม่ได้ เมื่อซ้อนสองแผ่นให้ไขว้กันจึงดูมืด' },
+  ru: { title: 'Почему два скрещённых поляризатора не пропускают свет', un: ['свет колеблется', 'во всех направлениях'], pol: ['свет колеблется', 'в одном направлении'], p1: ['поляризатор', '(вертикальный)'], p2: ['поляризатор', '(горизонтальный)'], dark: ['почти весь свет', 'не проходит'],
+    desc: 'свет слева колеблется во всех направлениях. После вертикального поляризатора остаётся свет, колеблющийся только вертикально. Этот свет почти не проходит через горизонтальный поляризатор, поэтому два скрещенных поляризатора выглядят тёмными.' },
 };
 
 function polarization(lang) {
@@ -354,6 +389,12 @@ const SPEC = {
     desc: 'La fascia in alto è lo spettro continuo della luce bianca: va senza interruzioni dal violetto, vicino a 400 nm, al rosso, vicino a 700 nm. La fascia in basso è la luce dell’idrogeno gassoso: su sfondo nero ci sono solo righe luminose a 410, 434, 486 e 656 nm. Ogni elemento ha le sue righe in posti propri, come un’impronta digitale.' },
   tr: { title: 'Sürekli tayf ve hidrojenin çizgi tayfı', cont: 'Beyaz ışık (Güneş, ampul) ayrıştırıldığında: tüm renkler kesintisiz tek bir bant', lines: 'Hidrojen gazının ışığı ayrıştırıldığında: sabit renklerde yalnızca dört çizgi', nm: 'dalga boyu (nm)',
     desc: 'Üstteki bant beyaz ışığın sürekli tayfıdır: 400 nm civarındaki mordan 700 nm civarındaki kırmızıya kesintisiz uzanır. Alttaki bant hidrojen gazının ışığıdır: siyah zemin üzerinde yalnızca 410, 434, 486 ve 656 nm’de parlak çizgiler vardır. Her elementin çizgileri kendine özgü yerlerdedir, tıpkı bir parmak izi gibi.' },
+  'zh-Hant': { title: '連續光譜和氫的線狀光譜', cont: '把白光（陽光、燈泡）分開：各種顏色連成一條帶', lines: '把氫氣發出的光分開：只有四條固定顏色的亮線', nm: '波長（nm）',
+    desc: '上面的帶是白光分開後的連續光譜，從紫色（400nm 附近）到紅色（700nm 附近）顏色連續不斷。下面的帶是氫氣發出的光分開後的樣子：黑色背景上只有 410、434、486、656nm 四處亮線。每種元素的譜線位置不同，可以像指紋一樣用來辨認。' },
+  th: { title: 'สเปกตรัมต่อเนื่องและสเปกตรัมเส้นของไฮโดรเจน', cont: 'แสงขาว (แสงอาทิตย์ หลอดไฟ) เมื่อแยกแล้ว: ทุกสีต่อกันเป็นแถบเดียว', lines: 'แสงจากแก๊สไฮโดรเจนเมื่อแยกแล้ว: มีเพียงเส้นสว่าง 4 เส้นในสีที่แน่นอน', nm: 'ความยาวคลื่น (nm)',
+    desc: 'แถบด้านบนคือสเปกตรัมต่อเนื่องของแสงขาว ไล่ต่อเนื่องจากสีม่วง (ราว 400 นาโนเมตร) ไปจนถึงสีแดง (ราว 700 นาโนเมตร) แถบด้านล่างคือแสงจากแก๊สไฮโดรเจน ที่มีเพียงเส้นสว่างที่ 410, 434, 486 และ 656 นาโนเมตรบนพื้นสีดำ ธาตุแต่ละชนิดมีเส้นอยู่ตำแหน่งไม่เหมือนกัน จึงใช้ระบุธาตุได้เหมือนลายนิ้วมือ' },
+  ru: { title: 'Непрерывный спектр и линейчатый спектр водорода', cont: 'Белый свет (Солнце, лампа): все цвета сплошной полосой', lines: 'Свет водорода: всего четыре линии определённых цветов', nm: 'длина волны (нм)',
+    desc: 'Верхняя полоса — непрерывный спектр белого света: он идёт без разрывов от фиолетового (около 400 нм) до красного (около 700 нм). Нижняя полоса — свет водорода: на чёрном фоне видны только яркие линии на 410, 434, 486 и 656 нм. У каждого элемента линии находятся в своих местах, как отпечатки пальцев.' },
 };
 
 function spectroscopy(lang) {
@@ -404,6 +445,12 @@ const DISP = {
     desc: 'Un raggio di luce bianca entra dalla faccia sinistra di un prisma triangolare di vetro, viene deviato dentro il vetro e, uscendo dalla faccia destra, si apre in una fascia di colori. Il rosso è il meno deviato ed esce più in alto; il violetto è il più deviato ed esce più in basso, verso la base del prisma.' },
   tr: { title: 'Cam bir prizma beyaz ışığı renklere ayırır', white: 'beyaz ışık', prism: 'cam prizma', red: 'kırmızı: en az kırılır', redY: 146, violet: 'mor: en çok kırılır',
     desc: 'Bir beyaz ışık ışını üçgen biçimli cam prizmanın sol yüzünden girer, camın içinde kırılır ve sağ yüzden çıkarken bir renk bandına açılır. Kırmızı en az kırılır ve en üstten çıkar; mor en çok kırılır ve en alttan, prizmanın tabanına doğru çıkar.' },
+  'zh-Hant': { title: '玻璃稜鏡把白光分成多種顏色', white: '白光', prism: '玻璃稜鏡', red: '紅光：偏折最小', violet: '紫光：偏折最大',
+    desc: '一束白光從玻璃稜鏡左邊的面射入，在玻璃裡發生偏折，從右邊的面射出時散開成一條彩色的光帶。紅光偏折最小，在最上面；紫光偏折最大，在最下面，靠近稜鏡底面一側。' },
+  th: { title: 'ปริซึมแก้วแยกแสงขาวเป็นหลายสี', white: 'แสงขาว', prism: 'ปริซึมแก้ว', red: 'แดง: หักเหน้อยที่สุด', redY: 146, violet: 'ม่วง: หักเหมากที่สุด',
+    desc: 'แสงขาวลำหนึ่งเข้าทางด้านซ้ายของปริซึมแก้วรูปสามเหลี่ยม หักเหอยู่ภายในแก้ว และเมื่อออกทางด้านขวาก็กระจายเป็นแถบสีต่าง ๆ แสงสีแดงหักเหน้อยที่สุดจึงอยู่บนสุด แสงสีม่วงหักเหมากที่สุดจึงอยู่ล่างสุด ใกล้ด้านฐานของปริซึม' },
+  ru: { title: 'Стеклянная призма разлагает белый свет на цвета', white: 'белый свет', prism: 'стеклянная призма', red: 'красный: меньше всего', redY: 146, violet: 'фиолетовый: больше всего',
+    desc: 'Луч белого света входит в левую грань треугольной стеклянной призмы, преломляется внутри стекла и, выходя через правую грань, расходится в цветную полосу. Красный свет преломляется меньше всего и оказывается сверху; фиолетовый преломляется больше всего и оказывается снизу, ближе к основанию призмы.' },
 };
 
 function dispersion(lang) {

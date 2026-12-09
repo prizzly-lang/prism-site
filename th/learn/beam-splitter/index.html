@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>กระจกกึ่งสะท้อน (ตัวแยกลำแสง): หลักการของกระจกที่แยกแสงเป็นสองลำ | PRISM</title>
+    <meta name="description" content="ทำความเข้าใจหลักการที่กระจกกึ่งสะท้อน (ตัวแยกลำแสง) แยกแสงลำเดียวเป็นสองลำ ผ่านการทดลองกับแผ่นใสและไฟฉาย กระจกหน้าต่างตอนกลางคืน เครื่องพรอมต์เตอร์ LIGO และบทที่ 2 ของเกมปริศนาแสง PRISM" />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/th/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/beam-splitter/" />
+    <meta property="og:title" content="กระจกกึ่งสะท้อน (ตัวแยกลำแสง): หลักการของกระจกที่แยกแสงเป็นสองลำ | PRISM" />
+    <meta property="og:description" content="ทำความเข้าใจหลักการที่กระจกกึ่งสะท้อน (ตัวแยกลำแสง) แยกแสงลำเดียวเป็นสองลำ ผ่านการทดลองกับแผ่นใสและไฟฉาย กระจกหน้าต่างตอนกลางคืน เครื่องพรอมต์เตอร์ LIGO และบทที่ 2 ของเกมปริศนาแสง PRISM" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="th_TH" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/th/learn/beam-splitter/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="กระดาน PRISM ที่แสงสีขาวผ่านปริซึมแยกเป็นสีแดงและสีเขียว แล้วทำให้คริสตัลสองอันสว่างขึ้น" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "กระจกกึ่งสะท้อน (ตัวแยกลำแสง)",
+      "description": "ทำความเข้าใจหลักการที่กระจกกึ่งสะท้อน (ตัวแยกลำแสง) แยกแสงลำเดียวเป็นสองลำ ผ่านการทดลองกับแผ่นใสและไฟฉาย กระจกหน้าต่างตอนกลางคืน เครื่องพรอมต์เตอร์ LIGO และบทที่ 2 ของเกมปริศนาแสง PRISM",
+      "inLanguage": "th",
+      "url": "https://prism.adriven.co/th/learn/beam-splitter/",
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-12-03",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "กระจกกึ่งสะท้อน (ตัวแยกลำแสง)",
+        "description": "กระจกกึ่งสะท้อน (ตัวแยกลำแสง) คืออุปกรณ์ทางแสงที่ปล่อยให้แสงที่เข้ามาบางส่วนผ่านไปและสะท้อนอีกบางส่วน จึงแยกแสงลำเดียวออกเป็นสองลำ"
+      },
+      "teaches": "กระจกกึ่งสะท้อน (ตัวแยกลำแสง)",
+      "educationalLevel": "ประถมศึกษาตอนปลาย (ป.5–6) · มัธยมศึกษาตอนต้น (เนื้อหาเสริมนอกหลักสูตร)",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/beam-splitter-th.svg",
+        "https://prism.adriven.co/img/optics/en-ch2.webp"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/th/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "เรียนรู้",
+          "item": "https://prism.adriven.co/th/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "กระจกกึ่งสะท้อน (ตัวแยกลำแสง)"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/th/">PRISM</a>
+        <nav class="site-nav" aria-label="เมนูหลัก">
+          <ul>
+          <li><a href="/th/learn/" aria-current="true">เรียนรู้</a></li>
+          <li><a href="/th/worksheets/">ใบงาน</a></li>
+          <li><a href="/th/daily/">ปริศนาประจำวัน</a></li>
+          <li><a href="/th/play/">ลองเล่น</a></li>
+          <li><a href="/th/">แอป</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="ภาษา"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="th">ไทย</span></summary><ul><li><a href="/learn/beam-splitter/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/beam-splitter/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/beam-splitter/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/beam-splitter/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/beam-splitter/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/beam-splitter/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/beam-splitter/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/beam-splitter/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/beam-splitter/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/beam-splitter/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/learn/beam-splitter/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/beam-splitter/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/learn/beam-splitter/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/th/learn/beam-splitter/" hreflang="th" lang="th" aria-current="true">ไทย</a></li><li><a href="/ru/learn/beam-splitter/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="ตำแหน่งปัจจุบัน"><ol><li><a href="/th/">PRISM</a></li><li><a href="/th/learn/">เรียนรู้</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>รายการหัวข้อ · 2 / 11 กระจกกึ่งสะท้อน (ตัวแยกลำแสง)</summary>
+          <nav aria-label="รายการหัวข้อ"><ol><li><a href="/th/learn/reflection/">การสะท้อนของแสง</a></li><li><a href="/th/learn/beam-splitter/" aria-current="page">กระจกกึ่งสะท้อน (ตัวแยกลำแสง)</a></li><li><a href="/th/learn/dispersion/">การกระจายแสง</a></li><li><a href="/th/learn/light-mixing/">การผสมแสงสี</a></li><li><a href="/th/learn/color-filters/">ฟิลเตอร์สี</a></li><li><a href="/th/learn/spectroscopy/">สเปกโทรสโกปี</a></li><li><a href="/th/learn/polarization/">โพลาไรเซชันของแสง</a></li><li><a href="/th/learn/straight-light/">แสงเคลื่อนที่เป็นเส้นตรงและเงา</a></li><li><a href="/th/learn/refraction/">การหักเหของแสง</a></li><li><a href="/th/learn/lenses/">เลนส์นูนและเลนส์เว้า</a></li><li><a href="/th/learn/plane-mirror/">ภาพในกระจกเงาราบ</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">2 / 11</p>
+          <h1>กระจกกึ่งสะท้อน (ตัวแยกลำแสง)</h1>
+          <p class="page-head__sub">PRISM บทที่ 2 “Split” (การแยก)</p>
+          <p class="page-head__date">อัปเดตล่าสุด <time datetime="2026-12-03">3 ธันวาคม 2026</time> · A Driven Inc.</p>
+          <p class="definition">กระจกกึ่งสะท้อน (ตัวแยกลำแสง) คืออุปกรณ์ทางแสงที่ปล่อยให้แสงที่เข้ามาบางส่วนผ่านไปและสะท้อนอีกบางส่วน จึงแยกแสงลำเดียวออกเป็นสองลำ</p>
+          <dl class="meta"><dt>เหมาะสำหรับ</dt><dd>ประถมศึกษาตอนปลาย (ป.5–6) · มัธยมศึกษาตอนต้น (เนื้อหาเสริมนอกหลักสูตร)</dd><dt>เวลา</dt><dd>10 นาที</dd><dt>อุปกรณ์</dt><dd>ไฟฉาย แผ่นพลาสติกใส 1 แผ่น (ฝากล่องซีดีเปล่าหรือแผ่นรองเขียนแบบใส) และกระดาษขาว 1 แผ่น</dd><dt>หลักสูตร</dt><dd>หลักสูตรแกนกลางการศึกษาขั้นพื้นฐาน พ.ศ. 2551 (ฉบับปรับปรุง พ.ศ. 2560) กลุ่มสาระการเรียนรู้วิทยาศาสตร์ ไม่มีเนื้อหาที่พูดถึงกระจกกึ่งสะท้อนโดยตรง จึงเป็นหัวข้อเสริมนอกหลักสูตร ส่วนการสะท้อนของแสงซึ่งเป็นพื้นฐานนั้นเกี่ยวข้องกับเรื่องแสงในระดับประถมศึกษาและมัธยมศึกษาตอนต้น</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>การทดลองเล็ก ๆ</h2>
+        <p>ไม่จำเป็นต้องมีกระจกกึ่งสะท้อนของจริง เพราะแผ่นพลาสติกใสก็สะท้อนแสงได้บ้างเล็กน้อย ยิ่งทำให้ห้องมืดมากเท่าไรก็ยิ่งเห็นชัด</p>
+        <ol><li>วางไฟฉายนอนบนโต๊ะแล้วส่องไปที่ผนัง ตรวจดู<strong>จุดแสง</strong>ที่เกิดบนผนัง</li><li>ตั้งแผ่นใสไว้ระหว่างไฟฉายกับผนัง ถือให้แสงตกกระทบแผ่นอย่างเฉียง (ประมาณ 45 องศา) ดูว่าจุดแสงบนผนังยังอยู่ไหม</li><li>ลองนึกว่าแผ่นใสคือประตูที่เปิดอยู่ครึ่งหนึ่ง ถ้าด้านที่เห็นจากทางไฟฉายหันไปทางซ้าย ให้ตั้งกระดาษขาวไว้ข้างซ้ายของแผ่น ถ้าหันไปทางขวาให้ตั้งไว้ข้างขวา วางกระดาษห่างจากแผ่นราวหนึ่งคืบ แล้วหา<strong>จุดแสงที่สอง</strong>บนกระดาษ จะจางกว่าจุดแสงบนผนังมาก ถ้าไม่เห็น ให้ค่อย ๆ เลื่อนกระดาษรอบแผ่นเพื่อหา</li><li>ลองหมุนแผ่นทีละนิด ดูว่าจุดแสงสองจุดนั้นจุดไหนเคลื่อนที่ ถ้าจุดแสงเลื่อนออกนอกกระดาษ ให้เลื่อนกระดาษตามไป</li></ol>
+        <div class="callout callout--note"><p><strong>ความปลอดภัย</strong>: ใช้แผ่นพลาสติกแทนเศษแก้วซึ่งอาจแตกได้ ห้ามส่องแสงไฟฉายหรือแสงที่สะท้อนจากแผ่นเข้าตาใคร ห้ามใช้เลเซอร์พอยน์เตอร์</p></div>
+        <h2>เกิดอะไรขึ้น</h2>
+        <p>แสงลำเดียวถูกแยกเป็นสองที่แผ่นใส ส่วนใหญ่<strong>ผ่านทะลุ</strong>แผ่นไปตรง ๆ จนถึงผนัง และบางส่วนถูก<strong>สะท้อน</strong>ที่ผิวแผ่นไปตกบนกระดาษข้าง ๆ แม้วัตถุที่ดูใสก็ไม่ปล่อยให้แสงผ่านไปได้ทั้งหมด</p>
+        <figure class="figure"><img src="/img/learn/beam-splitter-th.svg" alt="ภาพ: ลำแสงที่เข้ามาจากทางซ้ายตกกระทบกระจกกึ่งสะท้อนที่วางเอียง 45 องศา แล้วแยกเป็นสองลำ ส่วนหนึ่งผ่านกระจกไปทางขวาตรง ๆ อีกส่วนหนึ่งสะท้อนแล้วหักเลี้ยวขึ้นด้านบน ลำแสงสองลำที่แยกออกมาวาดให้เล็กกว่าลำแสงที่เข้ามา" width="640" height="300" loading="lazy" decoding="async" /></figure>
+        <p>เมื่อหมุนแผ่น มีเพียงจุดแสงบนกระดาษที่เคลื่อนที่ ส่วนจุดแสงบนผนังแทบอยู่ที่เดิม เพราะแสงที่สะท้อนเปลี่ยนไปตามทิศทางของแผ่น แต่แสงที่ผ่านทะลุยังคงไปตามทิศทางเดิม</p>
+        <p>ผิวหนึ่งของแก้วหรือพลาสติกใสสะท้อนแสงที่ตกเกือบตรงราว 4% แผ่นมีผิวด้านหน้าและด้านหลัง รวมกันจึงประมาณ 8% และจะมากขึ้นอีกเล็กน้อยเมื่อแสงตกเฉียง จุดแสงบนกระดาษจึงจางมาก การสะท้อนเกิดที่ผิวด้านหน้าครั้งหนึ่งและที่ผิวด้านหลังอีกครั้งหนึ่ง แต่กับจุดแสงจากไฟฉาย ทั้งสองจุดเกือบซ้อนทับกันจนดูเหมือนจุดเดียว</p>
+        <p><strong>กระจกหน้าต่างตอนกลางคืน</strong> เห็นปรากฏการณ์เดียวกันได้ทุกคืน เมื่อมองหน้าต่างจากห้องที่เปิดไฟตอนกลางคืน จะเห็นตัวเองในกระจก ตอนกลางวันกระจกก็สะท้อนเหมือนกัน เพียงแต่แสงที่ส่องเข้ามาจากข้างนอกสว่างกว่ามาก จึงกลบการสะท้อนที่จางไป</p>
+        <h2>กระจกกึ่งสะท้อนของจริง</h2>
+        <p>แม้ชื่อว่ากึ่งสะท้อน แต่ก็ไม่ได้ขุ่นเหมือนกระจกฝ้า มันเป็นแผ่นที่มองทะลุไปอีกด้านได้ชัด และขณะเดียวกันก็สะท้อนภาพได้เหมือนกระจกเงา</p>
+        <p>กระจกกึ่งสะท้อนในห้องปฏิบัติการทำโดยเคลือบโลหะบางมากบนแผ่นแก้ว หรือซ้อนฟิล์มใสหลายชั้น ปรับความหนาและวัสดุของฟิล์มเพื่อกำหนดสัดส่วนของแสงที่สะท้อนกับแสงที่ผ่าน แบบที่ใช้กันแพร่หลายที่สุดคือแบ่งครึ่งต่อครึ่ง (50:50) และยังมีแบบที่ตั้งใจให้เอนไปทางหนึ่ง เช่น 70:30 หรือ 90:10 เพราะทำหน้าที่แยก (split) ลำแสง (beam) ภาษาอังกฤษจึงเรียกว่า beam splitter หรือตัวแยกลำแสง</p>
+        <p>ไม่ว่าจะแบ่งอย่างไร แสงใหม่ไม่ได้เกิดขึ้นเลย <strong>แสงที่ผ่าน แสงที่สะท้อน และแสงเล็กน้อยที่แผ่นดูดกลืน รวมกันเท่ากับแสงที่เข้ามา</strong> แสงที่แยกออกมาทั้งสองลำจึงสลัวกว่าแสงที่เข้ามา แสงที่ออกจากกระจกกึ่งสะท้อนแบบ 50:50 แต่ละลำสว่างประมาณครึ่งหนึ่งของความสว่างเดิม</p>
+        <h3>ใช้ที่ไหนบ้าง</h3>
+        <ul><li><strong>เครื่องพรอมต์เตอร์</strong>: อุปกรณ์ที่ทำให้ผู้ประกาศข่าวมองกล้องไปด้วยและอ่านบทไปด้วยได้ กระจกที่วางเฉียงอยู่หน้าเลนส์กล้องสะท้อนตัวอักษรจากหน้าจอด้านล่างไปทางผู้ประกาศ กล้องอยู่หลังกระจกและถ่ายผู้ประกาศด้วยแสงที่ผ่านกระจกมา</li><li><strong>กระจกที่มองเห็นได้จากด้านเดียว</strong>: วางกระจกที่เคลือบโลหะบางไว้ระหว่างห้องสว่างกับห้องมืด ในห้องสว่าง การสะท้อนของแสงฝั่งตัวเองสว่างกว่ามาก จึงเห็นเป็นกระจกเงา ในห้องมืด แสงที่ผ่านมาจากอีกฝั่งสว่างกว่า จึงเห็นเป็นหน้าต่าง หลักการเดียวกับกระจกหน้าต่างตอนกลางคืน</li><li><strong>จอแสดงผลบนกระจกหน้ารถ (เฮดอัปดิสเพลย์)</strong>: ฉายข้อมูลอย่างความเร็วขึ้นบนกระจกหน้ารถ กระจกสะท้อนแสงนั้นไปทางผู้ขับ ส่วนแสงจากถนนผ่านกระจกเข้ามาตามปกติ</li><li><strong>อินเทอร์เฟอโรมิเตอร์</strong>: ถ้าใช้กระจกกึ่งสะท้อนแยกแสงเป็นสองลำ ส่งไปคนละเส้นทาง แล้วรวมกลับมาอีกครั้ง จะสังเกตได้แม้ความยาวของสองเส้นทางต่างกันเพียงเล็กน้อย LIGO ที่ตรวจจับคลื่นความโน้มถ่วงได้เป็นครั้งแรกเมื่อวันที่ 14 กันยายน ค.ศ. 2015 ก็เป็นอินเทอร์เฟอโรมิเตอร์แบบนี้ แขนทั้งสองข้างยาวข้างละ 4 กิโลเมตร</li></ul>
+        <h2>ในเกม</h2>
+        <p>PRISM เกมปริศนาแสงของ A Driven นำกระจกกึ่งสะท้อนมาเปิดตัวในบทที่ 2 “Split” (การแยก) กระจกกึ่งสะท้อนวางเฉียงในช่องตาราง 1 ช่องเหมือนกระจก และเมื่อแตะจะสลับระหว่างรูป “/” กับรูป “\” วาดเป็นเส้นสองเส้นเพื่อให้แยกจากกระจกได้</p>
+        <p>เมื่อแสงตกกระทบกระจกกึ่งสะท้อนจะกลายเป็นสองลำ ลำหนึ่ง<strong>ตรงไปตามเดิม</strong> อีกลำหนึ่ง<strong>หักเลี้ยว 90 องศา</strong>เหมือนพบกระจกรูปเดียวกัน แสงทั้งสองลำมีสีเดียวกับแสงที่เข้ามา เมื่อแตะ จะเปลี่ยนเฉพาะลำที่เลี้ยวให้กลับด้าน ส่วนลำที่ตรงไปยังเหมือนเดิม เหมือนกับที่จุดแสงบนผนังอยู่ที่เดิมแม้หมุนแผ่นในการทดลอง</p>
+        <figure class="figure"><img src="/img/optics/en-ch2.webp" alt="การ์ดหลักการของ PRISM บทที่ 2 “Split” (การแยก) (เป็นภาษาอังกฤษตามที่แสดงในเกม) ในกระดาน “Before tap” (ก่อนแตะ) กระจกกึ่งสะท้อนรูป “\” แยกแสงสีเขียวจากแหล่งกำเนิดแสงด้านซ้ายเป็นสองลำ ลำหนึ่งตรงไปทางขวา อีกลำเลี้ยวลง คริสตัลด้านบนยังไม่สว่าง ในกระดาน “After tap” (หลังแตะ) กระจกกึ่งสะท้อนเปลี่ยนเป็นรูป “/” ลำที่ตรงไปไม่เปลี่ยน ส่วนอีกลำเลี้ยวขึ้นและทำให้คริสตัลสีเขียวสว่าง ด้านล่างมีคำอธิบายสั้น ๆ เรื่องกระจกกึ่งสะท้อนและกติกาของเกม" width="680" height="1052" loading="lazy" decoding="async" /></figure>
+        <p>เมื่อลำแสงเพิ่มขึ้น แหล่งกำเนิดแสงเพียงอันเดียวก็ทำให้คริสตัลสว่างได้หลายอัน แสงที่ผ่านกระจกกึ่งสะท้อน 1 บานจะเป็นสองแขนง และหากแขนงหนึ่งในนั้นผ่านกระจกกึ่งสะท้อนอีกบาน ก็จะกลายเป็นสามแขนง 32 กระดานในบทที่ 2 ล้วนถามว่า “ต้องแยกแสงนี้ตรงไหนจึงจะถึงคริสตัลทุกอัน” บางกระดานมีกำแพงด้วย กำแพงดูดกลืนแสงที่ตกกระทบ แสงจึงสิ้นสุดตรงนั้น</p>
+        <p><a href="/th/play/">เวอร์ชันทดลองบนเบราว์เซอร์</a>มีถึงบทที่ 1 ซึ่งมีแต่กระจกเท่านั้น (เกมเป็นภาษาอังกฤษ) กระจกกึ่งสะท้อนมักปรากฏใน<a href="/th/daily/">ปริศนาประจำวัน</a>ที่มีใหม่วันละ 3 กระดาน และอยู่ในกระดานที่สองของใบงานสำหรับพิมพ์ด้านล่างด้วย ในชั้นเรียน ลองให้นักเรียนวาด <em>ก่อน</em>แตะว่า “แสงจะแยกเป็นกี่ลำ และแต่ละลำไปตกที่ไหน”</p>
+          <h2>ตรวจสอบความเข้าใจ</h2>
+          <div><details class="disclosure"><summary>มีกระจกกึ่งสะท้อนที่สะท้อนแสง 30% ของแสงที่เข้ามา ถ้าไม่นับแสงที่แผ่นดูดกลืน แสงที่ผ่านทะลุมีกี่เปอร์เซ็นต์</summary><div class="disclosure__body"><p>70% เพราะแสงที่ผ่านกับแสงที่สะท้อนรวมกันต้องเท่ากับแสงที่เข้ามา จึงได้ 100% - 30% = 70% ในความเป็นจริงแผ่นดูดกลืนแสงไว้เล็กน้อย จึงได้น้อยกว่านี้นิดหน่อย</p></div></details><details class="disclosure"><summary>ในห้องที่เปิดไฟ ตอนกลางคืนเห็นตัวเองในกระจกหน้าต่าง แต่ทำไมตอนกลางวันจึงเห็นไม่ชัด</summary><div class="disclosure__body"><p>กระจกสะท้อนแสงส่วนหนึ่งเท่ากันทั้งกลางวันและกลางคืน ตอนกลางวัน แสงที่ผ่านกระจกเข้ามาจากข้างนอกสว่างกว่ามาก การสะท้อนที่จางจึงไม่เด่น ตอนกลางคืนข้างนอกมืด จึงเหลือเพียงภาพตัวเองที่สะท้อน</p></div></details><details class="disclosure"><summary>ใน PRISM ถ้าแสงที่ไปทางขวาพบกระจกกึ่งสะท้อนรูป “\” จะเกิดอะไรขึ้น และถ้าแตะ 1 ครั้งจะเป็นอย่างไร</summary><div class="disclosure__body"><p>แสงแยกเป็นสองลำ ลำหนึ่งไปทางขวาต่อ อีกลำเลี้ยวลง เมื่อแตะ 1 ครั้งจะเป็นรูป “/” ลำที่ไปทางขวายังเหมือนเดิม มีเพียงลำที่เลี้ยวเท่านั้นที่เปลี่ยนเป็นขึ้น</p></div></details></div>
+          <h2>จุดที่เกมต่างจากแสงจริง</h2>
+          <ul><li>แสงที่ผ่านกระจกกึ่งสะท้อนจริงสลัวกว่าแสงที่เข้ามาทั้งสองลำ เกมไม่คิดความสว่างของแสง จะแยกกี่ครั้งก็ตาม แสงที่แยกออกมาแต่ละลำก็ทำให้คริสตัลสว่างได้เต็มที่</li><li>กระจกกึ่งสะท้อนจริงมีสัดส่วนการแยกต่างกันไปตามผลิตภัณฑ์ และเปลี่ยนไปเล็กน้อยตามมุมที่แสงตกกระทบและสีของแสง แผ่นยังดูดกลืนแสงไปบ้าง กระจกกึ่งสะท้อนในเกมแยกแสงสีใดก็ตามเป็นลำที่ตรงไปหนึ่งลำและลำที่เลี้ยวหนึ่งลำเหมือนกันเสมอ</li><li>แผ่นจริงมีความหนา ที่ผิวด้านหลังจึงเกิดการสะท้อนอ่อน ๆ เพิ่มอีกครั้ง และแสงที่ผ่านอย่างเฉียงจะเลื่อนไปทางข้างเล็กน้อย ในเกม แสงแยกเป็นสองแขนงอย่างแม่นยำตรงกลางช่อง</li><li>ในความเป็นจริงวางกระจกกึ่งสะท้อนได้ทุกมุม ในเกมเหมือนกระจกที่มีเพียงสองท่า คือ “/” และ “\” แสงที่เลี้ยวจึงแยกออกที่ 90 องศาเสมอ</li><li>ในความเป็นจริง ถ้านำแสงที่แยกออกไปรวมกันที่เดียวอีกครั้ง อาจเกิดลายแทรกสอดที่สว่างและมืดสลับกัน อินเทอร์เฟอโรมิเตอร์ใช้ประโยชน์จากเรื่องนี้ ในเกมไม่มีการแทรกสอด</li></ul>
+          <h2>ลองต่อ</h2>
+          <ul>
+            <li>ใบงานสำหรับพิมพ์: <a href="/th/worksheets/path-of-light/">เส้นทางของแสง</a></li>
+            <li><a href="/th/play/">เล่น PRISM บทที่ 1 บนเบราว์เซอร์</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="หัวข้อก่อนหน้าและถัดไป"><a class="pager__prev" href="/th/learn/reflection/"><span>ก่อนหน้า</span>การสะท้อนของแสง</a><a class="pager__next" href="/th/learn/dispersion/"><span>ถัดไป</span>การกระจายแสง</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/th/learn/">เรียนรู้</a></li><li><a href="/th/worksheets/">ใบงาน</a></li><li><a href="/th/daily/">ปริศนาประจำวัน</a></li><li><a href="/th/play/">ลองเล่น</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-th-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-th-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="บทความ">
+            <h2>บทความ</h2>
+            <ul><li><a href="/th/optics/">เรียนรู้เรื่องแสงผ่านเกมปริศนา: เจ็ดบทของ PRISM</a></li><li><a href="/th/teach-reflection/">การสะท้อนของแสง แผนการสอน 20 นาที</a></li><li><a href="/th/proven-unique/">ด่านปริศนาไม่ได้ทำด้วยมือ</a></li><li><a href="/th/light-beam-games/">เกมแสงแนว Lazors</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/th/about/">เกี่ยวกับ A Driven</a></li><li><a href="/th/support.html">ฝ่ายสนับสนุนและติดต่อ</a></li><li><a href="/th/privacy.html">นโยบายความเป็นส่วนตัว</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="เว็บไซต์ในเครือ A Driven">
+          <h2>เว็บไซต์ในเครือ A Driven</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(ภาษาเกาหลีเท่านั้น)</span><span class="family__desc">ใบงานฝึกคิดเลขฟรี ที่สร้างใหม่ทุกครั้งให้เหมาะกับเด็กแต่ละคน (ป.1–ป.6)</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(ภาษาเกาหลีเท่านั้น)</span><span class="family__desc">แอปสะสมแสตมป์นิสัยแบบเรียบง่าย ใช้ได้ทันทีโดยไม่ต้องสมัครสมาชิก</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">แผนที่วัดในเกาหลี การเช็กอิน และการจาริกแสวงบุญ (ภาษาอังกฤษ)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(ภาษาเกาหลีเท่านั้น)</span><span class="family__desc">วัดและวิเคราะห์ว่าแบรนด์ถูกกล่าวถึงอย่างไรในคำตอบของ AI ตั้งแต่ ChatGPT และ Gemini ไปจนถึง Naver AI Briefing</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">เกมการ์ดเคมีที่การ์ดแต่ละใบคือธาตุหนึ่งชนิด พร้อมโจทย์เคมีรายวันและใบงาน (ภาษาอังกฤษ)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(ภาษาเกาหลีเท่านั้น)</span><span class="family__desc">แผนที่ประวัติศาสตร์ฟรี ดูการเปลี่ยนแปลงอาณาเขตของประเทศต่าง ๆ ตั้งแต่ 5000 ปีก่อน ค.ศ. จนถึงปัจจุบัน ด้วยแถบเลื่อนปีและลูกโลก</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">เว็บไซต์ของบริษัท: การตลาดจากข้อมูลที่ผู้ใช้เลือกแบ่งปันเอง</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="ข้อมูลบริษัท">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>ผู้แทนบริษัท</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>เลขทะเบียนธุรกิจ (เกาหลี)</dt><dd>150-87-01606</dd></div><div><dt>เลขที่จดแจ้งธุรกิจขายทางไกล (เกาหลี)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>ที่อยู่</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>โทรศัพท์</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>ติดต่อ</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="การรับรอง"><li>ได้รับการรับรอง Main-Biz (SME ด้านนวัตกรรมการบริหาร เกาหลี)</li><li>ได้รับการรับรอง Inno-Biz (SME ด้านนวัตกรรมเทคโนโลยี เกาหลี)</li><li>ได้รับการรับรอง ISO 9001:2015 (ระบบการจัดการคุณภาพ)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 เลขที่ใบรับรอง QSC6320 · Korea International Standards Certification (KIC) · มีผลตั้งแต่ 2 พฤศจิกายน 2026 ถึง 1 พฤศจิกายน 2029 · ขอบเขต: การพัฒนาและให้บริการโซลูชัน AI และแอปพลิเคชันการตลาด</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

@@ -41,6 +41,25 @@
   :lang(ko) .sheet {
     word-break: keep-all;
   }
+  /*
+    2026-12-09: 3차 언어 zh-Hant·th·ru 글꼴·자간 규칙. 인쇄 글꼴은 tokens.css의 --sans·--serif를 그대로
+    쓰므로 zh-Hant·th 스택은 거기서 온다. 태국어는 자간·대문자 변환을 끈다(부호 분리 방지).
+  */
+  :lang(th) .sheet {
+    word-break: normal;
+    line-break: auto;
+    line-height: 1.7;
+  }
+  :lang(th) .sheet .tag,
+  :lang(th) .sheet .kicker,
+  :lang(th) .sheet .rules h3,
+  :lang(th) .sheet .concept-answers h3 {
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  :lang(th) .sheet .sheet-title {
+    line-height: 1.35;
+  }
   .sheet h2,
   .sheet h3 {
     margin: 0;

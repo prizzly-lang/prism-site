@@ -6,7 +6,7 @@
     <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
   </defs>
   <rect width="640" height="310" fill="#f4f0e8"/>
-  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', sans-serif">
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'PingFang TC', 'Noto Sans CJK JP', 'Noto Sans CJK TC', 'Thonburi', 'Noto Sans Thai', sans-serif">
 <line x1="30" y1="95" x2="300" y2="95" stroke="#8a8780" stroke-width="10" stroke-linecap="round"/><line x1="30" y1="95" x2="300" y2="95" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/><line x1="30" y1="95" x2="178.5" y2="95" stroke="none" marker-end="url(#mid)"/>
     <line x1="330" y1="95" x2="600" y2="95" stroke="#d7262b" stroke-width="7" stroke-linecap="round"/><line x1="330" y1="95" x2="478.5" y2="95" stroke="none" marker-end="url(#mid)"/>
     <line x1="30" y1="210" x2="300" y2="210" stroke="#2a64d6" stroke-width="7" stroke-linecap="round"/><line x1="30" y1="210" x2="178.5" y2="210" stroke="none" marker-end="url(#mid)"/>

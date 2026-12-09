@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>光的反射：反射定律與入射角、反射角圖解 | PRISM</title>
+    <meta name="description" content="用小鏡子和手電筒的實驗，把光的反射講得國小學生也能看懂；再連到國中的光的反射定律（反射角等於入射角）和光線謎題遊戲 PRISM 第 1 章裡的鏡子。" />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/zh-Hant/learn/reflection/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/reflection/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/reflection/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/reflection/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/reflection/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/reflection/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/reflection/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/reflection/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/reflection/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/reflection/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/reflection/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/reflection/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/reflection/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/reflection/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/reflection/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/reflection/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/reflection/" />
+    <meta property="og:title" content="光的反射：反射定律與入射角、反射角圖解 | PRISM" />
+    <meta property="og:description" content="用小鏡子和手電筒的實驗，把光的反射講得國小學生也能看懂；再連到國中的光的反射定律（反射角等於入射角）和光線謎題遊戲 PRISM 第 1 章裡的鏡子。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/zh-Hant/learn/reflection/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="白光經過稜鏡分成紅色和綠色、點亮兩顆水晶的 PRISM 棋盤" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "光的反射",
+      "description": "用小鏡子和手電筒的實驗，把光的反射講得國小學生也能看懂；再連到國中的光的反射定律（反射角等於入射角）和光線謎題遊戲 PRISM 第 1 章裡的鏡子。",
+      "inLanguage": "zh-Hant",
+      "url": "https://prism.adriven.co/zh-Hant/learn/reflection/",
+      "datePublished": "2026-11-17",
+      "dateModified": "2026-12-03",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "光的反射",
+        "description": "光的反射是指沿直線前進的光照到鏡子等物體表面時改變方向、返回原來介質的現象；在光滑的表面上，反射角等於入射角。"
+      },
+      "teaches": "光的反射",
+      "educationalLevel": "國小高年級 · 國中",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/reflection-law-zh-Hant.svg",
+        "https://prism.adriven.co/img/optics/en-ch1.webp"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/zh-Hant/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "學習",
+          "item": "https://prism.adriven.co/zh-Hant/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "光的反射"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要內容</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/zh-Hant/">PRISM</a>
+        <nav class="site-nav" aria-label="主選單">
+          <ul>
+          <li><a href="/zh-Hant/learn/" aria-current="true">學習</a></li>
+          <li><a href="/zh-Hant/worksheets/">學習單</a></li>
+          <li><a href="/zh-Hant/daily/">每日謎題</a></li>
+          <li><a href="/zh-Hant/play/">試玩</a></li>
+          <li><a href="/zh-Hant/">應用程式</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="語言"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="zh-Hant">繁體中文</span></summary><ul><li><a href="/learn/reflection/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/reflection/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/reflection/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/reflection/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/reflection/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/reflection/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/reflection/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/reflection/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/reflection/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/reflection/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/learn/reflection/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/reflection/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/learn/reflection/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li><li><a href="/th/learn/reflection/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/learn/reflection/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="目前位置"><ol><li><a href="/zh-Hant/">PRISM</a></li><li><a href="/zh-Hant/learn/">學習</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>概念列表 · 1 / 11 光的反射</summary>
+          <nav aria-label="概念列表"><ol><li><a href="/zh-Hant/learn/reflection/" aria-current="page">光的反射</a></li><li><a href="/zh-Hant/learn/beam-splitter/">半透鏡(分光鏡)</a></li><li><a href="/zh-Hant/learn/dispersion/">光的色散</a></li><li><a href="/zh-Hant/learn/light-mixing/">色光的混合</a></li><li><a href="/zh-Hant/learn/color-filters/">濾色鏡</a></li><li><a href="/zh-Hant/learn/spectroscopy/">分光</a></li><li><a href="/zh-Hant/learn/polarization/">偏振</a></li><li><a href="/zh-Hant/learn/straight-light/">光的直線前進與影子</a></li><li><a href="/zh-Hant/learn/refraction/">光的折射</a></li><li><a href="/zh-Hant/learn/lenses/">凸透鏡與凹透鏡</a></li><li><a href="/zh-Hant/learn/plane-mirror/">平面鏡成像</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">1 / 11</p>
+          <h1>光的反射</h1>
+          <p class="page-head__sub">用小鏡子做實驗，簡單易懂 · PRISM 第 1 章「反射」</p>
+          <p class="page-head__date">最後更新 <time datetime="2026-12-03">2026年12月3日</time> · A Driven Inc.</p>
+          <p class="definition">光的反射是指沿直線前進的光照到鏡子等物體表面時改變方向、返回原來介質的現象；在光滑的表面上，反射角等於入射角。</p>
+          <dl class="meta"><dt>適合對象</dt><dd>國小高年級 · 國中</dd><dt>時間</dt><dd>10 分鐘</dd><dt>準備材料</dt><dd>小鏡子、手電筒。測量角度的活動還需要紙、鉛筆、量角器和一張硬紙板。</dd><dt>課程綱要</dt><dd>與 108 課綱自然科學領域有關。國小階段的「光與影像」認識我們能看見物體是因為有光，觀察光沿直線前進、遇到鏡面會反射等現象，不會學入射角、反射角這類角度規律。國中階段的「光的反射與折射」學習光的反射定律，用光路圖表示我們看見物體的過程，並用這個定律解釋平面鏡成像。本頁「國中：光的反射定律」一節對應國中的內容。</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>一個小實驗</h2>
+        <p>只需要一面小鏡子和一支手電筒。把房間稍微調暗，會看得更清楚。</p>
+        <ol><li>把小鏡子平放在桌上。斜著拿手電筒照鏡子中間，在天花板或牆上找到一個<strong>亮點</strong>。</li><li>把手電筒慢慢立起來，再慢慢放低，看亮點往哪邊移動。</li><li>這次手電筒不動，在鏡子靠近手電筒那一端的下面墊一塊橡皮擦，把鏡子稍微抬起，看亮點會怎麼樣。</li></ol>
+        <div class="callout callout--note"><p><strong>安全</strong>：不要把手電筒的光或鏡子反射的光照向別人的眼睛。手電筒幾乎垂直時，反射光會回到自己臉上，不要把臉湊到鏡子上方。不要使用有裂痕的鏡子。</p></div>
+        <h2>發生了什麼事</h2>
+        <p>光沿直線前進。照到鏡子上的光無法穿過鏡子，就改變方向返回來，這就是<strong>光的反射</strong>。天花板上的亮點就是反射光照到的地方。用手擋住鏡子，亮點就消失了，可以由此確認。</p>
+        <p>傾斜手電筒時，亮點移動了。射向鏡子的光方向一變，從鏡子射出的光方向也跟著變。手電筒越垂直，亮點越靠近鏡子正上方；越放低，亮點越往手電筒的另一側遠去。</p>
+        <p>手電筒不動、只傾斜鏡子，亮點也會移動。改變鏡子的朝向，反射光的去向也會改變。在遊戲裡點一下鏡子時發生的就是這件事。</p>
+        <p>把鏡子換成一張白紙再照一次，天花板上不會出現清楚的亮點。紙的表面在顯微鏡下放大來看是凹凸不平的，會把光向各個方向散射。我們能看見書本、人臉這些自己不會發光的物體，也是因為它們反射的光進入了我們的眼睛。因為光向各個方向散開，所以在房間裡任何位置都能看見這個物體。</p>
+        <h2>國中：光的反射定律</h2>
+        <p>在光照到鏡面的那一點，作一條垂直於鏡面的直線，叫作<strong>法線</strong>。射向鏡面的光（入射光線）與法線的夾角叫<strong>入射角</strong>，從鏡面射出的光（反射光線）與法線的夾角叫<strong>反射角</strong>。</p>
+        <p><strong>光的反射定律</strong>：反射角總是等於入射角；入射光線、反射光線和法線在同一平面內。即使在紙這樣粗糙的表面上，每一個凹凸的小面也都遵守這個定律。</p>
+        <figure class="figure"><img src="/img/learn/reflection-law-zh-Hant.svg" alt="圖：一束光斜著照到平面鏡上並被反射。在入射點垂直於鏡面的虛線是法線。入射光線與法線的夾角是入射角，反射光線與法線的夾角是反射角，兩個角相等。" width="640" height="340" loading="lazy" decoding="async" /></figure>
+        <ul><li>兩個角都從<strong>法線</strong>量起，而不是從鏡面量起。從鏡面量是很常見的錯誤。</li><li>光垂直照到鏡面時，入射角是 0 度。反射角也是 0 度，所以光沿原路返回。</li><li>鏡子轉過某個角度時，法線也跟著轉過同樣的角度，所以反射光轉過的角度是它的<strong>兩倍</strong>。這是第 3 步裡鏡子只抬起一點、亮點卻移動很遠的原因之一。天花板越遠，同樣的角度下亮點移動得越遠。</li></ul>
+        <p><strong>在紙上量一量</strong>：用硬紙板擋住手電筒，只留一條細縫，就得到一束細光。把鏡子垂直立在紙上，沿鏡子背面（鍍銀的一面）用鉛筆畫一條線。讓細光貼著紙面射向鏡子。用鉛筆描出入射光和反射光，畫出法線，再用量角器量入射角和反射角。量出來兩個角幾乎相等，相差不超過幾度。</p>
+        <h2>遊戲裡的樣子</h2>
+        <p>A Driven 開發的光線謎題遊戲 PRISM 在第 1 章「反射」裡從鏡子開始。這一章的關卡只有三種零件：光源、鏡子和水晶。光源向一個方向射出紅、綠、藍中一種顏色的光。水晶收到自己顏色的光就會亮起來。點亮全部水晶就過關。</p>
+        <p>鏡子斜放在格子裡。點一下鏡子，它會轉 90 度，在「/」和「\」兩種形狀之間切換。鏡子只有這兩種姿態。光只沿上、下、左、右前進，所以總是以 45 度照到鏡子上，總是轉 90 度。往哪邊轉，由鏡子傾斜的方向決定。</p>
+        <figure class="figure"><img src="/img/optics/en-ch1.webp" alt="PRISM 第 1 章「反射」的原理卡片（英文，與遊戲中顯示的相同）。最上方寫著目標：「Light every crystal to finish a level. Tap a piece to steer the beam.」（點亮每顆水晶就能過關；點一下零件來引導光束）。「Before tap」（點之前）的棋盤裡，左側光源的藍光照到「\」形鏡子後向下轉，到不了上方的水晶；「After tap」（點之後）的棋盤裡鏡子變成「/」形，光向上轉，藍色水晶亮起來。下方是反射的簡短說明和遊戲規則。" width="680" height="1084" loading="lazy" decoding="async" /></figure>
+        <p>用國中的光的反射定律來看，入射角和反射角都是 45 度，所以入射光和反射光之間是 90 度。另外，鏡子轉 90 度時，反射光轉過它的兩倍，也就是 180 度。上面卡片裡本來向下走的光，點一下就改為向上走，就是這個例子。</p>
+        <p>在<a href="/zh-Hant/play/">瀏覽器體驗版</a>裡，不用安裝、不用註冊，就能馬上玩第 1 章的 14 個關卡（遊戲為英文）。上課時，可以讓學生在點之<em>前</em>先說「光會往哪邊轉？」，練習預測反射光的方向。連時間分配都排好的上課流程見<a href="/zh-Hant/teach-reflection/">20 分鐘教案</a>。</p>
+          <h2>檢查你懂了嗎</h2>
+          <div><details class="disclosure"><summary>手電筒的光垂直照到鏡面上，反射光會去哪裡？</summary><div class="disclosure__body"><p>沿原路返回手電筒。光沿法線射入，入射角是 0 度，反射角也是 0 度。</p></div></details><details class="disclosure"><summary>入射角是 30 度時，反射角是多少度？入射光線和反射光線之間的夾角是多少度？</summary><div class="disclosure__body"><p>反射角是 30 度。兩個角分別在法線兩側，所以兩條光線之間的夾角是 30 度 + 30 度 = 60 度。</p></div></details><details class="disclosure"><summary>在 PRISM 裡，向右前進的光遇到「/」形鏡子會往哪邊走？點一下鏡子之後呢？</summary><div class="disclosure__body"><p>向上轉。點一下後鏡子變成「\」形，光向下轉。無論哪種情況，光都以 45 度照到鏡子上，所以轉 90 度。</p></div></details></div>
+          <h2>遊戲和真實的光在這些地方不一樣</h2>
+          <ul><li>真實的鏡子對任何角度射來的光都按「反射角等於入射角」反射，鏡子也可以一點一點轉動。遊戲裡光只沿上下左右前進，鏡子每點一下就在相差 90 度的兩個方向之間切換，所以光總是正好轉 90 度。</li><li>家裡的鏡子是在玻璃背面鍍一層薄金屬、再塗上漆做成的，只有一面能反光。遊戲裡的鏡子兩面都能反射光。</li><li>真實的鏡子會吸收一點光，反射光比射入的光稍暗。遊戲不計算光的亮度，鏡子也不會改變光的顏色。</li><li>現實中幾乎所有物體都會反射光，粗糙的表面會把光向各個方向散射。遊戲裡能反射光的零件只有鏡子和第 2 章的半透鏡，水晶、光源和牆會吸收照到它們的光。</li></ul>
+          <h2>接著試試</h2>
+          <ul>
+            <li>可列印的學習單: <a href="/zh-Hant/worksheets/path-of-light/">光的路徑</a></li>
+            <li><a href="/zh-Hant/play/">在瀏覽器裡玩 PRISM 第 1 章</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="上一個與下一個概念"><a class="pager__next" href="/zh-Hant/learn/beam-splitter/"><span>下一個</span>半透鏡(分光鏡)</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/zh-Hant/learn/">學習</a></li><li><a href="/zh-Hant/worksheets/">學習單</a></li><li><a href="/zh-Hant/daily/">每日謎題</a></li><li><a href="/zh-Hant/play/">試玩</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-zh-hant-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-zh-hant-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="文章">
+            <h2>文章</h2>
+            <ul><li><a href="/zh-Hant/optics/">用解謎遊戲學光學：PRISM 的七個章節與真實的光</a></li><li><a href="/zh-Hant/teach-reflection/">光的反射 20 分鐘教案</a></li><li><a href="/zh-Hant/proven-unique/">我沒有手工設計謎題關卡</a></li><li><a href="/zh-Hant/light-beam-games/">類似 Lazors 的遊戲</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/zh-Hant/about/">關於 A Driven</a></li><li><a href="/zh-Hant/support.html">支援與聯絡</a></li><li><a href="/zh-Hant/privacy.html">隱私權政策</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="A Driven 旗下網站">
+          <h2>A Driven 旗下網站</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">每次為孩子重新出題、依程度調整的免費計算練習單（國小 1 至 6 年級）</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">不用註冊就能馬上使用的簡單習慣蓋章應用程式</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">韓國寺院地圖、打卡與巡禮(英文)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">衡量品牌在 ChatGPT、Gemini、Naver AI 簡報等 AI 回答中如何被提及，並提供診斷的平台</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">每張卡都是一種元素的化學卡牌遊戲，另有每日化學題與學習單(英文)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">免費歷史地圖：用年份滑桿和地球儀查看西元前 5000 年至今各國疆域的變遷</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">公司網站：運用使用者主動提供的資料進行行銷</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="公司資訊">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>代表人</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>企業登記號碼（韓國）</dt><dd>150-87-01606</dd></div><div><dt>通信販賣業申報號碼（韓國）</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>地址</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>電話</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>洽詢</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="認證"><li>Main-Biz 認證（韓國經營創新型中小企業）</li><li>Inno-Biz 認證（韓國技術創新型中小企業）</li><li>ISO 9001:2015 認證（品質管理系統）</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 證書編號 QSC6320 · 韓國國際規格認證院（KIC） · 有效期 2026年11月2日至2029年11月1日 · 範圍：AI 解決方案及行銷應用程式的開發與服務</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

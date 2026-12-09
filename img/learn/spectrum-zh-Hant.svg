@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" aria-labelledby="t d" xml:lang="zh-Hant">
+  <title id="t">連續光譜和氫的線狀光譜</title>
+  <desc id="d">上面的帶是白光分開後的連續光譜，從紫色（400nm 附近）到紅色（700nm 附近）顏色連續不斷。下面的帶是氫氣發出的光分開後的樣子：黑色背景上只有 410、434、486、656nm 四處亮線。每種元素的譜線位置不同，可以像指紋一樣用來辨認。</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+    <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+  </defs>
+  <rect width="640" height="320" fill="#f4f0e8"/>
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'PingFang TC', 'Noto Sans CJK JP', 'Noto Sans CJK TC', 'Thonburi', 'Noto Sans Thai', sans-serif">
+<defs><linearGradient id="sp" x1="50" x2="590" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0.000" stop-color="#4b1d8f"/><stop offset="0.088" stop-color="#6a2fb8"/><stop offset="0.176" stop-color="#3a3fd6"/><stop offset="0.265" stop-color="#2a64d6"/><stop offset="0.324" stop-color="#19a7c9"/><stop offset="0.412" stop-color="#2e9a43"/><stop offset="0.529" stop-color="#9ac21a"/><stop offset="0.588" stop-color="#e8c21a"/><stop offset="0.647" stop-color="#ef7d1a"/><stop offset="0.765" stop-color="#d7262b"/><stop offset="0.941" stop-color="#a3161c"/><stop offset="1.000" stop-color="#6e0f12"/></linearGradient></defs>
+    <text x="50" y="40" font-size="16" text-anchor="start" fill="#1d1d1b">把白光（陽光、燈泡）分開：各種顏色連成一條帶</text>
+    <rect x="50" y="52" width="540" height="64" fill="url(#sp)" stroke="#1d1d1b" stroke-width="1.5"/>
+    <text x="50" y="160" font-size="16" text-anchor="start" fill="#1d1d1b">把氫氣發出的光分開：只有四條固定顏色的亮線</text>
+    <rect x="50" y="172" width="540" height="64" fill="#0d0d0d" stroke="#1d1d1b" stroke-width="1.5"/>
+    <rect x="95.1" y="172" width="5" height="64" fill="#7a3fd0"/><rect x="133.3" y="172" width="5" height="64" fill="#4f5bff"/><rect x="215.9" y="172" width="5" height="64" fill="#22c3e6"/><rect x="485.9" y="172" width="5" height="64" fill="#ff3030"/>
+    <text x="97.6" y="256" font-size="14" text-anchor="middle" fill="#1d1d1b">410</text><text x="135.8" y="256" font-size="14" text-anchor="middle" fill="#1d1d1b">434</text><text x="218.4" y="256" font-size="14" text-anchor="middle" fill="#1d1d1b">486</text><text x="488.4" y="256" font-size="14" text-anchor="middle" fill="#1d1d1b">656</text>
+    <line x1="81.8" y1="268" x2="81.8" y2="276" stroke="#1d1d1b" stroke-width="1.5"/><text x="81.8" y="294" font-size="15" text-anchor="middle" fill="#1d1d1b">400</text><line x1="240.6" y1="268" x2="240.6" y2="276" stroke="#1d1d1b" stroke-width="1.5"/><text x="240.6" y="294" font-size="15" text-anchor="middle" fill="#1d1d1b">500</text><line x1="399.4" y1="268" x2="399.4" y2="276" stroke="#1d1d1b" stroke-width="1.5"/><text x="399.4" y="294" font-size="15" text-anchor="middle" fill="#1d1d1b">600</text><line x1="558.2" y1="268" x2="558.2" y2="276" stroke="#1d1d1b" stroke-width="1.5"/><text x="558.2" y="294" font-size="15" text-anchor="middle" fill="#1d1d1b">700</text>
+    <line x1="50" y1="268" x2="590" y2="268" stroke="#1d1d1b" stroke-width="1.5"/>
+    <text x="590" y="314" font-size="15" text-anchor="end" fill="#1d1d1b">波長（nm）</text>
+  </g>
+</svg>

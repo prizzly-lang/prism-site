@@ -11,6 +11,7 @@
  * 언어 전환을 펼친 목록에서 <details><summary> 드롭다운(자바스크립트 없음)으로 바꿨다. 375px에서 머리말이
  * 여러 줄로 불어나지 않게 하려는 것이다.
  * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다(OG_ALT만 언어별 글자다).
+ * 2026-12-09: 사용자 요청(「3차 언어」)으로 zh-Hant·th·ru를 더했다(OG_ALT).
  */
 
 import {
@@ -39,6 +40,9 @@ const OG_ALT = {
   vi: 'Bàn chơi PRISM: ánh sáng trắng tán sắc qua lăng kính thành đỏ và xanh lá, làm sáng hai tinh thể',
   it: 'Un campo di gioco di PRISM: la luce bianca si separa in rosso e verde in un prisma e accende due cristalli',
   tr: 'PRISM tahtası: beyaz ışık bir prizmada kırmızı ve yeşile ayrılır ve iki kristali yakar',
+  'zh-Hant': '白光經過稜鏡分成紅色和綠色、點亮兩顆水晶的 PRISM 棋盤',
+  th: 'กระดาน PRISM ที่แสงสีขาวผ่านปริซึมแยกเป็นสีแดงและสีเขียว แล้วทำให้คริสตัลสองอันสว่างขึ้น',
+  ru: 'Поле PRISM: белый свет в призме расщепляется на красный и зелёный и зажигает два кристалла',
 };
 
 /** 언어별 본문 글꼴. 첫 화면 글자가 이것으로 그려지므로 미리 받는다. */

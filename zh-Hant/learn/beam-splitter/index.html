@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>半透鏡（分光鏡）原理：把一束光分成兩束的鏡子 | PRISM</title>
+    <meta name="description" content="透過透明板和手電筒的實驗、夜晚的窗玻璃、提詞機和 LIGO，以及光線謎題遊戲 PRISM 第 2 章，了解半透鏡（分光鏡）把一束光分成兩束的原理。" />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/zh-Hant/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/beam-splitter/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/beam-splitter/" />
+    <meta property="og:title" content="半透鏡（分光鏡）原理：把一束光分成兩束的鏡子 | PRISM" />
+    <meta property="og:description" content="透過透明板和手電筒的實驗、夜晚的窗玻璃、提詞機和 LIGO，以及光線謎題遊戲 PRISM 第 2 章，了解半透鏡（分光鏡）把一束光分成兩束的原理。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="zh_TW" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/zh-Hant/learn/beam-splitter/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="白光經過稜鏡分成紅色和綠色、點亮兩顆水晶的 PRISM 棋盤" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "半透鏡（分光鏡）",
+      "description": "透過透明板和手電筒的實驗、夜晚的窗玻璃、提詞機和 LIGO，以及光線謎題遊戲 PRISM 第 2 章，了解半透鏡（分光鏡）把一束光分成兩束的原理。",
+      "inLanguage": "zh-Hant",
+      "url": "https://prism.adriven.co/zh-Hant/learn/beam-splitter/",
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-12-03",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "半透鏡（分光鏡）",
+        "description": "半透鏡（分光鏡）是一種光學元件，它讓射來的光一部分穿透、一部分反射，把一束光分成兩束。"
+      },
+      "teaches": "半透鏡（分光鏡）",
+      "educationalLevel": "國小高年級 · 國中（課外延伸）",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/beam-splitter-zh-Hant.svg",
+        "https://prism.adriven.co/img/optics/en-ch2.webp"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/zh-Hant/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "學習",
+          "item": "https://prism.adriven.co/zh-Hant/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "半透鏡（分光鏡）"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要內容</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/zh-Hant/">PRISM</a>
+        <nav class="site-nav" aria-label="主選單">
+          <ul>
+          <li><a href="/zh-Hant/learn/" aria-current="true">學習</a></li>
+          <li><a href="/zh-Hant/worksheets/">學習單</a></li>
+          <li><a href="/zh-Hant/daily/">每日謎題</a></li>
+          <li><a href="/zh-Hant/play/">試玩</a></li>
+          <li><a href="/zh-Hant/">應用程式</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="語言"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="zh-Hant">繁體中文</span></summary><ul><li><a href="/learn/beam-splitter/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/beam-splitter/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/beam-splitter/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/beam-splitter/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/beam-splitter/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/beam-splitter/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/beam-splitter/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/beam-splitter/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/beam-splitter/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/beam-splitter/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/learn/beam-splitter/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/beam-splitter/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/learn/beam-splitter/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li><li><a href="/th/learn/beam-splitter/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/learn/beam-splitter/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="目前位置"><ol><li><a href="/zh-Hant/">PRISM</a></li><li><a href="/zh-Hant/learn/">學習</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>概念列表 · 2 / 11 半透鏡(分光鏡)</summary>
+          <nav aria-label="概念列表"><ol><li><a href="/zh-Hant/learn/reflection/">光的反射</a></li><li><a href="/zh-Hant/learn/beam-splitter/" aria-current="page">半透鏡(分光鏡)</a></li><li><a href="/zh-Hant/learn/dispersion/">光的色散</a></li><li><a href="/zh-Hant/learn/light-mixing/">色光的混合</a></li><li><a href="/zh-Hant/learn/color-filters/">濾色鏡</a></li><li><a href="/zh-Hant/learn/spectroscopy/">分光</a></li><li><a href="/zh-Hant/learn/polarization/">偏振</a></li><li><a href="/zh-Hant/learn/straight-light/">光的直線前進與影子</a></li><li><a href="/zh-Hant/learn/refraction/">光的折射</a></li><li><a href="/zh-Hant/learn/lenses/">凸透鏡與凹透鏡</a></li><li><a href="/zh-Hant/learn/plane-mirror/">平面鏡成像</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">2 / 11</p>
+          <h1>半透鏡（分光鏡）</h1>
+          <p class="page-head__sub">PRISM 第 2 章「分裂」</p>
+          <p class="page-head__date">最後更新 <time datetime="2026-12-03">2026年12月3日</time> · A Driven Inc.</p>
+          <p class="definition">半透鏡（分光鏡）是一種光學元件，它讓射來的光一部分穿透、一部分反射，把一束光分成兩束。</p>
+          <dl class="meta"><dt>適合對象</dt><dd>國小高年級 · 國中（課外延伸）</dd><dt>時間</dt><dd>10 分鐘</dd><dt>準備材料</dt><dd>手電筒、一片透明塑膠板（空光碟盒的蓋子或透明墊板）、一張白紙。</dd><dt>課程綱要</dt><dd>108 課綱自然科學領域中沒有直接講半透鏡的內容，本頁屬於課外延伸。作為基礎的光的反射，對應國小「光與影像」（光遇到物體會反射）和國中「光的反射與折射」的內容。</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>一個小實驗</h2>
+        <p>沒有真正的半透鏡也沒關係，因為透明塑膠板也會反射一點光。房間越暗，看得越清楚。</p>
+        <ol><li>把手電筒平放在桌上，照向牆壁，找到牆上的<strong>亮點</strong>。</li><li>在手電筒和牆之間立起透明板，讓光斜著（大約 45 度）照到板上。看看牆上的亮點還在不在。</li><li>把板想成一扇半開的門。從手電筒這邊看，板面朝左轉，就把白紙立在板的左側；朝右轉，就立在右側。白紙離板大約一個手掌寬。在白紙上找<strong>第二個亮點</strong>，它比牆上的亮點暗得多。找不到的話，把白紙繞著板慢慢移動尋找。</li><li>一點一點地轉動板，看看兩個亮點中哪一個在移動。亮點跑出白紙時，把白紙跟著移過去。</li></ol>
+        <div class="callout callout--note"><p><strong>安全</strong>：使用塑膠板，不要用容易破裂的玻璃片。不要把手電筒的光或板反射的光照向別人的眼睛。不要使用雷射筆。</p></div>
+        <h2>發生了什麼事</h2>
+        <p>一束光在板上分成了兩束。大部分光<strong>穿透</strong>板，直直地照到牆上；一小部分在板的表面被<strong>反射</strong>，照到旁邊的白紙上。看起來透明的物體，也不會讓光全部通過。</p>
+        <figure class="figure"><img src="/img/learn/beam-splitter-zh-Hant.svg" alt="圖：從左邊射來的一束光照到斜放 45 度的半透鏡上，分成兩束：一部分穿過鏡子繼續向右前進，一部分被反射向上轉。分出的兩束光畫得比入射光細。" width="640" height="300" loading="lazy" decoding="async" /></figure>
+        <p>轉動板時，只有白紙上的亮點在動，牆上的亮點幾乎不動。因為反射光的方向跟著板的朝向變化，而穿透的光仍沿原來的方向前進。</p>
+        <p>玻璃或透明塑膠的一個表面，會把接近正對著射來的光反射約 4%。板有前後兩個表面，加起來大約 8%；斜著照時還會稍多一些。所以白紙上的亮點很暗。前後兩個表面各反射一次，但用手電筒照時，兩個亮點幾乎重疊，看起來只有一個。</p>
+        <p><strong>夜晚的窗玻璃。</strong>每天晚上都能看到同樣的現象。晚上在開著燈的房間裡看窗戶，會在玻璃裡看到自己。白天玻璃也同樣在反射，只是從外面照進來的光亮得多，把微弱的反射蓋過去了。</p>
+        <h2>真正的半透鏡</h2>
+        <p>名字裡有「半透」，但它並不像毛玻璃那樣模糊。它是一片既能清楚看到對面、又能像鏡子一樣映出東西的板。</p>
+        <p>實驗室裡的半透鏡，是在玻璃板上鍍一層極薄的金屬，或者疊上好幾層透明薄膜做成的。調整膜的厚度和材料，就能決定反射光和穿透光的比例。最常用的是各占一半（50:50），也有 70:30、90:10 這樣偏向一邊的。英文叫 beam splitter，意思是把光束（beam）分開（split），所以也叫分光鏡。</p>
+        <p>不管怎麼分，都不會產生新的光。<strong>穿透的光、反射的光，再加上板吸收的少量光，等於射來的光。</strong>所以分出的兩束光都比原來的光暗。50:50 的半透鏡射出的兩束光，各自大約是原來亮度的一半。</p>
+        <h3>用在哪裡</h3>
+        <ul><li><strong>提詞機</strong>：讓新聞主播看著攝影機也能念稿子的裝置。攝影機鏡頭前斜放著一片玻璃，把下方螢幕上的字反射給主播。攝影機在玻璃後面，用穿透玻璃的光拍攝主播。</li><li><strong>單向透視玻璃</strong>：把鍍了薄金屬的玻璃放在明亮的房間和昏暗的房間之間。在明亮的房間裡，自己這邊的反射光亮得多，玻璃看起來像鏡子；在昏暗的房間裡，從對面透過來的光更亮，玻璃看起來像窗戶。原理和夜晚的窗玻璃一樣。</li><li><strong>汽車抬頭顯示器（HUD）</strong>：把車速等資訊投射到前擋風玻璃上。玻璃把這些光反射給駕駛，路面射來的光照樣穿透。</li><li><strong>干涉儀</strong>：用半透鏡把光分成兩束，讓它們走不同的路再合在一起，兩條路的長度哪怕只變一點點也能察覺。2015 年 9 月 14 日首次偵測到重力波的 LIGO 就是這樣的干涉儀，兩條臂各長 4 公里。</li></ul>
+        <h2>遊戲裡的樣子</h2>
+        <p>A Driven 開發的光線謎題遊戲 PRISM 在第 2 章「分裂」裡第一次出現半透鏡。半透鏡和鏡子一樣斜放在一個格子裡，點一下就在「/」和「\」兩種形狀之間切換。為了和鏡子區分，它畫成兩條平行線。</p>
+        <p>光照到半透鏡上會變成兩束：一束沿原方向<strong>繼續直行</strong>，另一束像遇到同樣形狀的鏡子一樣<strong>轉 90 度</strong>。兩束光的顏色都和射來的光相同。點一下後只有轉彎的那束光換到反方向，直行的光不變。這和實驗裡轉動板時牆上的亮點不動是一樣的。</p>
+        <figure class="figure"><img src="/img/optics/en-ch2.webp" alt="PRISM 第 2 章「Split」（分裂）的原理卡片（英文，與遊戲中顯示的相同）。在「Before tap」（點之前）的棋盤裡，左邊光源的綠光在「\」形半透鏡處分成兩束，一束向右直行，一束向下轉，上方的水晶沒有亮；在「After tap」（點之後）的棋盤裡半透鏡變成「/」形，直行的光不變，轉彎的光向上照到綠色水晶，水晶亮起來。下方是半透鏡的簡短說明和遊戲規則。" width="680" height="1052" loading="lazy" decoding="async" /></figure>
+        <p>光束變多了，一個光源就能點亮好幾顆水晶。光經過一個半透鏡變成兩束，其中一束再經過一個半透鏡就變成三束。第 2 章的 32 個關卡問的都是：「這束光應該在哪裡分開，才能照到所有水晶？」有幾關還放了牆。牆會吸收照到它的光，光就在那裡結束。</p>
+        <p><a href="/zh-Hant/play/">瀏覽器體驗版</a>只到只有鏡子的第 1 章（遊戲為英文）。半透鏡經常出現在每天更新三關的<a href="/zh-Hant/daily/">每日謎題</a>裡，下面可列印的學習單第二關也有。上課時，可以讓學生在點之<em>前</em>先畫一畫：「光會變成幾束？每一束照到哪裡？」</p>
+          <h2>檢查你懂了嗎</h2>
+          <div><details class="disclosure"><summary>有一片半透鏡會反射射來光的 30%。不考慮板吸收的光，穿透的光是百分之多少？</summary><div class="disclosure__body"><p>70%。穿透的光和反射的光加起來應該等於射來的光，所以 100% - 30% = 70%。實際上板會吸收一點光，所以比這稍少。</p></div></details><details class="disclosure"><summary>晚上在開著燈的房間裡，能在窗玻璃裡看到自己，為什麼白天不容易看到？</summary><div class="disclosure__body"><p>玻璃白天和晚上都同樣反射一部分光。白天從外面穿透玻璃照進來的光亮得多，微弱的反射就不顯眼了。晚上外面很暗，只剩下反射出的自己。</p></div></details><details class="disclosure"><summary>在 PRISM 裡，向右前進的光遇到「\」形半透鏡會怎樣？點一下之後呢？</summary><div class="disclosure__body"><p>光分成兩束，一束繼續向右，一束向下轉。點一下後變成「/」形，向右的光不變，只有轉彎的光改為向上。</p></div></details></div>
+          <h2>遊戲和真實的光在這些地方不一樣</h2>
+          <ul><li>真實的半透鏡射出的兩束光都比射來的光暗。遊戲不計算光的亮度，不管分幾次，分出的每一束光都能完全點亮水晶。</li><li>真實的半透鏡分光比例因產品而不同，還會隨入射角度和光的顏色略有變化，板也會吸收一點光。遊戲裡的半透鏡對任何顏色的光都一樣，總是分成一束直行、一束轉彎。</li><li>真實的板有厚度，背面還會再產生一次較弱的反射，斜著穿透的光也會稍微向旁邊平移。遊戲裡光正好在格子中心分成兩束。</li><li>真實的半透鏡可以按任何角度擺放。遊戲裡它和鏡子一樣只有「/」和「\」兩種擺法，所以轉彎的光總是轉 90 度。</li><li>現實中把分開的光再合到一起，可能出現明暗相間的干涉條紋，干涉儀就是利用這一點。遊戲裡沒有干涉。</li></ul>
+          <h2>接著試試</h2>
+          <ul>
+            <li>可列印的學習單: <a href="/zh-Hant/worksheets/path-of-light/">光的路徑</a></li>
+            <li><a href="/zh-Hant/play/">在瀏覽器裡玩 PRISM 第 1 章</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="上一個與下一個概念"><a class="pager__prev" href="/zh-Hant/learn/reflection/"><span>上一個</span>光的反射</a><a class="pager__next" href="/zh-Hant/learn/dispersion/"><span>下一個</span>光的色散</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/zh-Hant/learn/">學習</a></li><li><a href="/zh-Hant/worksheets/">學習單</a></li><li><a href="/zh-Hant/daily/">每日謎題</a></li><li><a href="/zh-Hant/play/">試玩</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-zh-hant-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-zh-hant-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="文章">
+            <h2>文章</h2>
+            <ul><li><a href="/zh-Hant/optics/">用解謎遊戲學光學：PRISM 的七個章節與真實的光</a></li><li><a href="/zh-Hant/teach-reflection/">光的反射 20 分鐘教案</a></li><li><a href="/zh-Hant/proven-unique/">我沒有手工設計謎題關卡</a></li><li><a href="/zh-Hant/light-beam-games/">類似 Lazors 的遊戲</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/zh-Hant/about/">關於 A Driven</a></li><li><a href="/zh-Hant/support.html">支援與聯絡</a></li><li><a href="/zh-Hant/privacy.html">隱私權政策</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="A Driven 旗下網站">
+          <h2>A Driven 旗下網站</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">每次為孩子重新出題、依程度調整的免費計算練習單（國小 1 至 6 年級）</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">不用註冊就能馬上使用的簡單習慣蓋章應用程式</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">韓國寺院地圖、打卡與巡禮(英文)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">衡量品牌在 ChatGPT、Gemini、Naver AI 簡報等 AI 回答中如何被提及，並提供診斷的平台</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">每張卡都是一種元素的化學卡牌遊戲，另有每日化學題與學習單(英文)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(僅限韓語)</span><span class="family__desc">免費歷史地圖：用年份滑桿和地球儀查看西元前 5000 年至今各國疆域的變遷</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">公司網站：運用使用者主動提供的資料進行行銷</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="公司資訊">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>代表人</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>企業登記號碼（韓國）</dt><dd>150-87-01606</dd></div><div><dt>通信販賣業申報號碼（韓國）</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>地址</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>電話</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>洽詢</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="認證"><li>Main-Biz 認證（韓國經營創新型中小企業）</li><li>Inno-Biz 認證（韓國技術創新型中小企業）</li><li>ISO 9001:2015 認證（品質管理系統）</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 證書編號 QSC6320 · 韓國國際規格認證院（KIC） · 有效期 2026年11月2日至2029年11月1日 · 範圍：AI 解決方案及行銷應用程式的開發與服務</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

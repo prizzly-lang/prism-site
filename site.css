@@ -91,9 +91,17 @@
     이름처럼 한글 몇 글자만 있어도 브라우저가 한글 글꼴(약 44KB)을 받았다(2026-12-07 점검).
     그 몇 글자는 시스템 한글 글꼴로 그린다. 일본어·중국어 페이지는 아래 규칙이 이미 그렇다.
   */
+  /* 2026-12-09: 3차 언어 zh-Hant·th·ru 글꼴·자간 규칙. (ru 추가. de·id·pt·vi·it·tr도 기본 목록에 한글 글꼴이 섞여 있어 같이 묶음.) */
   :lang(en),
   :lang(es),
-  :lang(fr) {
+  :lang(fr),
+  :lang(de),
+  :lang(id),
+  :lang(pt),
+  :lang(vi),
+  :lang(it),
+  :lang(tr),
+  :lang(ru) {
     --serif: 'Prism Serif', 'Apple SD Gothic Neo', serif;
     --sans: 'Prism Sans', -apple-system, system-ui, 'Apple SD Gothic Neo', sans-serif;
   }
@@ -105,6 +113,17 @@
   :lang(zh-Hans) {
     --serif: 'Prism Serif', 'Songti SC', 'Noto Serif SC', serif;
     --sans: 'Prism Sans', 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif;
+  }
+  :lang(zh-Hant) {
+    --serif: 'Prism Serif', 'Songti TC', 'Noto Serif TC', 'PMingLiU', serif;
+    --sans: 'Prism Sans', 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', system-ui, sans-serif;
+  }
+  /* 태국어: 위아래로 쌓이는 성조·모음 부호가 잘리지 않게 줄 높이를 넉넉히. */
+  :lang(th) {
+    --serif: 'Prism Serif', 'Noto Serif Thai', 'Thonburi', serif;
+    --sans: 'Prism Sans', 'Thonburi', 'Noto Sans Thai', 'Sukhumvit Set', 'Leelawadee UI', system-ui, sans-serif;
+    --leading-body: 1.7;
+    --leading-tight: 1.4;
   }
 
   /* 인쇄: 종이 위 검은 잉크. 의미 층만 덮어쓴다. */
@@ -154,6 +173,15 @@
     word-break: keep-all;
   }
 
+  /* 2026-12-09: 3차 언어 zh-Hant·th·ru 글꼴·자간 규칙. 태국어는 띄어쓰기가 없어 브라우저 사전으로 줄을 바꾼다. */
+  :lang(th) body {
+    word-break: normal;
+    line-break: auto;
+  }
+  :lang(th) h1 {
+    letter-spacing: 0;
+  }
+
   h1,
   h2 {
     font-family: var(--serif);
@@ -194,7 +222,9 @@
   */
   :lang(ko) em,
   :lang(ja) em,
-  :lang(zh-Hans) em {
+  :lang(zh-Hans) em,
+  :lang(zh-Hant) em,
+  :lang(th) em {
     font-style: normal;
     font-weight: 600;
     color: var(--ink);
@@ -361,6 +391,7 @@
   상태와 화면 모양이 어긋나지 않는다. 견본은 /design/.
 */
 
+/* 2026-12-09: 3차 언어 zh-Hant·th·ru 글꼴·자간 규칙. */
 @layer components {
   /* ── 건너뛰기 링크: 첫 포커스. 포커스를 받을 때만 보인다. ───────────── */
   .skip-link {
@@ -1371,6 +1402,13 @@
     .with-sidebar {
       display: block;
     }
+  }
+}
+
+/* 태국어는 자간을 벌리지 않는다(글자 부호가 떨어져 읽기 어렵다). */
+@layer components {
+  :lang(th) .site-logo {
+    letter-spacing: 0;
   }
 }
 

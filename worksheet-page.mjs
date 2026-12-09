@@ -22,6 +22,7 @@
  * 스크린 리더에는 판마다 role="img"와 이름을 준다(그림 속 글자 대신 무엇을 하는 판인지).
  *
  * 2026-12-08: 사용자 요청(「언어 최대한 확장」)으로 id·de·pt-BR을 더했다. CC deed는 id·de·pt(브라질 포르투갈어도 pt).
+ * 2026-12-09: 사용자 요청(「3차 언어」)으로 zh-Hant·th·ru를 더했다. CC deed 번역본은 zh-hant·ru만 있다(th는 영어로 되돌아가 DEED에 넣지 않았다. 2026-12-09 확인).
  * 2026-12-09: 사용자 요청(「2차 언어」)으로 vi·it·tr을 더했다. CC deed는 it·tr만 번역본이 있다(vi는 영어로 되돌아가 DEED에 넣지 않았다. 2026-12-09 확인).
  */
 
@@ -116,6 +117,21 @@ const LIST = {
     desc: 'PRISM ışık bulmacası oyununun tahtalarından hazırlanmış, yazdırılabilir ücretsiz çalışma kâğıtları: yansıma, yarı geçirgen aynalar, prizmalar ve renkli ışıkların karışımı, kurşun kalemle çözülür. Siyah-beyaz yazdırma için tasarlandı, cevap anahtarı ayrıdır.',
     lead: 'Sınıfta ya da evde yazdırıp kullanabileceğin A4 çalışma kâğıtları. Siyah-beyaz yazdırınca da çözülür ve her birinin öğretmen için ayrı bir cevap anahtarı vardır.',
   },
+  'zh-Hant': {
+    title: '可列印的光學學習單',
+    desc: '用光線謎題遊戲 PRISM 的棋盤製作的免費可列印學習單：反射、半透鏡、稜鏡和色光混合，用鉛筆作答。專為黑白列印設計，另附解答。',
+    lead: '可列印的 A4 學習單，在教室或家裡都能使用。黑白列印也能作答，每份學習單都另附一張給老師的解答。',
+  },
+  th: {
+    title: 'ใบงานทัศนศาสตร์สำหรับพิมพ์',
+    desc: 'ใบงานฟรีสำหรับพิมพ์ ทำจากกระดานของ PRISM เกมปริศนาแสง ครอบคลุมการสะท้อน กระจกกึ่งสะท้อน ปริซึม และการผสมแสงสี ใช้ดินสอทำได้ ออกแบบมาสำหรับพิมพ์ขาวดำ และมีเฉลยแยกต่างหาก',
+    lead: 'ใบงานขนาด A4 สำหรับพิมพ์ไปใช้ในห้องเรียนหรือที่บ้าน พิมพ์ขาวดำก็ทำได้ และทุกใบมีใบเฉลยแยกไว้ให้ครู',
+  },
+  ru: {
+    title: 'Рабочие листы по оптике для печати',
+    desc: 'Бесплатные рабочие листы для печати на основе полей PRISM, головоломки со светом: отражение, полупрозрачные зеркала, призмы и смешение цветного света. Решаются карандашом. Рассчитаны на чёрно-белую печать, ответы приложены отдельно.',
+    lead: 'Рабочие листы формата A4, которые можно распечатать и использовать в классе или дома. Их можно решать и после чёрно-белой печати, а к каждому есть отдельный лист с ответами для учителя.',
+  },
 };
 /*
   이용 허락: CC BY-NC 4.0(사용자 결정 2026-11-10). 교사가 커뮤니티·클래스룸에 올려 나누는 것이
@@ -123,11 +139,11 @@ const LIST = {
 */
 const LICENSE = 'https://creativecommons.org/licenses/by-nc/4.0/';
 /** 라이선스 설명 페이지(deed)는 CC가 번역해 둔 언어로. 없는 언어는 영어. */
-const DEED = { ko: 'ko', ja: 'ja', 'zh-Hans': 'zh-hans', es: 'es', fr: 'fr', id: 'id', de: 'de', 'pt-BR': 'pt', it: 'it', tr: 'tr' };
+const DEED = { ko: 'ko', ja: 'ja', 'zh-Hans': 'zh-hans', es: 'es', fr: 'fr', id: 'id', de: 'de', 'pt-BR': 'pt', it: 'it', tr: 'tr', 'zh-Hant': 'zh-hant', ru: 'ru' };
 const licenseDeed = (l) => `${LICENSE}deed.${DEED[l] ?? 'en'}`;
 
 /** 학습지에 level이 없을 때 JSON-LD educationalLevel. */
-const LEVEL = { ko: '초등 5~6학년, 중학교', en: 'Ages 10 to 14', ja: '小学校高学年・中学生', 'zh-Hans': '小学高年级 · 初中', es: '10 a 14 años', fr: '10 à 14 ans', id: '10–14 tahun', de: '10 bis 14 Jahre', 'pt-BR': '10 a 14 anos', vi: '10–14 tuổi', it: '10–14 anni', tr: '10–14 yaş' };
+const LEVEL = { ko: '초등 5~6학년, 중학교', en: 'Ages 10 to 14', ja: '小学校高学年・中学生', 'zh-Hans': '小学高年级 · 初中', es: '10 a 14 años', fr: '10 à 14 ans', id: '10–14 tahun', de: '10 bis 14 Jahre', 'pt-BR': '10 a 14 anos', vi: '10–14 tuổi', it: '10–14 anni', tr: '10–14 yaş', 'zh-Hant': '國小高年級 · 國中', th: '10–14 ปี', ru: '10–14 лет' };
 
 export function worksheetPages(HERE) {
   const out = [];
