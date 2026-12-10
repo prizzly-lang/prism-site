@@ -148,6 +148,8 @@ export default {
         }],
         ['p', 'Light slows down when it passes from air into glass, and it bends at the surface. This bending is called refraction. How much the glass slows the light is measured by its <strong>refractive index</strong>, and in glass the refractive index is slightly different for each color: for common glass it is about 1.51 for red light and about 1.53 for violet light.'],
         ['p', 'A prism bends light twice, once as it enters and again as it leaves, and both bends turn the light toward the prism’s base. Because violet light has the larger refractive index, it is bent the most; red is bent the least. White light that went in as one ray comes out as a fan of colors called a <strong>spectrum</strong>. This spreading of light by color is <strong>dispersion</strong>.'],
+        ['h3', 'What is dispersion of light?'],
+        ['p', 'Dispersion of light is the splitting of white light into its colors (British spelling: colours). People also call it light splitting or colour splitting. It happens because glass or water bends each color by a slightly different amount, so the colors leave in different directions and form a spectrum.'],
         ['h3', 'What is a dispersive prism?'],
         ['p', 'A dispersive prism is a prism used to separate light into its colors, like the triangular glass prism in the diagram. Other prisms are used only to change the direction of light by reflecting it, for example in binoculars and periscopes. Those are called reflecting prisms, and they are designed so that the colors do not separate.'],
         ['h3', 'Order of the colors'],
