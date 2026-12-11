@@ -171,6 +171,9 @@ function langSwitch(lang, alternates) {
   return `        <nav class="lang-switch" aria-label="${esc(UI[lang].langNav)}"><details><summary>${globe}<span lang="${lang}">${LANG_NAME[lang]}</span></summary><ul>${items}</ul></details></nav>`;
 }
 
+/** PRISM 유튜브 채널(쇼츠). 채널 주소가 바뀐 적이 있으니(@prizzly-t6q → @prism-adriven) 여기 한 곳에서만 쓴다. */
+const YOUTUBE_URL = 'https://www.youtube.com/@prism-adriven';
+
 /**
  * 바닥글. 펼친 사이트맵(NN/g 「doormat」), 회사, 패밀리 사이트, 저작권. 접지 않는다.
  */
@@ -180,6 +183,7 @@ export function siteFooter(lang) {
   const site = [
     ...navItems(lang).filter((n) => n.key !== 'app').map((n) => link(n.href, n.name)),
     `<li><a href="${appStoreHref(lang, 'footer')}">${esc(u.appStore)}</a> · <a href="${playHref(lang, 'footer')}">${esc(u.googlePlay)}</a></li>`,
+    `<li><a href="${YOUTUBE_URL}" rel="noopener">YouTube</a></li>`,
   ];
   const reading = articlesIn(lang).map((a) => link(articlePathOf(a, lang), a.text[lang].navTitle ?? a.text[lang].title));
   const company = [link(aboutPath(lang), u.about), link(docPath(lang, 'support'), u.support), link(docPath(lang, 'privacy'), u.privacy)];
