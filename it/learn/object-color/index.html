@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perché gli oggetti hanno un colore? Riflessione e assorbimento della luce | PRISM</title>
+    <meta name="description" content="Perché una mela rossa appare rossa, e quasi nera sotto una luce verde? Illumina dei fogli colorati con lo schermo di un telefono e scopri che il colore di un oggetto dipende da quale luce riflette e quale assorbe." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/it/learn/object-color/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/object-color/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/object-color/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/object-color/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/object-color/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/object-color/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/object-color/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/object-color/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/object-color/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/object-color/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/object-color/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/object-color/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/object-color/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/object-color/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/object-color/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/object-color/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/object-color/" />
+    <meta property="og:title" content="Perché gli oggetti hanno un colore? Riflessione e assorbimento della luce | PRISM" />
+    <meta property="og:description" content="Perché una mela rossa appare rossa, e quasi nera sotto una luce verde? Illumina dei fogli colorati con lo schermo di un telefono e scopri che il colore di un oggetto dipende da quale luce riflette e quale assorbe." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/it/learn/object-color/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Un campo di gioco di PRISM: la luce bianca si separa in rosso e verde in un prisma e accende due cristalli" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "Il colore degli oggetti",
+      "description": "Perché una mela rossa appare rossa, e quasi nera sotto una luce verde? Illumina dei fogli colorati con lo schermo di un telefono e scopri che il colore di un oggetto dipende da quale luce riflette e quale assorbe.",
+      "inLanguage": "it",
+      "url": "https://prism.adriven.co/it/learn/object-color/",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "Il colore degli oggetti",
+        "description": "Il colore di un oggetto dipende da quali colori della luce che lo colpisce riflette e quali assorbe. Alla luce bianca una mela rossa riflette soprattutto la luce rossa e assorbe gran parte degli altri colori, quindi al tuo occhio arriva luce rossa e la mela appare rossa."
+      },
+      "teaches": "Il colore degli oggetti",
+      "educationalLevel": "Dalle classi alte della scuola primaria alla secondaria di primo grado",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Imparare",
+          "item": "https://prism.adriven.co/it/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Il colore degli oggetti"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Vai al contenuto principale</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/it/">PRISM</a>
+        <nav class="site-nav" aria-label="Menu principale">
+          <ul>
+          <li><a href="/it/learn/" aria-current="true">Imparare</a></li>
+          <li><a href="/it/worksheets/">Schede</a></li>
+          <li><a href="/it/daily/">Enigma del giorno</a></li>
+          <li><a href="/it/play/">Gioca</a></li>
+          <li><a href="/it/">App</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Lingua"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="it">Italiano</span></summary><ul><li><a href="/learn/object-color/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/object-color/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/object-color/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/object-color/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/object-color/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/object-color/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/object-color/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/object-color/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/object-color/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/object-color/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/learn/object-color/" hreflang="it" lang="it" aria-current="true">Italiano</a></li><li><a href="/tr/learn/object-color/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/learn/object-color/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/th/learn/object-color/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/learn/object-color/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="Sei qui"><ol><li><a href="/it/">PRISM</a></li><li><a href="/it/learn/">Imparare</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>Argomenti · 12 / 12 Il colore degli oggetti</summary>
+          <nav aria-label="Argomenti"><ol><li><a href="/it/learn/reflection/">Riflessione della luce</a></li><li><a href="/it/learn/beam-splitter/">Specchi semiriflettenti (divisori di fascio)</a></li><li><a href="/it/learn/dispersion/">Dispersione della luce</a></li><li><a href="/it/learn/light-mixing/">Mescolare luci colorate</a></li><li><a href="/it/learn/color-filters/">Filtri colorati</a></li><li><a href="/it/learn/spectroscopy/">Spettroscopia</a></li><li><a href="/it/learn/polarization/">Polarizzazione</a></li><li><a href="/it/learn/straight-light/">Propagazione rettilinea della luce e ombre</a></li><li><a href="/it/learn/refraction/">Rifrazione della luce</a></li><li><a href="/it/learn/lenses/">Lenti convergenti e divergenti</a></li><li><a href="/it/learn/plane-mirror/">Immagini in uno specchio piano</a></li><li><a href="/it/learn/object-color/" aria-current="page">Il colore degli oggetti</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">12 / 12</p>
+          <h1>Il colore degli oggetti</h1>
+          <p class="page-head__sub">Luce colorata su carta colorata · concetto di scienze</p>
+          <p class="page-head__date">Ultimo aggiornamento <time datetime="2026-12-11">11 dicembre 2026</time> · A Driven Inc.</p>
+          <p class="definition">Il colore di un oggetto dipende da quali colori della luce che lo colpisce riflette e quali assorbe. Alla luce bianca una mela rossa riflette soprattutto la luce rossa e assorbe gran parte degli altri colori, quindi al tuo occhio arriva luce rossa e la mela appare rossa.</p>
+          <dl class="meta"><dt>Per</dt><dd>Dalle classi alte della scuola primaria alla secondaria di primo grado</dd><dt>Durata</dt><dd>15 minuti</dd><dt>Materiali</dt><dd>Un telefono (con un’immagine che riempia lo schermo di un solo colore: rosso, verde o blu), un foglio di carta rosso, verde, blu, giallo, bianco e nero, e una stanza buia.</dd><dt>Programma</dt><dd>Questo riferimento descrive i programmi della Corea e dell’Inghilterra, e le classi possono non coincidere con quelle del tuo paese. Non abbiamo trovato un obiettivo dedicato solo al colore degli oggetti, quindi usa questa pagina come attività di approfondimento. Si collega bene alla somma delle luci colorate nelle scienze della scuola media in Corea ([9과10-03]), e l’unità sulla luce del KS3 in Inghilterra tratta il colore dovuto all’assorbimento e alla riflessione della luce.</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>Un piccolo esperimento</h2>
+        <p>Oscura la stanza e riempi lo schermo del telefono di un solo colore, così da usarlo come una torcia. Alza la luminosità al massimo e disattiva la modalità notte o qualsiasi filtro per la luce blu, altrimenti lo schermo blu sembrerà debole e giallognolo. Metti i sei fogli uno accanto all’altro su un tavolo e avvicina lo schermo.</p>
+        <ol><li>Con la luce della stanza accesa, controlla il colore dei sei fogli.</li><li>Spegni la luce e illumina tutti e sei i fogli con lo schermo rosso. Annota come appaiono i fogli rosso, bianco e giallo, e come appaiono quelli verde e blu.</li><li>Passa a uno schermo verde e guarda nello stesso ordine. Osserva come è cambiato il foglio rosso.</li><li>Passa a uno schermo blu. Confronta come appare ora il foglio giallo con come appariva sotto lo schermo rosso.</li><li>Fai una tabella con i colori della carta nelle righe e i colori della luce nelle colonne, e scrivi “chiaro” o “scuro” e il colore che hai visto.</li></ol>
+        <p>Di solito vedrai questo. Sotto la luce rossa il foglio rosso appare chiaro, mentre quelli verde e blu appaiono scuri (quasi neri). Il foglio bianco prende il colore della luce, e quello nero resta scuro con qualsiasi luce. Il foglio giallo appare rosso sotto la luce rossa, verde sotto la luce verde e scuro sotto la luce blu. La carta colorata e gli schermi dei telefoni non danno colori perfettamente puri, quindi magari nulla diventa del tutto nero, ma la differenza tra chiaro e scuro si vede facilmente.</p>
+        <div class="callout callout--note"><p><strong>Sicurezza</strong>: fallo insieme a un adulto, e prima libera il pavimento perché nessuno inciampi nella stanza buia. Non fissare a lungo uno schermo luminoso vicino agli occhi.</p></div>
+        <h2>Che cosa è successo</h2>
+        <p>La luce bianca è una miscela di molti colori (un prisma li separa, come si vede nella pagina sulla <a href="/it/learn/dispersion/">dispersione della luce</a>). Quando la luce colpisce la carta, la carta <strong>assorbe</strong> alcuni di quei colori e <strong>riflette</strong> il resto in tutte le direzioni. Solo la luce riflessa arriva al tuo occhio, quindi il colore della luce riflessa è il colore che vedi.</p>
+        <p>La carta rossa riflette bene la luce rossa e assorbe gran parte del verde e del blu. Alla luce bianca torna indietro solo il rosso, quindi appare rossa. Ma se la illumini solo con luce verde, non c’è proprio luce rossa da riflettere. La luce verde viene assorbita, quasi niente torna indietro e la carta appare scura. Il colore di un oggetto non dipende solo dall’oggetto. Dipende dalla <strong>luce che lo illumina e dall’oggetto insieme</strong>.</p>
+        <p>La carta bianca riflette quasi tutti i colori più o meno allo stesso modo, quindi mostra il colore della luce che la illumina. La carta nera assorbe gran parte della luce, quindi appare scura con qualsiasi luce. La carta gialla di solito riflette sia il rosso sia il verde. Quando rosso e verde arrivano insieme al tuo occhio, vedi il giallo (<a href="/it/learn/light-mixing/">la somma delle luci colorate</a>). Per questo la carta gialla appare rossa sotto la luce rossa, verde sotto la luce verde e scura sotto la luce blu, che non contiene né l’uno né l’altro.</p>
+        <h3>Il colore degli oggetti trasparenti</h3>
+        <p>Gli oggetti che lasciano passare la luce, come il vetro colorato o il cellophane colorato, appaiono del colore della <strong>luce che lasciano passare</strong>. Il cellophane rosso lascia passare la luce rossa e assorbe gran parte degli altri colori. La pagina sui <a href="/it/learn/color-filters/">filtri colorati</a> ne parla con un suo esperimento.</p>
+        <h3>Un equivoco frequente</h3>
+        <p>È facile pensare che una mela rossa “abbia” il rosso dentro di sé, ma la mela non produce luce rossa. Rimanda indietro gran parte del rosso contenuto nella luce che la colpisce; è il pigmento della buccia a decidere quale luce viene assorbita. Per questo la stessa mela appare diversa quando cambia la luce, e per questo dove non c’è luce non vedi nessun colore.</p>
+        <h2>Dove lo vedi</h2>
+        <ul><li><strong>Le luci dei negozi e i vestiti</strong>: un vestito scelto sotto le luci di un negozio può sembrare di un colore un po’ diverso alla luce del giorno, perché la miscela di colori dei due tipi di luce è diversa.</li><li><strong>I lampioni arancioni</strong>: alcuni vecchi lampioni (lampade al sodio a bassa pressione) emettono una luce quasi di un unico colore giallo arancio. Sotto di loro un’auto rossa e un’auto blu appaiono entrambe scure, quindi è difficile distinguerle.</li><li><strong>Vestiti neri e bianchi al sole</strong>: i vestiti neri assorbono gran parte della luce del sole e si scaldano di più, mentre quelli bianchi ne riflettono molta e restano più freschi.</li><li><strong>Le foglie verdi</strong>: le foglie assorbono molta luce rossa e blu per la fotosintesi e riflettono relativamente più verde, per questo appaiono verdi.</li></ul>
+        <h2>Nel gioco</h2>
+        <p>In PRISM, il puzzle di luce di A Driven, non ci sono oggetti colorati che riflettono la luce. Nel gioco i raggi girano o si dividono sugli specchi e sugli specchi semiriflettenti, si separano nei colori nei prismi e accendono un cristallo quando il colore che lo raggiunge corrisponde al suo colore obiettivo.</p>
+        <p>Il pezzo più vicino a questa pagina è il <a href="/it/learn/color-filters/">filtro</a> del capitolo 5, “Filtering” (filtrare). Un filtro tiene solo il proprio colore ed elimina il resto, la stessa idea di un oggetto trasparente colorato che filtra la luce. Un cristallo si accende solo quando il colore che riceve corrisponde esattamente al suo obiettivo, quindi devi mandargli proprio il colore che gli serve e non luce bianca. Puoi trovare i filtri negli <a href="/it/daily/">enigmi del giorno</a>.</p>
+          <h2>Verifica quello che hai capito</h2>
+          <div><details class="disclosure"><summary>Un foglio di carta appare rosso alla luce bianca. Come appare sotto una luce solo verde, e perché?</summary><div class="disclosure__body"><p>Scuro (quasi nero). La carta rossa riflette la luce rossa e assorbe gran parte della luce verde, e nella luce che la illumina non c’è rosso, quindi non torna indietro quasi nessuna luce.</p></div></details><details class="disclosure"><summary>Che cosa fanno con la luce la carta bianca e la carta nera?</summary><div class="disclosure__body"><p>La carta bianca riflette quasi tutti i colori della luce più o meno allo stesso modo, e la carta nera assorbe gran parte della luce. Per questo la carta bianca appare del colore della luce che la illumina, e la carta nera appare scura con qualsiasi luce.</p></div></details><details class="disclosure"><summary>La carta gialla riflette sia il rosso sia il verde. Come appare sotto una luce blu?</summary><div class="disclosure__body"><p>Scura. La luce blu non contiene né il rosso né il verde che la carta gialla riflette, e il blu viene in gran parte assorbito.</p></div></details><details class="disclosure"><summary>Che cosa determina il colore di un oggetto trasparente come il cellophane rosso?</summary><div class="disclosure__body"><p>Il colore della luce che lascia passare. Il cellophane rosso lascia passare la luce rossa e assorbe gran parte degli altri colori.</p></div></details></div>
+          <h2>Dove il gioco è diverso dalla luce vera</h2>
+          <ul><li>Nel gioco non ci sono superfici che riflettono luce colorata. La riflessione e l’assorbimento di questa pagina avvengono fuori dal gioco.</li><li>Nel gioco niente riflette solo una parte di un colore. La vera carta colorata riflette un po’ di molti colori e di solito non assorbe del tutto.</li><li>Nella realtà, sotto la stessa luce, i fogli appaiono più chiari o più scuri a seconda di quanta luce riflettono. Nel gioco non ci sono queste differenze di luminosità.</li><li>Questa pagina non tratta il modo in cui l’occhio percepisce i colori (le cellule all’interno dell’occhio).</li></ul>
+          <h2>Continua</h2>
+          <ul>
+            
+            <li><a href="/it/play/">Gioca il capitolo 1 di PRISM nel browser</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="Argomento precedente e successivo"><a class="pager__prev" href="/it/learn/plane-mirror/"><span>Precedente</span>Immagini in uno specchio piano</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/it/learn/">Imparare</a></li><li><a href="/it/worksheets/">Schede</a></li><li><a href="/it/daily/">Enigma del giorno</a></li><li><a href="/it/play/">Gioca</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-it-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-it-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="Letture">
+            <h2>Letture</h2>
+            <ul><li><a href="/it/optics/">Imparare la luce con un puzzle: i sette capitoli di PRISM</a></li><li><a href="/it/teach-reflection/">Riflessione della luce: lezione di 20 minuti</a></li><li><a href="/it/proven-unique/">Non ho costruito a mano i livelli del puzzle</a></li><li><a href="/it/light-beam-games/">Giochi di luce come Lazors</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/it/about/">Chi è A Driven</a></li><li><a href="/it/support.html">Assistenza e contatti</a></li><li><a href="/it/privacy.html">Informativa sulla privacy</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="Siti della famiglia A Driven">
+          <h2>Siti della famiglia A Driven</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(solo in coreano)</span><span class="family__desc">Schede di calcolo gratuite, nuove ogni volta e su misura per ogni bambino, dalla prima alla quinta primaria e alla prima media</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(solo in coreano)</span><span class="family__desc">Una semplice app di timbri per le abitudini, da usare senza registrarsi</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">Mappa dei templi della Corea, check-in e pellegrinaggi (in inglese)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(solo in coreano)</span><span class="family__desc">Misura come compaiono i marchi nelle risposte delle IA, da ChatGPT e Gemini a Naver AI Briefing</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">Gioco di carte di chimica in cui ogni carta è un elemento, con domande quotidiane e schede (in inglese)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(solo in coreano)</span><span class="family__desc">Mappa storica gratuita: i cambiamenti dei confini dal 5000 a.C. a oggi, con cursore degli anni e globo</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">Sito dell’azienda: marketing basato sui dati che le persone scelgono di condividere</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="Informazioni sull’azienda">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>Amministratore delegato</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>N. di registrazione dell’impresa (Corea)</dt><dd>150-87-01606</dd></div><div><dt>N. di registrazione per la vendita a distanza (Corea)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>Indirizzo</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>Telefono</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>Contatti</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="Certificazioni"><li>Certificazione Main-Biz (PMI innovativa nella gestione, Corea)</li><li>Certificazione Inno-Biz (PMI innovativa nella tecnologia, Corea)</li><li>Certificazione ISO 9001:2015 (sistema di gestione per la qualità)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015, certificato n. QSC6320 · Korea International Standards Certification (KIC) · valido dal 2 novembre 2026 al 1º novembre 2029 · ambito: sviluppo ed erogazione di soluzioni di IA e applicazioni di marketing</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

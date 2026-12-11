@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>물체의 색은 왜 그렇게 보일까: 반사와 흡수로 정해지는 색 | PRISM</title>
+    <meta name="description" content="빨간 사과는 왜 빨갛게 보이고, 초록 빛 아래서는 왜 거의 검게 보일까요? 휴대폰 화면의 색 빛으로 색종이를 비추는 실험으로, 물체의 색이 빛의 반사와 흡수로 정해지는 원리를 쉽게 설명합니다." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/learn/object-color/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/object-color/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/object-color/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/object-color/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/object-color/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/object-color/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/object-color/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/object-color/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/object-color/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/object-color/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/object-color/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/object-color/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/object-color/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/object-color/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/object-color/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/object-color/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/object-color/" />
+    <meta property="og:title" content="물체의 색은 왜 그렇게 보일까: 반사와 흡수로 정해지는 색 | PRISM" />
+    <meta property="og:description" content="빨간 사과는 왜 빨갛게 보이고, 초록 빛 아래서는 왜 거의 검게 보일까요? 휴대폰 화면의 색 빛으로 색종이를 비추는 실험으로, 물체의 색이 빛의 반사와 흡수로 정해지는 원리를 쉽게 설명합니다." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/learn/object-color/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="흰 빛이 프리즘을 지나 빨강과 초록으로 갈라져 결정 두 개를 켠 PRISM 퍼즐 판" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-kr-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "물체의 색",
+      "description": "빨간 사과는 왜 빨갛게 보이고, 초록 빛 아래서는 왜 거의 검게 보일까요? 휴대폰 화면의 색 빛으로 색종이를 비추는 실험으로, 물체의 색이 빛의 반사와 흡수로 정해지는 원리를 쉽게 설명합니다.",
+      "inLanguage": "ko",
+      "url": "https://prism.adriven.co/learn/object-color/",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "물체의 색",
+        "description": "물체의 색은 물체가 받은 빛 가운데 어떤 색의 빛을 반사하고 어떤 색의 빛을 흡수하는지에 따라 정해집니다. 흰빛 아래에서 빨간 사과는 빨간 빛을 주로 반사하고 다른 색 빛은 대부분 흡수하므로, 눈에 빨간 빛이 들어와 빨갛게 보입니다."
+      },
+      "teaches": "물체의 색",
+      "educationalLevel": "초등 고학년부터 중학생",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "배우기",
+          "item": "https://prism.adriven.co/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "물체의 색"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/">PRISM</a>
+        <nav class="site-nav" aria-label="주 메뉴">
+          <ul>
+          <li><a href="/learn/" aria-current="true">배우기</a></li>
+          <li><a href="/worksheets/">학습지</a></li>
+          <li><a href="/daily/">오늘의 퍼즐</a></li>
+          <li><a href="/play/">해 보기</a></li>
+          <li><a href="/">앱</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="언어"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="ko">한국어</span></summary><ul><li><a href="/learn/object-color/" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="/en/learn/object-color/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/object-color/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/object-color/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/object-color/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/object-color/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/object-color/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/object-color/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/object-color/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/object-color/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/learn/object-color/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/object-color/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/learn/object-color/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/th/learn/object-color/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/learn/object-color/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="현재 위치"><ol><li><a href="/">PRISM</a></li><li><a href="/learn/">배우기</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>개념 목록 · 12 / 12 물체의 색</summary>
+          <nav aria-label="개념 목록"><ol><li><a href="/learn/reflection/">빛의 반사</a></li><li><a href="/learn/beam-splitter/">반투명 거울</a></li><li><a href="/learn/dispersion/">빛의 분산</a></li><li><a href="/learn/light-mixing/">빛의 합성</a></li><li><a href="/learn/color-filters/">색 필터</a></li><li><a href="/learn/spectroscopy/">분광</a></li><li><a href="/learn/polarization/">편광</a></li><li><a href="/learn/straight-light/">빛의 직진과 그림자</a></li><li><a href="/learn/refraction/">빛의 굴절</a></li><li><a href="/learn/lenses/">볼록·오목 렌즈</a></li><li><a href="/learn/plane-mirror/">평면거울의 상</a></li><li><a href="/learn/object-color/" aria-current="page">물체의 색</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">12 / 12</p>
+          <h1>물체의 색</h1>
+          <p class="page-head__sub">색 빛으로 색종이 비추기 · 교과 개념</p>
+          <p class="page-head__date">최종 수정 <time datetime="2026-12-11">2026년 12월 11일</time> · A Driven Inc.</p>
+          <p class="definition">물체의 색은 물체가 받은 빛 가운데 어떤 색의 빛을 반사하고 어떤 색의 빛을 흡수하는지에 따라 정해집니다. 흰빛 아래에서 빨간 사과는 빨간 빛을 주로 반사하고 다른 색 빛은 대부분 흡수하므로, 눈에 빨간 빛이 들어와 빨갛게 보입니다.</p>
+          <dl class="meta"><dt>대상</dt><dd>초등 고학년부터 중학생</dd><dt>시간</dt><dd>15분</dd><dt>준비물</dt><dd>휴대폰 1대(화면을 빨강, 초록, 파랑 한 가지 색으로 가득 채운 그림을 띄웁니다), 빨강·초록·파랑·노랑·흰색·검은색 색종이 한 장씩, 어두운 방.</dd><dt>교육과정</dt><dd>물체의 색만 따로 다루는 성취기준은 찾지 못해 심화 활동으로 읽으면 됩니다. 한국 중학교 과학의 빛의 합성([9과10-03])을 배운 뒤 이어 보기 좋고, 영국(잉글랜드) KS3 빛 단원은 빛의 흡수와 반사에 따른 색을 다룹니다.</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>작은 실험</h2>
+        <p>방을 어둡게 하고, 휴대폰 화면을 한 가지 색으로 가득 채워 손전등처럼 씁니다. 화면 밝기는 가장 밝게 하고, 야간 모드나 블루라이트 줄이기 기능은 끕니다(켜 두면 파란 화면이 어둡고 누렇게 나옵니다). 색종이 여섯 장을 책상에 나란히 놓고, 화면을 색종이에 가까이 대어 비춥니다.</p>
+        <ol><li>먼저 방의 불을 켜고 색종이 여섯 장의 색을 확인합니다.</li><li>불을 끄고 빨간 화면으로 여섯 장을 비춥니다. 빨간 종이, 흰 종이, 노란 종이가 어떻게 보이는지, 초록 종이와 파란 종이는 어떻게 보이는지 적습니다.</li><li>초록 화면으로 바꾸어 같은 순서로 봅니다. 빨간 종이가 어떻게 달라졌는지 봅니다.</li><li>파란 화면으로 바꾸어 봅니다. 노란 종이가 빨간 화면 아래와 어떻게 다른지 봅니다.</li><li>표로 정리합니다. 줄은 종이 색, 칸은 비춘 빛의 색으로 하고 「밝음」 「어두움」과 보인 색을 씁니다.</li></ol>
+        <p>대개 이렇게 나옵니다. 빨간 빛 아래에서 빨간 종이는 밝게, 초록 종이와 파란 종이는 어둡게(거의 검게) 보입니다. 흰 종이는 비춘 빛의 색을 그대로 띠고, 검은 종이는 어느 빛에서나 어둡습니다. 노란 종이는 빨간 빛 아래에서 빨갛게, 초록 빛 아래에서 초록으로 보이고, 파란 빛 아래에서는 어둡습니다. 색종이와 화면은 순수한 한 가지 색이 아니어서 완전히 검게 되지 않을 수 있지만, 밝고 어두운 차이는 눈에 띕니다.</p>
+        <div class="callout callout--note"><p><strong>안전</strong>: 어두운 방에서는 어른과 함께 하고, 바닥에 걸려 넘어지지 않도록 물건을 치우고 합니다. 밝은 화면을 눈 가까이 오래 들여다보지 않습니다.</p></div>
+        <h2>무슨 일이 일어났나</h2>
+        <p>흰빛에는 여러 색의 빛이 섞여 있습니다(<a href="/learn/dispersion/">빛의 분산</a>에서 프리즘이 이 색들을 갈라 보여 줍니다). 빛이 종이에 닿으면 종이는 그 가운데 일부 색을 <strong>흡수</strong>하고 나머지를 사방으로 <strong>반사</strong>합니다. 우리 눈에 들어오는 것은 반사된 빛뿐이어서, 반사된 빛의 색이 곧 우리가 보는 종이의 색입니다.</p>
+        <p>빨간 종이는 빨간 빛을 잘 반사하고 초록과 파랑은 대부분 흡수합니다. 흰빛 아래에서는 빨간 빛만 돌아와 빨갛게 보입니다. 그런데 초록 빛만 비추면 빨간 종이가 반사할 빨간 빛이 처음부터 없습니다. 초록 빛은 흡수되고 돌아오는 빛이 거의 없으니 어둡게 보입니다. 물체의 색은 물체 혼자 정하는 것이 아니라, <strong>비추는 빛과 물체가 함께</strong> 정합니다.</p>
+        <p>흰 종이는 대부분의 색을 고르게 반사해서, 비추는 빛의 색이 그대로 보입니다. 검은 종이는 대부분의 빛을 흡수해서 어느 빛 아래에서나 어둡습니다. 노란 종이는 대개 빨강과 초록을 함께 반사합니다. 흰빛 아래에서 빨강과 초록이 함께 눈에 들어오면 우리는 노랑으로 느낍니다(<a href="/learn/light-mixing/">빛의 합성</a>). 그래서 노란 종이는 빨간 빛 아래에서는 빨갛게, 초록 빛 아래에서는 초록으로 보이고, 둘 다 없는 파란 빛 아래에서는 어둡습니다.</p>
+        <h3>투명한 물체의 색</h3>
+        <p>색유리나 색 셀로판지처럼 빛이 지나가는 물체는 <strong>통과시키는 빛</strong>의 색으로 보입니다. 빨간 셀로판지는 빨간 빛을 통과시키고 다른 색은 대부분 흡수합니다. 이 내용은 <a href="/learn/color-filters/">색 필터</a> 페이지에 실험과 함께 있습니다.</p>
+        <h3>자주 하는 오해</h3>
+        <p>「빨간 사과는 빨간색을 가지고 있다」고 생각하기 쉽지만, 사과가 빨간 빛을 만들어 내는 것은 아닙니다. 사과는 받은 빛 가운데 빨간 빛을 많이 돌려보낼 뿐이고, 어떤 빛을 흡수할지는 껍질 속 색소가 정합니다. 그래서 같은 사과도 비추는 빛이 바뀌면 다르게 보이고, 빛이 전혀 없는 곳에서는 색이 보이지 않습니다.</p>
+        <h2>생활 속 예</h2>
+        <ul><li><strong>가게 조명과 옷 색</strong>: 가게 안 조명 아래에서 고른 옷이 햇빛 아래에서 조금 다른 색으로 보일 때가 있습니다. 비추는 빛에 들어 있는 색의 비율이 달라서입니다.</li><li><strong>주황빛 가로등</strong>: 일부 오래된 가로등(저압 나트륨등)은 거의 한 가지 색의 노란 주황 빛만 냅니다. 그 아래에서는 빨간 차와 파란 차가 둘 다 어둡게 보여 색을 구별하기 어렵습니다.</li><li><strong>햇빛 아래 흰 옷과 검은 옷</strong>: 검은 옷은 햇빛을 대부분 흡수해서 더 따뜻해지고, 흰 옷은 많이 반사해서 덜 뜨거워집니다.</li><li><strong>나뭇잎의 초록</strong>: 잎은 빨강과 파랑 빛을 많이 흡수해 광합성에 쓰고, 초록 빛은 상대적으로 많이 반사해서 초록으로 보입니다.</li></ul>
+        <h2>게임 속 장면</h2>
+        <p>A Driven의 빛 퍼즐 PRISM에는 빛을 받아 색을 반사하는 색 있는 물체가 나오지 않습니다. 게임의 빛은 거울과 반투명 거울에서 꺾이거나 갈라지고, 프리즘에서 색으로 나뉘고, 결정에 닿은 색이 목표 색과 맞으면 결정이 켜집니다.</p>
+        <p>이 페이지와 가장 가까운 조각은 5챕터 「정제」의 <a href="/learn/color-filters/">필터</a>입니다. 필터는 자기 색 성분만 남기고 나머지 색을 없애서, 투명한 색 물체가 빛을 거르는 모습과 같은 발상입니다. 결정은 받은 색이 목표 색과 정확히 같을 때만 켜지므로, 흰빛 대신 필요한 색만 보내야 합니다. <a href="/daily/">오늘의 빛 퍼즐</a>에서 필터가 나오는 판을 만날 수 있습니다.</p>
+          <h2>확인 문제</h2>
+          <div><details class="disclosure"><summary>흰빛 아래에서 빨갛게 보이는 종이에 초록 빛만 비추면 어떻게 보일까요? 그 까닭은 무엇일까요?</summary><div class="disclosure__body"><p>어둡게(거의 검게) 보입니다. 빨간 종이는 빨간 빛을 반사하고 초록 빛은 대부분 흡수하는데, 비추는 빛에 빨간 빛이 없으므로 돌아오는 빛이 거의 없기 때문입니다.</p></div></details><details class="disclosure"><summary>흰 종이와 검은 종이는 빛을 각각 어떻게 할까요?</summary><div class="disclosure__body"><p>흰 종이는 대부분의 색 빛을 고르게 반사하고, 검은 종이는 대부분의 빛을 흡수합니다. 그래서 흰 종이는 비추는 빛의 색으로 보이고, 검은 종이는 어느 빛에서나 어둡습니다.</p></div></details><details class="disclosure"><summary>빨강과 초록을 함께 반사하는 노란 종이를 파란 빛으로 비추면 어떻게 보일까요?</summary><div class="disclosure__body"><p>어둡게 보입니다. 파란 빛에는 노란 종이가 반사하는 빨강과 초록이 없고, 파랑은 대부분 흡수되기 때문입니다.</p></div></details><details class="disclosure"><summary>빨간 셀로판지 같은 투명한 물체의 색은 무엇으로 정해질까요?</summary><div class="disclosure__body"><p>통과시키는 빛의 색으로 정해집니다. 빨간 셀로판지는 빨간 빛을 통과시키고 다른 색은 대부분 흡수합니다.</p></div></details></div>
+          <h2>게임과 실제는 여기가 다릅니다</h2>
+          <ul><li>게임에는 빛을 받아 색을 반사하는 표면이 없습니다. 이 페이지의 반사와 흡수는 게임 밖의 일입니다.</li><li>게임 속 조각은 어떤 색을 반만 반사하는 일이 없습니다. 실제 색종이는 여러 색을 조금씩 섞어 반사하고, 흡수도 대개 완전하지 않습니다.</li><li>실제로는 같은 빛 아래에서도 종이가 반사하는 빛의 양에 따라 밝기가 다르게 보입니다. 게임에는 이런 밝기 차이가 없습니다.</li><li>이 페이지는 눈이 색을 느끼는 원리(눈 속 세포)는 다루지 않았습니다.</li></ul>
+          <h2>이어서 해 보기</h2>
+          <ul>
+            
+            <li><a href="/play/">브라우저에서 PRISM 1챕터 해 보기</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="이전·다음 개념"><a class="pager__prev" href="/learn/plane-mirror/"><span>이전</span>평면거울의 상</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/learn/">배우기</a></li><li><a href="/worksheets/">학습지</a></li><li><a href="/daily/">오늘의 퍼즐</a></li><li><a href="/play/">해 보기</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-ko-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-ko-footer">Google Play</a></li></ul>
+          </nav>
+          <nav aria-label="읽을거리">
+            <h2>읽을거리</h2>
+            <ul><li><a href="/optics/">퍼즐로 배우는 빛: PRISM 일곱 챕터 수업 안내</a></li><li><a href="/teach-reflection/">빛의 반사 20분 수업안</a></li><li><a href="/proven-unique/">퍼즐 판을 손으로 만들지 않았습니다</a></li><li><a href="/light-beam-games/">Lazors 같은 빛 퍼즐 게임</a></li></ul>
+          </nav>
+          <nav aria-label="에이드리븐">
+            <h2>에이드리븐</h2>
+            <ul><li><a href="/about/">에이드리븐 소개</a></li><li><a href="/support.html">지원 · 문의</a></li><li><a href="/privacy.html">개인정보 처리방침</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="에이드리븐 패밀리 사이트">
+          <h2>에이드리븐 패밀리 사이트</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">하루연산</a><span class="family__desc">아이 맞춤 연산 문제지를 매번 새로 만들어 주는 무료 서비스. 초1~6</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">해빗리 Habitly</a><span class="family__desc">가입 없이 바로 쓰는 쉬운 습관 도장 앱</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/ko?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">템플로</a><span class="family__desc">한국 사찰 지도 · 체크인 · 순례</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">브랜드메리디언</a><span class="family__desc">ChatGPT·Gemini·네이버 AI 브리핑 등 AI 답변에서 브랜드가 어떻게 언급되는지 측정하고 진단하는 플랫폼</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">카드 한 장 한 장이 원소인 화학 카드 게임과 매일 화학 문제·학습지(영어)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">세계 역사 지도</a><span class="family__desc">기원전 5000년부터 지금까지 나라들의 영역 변천을 연도 슬라이더와 지구본으로 보는 무료 역사 지도</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">에이드리븐</a><span class="family__desc">이용자가 직접 제공한 데이터로 마케팅을 돕는 회사 사이트</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="회사 정보">
+          <h2>에이드리븐 주식회사</h2>
+          <dl class="company__info"><div><dt>대표자</dt><dd>김완림</dd></div><div><dt>사업자등록번호</dt><dd>150-87-01606 <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=1508701606">사업자정보 확인</a></dd></div><div><dt>통신판매업신고번호</dt><dd>제2022-서울강남-06176호</dd></div><div><dt>주소</dt><dd>(06120) 서울시 강남구 봉은사로 125 리스트 빌딩 B218~219호</dd></div><div><dt>전화</dt><dd><a href="tel:+82-2-6274-0420">02-6274-0420</a></dd></div><div><dt>고객문의</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="인증"><li>메인비즈 인증(경영혁신형 중소기업)</li><li>이노비즈 인증(기술혁신형 중소기업)</li><li>ISO 9001:2015 인증(품질경영시스템)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 인증번호 QSC6320 · 한국국제규격인증원(KIC) · 유효기간 2026.11.02~2029.11.01 · 범위: AI 솔루션 및 마케팅 애플리케이션 개발 및 서비스</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>
