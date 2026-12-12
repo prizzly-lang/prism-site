@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>무지개는 왜 생길까: 빗방울 속 굴절과 반사, 빨강이 바깥인 까닭 | PRISM</title>
+    <meta name="description" content="무지개는 왜 해를 등져야 보이고, 왜 둥글고, 왜 빨강이 바깥쪽일까요? 분무기로 직접 무지개를 만들어 보고, 빗방울 속에서 빛이 꺾이고 반사되는 길과 쌍무지개, 한낮에 무지개가 잘 안 보이는 까닭을 쉽게 설명합니다." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/learn/rainbow/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/rainbow/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/rainbow/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/rainbow/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/rainbow/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/rainbow/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/rainbow/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/rainbow/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/rainbow/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/rainbow/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/rainbow/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/rainbow/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/rainbow/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/rainbow/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/rainbow/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/rainbow/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/rainbow/" />
+    <meta property="og:title" content="무지개는 왜 생길까: 빗방울 속 굴절과 반사, 빨강이 바깥인 까닭 | PRISM" />
+    <meta property="og:description" content="무지개는 왜 해를 등져야 보이고, 왜 둥글고, 왜 빨강이 바깥쪽일까요? 분무기로 직접 무지개를 만들어 보고, 빗방울 속에서 빛이 꺾이고 반사되는 길과 쌍무지개, 한낮에 무지개가 잘 안 보이는 까닭을 쉽게 설명합니다." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/learn/rainbow/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="흰 빛이 프리즘을 지나 빨강과 초록으로 갈라져 결정 두 개를 켠 PRISM 퍼즐 판" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-kr-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "무지개",
+      "description": "무지개는 왜 해를 등져야 보이고, 왜 둥글고, 왜 빨강이 바깥쪽일까요? 분무기로 직접 무지개를 만들어 보고, 빗방울 속에서 빛이 꺾이고 반사되는 길과 쌍무지개, 한낮에 무지개가 잘 안 보이는 까닭을 쉽게 설명합니다.",
+      "inLanguage": "ko",
+      "url": "https://prism.adriven.co/learn/rainbow/",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "무지개",
+        "description": "무지개는 해를 등졌을 때 해 반대쪽 하늘에 보이는 둥근 색의 띠입니다. 흔히 보는 무지개(1차 무지개)는 햇빛이 빗방울에 들어가며 꺾이고(굴절), 물방울 안쪽 뒷면에서 한 번 반사된 뒤, 나오면서 다시 꺾여 생기는데, 색마다 꺾이는 정도가 조금씩 달라 색들이 서로 다른 각도로 나와 색의 띠로 보입니다."
+      },
+      "teaches": "무지개",
+      "educationalLevel": "초등 고학년부터 중학생",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "배우기",
+          "item": "https://prism.adriven.co/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "무지개"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/">PRISM</a>
+        <nav class="site-nav" aria-label="주 메뉴">
+          <ul>
+          <li><a href="/learn/" aria-current="true">배우기</a></li>
+          <li><a href="/worksheets/">학습지</a></li>
+          <li><a href="/daily/">오늘의 퍼즐</a></li>
+          <li><a href="/play/">해 보기</a></li>
+          <li><a href="/">앱</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="언어"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="ko">한국어</span></summary><ul><li><a href="/learn/rainbow/" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="/en/learn/rainbow/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/rainbow/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/rainbow/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/rainbow/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/rainbow/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/rainbow/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/rainbow/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/rainbow/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/rainbow/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/learn/rainbow/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/rainbow/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/learn/rainbow/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/th/learn/rainbow/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/learn/rainbow/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="현재 위치"><ol><li><a href="/">PRISM</a></li><li><a href="/learn/">배우기</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>개념 목록 · 13 / 13 무지개</summary>
+          <nav aria-label="개념 목록"><ol><li><a href="/learn/reflection/">빛의 반사</a></li><li><a href="/learn/beam-splitter/">반투명 거울</a></li><li><a href="/learn/dispersion/">빛의 분산</a></li><li><a href="/learn/light-mixing/">빛의 합성</a></li><li><a href="/learn/color-filters/">색 필터</a></li><li><a href="/learn/spectroscopy/">분광</a></li><li><a href="/learn/polarization/">편광</a></li><li><a href="/learn/straight-light/">빛의 직진과 그림자</a></li><li><a href="/learn/refraction/">빛의 굴절</a></li><li><a href="/learn/lenses/">볼록·오목 렌즈</a></li><li><a href="/learn/plane-mirror/">평면거울의 상</a></li><li><a href="/learn/object-color/">물체의 색</a></li><li><a href="/learn/rainbow/" aria-current="page">무지개</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">13 / 13</p>
+          <h1>무지개</h1>
+          <p class="page-head__sub">분무기로 무지개 만들기 · 심화</p>
+          <p class="page-head__date">최종 수정 <time datetime="2026-12-13">2026년 12월 13일</time> · A Driven Inc.</p>
+          <p class="definition">무지개는 해를 등졌을 때 해 반대쪽 하늘에 보이는 둥근 색의 띠입니다. 흔히 보는 무지개(1차 무지개)는 햇빛이 빗방울에 들어가며 꺾이고(굴절), 물방울 안쪽 뒷면에서 한 번 반사된 뒤, 나오면서 다시 꺾여 생기는데, 색마다 꺾이는 정도가 조금씩 달라 색들이 서로 다른 각도로 나와 색의 띠로 보입니다.</p>
+          <dl class="meta"><dt>대상</dt><dd>초등 고학년부터 중학생</dd><dt>시간</dt><dd>20분</dd><dt>준비물</dt><dd>고운 물안개가 나오는 분무기(없으면 물안개로 뿌릴 수 있는 정원 호스), 맑은 날 아침이나 늦은 오후의 햇빛이 드는 마당이나 운동장, 기록할 종이와 연필.</dd><dt>교육과정</dt><dd>무지개만 따로 다루는 성취기준은 찾지 못해 심화 활동으로 읽으면 됩니다. 영국(잉글랜드) KS3 빛 단원은 흰 빛과 프리즘을 다루는데, 이 페이지는 그 위에 빗방울 속 빛의 길을 더합니다. 빛의 굴절과 반사를 배운 뒤 이어 보기 좋습니다.</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>작은 실험</h2>
+        <p>맑은 날 해가 낮게 떠 있을 때(아침이나 늦은 오후) 밖으로 나갑니다. 무지개는 해와 반대쪽에 생기므로, 해를 등지고 서서 땅에 생긴 내 그림자를 먼저 찾습니다. 그림자의 머리 부분이 무지개의 중심이 되는 곳입니다.</p>
+        <ol><li>해를 등지고 서서 분무기를 앞쪽 위로 여러 번 뿌려 고운 물안개를 만듭니다. 호스를 쓰면 물줄기 끝을 손가락으로 눌러 물안개로 퍼지게 합니다.</li><li>내 머리 그림자에서 약 42도 떨어진 곳을 봅니다. 팔을 쭉 뻗고 손가락을 활짝 폈을 때 엄지 끝에서 새끼손가락 끝까지가 대략 20도이니, 그림자에서 손 두 뼘쯤 떨어진 곳입니다(사람마다 조금 다른 어림값입니다).</li><li>무지개가 보이면 가장 바깥쪽 색과 가장 안쪽 색을 적습니다.</li><li>옆으로 몇 걸음 걸어가며 다시 뿌려 봅니다. 무지개가 그 자리에 남는지, 나를 따라오는지 봅니다.</li><li>날씨가 좋으면 한낮(특히 여름)에도 해 봅니다. 같은 방법으로 무지개가 보이는지, 보인다면 어디쯤에 보이는지 적습니다.</li></ol>
+        <p>대개 이렇게 나옵니다. 무지개는 바깥쪽이 빨강, 안쪽이 보라입니다. 내가 움직이면 무지개도 함께 움직여서, 늘 내 머리 그림자를 중심으로 같은 거리에 생깁니다. 해가 높이 뜬 한낮에는 무지개가 잘 보이지 않거나, 물안개를 발 앞 낮은 곳에 뿌리고 아래를 내려다볼 때만 보입니다.</p>
+        <div class="callout callout--note"><p><strong>안전</strong>: 해를 절대로 똑바로 보지 않습니다. 이 실험은 해를 등지고 합니다. 사람 얼굴이나 전기 콘센트, 휴대폰 같은 전기 제품에는 물을 뿌리지 않습니다. 젖은 바닥은 미끄러우니 뛰지 않습니다. 한여름 한낮에는 모자를 쓰고 물을 마시며 오래 있지 않습니다.</p></div>
+        <h2>무슨 일이 일어났나</h2>
+        <p>햇빛 한 줄기가 둥근 물방울에 들어가는 길을 따라가 봅니다. 공기에서 물로 들어갈 때 빛은 한 번 꺾이고(<a href="/learn/refraction/">빛의 굴절</a>), 물방울 안쪽 뒷면에 닿아 일부가 되돌아옵니다(<a href="/learn/reflection/">빛의 반사</a>). 되돌아온 빛은 물방울에서 공기로 나올 때 다시 한 번 꺾입니다. 이렇게 들어온 빛은 해가 있는 쪽으로 비스듬히 되돌아 나옵니다.</p>
+        <p>물은 보라 쪽 빛을 빨강 쪽 빛보다 조금 더 많이 꺾습니다(<a href="/learn/dispersion/">빛의 분산</a>). 그래서 한 물방울에서 나오는 빛이라도 색마다 방향이 조금씩 다릅니다. 해에서 내 머리를 지나 그림자로 이어지는 선을 기준으로 재면, 빨간 빛은 약 42도, 보라 빛은 약 40도 근처로 특히 많이 몰려 나옵니다. 무지개는 바로 이 몰린 빛입니다.</p>
+        <h3>왜 해를 등져야 할까</h3>
+        <p>물방울 속에서 반사된 빛은 해가 있는 쪽으로 되돌아 나옵니다. 그래서 그 빛을 받으려면 해가 내 뒤에, 물방울이 내 앞에 있어야 합니다. 무지개의 중심은 해의 정반대 방향, 곧 내 머리 그림자가 가리키는 곳입니다.</p>
+        <h3>왜 둥근 활 모양일까</h3>
+        <p>머리 그림자에서 약 42도 떨어진 곳은 위, 아래, 왼쪽, 오른쪽 어디에나 있습니다. 그 자리들을 이으면 그림자를 중심으로 한 원이 됩니다. 그 원 위의 물방울들이 모두 같은 색 빛을 내 눈으로 보내므로 무지개는 원의 일부로 보입니다. 땅 아래쪽에는 빛을 보낼 물방울이 없으니 보통은 원의 윗부분, 곧 활 모양만 보입니다.</p>
+        <h3>왜 빨강이 바깥쪽일까</h3>
+        <p>물방울 하나는 여러 색을 사방으로 보내지만, 그 물방울이 그림자에서 얼마나 떨어져 있느냐에 따라 내 눈에 특히 많이 들어오는 색이 정해집니다. 그림자에서 약 42도 떨어진 물방울들은 빨간 빛을 내 눈에 보내고, 약 40도 떨어진 물방울들은 보라 빛을 보냅니다. 42도가 40도보다 바깥이므로 빨강이 바깥쪽, 보라가 안쪽에 섭니다. 빛은 더 작은 각도로도 나오기 때문에 무지개 안쪽 하늘은 바깥쪽보다 조금 밝게 보입니다.</p>
+        <h3>해가 낮을수록 무지개는 높게</h3>
+        <p>해가 지평선에 가까우면 머리 그림자의 방향도 지평선 가까이에 있어서, 무지개 꼭대기가 약 42도 높이까지 올라옵니다. 해가 높이 뜰수록 그림자 방향은 땅 아래로 내려가고 무지개도 그만큼 내려갑니다. 해가 지평선에서 약 42도보다 높으면 평평한 땅에서는 비 오는 하늘에 무지개가 떠오르지 않습니다. 여름 한낮에 무지개를 보기 어려운 까닭입니다. 같은 이유로 아침 무지개는 서쪽 하늘에, 저녁 무지개는 동쪽 하늘에 뜹니다.</p>
+        <h3>나만의 무지개</h3>
+        <p>무지개는 어느 한 곳에 놓인 물건이 아니라, 내 눈과 해의 방향으로 정해지는 각도에 있는 물방울들이 만든 모습입니다. 옆 사람은 다른 물방울에서 온 빛을 보므로 사실 조금 다른 무지개를 봅니다. 내가 다가가면 무지개도 물러나서 무지개 끝에는 닿을 수 없습니다. 비행기나 높은 산처럼 아래쪽에도 물방울이 있는 곳에서는 땅에 가려지지 않아 둥근 원 전체가 보이기도 합니다.</p>
+        <h2>쌍무지개</h2>
+        <p>운이 좋으면 무지개 바깥쪽에 흐린 무지개가 하나 더 보입니다. 이 2차 무지개는 빛이 물방울 안에서 <strong>두 번</strong> 반사된 뒤 나와서 생기고, 머리 그림자에서 약 51도 떨어진 곳에 뜹니다. 반사될 때마다 빛의 일부가 물방울 밖으로 빠져나가므로 첫째 무지개보다 흐립니다. 그리고 색의 순서가 거꾸로여서 빨강이 안쪽, 보라가 바깥쪽입니다.</p>
+        <p>두 무지개 사이의 하늘을 보면 주변보다 어둡습니다. 한 번 반사된 빛은 약 42도 안쪽으로, 두 번 반사된 빛은 약 51도 바깥쪽으로 나오기 때문에, 그 사이에서는 물방울이 내 눈으로 보내는 빛이 적습니다. 이 띠는 기원후 200년 무렵 이것을 기록한 그리스 철학자 아프로디시아스의 알렉산드로스의 이름을 따 「알렉산더의 어두운 띠」라고 부릅니다.</p>
+        <h2>무지개는 몇 가지 색일까</h2>
+        <p>무지개의 색은 빨강에서 보라까지 끊기지 않고 이어집니다. 빨강과 주황 사이에도 수많은 색이 있고, 색과 색 사이에 정해진 경계선은 없습니다. 「일곱 색 무지개」는 빛이 일곱 가지라서가 아니라 사람이 이름을 붙인 방식입니다. 뉴턴은 음악의 일곱 음에 빗대어 주황과 남색을 넣어 일곱 색으로 나누었고, 이 방식이 널리 퍼졌습니다. 나라와 시대에 따라 무지개 색을 다르게 세어 왔고, 요즘은 남색을 빼고 여섯 색으로 말하는 경우도 있습니다.</p>
+        <h2>생활 속 예</h2>
+        <ul><li><strong>소나기 뒤 아침과 저녁</strong>: 소나기가 지나가고 해가 다시 나올 때, 해가 낮은 아침이나 저녁이라면 해 반대쪽 하늘을 봅니다. 빗방울이 아직 공중에 남아 있으면 무지개가 뜹니다.</li><li><strong>폭포와 분수</strong>: 물이 떨어지며 생기는 물보라 속에서, 해를 등지고 보면 맑은 날에도 무지개가 보입니다.</li><li><strong>잔디밭 스프링클러와 바닷가 물보라</strong>: 물방울이 공중에 흩어지는 곳이면 어디서나 같은 원리로 작은 무지개가 생깁니다.</li><li><strong>안개무지개</strong>: 안개처럼 아주 작은 물방울에서는 색이 서로 번져 섞여서, 거의 흰색의 넓은 무지개가 보이기도 합니다.</li></ul>
+        <h2>게임 속 장면</h2>
+        <p>A Driven의 빛 퍼즐 PRISM에는 빗방울도 무지개도 나오지 않습니다. 이 페이지와 가장 가까운 조각은 3챕터 「분산」의 프리즘입니다. 게임의 프리즘은 정해진 한 면으로 들어온 흰 빛만 빨강·초록·파랑 세 갈래로 나눕니다(자세한 규칙은 빛의 분산 페이지에 있습니다).</p>
+        <p>게임은 이 갈라짐을 정해진 규칙으로 처리할 뿐, 빛이 얼마나 꺾이는지(굴절 각도)는 계산하지 않습니다. 그래도 「흰 빛 속에 여러 색이 들어 있고, 색마다 가는 방향이 다르다」는 생각은 무지개와 같습니다. 프리즘 이야기는 <a href="/learn/dispersion/">빛의 분산</a>에 있고, <a href="/daily/">오늘의 빛 퍼즐</a>에도 프리즘이 든 판이 자주 나옵니다.</p>
+          <h2>확인 문제</h2>
+          <div><details class="disclosure"><summary>무지개를 보려면 왜 해를 등지고 서야 할까요?</summary><div class="disclosure__body"><p>물방울 안에서 반사된 빛은 해가 있는 쪽으로 되돌아 나오기 때문입니다. 무지개는 해의 정반대 방향, 곧 내 머리 그림자를 중심으로 생깁니다.</p></div></details><details class="disclosure"><summary>첫째 무지개에서 빨강이 바깥쪽에 있는 까닭은 무엇일까요?</summary><div class="disclosure__body"><p>물방울에서 나오는 빨간 빛은 머리 그림자에서 약 42도, 보라 빛은 약 40도 쪽으로 몰려 나옵니다. 그래서 빨간 빛을 보내는 물방울이 보라 빛을 보내는 물방울보다 바깥쪽에 있고, 빨강이 바깥에 보입니다.</p></div></details><details class="disclosure"><summary>여름 한낮에는 왜 무지개를 보기 어려울까요?</summary><div class="disclosure__body"><p>무지개 꼭대기의 높이는 약 42도에서 해의 높이를 뺀 만큼입니다. 우리나라 같은 곳에서는 여름 한낮에 해가 약 42도보다 높이 떠서, 무지개가 생길 자리가 지평선 아래로 내려가기 때문입니다.</p></div></details><details class="disclosure"><summary>쌍무지개에서 바깥쪽 무지개의 색 순서는 안쪽 무지개와 어떻게 다를까요?</summary><div class="disclosure__body"><p>거꾸로입니다. 바깥쪽 무지개는 빛이 물방울 안에서 두 번 반사되어 생기며, 빨강이 안쪽, 보라가 바깥쪽입니다. 또 첫째 무지개보다 흐립니다.</p></div></details></div>
+          <h2>게임과 실제는 여기가 다릅니다</h2>
+          <ul><li>게임에는 물방울이 없고, 빛이 물방울 안쪽에서 반사되어 되돌아 나오는 일도 없습니다. 무지개를 만드는 빛의 길은 게임 밖의 일입니다.</li><li>무지개에는 주황·남색처럼 이름 붙은 색이 많고 그 사이도 끊김 없이 이어지지만, 게임의 갈래는 세 색뿐입니다.</li><li>게임은 빛이 꺾이는 각도를 계산하지 않고, 갈라진 빛도 격자의 네 방향으로만 나갑니다. 무지개의 약 42도, 약 51도 같은 각도는 게임에 없습니다.</li><li>게임의 빛줄기는 밝기가 모두 같습니다. 실제 무지개는 둘째 무지개가 더 흐리고, 두 무지개 사이가 어둡게 보이는 것처럼 곳에 따라 밝기가 다릅니다.</li></ul>
+          <h2>이어서 해 보기</h2>
+          <ul>
+            
+            <li><a href="/play/">브라우저에서 PRISM 1챕터 해 보기</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="이전·다음 개념"><a class="pager__prev" href="/learn/object-color/"><span>이전</span>물체의 색</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/learn/">배우기</a></li><li><a href="/worksheets/">학습지</a></li><li><a href="/daily/">오늘의 퍼즐</a></li><li><a href="/play/">해 보기</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-ko-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-ko-footer">Google Play</a></li><li><a href="https://www.youtube.com/@prism-adriven" rel="noopener">YouTube</a></li></ul>
+          </nav>
+          <nav aria-label="읽을거리">
+            <h2>읽을거리</h2>
+            <ul><li><a href="/optics/">퍼즐로 배우는 빛: PRISM 일곱 챕터 수업 안내</a></li><li><a href="/teach-reflection/">빛의 반사 20분 수업안</a></li><li><a href="/proven-unique/">퍼즐 판을 손으로 만들지 않았습니다</a></li><li><a href="/light-beam-games/">Lazors 같은 빛 퍼즐 게임</a></li></ul>
+          </nav>
+          <nav aria-label="에이드리븐">
+            <h2>에이드리븐</h2>
+            <ul><li><a href="/about/">에이드리븐 소개</a></li><li><a href="/support.html">지원 · 문의</a></li><li><a href="/privacy.html">개인정보 처리방침</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="에이드리븐 패밀리 사이트">
+          <h2>에이드리븐 패밀리 사이트</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">하루연산</a><span class="family__desc">아이 맞춤 연산 문제지를 매번 새로 만들어 주는 무료 서비스. 초1~6</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">해빗리 Habitly</a><span class="family__desc">가입 없이 바로 쓰는 쉬운 습관 도장 앱</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/ko?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">템플로</a><span class="family__desc">한국 사찰 지도 · 체크인 · 순례</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">브랜드메리디언</a><span class="family__desc">ChatGPT·Gemini·네이버 AI 브리핑 등 AI 답변에서 브랜드가 어떻게 언급되는지 측정하고 진단하는 플랫폼</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">카드 한 장 한 장이 원소인 화학 카드 게임과 매일 화학 문제·학습지(영어)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">세계 역사 지도</a><span class="family__desc">기원전 5000년부터 지금까지 나라들의 영역 변천을 연도 슬라이더와 지구본으로 보는 무료 역사 지도</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">에이드리븐</a><span class="family__desc">이용자가 직접 제공한 데이터로 마케팅을 돕는 회사 사이트</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="회사 정보">
+          <h2>에이드리븐 주식회사</h2>
+          <dl class="company__info"><div><dt>대표자</dt><dd>김완림</dd></div><div><dt>사업자등록번호</dt><dd>150-87-01606 <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=1508701606">사업자정보 확인</a></dd></div><div><dt>통신판매업신고번호</dt><dd>제2022-서울강남-06176호</dd></div><div><dt>주소</dt><dd>(06120) 서울시 강남구 봉은사로 125 리스트 빌딩 B218~219호</dd></div><div><dt>전화</dt><dd><a href="tel:+82-2-6274-0420">02-6274-0420</a></dd></div><div><dt>고객문의</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="인증"><li>메인비즈 인증(경영혁신형 중소기업)</li><li>이노비즈 인증(기술혁신형 중소기업)</li><li>ISO 9001:2015 인증(품질경영시스템)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 인증번호 QSC6320 · 한국국제규격인증원(KIC) · 유효기간 2026.11.02~2029.11.01 · 범위: AI 솔루션 및 마케팅 애플리케이션 개발 및 서비스</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>
