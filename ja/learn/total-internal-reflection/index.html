@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>全反射とは？臨界角と光ファイバーのしくみ、コップの水の実験 | PRISM</title>
+    <meta name="description" content="水の中から見上げた水面は、なぜ鏡のように見えるのでしょう？コップの水と水の流れの実験で全反射をたしかめ、臨界角の意味と、光ファイバーが光を遠くまで運ぶしくみをわかりやすく説明します。" />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/ja/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/total-internal-reflection/" />
+    <meta property="og:title" content="全反射とは？臨界角と光ファイバーのしくみ、コップの水の実験 | PRISM" />
+    <meta property="og:description" content="水の中から見上げた水面は、なぜ鏡のように見えるのでしょう？コップの水と水の流れの実験で全反射をたしかめ、臨界角の意味と、光ファイバーが光を遠くまで運ぶしくみをわかりやすく説明します。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/ja/learn/total-internal-reflection/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="白い光がプリズムで赤と緑に分かれ、二つの結晶を灯したPRISMの盤面" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "全反射と光ファイバー",
+      "description": "水の中から見上げた水面は、なぜ鏡のように見えるのでしょう？コップの水と水の流れの実験で全反射をたしかめ、臨界角の意味と、光ファイバーが光を遠くまで運ぶしくみをわかりやすく説明します。",
+      "inLanguage": "ja",
+      "url": "https://prism.adriven.co/ja/learn/total-internal-reflection/",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "全反射と光ファイバー",
+        "description": "全反射とは、水やガラスなどの物質の中を進む光が、空気との境界面に十分ななめに当たったとき、外へ出られずにすべて内側へ反射される現象です。光が、進む速さのおそい物質から速い物質へ出ようとするとき、しかも境界面に垂直に立てた線（法線）と光がつくる角が、臨界角という決まった角度より大きいときにだけ起こります。"
+      },
+      "teaches": "全反射と光ファイバー",
+      "educationalLevel": "中学生（発展）",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/total-reflection-ja.svg",
+        "https://prism.adriven.co/img/learn/optical-fiber-ja.svg"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "学ぶ",
+          "item": "https://prism.adriven.co/ja/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "全反射と光ファイバー"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">本文へ移動</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/ja/">PRISM</a>
+        <nav class="site-nav" aria-label="メインメニュー">
+          <ul>
+          <li><a href="/ja/learn/" aria-current="true">学ぶ</a></li>
+          <li><a href="/ja/worksheets/">学習プリント</a></li>
+          <li><a href="/ja/daily/">今日のパズル</a></li>
+          <li><a href="/ja/play/">遊んでみる</a></li>
+          <li><a href="/ja/">アプリ</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="言語"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="ja">日本語</span></summary><ul><li><a href="/learn/total-internal-reflection/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/total-internal-reflection/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/total-internal-reflection/" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="/zh-Hans/learn/total-internal-reflection/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/total-internal-reflection/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/total-internal-reflection/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/total-internal-reflection/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/total-internal-reflection/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/total-internal-reflection/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/total-internal-reflection/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/learn/total-internal-reflection/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/total-internal-reflection/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/learn/total-internal-reflection/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/th/learn/total-internal-reflection/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/learn/total-internal-reflection/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="現在の場所"><ol><li><a href="/ja/">PRISM</a></li><li><a href="/ja/learn/">学ぶ</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>項目一覧 · 14 / 14 全反射と光ファイバー</summary>
+          <nav aria-label="項目一覧"><ol><li><a href="/ja/learn/reflection/">光の反射</a></li><li><a href="/ja/learn/beam-splitter/">ハーフミラー</a></li><li><a href="/ja/learn/dispersion/">光の分散</a></li><li><a href="/ja/learn/light-mixing/">光の混色</a></li><li><a href="/ja/learn/color-filters/">色フィルター</a></li><li><a href="/ja/learn/spectroscopy/">分光</a></li><li><a href="/ja/learn/polarization/">偏光</a></li><li><a href="/ja/learn/straight-light/">光の直進と影</a></li><li><a href="/ja/learn/refraction/">光の屈折</a></li><li><a href="/ja/learn/lenses/">凸レンズと凹レンズ</a></li><li><a href="/ja/learn/plane-mirror/">平面鏡の像</a></li><li><a href="/ja/learn/object-color/">物体の色</a></li><li><a href="/ja/learn/rainbow/">虹</a></li><li><a href="/ja/learn/total-internal-reflection/" aria-current="page">全反射と光ファイバー</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">14 / 14</p>
+          <h1>全反射と光ファイバー</h1>
+          <p class="page-head__sub">コップの水と水の流れの実験 · 発展</p>
+          <p class="page-head__date">最終更新 <time datetime="2026-12-17">2026年12月17日</time> · A Driven Inc.</p>
+          <p class="definition">全反射とは、水やガラスなどの物質の中を進む光が、空気との境界面に十分ななめに当たったとき、外へ出られずにすべて内側へ反射される現象です。光が、進む速さのおそい物質から速い物質へ出ようとするとき、しかも境界面に垂直に立てた線（法線）と光がつくる角が、臨界角という決まった角度より大きいときにだけ起こります。</p>
+          <dl class="meta"><dt>対象</dt><dd>中学生（発展）</dd><dt>時間</dt><dd>25分</dd><dt>用意するもの</dt><dd>側面がまっすぐで底が平らな透明なプラスチックのコップ、鉛筆、水。2つ目の実験には、透明なペットボトル、千枚通し（大人が使います）、テープ、電池で光る明るい懐中電灯、水を受ける洗面器、タオル。</dd><dt>学習指導要領</dt><dd>反射と屈折を学んだあとに読む発展的な活動です。全反射にあたる学習指導要領の項目は確認できていないため、ここには書いていません。</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>小さな実験</h2>
+        <h3>1. 水面が鏡になる</h3>
+        <ol><li>透明なコップに水を3分の2くらい入れ、鉛筆をななめに入れます。鉛筆の一部は水の上に出しておきます。</li><li>コップを両手で持ち、目より少し高く上げます。水にふれている側面を通して、水面の裏側をゆるやかな角度でななめに見上げます。あまり急な角度で見上げないようにします。</li><li>水面に何が見えるか、水の上に出ている鉛筆が水面の向こうに見えるかを書きとめます。水面より上の側面を通してじかに見える鉛筆は数えません。</li><li>今度は、コップの底の下からまっすぐ上を見上げます。水面の向こうに天井が見えるかどうかを見ます。</li></ol>
+        <p>たいていは次のようになります。横からななめに見上げると、水面が銀色に光り、水につかった鉛筆が鏡のようにさかさまに映ります。水の上に出ている部分は、水面の向こうには見えません。底の下からまっすぐ見上げると、同じ水面が透明で、天井が見えます。</p>
+        <h3>2. 水の流れについていく光</h3>
+        <ol><li>ペットボトルのラベルをはがします。水を入れる前に、大人が側面の下のほうに千枚通しで穴をあけ、回しながら広げて、直径5ミリメートルくらいのふちのなめらかな穴にし、テープでふさぎます。</li><li>ペットボトルに水をいっぱいに入れ、洗面器のわきの高いところに置きます。穴は洗面器のほうに向けます。</li><li>部屋を暗くし、穴と反対側の側面に懐中電灯をぴったり当てて、穴に向けて照らします。</li><li>キャップを開けてテープをはがし、水の流れが洗面器に落ちるようにします。水の流れに手のひらを当ててみます。はじめは穴の近くに当て、少しずつ下へ動かします。</li></ol>
+        <p>水の流れは曲がって落ちていきますが、手のひらの水が当たったところに明るい光ができます。光の一部が水の流れの中に閉じこめられ、いっしょに下りてきたのです。水の流れがゆれたり、しずくになって切れたりすると、光がもれて見えにくくなります。</p>
+        <div class="callout callout--note"><p><strong>安全</strong>：コップの下から見るときは、水が顔にこぼれないように両手でしっかり持ちます。穴は大人があけます。懐中電灯は電池で光るものだけを使い、水につけず、コンセントから遠くはなれたところで行います。懐中電灯の光を目に直接当てません。ペットボトルは倒れないように置きます。暗い部屋のぬれた床はすべりやすいので、こぼれた水はすぐにふきます。</p></div>
+        <h2>何が起きたのか</h2>
+        <p>水から空気へななめに出ていく光は、境界面で曲がります（<a href="/ja/learn/refraction/">光の屈折</a>）。このとき光は、水面に垂直に立てた線（法線）から離れるほう、つまり水面に近づくほうへかたむきます。また、すべてが出ていくわけではなく、一部は水面で反射して水の中へもどります。</p>
+        <p>水の中の光がななめに当たるほど、出ていく光はさらにかたむき、ついには水面すれすれに進む向きになります。このとき水の中の光が法線とつくる角が<strong>臨界角</strong>です。これよりもっとななめに当たった光には出ていく向きがないので、<strong>すべて</strong>水の中へ反射します。これが全反射です。反射するときは、鏡と同じように、入る角と出る角が等しくなります（<a href="/ja/learn/reflection/">光の反射</a>）。</p>
+        <figure class="figure"><img src="/img/learn/total-reflection-ja.svg" alt="図：水の中を上がってきた光が水面に当たる3つの場合。法線から30度で当たると、ほとんどは曲がって空気中へ出ていき、一部だけが反射します。臨界角の約49度では、出ていく光が水面すれすれに進みます。60度では、空気中へ出ていく光はなく、すべて水の中へ反射します。" width="640" height="340" loading="lazy" decoding="async" /></figure>
+        <p>1つ目の実験で、コップの横からななめに見上げたとき目に入った光は、水面に臨界角をこえて当たり、全反射した光です。そのため、水面の向こうではなく、水の中のようすが映って見えます。底の下からまっすぐ見るときは、光が水面をほぼ垂直に通るので、外が見えます。</p>
+        <h3>物質によってちがう臨界角</h3>
+        <p>物質の中で光の進む速さがおそいほど臨界角は小さく、全反射が起こりやすくなります。次の表は、外側が空気のときのおよその値です。</p>
+        <div class="table-wrap" tabindex="0"><table>
+          <thead><tr><th scope="col">光が進んでいた物質</th><th scope="col">臨界角</th></tr></thead>
+          <tbody><tr><td>水</td><td>約49度</td></tr><tr><td>ふつうのガラス</td><td>約42度</td></tr><tr><td>ダイヤモンド</td><td>約24度</td></tr></tbody>
+        </table></div>
+        <h3>逆の向きでは起こらない</h3>
+        <p>空気から水へ入る光は法線に近づくほうへ曲がるので、どんなにななめに当たっても入っていく向きがあります。そのため、一部が反射することはあっても、すべてが反射することはありません。全反射は、水から空気へ、ガラスから空気へというように、光がより速く進める側へ出ようとするときにだけ起こります。</p>
+        <h2>光ファイバーは光をどう運ぶのか</h2>
+        <p>光ファイバーは、ガラスやプラスチックでできた細い糸です。中心の<strong>コア</strong>を<strong>クラッド</strong>という層が取り囲んでいて、光はコアの中のほうがおそく進みます。一方の端からちょうどよい向きで入った光は、コアとクラッドの境界面にとてもななめに当たって全反射し、これをくり返しながら反対側の端まで進みます。</p>
+        <figure class="figure"><img src="/img/learn/optical-fiber-ja.svg" alt="図：光ファイバーを長さの方向に切ったところ。左の端から入った光が、中心のコアとまわりのクラッドの境界面で全反射をくり返しながら、ジグザグに右の端まで進みます。角度は、見やすいように実際より大きくかいてあります。" width="640" height="240" loading="lazy" decoding="async" /></figure>
+        <p>光ファイバーがゆるやかに曲がっていても、光は中で反射しながらついていきます。光そのものがカーブするのではなく、まっすぐ進んでは境界面で反射することをくり返しているのです。ただし、曲げ方がきつすぎると、光が境界面に当たる角（法線からはかった角）が小さくなり、一部が外へもれます。2つ目の実験の水の流れも、これと同じしくみで光を運びました。そのときは、水がコア、まわりの空気がクラッドの役目をしました。</p>
+        <h2>身のまわりの例</h2>
+        <ul><li><strong>インターネットの通信</strong>：海底ケーブルや家庭に届く光回線は、光をすばやく点滅させて情報を送ります。おもに目に見えない赤外線を使います。</li><li><strong>内視鏡</strong>：細い光ファイバーの束で体の中に光を送り、医師が中を見られるようにします。</li><li><strong>双眼鏡</strong>：多くの双眼鏡にはガラスのプリズムが入っていて、全反射で光の道すじを折りたたみ、さかさまの像を正しい向きに直します。</li><li><strong>ダイヤモンドのかがやき</strong>：臨界角が小さいので、上から入った光が中で全反射して、また上から出てくるようにカットすることができます。</li></ul>
+        <h2>ゲームの中では</h2>
+        <p>A Driven（エイドリブン）の光のパズルPRISMには、水も光ファイバーも出てきませんし、全反射の計算もしません。このページにいちばん近いのは、第1章「反射」の鏡です。ゲームの鏡は、入ってきた光を失うことなく、すべて別の向きへ送ります。何枚もの鏡で光を結晶までつないでいくようすは、光ファイバーの中で光が反射をくり返しながら進むようすに似ています。</p>
+        <p>第2章のハーフミラーはちがいます。光が、通りぬける光と反射する光の2つに分かれるので、臨界角より小さい角度で水面に当たった光とくらべてみるとよいでしょう。ただし、ゲームは分かれた光の明るさをあつかいません。<a href="/ja/learn/beam-splitter/">ハーフミラー</a>のページを読んだり、<a href="/ja/daily/">今日のパズル</a>で鏡を使って光の道をつないだりしてみてください。</p>
+          <h2>確認問題</h2>
+          <div><details class="disclosure"><summary>空気から水へ入る光も全反射することがあるでしょうか？</summary><div class="disclosure__body"><p>ありません。全反射は、光が、進む速さのおそい物質から速い物質へ出ようとするときにだけ起こります。空気から水へ進むときは、一部が反射しても、残りは水の中へ入ります。</p></div></details><details class="disclosure"><summary>臨界角とは何でしょう？</summary><div class="disclosure__body"><p>出ていく光が境界面すれすれに進むようになるとき、内側から境界面に当たる光が、境界面に垂直に立てた線（法線）とつくる角です。この角度よりもっとななめに当たると、光はすべて内側へ反射します。水から空気へ出るときは約49度です。</p></div></details><details class="disclosure"><summary>ガラスの中の光が、空気との境界面に法線から45度で当たるとどうなるでしょう？</summary><div class="disclosure__body"><p>ふつうのガラスの臨界角は約42度で、45度はそれより大きいので、全反射します。双眼鏡の中のプリズムはこの性質を使っています。</p></div></details><details class="disclosure"><summary>光ファイバーが曲がっていても、光が端まで届くのはなぜでしょう？</summary><div class="disclosure__body"><p>光がコアとクラッドの境界面に当たるたびに全反射して、コアの中にとどまるからです。曲げ方がきつすぎると、一部がもれることがあります。</p></div></details></div>
+          <h2>ゲームと実際の光はここが違います</h2>
+          <ul><li>ゲームの鏡は、どちら側から光が来ても反射します。本物の水面やガラスの内側の面がすべての光を反射するのは、光が臨界角をこえてななめに当たるときだけです。</li><li>ゲームの光は、鏡でいつも直角に曲がります。光ファイバーの中の光は、それよりずっと浅い角度で、境界面をかすめるように反射します。</li><li>ゲームでは、光はどんなに遠くまで進んでも弱くなりません。本物の光ファイバーでは、ガラスが光を少しずつ吸収したり散らしたりするので、長い距離では途中で信号を強め直します。</li><li>本物の金属の鏡は反射のたびに光を少し吸収しますが、全反射では境界面で失われる光がほとんどありません。ゲームの鏡は、このような損失を考えません。</li></ul>
+          <h2>続けてやってみる</h2>
+          <ul>
+            
+            <li><a href="/ja/play/">ブラウザでPRISMの第1章を遊ぶ</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="前後の項目"><a class="pager__prev" href="/ja/learn/rainbow/"><span>前へ</span>虹</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/ja/learn/">学ぶ</a></li><li><a href="/ja/worksheets/">学習プリント</a></li><li><a href="/ja/daily/">今日のパズル</a></li><li><a href="/ja/play/">遊んでみる</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-ja-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-ja-footer">Google Play</a></li><li><a href="https://www.youtube.com/@prism-adriven" rel="noopener">YouTube</a></li></ul>
+          </nav>
+          <nav aria-label="読みもの">
+            <h2>読みもの</h2>
+            <ul><li><a href="/ja/optics/">パズルで学ぶ光のしくみ：PRISMの7つの章と本物の光学</a></li><li><a href="/ja/teach-reflection/">光の反射 20分の授業案</a></li><li><a href="/ja/proven-unique/">パズルの盤面を手で作りませんでした</a></li><li><a href="/ja/light-beam-games/">Lazorsに似たゲーム</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/ja/about/">A Driven について</a></li><li><a href="/ja/support.html">サポート・お問い合わせ</a></li><li><a href="/ja/privacy.html">プライバシーポリシー</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="A Driven のファミリーサイト">
+          <h2>A Driven のファミリーサイト</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(韓国語のみ)</span><span class="family__desc">子どもに合わせた計算プリントを毎回新しく作る無料サービス（小1〜6）</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(韓国語のみ)</span><span class="family__desc">会員登録なしですぐ使える、かんたんな習慣スタンプアプリ</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/ja?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">韓国の寺院マップ・チェックイン・巡礼</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(韓国語のみ)</span><span class="family__desc">ChatGPT・Gemini・NAVER AIブリーフィングなど、AIの回答でブランドがどう語られるかを測定・診断</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">カード1枚1枚が元素の化学カードゲームと、毎日の化学問題・プリント（英語）</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(韓国語のみ)</span><span class="family__desc">紀元前5000年から現在までの国々の領域の移り変わりを、年スライダーと地球儀で見る無料の歴史地図</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">会社サイト：利用者が自ら提供するデータでマーケティングを支援</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="会社情報">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>代表者</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>事業者登録番号</dt><dd>150-87-01606</dd></div><div><dt>通信販売業申告番号</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>所在地</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>電話</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>お問い合わせ</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="認証"><li>メインビズ認証（経営革新型中小企業、韓国）</li><li>イノビズ認証（技術革新型中小企業、韓国）</li><li>ISO 9001:2015認証（品質マネジメントシステム）</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 認証番号 QSC6320・韓国国際規格認証院（KIC）・有効期間 2026年11月2日〜2029年11月1日・範囲：AIソリューションおよびマーケティングアプリケーションの開発とサービス</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

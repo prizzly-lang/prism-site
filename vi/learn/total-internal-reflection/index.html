@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Phản xạ toàn phần: góc tới hạn và nguyên lý của sợi quang | PRISM</title>
+    <meta name="description" content="Vì sao mặt nước nhìn từ bên dưới lại giống một tấm gương? Hãy quan sát sự phản xạ toàn phần với một cốc nước và một tia nước, rồi tìm hiểu góc tới hạn là gì và sợi quang dẫn ánh sáng như thế nào." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/vi/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/total-internal-reflection/" />
+    <meta property="og:title" content="Phản xạ toàn phần: góc tới hạn và nguyên lý của sợi quang | PRISM" />
+    <meta property="og:description" content="Vì sao mặt nước nhìn từ bên dưới lại giống một tấm gương? Hãy quan sát sự phản xạ toàn phần với một cốc nước và một tia nước, rồi tìm hiểu góc tới hạn là gì và sợi quang dẫn ánh sáng như thế nào." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/vi/learn/total-internal-reflection/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Bàn chơi PRISM: ánh sáng trắng tán sắc qua lăng kính thành đỏ và xanh lá, làm sáng hai tinh thể" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "Phản xạ toàn phần và sợi quang",
+      "description": "Vì sao mặt nước nhìn từ bên dưới lại giống một tấm gương? Hãy quan sát sự phản xạ toàn phần với một cốc nước và một tia nước, rồi tìm hiểu góc tới hạn là gì và sợi quang dẫn ánh sáng như thế nào.",
+      "inLanguage": "vi",
+      "url": "https://prism.adriven.co/vi/learn/total-internal-reflection/",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "Phản xạ toàn phần và sợi quang",
+        "description": "Phản xạ toàn phần là hiện tượng ánh sáng đang truyền trong một môi trường như nước hoặc thủy tinh tới mặt phân cách với không khí theo hướng đủ xiên và toàn bộ bị phản xạ trở lại bên trong. Hiện tượng này chỉ xảy ra khi ánh sáng đi từ môi trường mà nó truyền chậm hơn về phía môi trường mà nó truyền nhanh hơn, và chỉ khi góc giữa ánh sáng và pháp tuyến (đường vuông góc với mặt phân cách) lớn hơn một giá trị xác định gọi là góc tới hạn."
+      },
+      "teaches": "Phản xạ toàn phần và sợi quang",
+      "educationalLevel": "THCS (12 đến 15 tuổi)",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/total-reflection-vi.svg",
+        "https://prism.adriven.co/img/learn/optical-fiber-vi.svg"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Học",
+          "item": "https://prism.adriven.co/vi/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Phản xạ toàn phần và sợi quang"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Chuyển đến nội dung chính</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/vi/">PRISM</a>
+        <nav class="site-nav" aria-label="Menu chính">
+          <ul>
+          <li><a href="/vi/learn/" aria-current="true">Học</a></li>
+          <li><a href="/vi/worksheets/">Phiếu bài tập</a></li>
+          <li><a href="/vi/daily/">Câu đố mỗi ngày</a></li>
+          <li><a href="/vi/play/">Chơi</a></li>
+          <li><a href="/vi/">Ứng dụng</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Ngôn ngữ"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="vi">Tiếng Việt</span></summary><ul><li><a href="/learn/total-internal-reflection/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/total-internal-reflection/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/total-internal-reflection/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/total-internal-reflection/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/total-internal-reflection/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/total-internal-reflection/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/total-internal-reflection/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/total-internal-reflection/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/total-internal-reflection/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/total-internal-reflection/" hreflang="vi" lang="vi" aria-current="true">Tiếng Việt</a></li><li><a href="/it/learn/total-internal-reflection/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/total-internal-reflection/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/learn/total-internal-reflection/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/th/learn/total-internal-reflection/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/learn/total-internal-reflection/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="Bạn đang ở đây"><ol><li><a href="/vi/">PRISM</a></li><li><a href="/vi/learn/">Học</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>Danh sách khái niệm · 14 / 14 Phản xạ toàn phần và sợi quang</summary>
+          <nav aria-label="Danh sách khái niệm"><ol><li><a href="/vi/learn/reflection/">Phản xạ ánh sáng</a></li><li><a href="/vi/learn/beam-splitter/">Gương bán mờ (bộ tách tia)</a></li><li><a href="/vi/learn/dispersion/">Tán sắc ánh sáng</a></li><li><a href="/vi/learn/light-mixing/">Trộn ánh sáng màu</a></li><li><a href="/vi/learn/color-filters/">Kính lọc màu</a></li><li><a href="/vi/learn/spectroscopy/">Quang phổ học</a></li><li><a href="/vi/learn/polarization/">Phân cực ánh sáng</a></li><li><a href="/vi/learn/straight-light/">Ánh sáng truyền thẳng và bóng</a></li><li><a href="/vi/learn/refraction/">Khúc xạ ánh sáng</a></li><li><a href="/vi/learn/lenses/">Thấu kính hội tụ và phân kì</a></li><li><a href="/vi/learn/plane-mirror/">Ảnh tạo bởi gương phẳng</a></li><li><a href="/vi/learn/object-color/">Màu sắc của vật</a></li><li><a href="/vi/learn/rainbow/">Cầu vồng</a></li><li><a href="/vi/learn/total-internal-reflection/" aria-current="page">Phản xạ toàn phần và sợi quang</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">14 / 14</p>
+          <h1>Phản xạ toàn phần và sợi quang</h1>
+          <p class="page-head__sub">Thí nghiệm với cốc nước và tia nước · chủ đề mở rộng</p>
+          <p class="page-head__date">Cập nhật lần cuối <time datetime="2026-12-17">17 tháng 12, 2026</time> · A Driven Inc.</p>
+          <p class="definition">Phản xạ toàn phần là hiện tượng ánh sáng đang truyền trong một môi trường như nước hoặc thủy tinh tới mặt phân cách với không khí theo hướng đủ xiên và toàn bộ bị phản xạ trở lại bên trong. Hiện tượng này chỉ xảy ra khi ánh sáng đi từ môi trường mà nó truyền chậm hơn về phía môi trường mà nó truyền nhanh hơn, và chỉ khi góc giữa ánh sáng và pháp tuyến (đường vuông góc với mặt phân cách) lớn hơn một giá trị xác định gọi là góc tới hạn.</p>
+          <dl class="meta"><dt>Dành cho</dt><dd>THCS (12 đến 15 tuổi)</dd><dt>Thời gian</dt><dd>25 phút</dd><dt>Dụng cụ</dt><dd>Một chiếc cốc nhựa trong suốt có thành thẳng và đáy phẳng, một cây bút chì và nước. Cho thí nghiệm thứ hai: một chai nhựa trong suốt, một cái dùi (do người lớn dùng), băng dính, một chiếc đèn pin sáng chạy bằng pin, một cái chậu để hứng nước và một chiếc khăn.</dd><dt>Chương trình học</dt><dd>Hoạt động mở rộng, nên đọc sau khi đã học về phản xạ và khúc xạ. Chúng tôi chưa xác nhận được yêu cầu cần đạt nào về phản xạ toàn phần nên không ghi ở đây.</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>Một thí nghiệm nhỏ</h2>
+        <h3>1. Mặt nước trở thành gương</h3>
+        <ol><li>Đổ nước vào chiếc cốc trong suốt đến khoảng hai phần ba và đặt cây bút chì nghiêng vào trong, để một phần bút chì nhô lên khỏi mặt nước.</li><li>Cầm cốc bằng hai tay, cao hơn mắt một chút. Qua phần thành cốc có nước, nhìn xiên thoai thoải lên mặt dưới của mặt nước. Đừng nhìn quá dốc.</li><li>Ghi lại những gì bạn thấy trên mặt nước. Bạn có nhìn thấy phần bút chì khô xuyên qua mặt nước không? Không tính những gì bạn thấy trực tiếp qua phần thành cốc ở phía trên mặt nước.</li><li>Bây giờ hãy nhìn thẳng lên từ bên dưới đáy cốc. Bạn có nhìn thấy trần nhà qua mặt nước không?</li></ol>
+        <p>Kết quả thường như sau. Khi nhìn xiên lên từ bên cạnh, mặt nước sáng lấp lánh như bạc và cho thấy ảnh lộn ngược của phần bút chì nằm trong nước. Không nhìn thấy phần khô xuyên qua mặt nước. Khi nhìn thẳng từ dưới lên, cũng mặt nước ấy lại trong suốt và bạn thấy được trần nhà.</p>
+        <h3>2. Ánh sáng đi theo tia nước</h3>
+        <ol><li>Bóc nhãn chai. Trước khi đổ nước, người lớn dùng dùi chọc thủng thành chai ở gần đáy, xoay dùi để nới lỗ rộng khoảng 5 milimét với mép nhẵn, rồi dán băng dính bịt lại.</li><li>Đổ đầy nước vào chai và đặt chai lên chỗ cao bên cạnh chậu, lỗ hướng về phía chậu.</li><li>Làm tối căn phòng. Áp sát đèn pin vào thành chai ở phía đối diện với lỗ và chiếu về phía lỗ.</li><li>Mở nắp chai và bóc băng dính để tia nước chảy xuống chậu. Đưa lòng bàn tay vào tia nước, lúc đầu ở gần lỗ, sau đó chuyển dần xuống thấp hơn.</li></ol>
+        <p>Tia nước cong đi khi rơi xuống, vậy mà một vệt sáng vẫn hiện ra ở chỗ nước chạm vào lòng bàn tay bạn. Một phần ánh sáng đã bị giữ lại bên trong tia nước và cùng đi xuống với nó. Ở chỗ tia nước rung rinh hoặc vỡ thành giọt, ánh sáng lọt ra ngoài và khó nhìn thấy vệt sáng.</p>
+        <div class="callout callout--note"><p><strong>An toàn</strong>: khi nhìn từ dưới lên, hãy giữ chắc cốc bằng cả hai tay để nước không đổ vào mặt. Lỗ phải do người lớn đục. Chỉ dùng đèn pin chạy bằng pin, không để đèn bị ngâm nước và làm thí nghiệm cách xa ổ cắm điện. Không rọi đèn pin vào mắt bất kỳ ai. Đặt chai sao cho không thể đổ, và lau ngay nước bị đổ ra, vì sàn ướt trong phòng tối rất trơn.</p></div>
+        <h2>Chuyện gì đã xảy ra?</h2>
+        <p>Ánh sáng đi xiên từ nước ra không khí bị lệch hướng tại mặt phân cách (<a href="/vi/learn/refraction/">sự khúc xạ ánh sáng</a>). Nó lệch ra xa pháp tuyến, tức là ngả gần về phía mặt nước hơn. Không phải toàn bộ ánh sáng đều ra ngoài: một phần bị phản xạ tại mặt nước và quay trở lại trong nước.</p>
+        <p>Ánh sáng trong nước tới càng xiên thì ánh sáng ló ra càng ngả thấp, cho đến khi nó chỉ còn đi sát dọc theo mặt nước. Góc của ánh sáng trong nước vào lúc đó, đo từ pháp tuyến, là <strong>góc tới hạn</strong>. Ánh sáng tới với góc còn lớn hơn nữa thì không có hướng nào để đi ra, nên <strong>toàn bộ</strong> bị phản xạ trở lại trong nước. Đó là phản xạ toàn phần. Cũng như với gương, góc tới bằng góc phản xạ (<a href="/vi/learn/reflection/">sự phản xạ ánh sáng</a>).</p>
+        <figure class="figure"><img src="/img/learn/total-reflection-vi.svg" alt="Hình vẽ: Ba trường hợp ánh sáng từ trong nước đi lên và tới mặt nước. Ở góc 30° so với pháp tuyến, phần lớn ánh sáng bị lệch hướng và đi ra không khí, một ít bị phản xạ. Ở góc tới hạn, khoảng 49°, ánh sáng ló ra đi sát dọc theo mặt nước. Ở góc 60°, không có ánh sáng nào ra ngoài và tất cả bị phản xạ trở lại trong nước." width="640" height="340" loading="lazy" decoding="async" /></figure>
+        <p>Trong thí nghiệm thứ nhất, ánh sáng bạn thấy qua thành cốc đã tới mặt nước với góc lớn hơn góc tới hạn và bị phản xạ toàn phần. Vì vậy bạn thấy cảnh ở trong nước chứ không thấy những gì ở phía trên mặt nước. Khi nhìn thẳng từ dưới lên, ánh sáng đi qua mặt nước gần như dọc theo pháp tuyến, nên bạn nhìn được ra ngoài.</p>
+        <h3>Mỗi môi trường có góc tới hạn riêng</h3>
+        <p>Ánh sáng truyền trong một môi trường càng chậm thì góc tới hạn càng nhỏ, và phản xạ toàn phần càng dễ xảy ra. Dưới đây là các giá trị gần đúng khi bên ngoài là không khí.</p>
+        <div class="table-wrap" tabindex="0"><table>
+          <thead><tr><th scope="col">Ánh sáng đang truyền trong</th><th scope="col">Góc tới hạn</th></tr></thead>
+          <tbody><tr><td>Nước</td><td>khoảng 49°</td></tr><tr><td>Thủy tinh thông thường</td><td>khoảng 42°</td></tr><tr><td>Kim cương</td><td>khoảng 24°</td></tr></tbody>
+        </table></div>
+        <h3>Chiều ngược lại thì không xảy ra</h3>
+        <p>Ánh sáng đi từ không khí vào nước lệch về phía gần pháp tuyến, nên dù tới xiên đến đâu, nó vẫn luôn có một hướng để đi vào. Một phần có thể bị phản xạ, nhưng không bao giờ là toàn bộ. Phản xạ toàn phần chỉ xảy ra khi ánh sáng sắp đi ra một môi trường mà nó truyền được nhanh hơn, chẳng hạn từ nước ra không khí hoặc từ thủy tinh ra không khí.</p>
+        <h2>Sợi quang dẫn ánh sáng như thế nào</h2>
+        <p>Sợi quang là một sợi mảnh bằng thủy tinh hoặc nhựa. Phần <strong>lõi</strong> ở giữa được bao quanh bởi một lớp gọi là <strong>lớp vỏ</strong>, và ánh sáng truyền trong lõi chậm hơn. Ánh sáng đi vào một đầu theo hướng thích hợp sẽ tới mặt phân cách giữa lõi và lớp vỏ theo hướng rất xiên và bị phản xạ toàn phần. Điều này lặp lại suốt cho đến đầu bên kia.</p>
+        <figure class="figure"><img src="/img/learn/optical-fiber-vi.svg" alt="Hình vẽ: Một sợi quang được cắt dọc theo chiều dài. Ánh sáng đi vào ở đầu bên trái và đi theo đường dích dắc đến đầu bên phải, bị phản xạ toàn phần hết lần này đến lần khác tại mặt phân cách giữa lõi ở giữa và lớp vỏ bao quanh. Các góc được vẽ lớn hơn so với sợi quang thật để dễ nhìn." width="640" height="240" loading="lazy" decoding="async" /></figure>
+        <p>Khi sợi quang uốn cong nhẹ, ánh sáng vẫn đi theo sợi. Bản thân ánh sáng không cong: nó đi thẳng, phản xạ ở mặt phân cách, rồi lại đi thẳng. Nếu bẻ cong sợi quá gắt, ánh sáng tới mặt phân cách với góc nhỏ hơn so với pháp tuyến và một phần lọt ra ngoài. Tia nước trong thí nghiệm thứ hai cũng dẫn ánh sáng theo cách đó, với nước là lõi và không khí xung quanh là lớp vỏ.</p>
+        <h2>Bạn có thể gặp nó ở đâu</h2>
+        <ul><li><strong>Cáp Internet</strong>: cáp dưới biển và đường cáp quang đến từng nhà gửi thông tin bằng những nháy sáng rất nhanh, phần lớn là ánh sáng hồng ngoại mà mắt không nhìn thấy.</li><li><strong>Ống nội soi</strong>: một bó sợi quang mảnh đưa ánh sáng vào trong cơ thể để bác sĩ có thể quan sát bên trong.</li><li><strong>Ống nhòm</strong>: nhiều ống nhòm có lăng kính thủy tinh, dùng phản xạ toàn phần để gấp đường đi của ánh sáng và lật ảnh lộn ngược thành ảnh đúng chiều.</li><li><strong>Vẻ lấp lánh của kim cương</strong>: vì góc tới hạn nhỏ, kim cương có thể được cắt sao cho ánh sáng đi vào từ phía trên bị phản xạ toàn phần bên trong rồi lại đi ra ở phía trên.</li></ul>
+        <h2>Một cảnh trong trò chơi</h2>
+        <p>Trong trò chơi giải đố ánh sáng PRISM của A Driven không có nước, không có sợi quang, và trò chơi không tính toán phản xạ toàn phần. Thứ gần nhất với trang này là chiếc gương ở chương 1, “Reflect” (phản xạ). Gương trong trò chơi đưa toàn bộ ánh sáng tới sang một hướng mới mà không mất chút nào. Việc chuyển tia sáng từ gương này sang gương khác cho đến khi tới tinh thể hơi giống ánh sáng đi dọc theo sợi quang, hết lần phản xạ này đến lần phản xạ khác.</p>
+        <p>Gương bán mờ ở chương 2 thì khác. Nó chia ánh sáng thành một tia đi qua và một tia phản xạ, nên bạn có thể so sánh nó với ánh sáng tới mặt nước với góc nhỏ hơn góc tới hạn. Trò chơi không tính đến độ sáng của từng tia. Hãy đọc trang về <a href="/vi/learn/beam-splitter/">gương bán mờ</a>, hoặc dùng gương nối đường đi của ánh sáng trong <a href="/vi/daily/">câu đố ánh sáng mỗi ngày</a>.</p>
+          <h2>Kiểm tra xem bạn đã hiểu chưa</h2>
+          <div><details class="disclosure"><summary>Ánh sáng đi từ không khí vào nước có thể bị phản xạ toàn phần không?</summary><div class="disclosure__body"><p>Không. Phản xạ toàn phần chỉ xảy ra khi ánh sáng đi từ môi trường mà nó truyền chậm hơn về phía môi trường mà nó truyền nhanh hơn. Khi đi từ không khí vào nước, một phần ánh sáng có thể bị phản xạ, nhưng phần còn lại đi vào nước.</p></div></details><details class="disclosure"><summary>Góc tới hạn là gì?</summary><div class="disclosure__body"><p>Đó là góc giữa ánh sáng ở bên trong môi trường và pháp tuyến của mặt phân cách, khi ánh sáng ló ra vừa vặn đi sát dọc theo mặt phân cách. Với mọi góc lớn hơn, toàn bộ ánh sáng bị phản xạ trở lại bên trong. Với ánh sáng đi từ nước ra không khí, góc này khoảng 49°.</p></div></details><details class="disclosure"><summary>Ánh sáng trong thủy tinh tới mặt phân cách với không khí ở góc 45° so với pháp tuyến. Điều gì xảy ra?</summary><div class="disclosure__body"><p>Góc tới hạn của thủy tinh thông thường là khoảng 42°. Vì 45° lớn hơn nên ánh sáng bị phản xạ toàn phần. Lăng kính trong ống nhòm sử dụng tính chất này.</p></div></details><details class="disclosure"><summary>Vì sao ánh sáng tới được đầu kia của sợi quang ngay cả khi sợi bị uốn cong?</summary><div class="disclosure__body"><p>Mỗi lần tới mặt phân cách giữa lõi và lớp vỏ, ánh sáng đều bị phản xạ toàn phần nên nó ở lại trong lõi. Nếu bẻ cong sợi quá gắt, một phần ánh sáng có thể lọt ra ngoài.</p></div></details></div>
+          <h2>Chỗ trò chơi khác với ánh sáng thật</h2>
+          <ul><li>Gương trong trò chơi phản xạ ánh sáng dù ánh sáng tới từ phía nào. Mặt trong của một mặt nước hay mặt thủy tinh thật chỉ phản xạ toàn bộ ánh sáng khi ánh sáng tới với góc lớn hơn góc tới hạn.</li><li>Tia sáng trong trò chơi luôn rẽ vuông góc khi gặp gương. Ánh sáng trong sợi quang phản xạ theo hướng sát với mặt phân cách hơn nhiều, gần như lướt qua nó.</li><li>Trong trò chơi, ánh sáng không bao giờ yếu đi dù đi xa bao nhiêu. Trong sợi quang thật, thủy tinh hấp thụ và tán xạ một ít ánh sáng, nên trên quãng đường dài tín hiệu được khuếch đại ở dọc đường.</li><li>Gương kim loại thật hấp thụ một ít ánh sáng ở mỗi lần phản xạ, còn phản xạ toàn phần hầu như không làm mất ánh sáng tại mặt phân cách. Gương trong trò chơi không tính đến những hao hụt như vậy.</li></ul>
+          <h2>Tiếp tục</h2>
+          <ul>
+            
+            <li><a href="/vi/play/">Chơi chương 1 của PRISM trên trình duyệt</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="Khái niệm trước và sau"><a class="pager__prev" href="/vi/learn/rainbow/"><span>Trước</span>Cầu vồng</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/vi/learn/">Học</a></li><li><a href="/vi/worksheets/">Phiếu bài tập</a></li><li><a href="/vi/daily/">Câu đố mỗi ngày</a></li><li><a href="/vi/play/">Chơi</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-vi-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-vi-footer">Google Play</a></li><li><a href="https://www.youtube.com/@prism-adriven" rel="noopener">YouTube</a></li></ul>
+          </nav>
+          <nav aria-label="Bài đọc">
+            <h2>Bài đọc</h2>
+            <ul><li><a href="/vi/optics/">Học về ánh sáng bằng một trò chơi giải đố: bảy chương của PRISM</a></li><li><a href="/vi/teach-reflection/">Phản xạ ánh sáng: bài học 20 phút</a></li><li><a href="/vi/proven-unique/">Tôi không làm các màn chơi bằng tay</a></li><li><a href="/vi/light-beam-games/">Trò chơi ánh sáng giống Lazors</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/vi/about/">Giới thiệu A Driven</a></li><li><a href="/vi/support.html">Hỗ trợ và liên hệ</a></li><li><a href="/vi/privacy.html">Chính sách quyền riêng tư</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="Các trang web của gia đình A Driven">
+          <h2>Các trang web của gia đình A Driven</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Phiếu bài tập tính toán miễn phí, mỗi lần một bộ mới và vừa sức từng em, lớp 1 đến lớp 6</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Ứng dụng đóng dấu thói quen đơn giản, dùng ngay mà không cần đăng ký</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">Bản đồ chùa chiền Hàn Quốc, check-in và hành hương (bằng tiếng Anh)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Đo và chẩn đoán cách thương hiệu xuất hiện trong câu trả lời của AI, từ ChatGPT, Gemini đến Naver AI Briefing</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">Trò chơi thẻ bài hóa học mà mỗi lá bài là một nguyên tố, kèm câu hỏi hằng ngày và phiếu bài tập (bằng tiếng Anh)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(chỉ có tiếng Hàn)</span><span class="family__desc">Bản đồ lịch sử miễn phí: xem biên giới các nước thay đổi từ năm 5000 TCN đến nay bằng thanh trượt năm và quả địa cầu</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">Trang web công ty: tiếp thị dựa trên dữ liệu do chính người dùng chọn chia sẻ</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="Thông tin công ty">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>Người đại diện</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>Số đăng ký kinh doanh (Hàn Quốc)</dt><dd>150-87-01606</dd></div><div><dt>Số đăng ký bán hàng từ xa (Hàn Quốc)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>Địa chỉ</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>Điện thoại</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>Liên hệ</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="Chứng nhận"><li>Chứng nhận Main-Biz (doanh nghiệp vừa và nhỏ đổi mới quản trị, Hàn Quốc)</li><li>Chứng nhận Inno-Biz (doanh nghiệp vừa và nhỏ đổi mới công nghệ, Hàn Quốc)</li><li>Chứng nhận ISO 9001:2015 (hệ thống quản lý chất lượng)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015, chứng chỉ số QSC6320 · Korea International Standards Certification (KIC) · có hiệu lực từ ngày 2 tháng 11 năm 2026 đến ngày 1 tháng 11 năm 2029 · phạm vi: phát triển và cung cấp dịch vụ giải pháp AI và ứng dụng tiếp thị</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

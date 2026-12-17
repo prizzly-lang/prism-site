@@ -470,6 +470,275 @@ function dispersion(lang) {
   return svg(lang, 640, 340, t.title, t.desc, body);
 }
 
+// ---------------------------------------------------------------- 8. 전반사 (2026-12-17)
+// 세 각도의 굴절각은 물(1.333)에서 공기로 계산한다: 30도 → 41.7도, 임계각 48.6도 → 수면을 스침, 60도 → 전반사.
+
+const TIR = {
+  ko: { title: '물속의 빛이 수면에 닿을 때: 굴절, 임계각, 전반사', air: '공기', water: '물', a: ['대부분 나가고', '일부는 반사'], b: ['임계각', '약 49°'], c: ['전반사', '모두 반사'],
+    desc: '물속에서 올라온 빛이 수면에 닿는 세 경우. 수직선에서 30도로 닿으면 대부분 꺾여 공기로 나가고 일부만 반사됩니다. 임계각인 약 49도에서는 나가는 빛이 수면을 스칩니다. 60도에서는 공기로 나가는 빛 없이 모두 물속으로 반사됩니다.' },
+  en: { title: 'Light in water meeting the surface: refraction, critical angle, total internal reflection', air: 'air', water: 'water', a: ['most leaves,', 'a little reflects'], b: ['critical angle', 'about 49°'], c: ['total internal reflection', 'all of it reflects'],
+    desc: 'three cases of light rising through water to the surface. At 30° from the perpendicular, most of it bends and leaves into the air and a little reflects. At the critical angle, about 49°, the escaping light skims the surface. At 60°, no light leaves and all of it reflects back into the water.' },
+  ja: {
+    title: '水の中の光が水面に当たるとき：屈折、臨界角、全反射',
+    air: '空気',
+    water: '水',
+    a: ['ほとんどが出て', '一部は反射'],
+    b: ['臨界角', '約49°'],
+    c: ['全反射', 'すべて反射'],
+    desc: '水の中を上がってきた光が水面に当たる3つの場合。法線から30度で当たると、ほとんどは曲がって空気中へ出ていき、一部だけが反射します。臨界角の約49度では、出ていく光が水面すれすれに進みます。60度では、空気中へ出ていく光はなく、すべて水の中へ反射します。',
+  },
+  'zh-Hans': {
+    title: '水中的光射到水面：折射、临界角、全反射',
+    air: '空气',
+    water: '水',
+    a: ['大部分射出', '少量反射'],
+    b: ['临界角', '约 49°'],
+    c: ['全反射', '全部反射'],
+    desc: '水中的光向上射到水面的三种情况。与法线成 30 度角时，大部分光偏折后射入空气，只有少量反射。在约 49 度的临界角时，射出的光贴着水面掠过。在 60 度时，没有光射入空气，全部反射回水中。',
+  },
+  es: {
+    title: 'La luz del agua llega a la superficie: refracción, ángulo límite y reflexión total',
+    air: 'aire',
+    water: 'agua',
+    a: ['casi toda sale,', 'un poco se refleja'],
+    b: ['ángulo límite', 'unos 49°'],
+    c: ['reflexión total', 'se refleja toda'],
+    desc: 'Tres casos de luz que sube por el agua y llega a la superficie. A 30° de la normal, la línea perpendicular a la superficie, la mayor parte se desvía y sale al aire, y un poco se refleja. Con el ángulo límite, de unos 49°, la luz que sale roza la superficie. A 60° no sale nada de luz al aire y toda se refleja hacia el agua.',
+  },
+  fr: {
+    title: 'La lumière dans l’eau arrive à la surface : réfraction, angle limite, réflexion totale',
+    air: 'air',
+    water: 'eau',
+    a: ['l’essentiel sort,', 'un peu est réfléchi'],
+    b: ['angle limite', 'environ 49°'],
+    c: ['réflexion totale', 'tout est réfléchi'],
+    desc: 'Trois cas de lumière qui monte dans l’eau et arrive à la surface. À 30° de la normale, la droite perpendiculaire à la surface, la plus grande partie est déviée et sort dans l’air, et un peu de lumière est réfléchi. À l’angle limite, environ 49°, la lumière qui sort rase la surface. À 60°, aucune lumière ne sort dans l’air et tout est réfléchi dans l’eau.',
+  },
+  id: {
+    title: 'Cahaya di dalam air mengenai permukaan: pembiasan, sudut kritis, pemantulan sempurna',
+    air: 'udara',
+    water: 'air',
+    a: ['kebanyakan keluar,', 'sedikit dipantulkan'],
+    b: ['sudut kritis', 'sekitar 49°'],
+    c: ['pantulan sempurna', 'semua dipantulkan'],
+    desc: 'Tiga keadaan ketika cahaya naik di dalam air dan mengenai permukaannya. Pada sudut 30° terhadap garis normal, sebagian besar cahaya berbelok dan keluar ke udara, dan sedikit dipantulkan. Pada sudut kritis, sekitar 49°, cahaya yang keluar menyusuri permukaan air. Pada sudut 60°, tidak ada cahaya yang keluar dan semuanya dipantulkan kembali ke dalam air.',
+  },
+  de: {
+    title: 'Licht im Wasser trifft auf die Oberfläche: Brechung, Grenzwinkel, Totalreflexion',
+    air: 'Luft',
+    water: 'Wasser',
+    a: ['das meiste tritt aus,', 'wenig wird reflektiert'],
+    b: ['Grenzwinkel', 'etwa 49°'],
+    c: ['Totalreflexion', 'alles wird reflektiert'],
+    desc: 'Drei Fälle, in denen Licht im Wasser nach oben läuft und auf die Oberfläche trifft. Bei 30° zum Lot wird das meiste Licht gebrochen und tritt in die Luft aus, ein wenig wird reflektiert. Beim Grenzwinkel von etwa 49° streift das austretende Licht an der Oberfläche entlang. Bei 60° tritt kein Licht aus, und alles wird ins Wasser reflektiert.',
+  },
+  'pt-BR': {
+    title: 'A luz na água chega à superfície: refração, ângulo limite e reflexão total',
+    air: 'ar',
+    water: 'água',
+    a: ['quase toda sai,', 'um pouco é refletido'],
+    b: ['ângulo limite', 'cerca de 49°'],
+    c: ['reflexão total', 'toda é refletida'],
+    desc: 'Três casos de luz que sobe pela água e chega à superfície. A 30° da reta normal, a linha perpendicular à superfície, a maior parte se desvia e sai para o ar, e um pouco é refletido. No ângulo limite, cerca de 49°, a luz que sai passa rente à superfície. A 60°, nenhuma luz sai para o ar e toda ela é refletida para dentro da água.',
+  },
+  vi: {
+    title: 'Ánh sáng trong nước tới mặt nước: khúc xạ, góc tới hạn, phản xạ toàn phần',
+    air: 'không khí',
+    water: 'nước',
+    a: ['phần lớn đi ra,', 'một ít phản xạ'],
+    b: ['góc tới hạn', 'khoảng 49°'],
+    c: ['phản xạ toàn phần', 'tất cả phản xạ'],
+    desc: 'Ba trường hợp ánh sáng từ trong nước đi lên và tới mặt nước. Ở góc 30° so với pháp tuyến, phần lớn ánh sáng bị lệch hướng và đi ra không khí, một ít bị phản xạ. Ở góc tới hạn, khoảng 49°, ánh sáng ló ra đi sát dọc theo mặt nước. Ở góc 60°, không có ánh sáng nào ra ngoài và tất cả bị phản xạ trở lại trong nước.',
+  },
+  it: {
+    title: 'La luce nell’acqua arriva alla superficie: rifrazione, angolo limite, riflessione totale',
+    air: 'aria',
+    water: 'acqua',
+    a: ['quasi tutta esce,', 'un po’ si riflette'],
+    b: ['angolo limite', 'circa 49°'],
+    c: ['riflessione totale', 'si riflette tutta'],
+    desc: 'Tre casi di luce che sale nell’acqua e arriva alla superficie. A 30° dalla normale, la perpendicolare alla superficie, la maggior parte devia ed esce nell’aria e un po’ viene riflessa. All’angolo limite, circa 49°, la luce che esce sfiora la superficie. A 60° nessuna luce esce nell’aria e tutta viene riflessa nell’acqua.',
+  },
+  tr: {
+    title: 'Sudaki ışık yüzeye gelince: kırılma, sınır açısı, tam yansıma',
+    air: 'hava',
+    water: 'su',
+    a: ['çoğu dışarı çıkar,', 'birazı yansır'],
+    b: ['sınır açısı', 'yaklaşık 49°'],
+    c: ['tam yansıma', 'tamamı yansır'],
+    desc: 'Suyun içinden yükselen ışığın yüzeye geldiği üç durum. Normalle 30° açı yaptığında ışığın çoğu kırılıp havaya çıkar, birazı yansır. Yaklaşık 49° olan sınır açısında dışarı çıkan ışık yüzeyi sıyırır. 60°’de hiç ışık dışarı çıkmaz ve tamamı suya geri yansır.',
+  },
+  'zh-Hant': {
+    title: '水中的光射到水面：折射、臨界角、全反射',
+    air: '空氣',
+    water: '水',
+    a: ['大部分射出', '少部分反射'],
+    b: ['臨界角', '約 49°'],
+    c: ['全反射', '全部反射'],
+    desc: '水中的光往上射到水面的三種情況。與法線的夾角為 30 度時，大部分光偏折後射入空氣，只有少部分反射。在約 49 度的臨界角時，射出的光沿著水面掠過。在 60 度時，沒有光射入空氣，全部反射回水中。',
+  },
+  th: {
+    title: 'แสงในน้ำตกกระทบผิวน้ำ: การหักเห มุมวิกฤต การสะท้อนกลับหมด',
+    air: 'อากาศ',
+    water: 'น้ำ',
+    a: ['ส่วนใหญ่ออกไป', 'บางส่วนสะท้อน'],
+    b: ['มุมวิกฤต', 'ประมาณ 49°'],
+    c: ['การสะท้อนกลับหมด', 'สะท้อนทั้งหมด'],
+    desc: 'แสงที่ขึ้นมาจากในน้ำตกกระทบผิวน้ำสามกรณี เมื่อทำมุม 30 องศากับเส้นปกติ แสงส่วนใหญ่หักเหออกสู่อากาศและมีเพียงบางส่วนที่สะท้อน ที่มุมวิกฤตประมาณ 49 องศา แสงที่ออกไปจะเฉียดไปตามผิวน้ำ ที่ 60 องศา ไม่มีแสงออกสู่อากาศเลย แสงทั้งหมดสะท้อนกลับลงไปในน้ำ',
+  },
+  ru: {
+    title: 'Свет в воде падает на поверхность: преломление, предельный угол, полное внутреннее отражение',
+    air: 'воздух',
+    water: 'вода',
+    a: ['больше выходит,', 'меньше отражается'],
+    b: ['предельный угол', 'около 49°'],
+    c: ['полное отражение', 'весь свет отражён'],
+    desc: 'три случая, когда свет поднимается в воде и падает на её поверхность. При угле 30° к перпендикуляру большая часть света преломляется и выходит в воздух, а немного отражается. При предельном угле, около 49°, выходящий свет скользит вдоль поверхности. При угле 60° свет не выходит, и весь он отражается обратно в воду.',
+  },
+};
+
+function totalReflection(lang) {
+  const t = TIR[lang];
+  const W = 640, H = 340, sy = 130, L = 118;
+  const rad = (d) => (d * Math.PI) / 180;
+  const f = (n) => n.toFixed(1);
+  const RED = '#d7262b';
+  const panel = (cx, deg, cap, kind) => {
+    const s = L * Math.sin(rad(deg)), c = L * Math.cos(rad(deg));
+    const out = (Math.asin(1.33 * Math.sin(rad(deg))) || 0);
+    const R = 36;
+    return [
+      `<line x1="${cx}" y1="40" x2="${cx}" y2="${sy + 100}" stroke="${INK}" stroke-width="1.6" stroke-dasharray="6 5"/>`,
+      `<path d="M${cx} ${sy + R} A${R} ${R} 0 0 1 ${f(cx - R * Math.sin(rad(deg)))} ${f(sy + R * Math.cos(rad(deg)))}" fill="none" stroke="#2a64d6" stroke-width="2.5"/>`,
+      ray(f(cx - s), f(sy + c), cx, sy, RED, 5),
+      ray(cx, sy, f(cx + s), f(sy + c), RED, kind === 'part' ? 2 : 5),
+      kind === 'part' ? ray(cx, sy, f(cx + 95 * Math.sin(out)), f(sy - 95 * Math.cos(out)), RED, 4) : '',
+      kind === 'graze' ? `<line x1="${cx}" y1="${sy - 3}" x2="${cx + 92}" y2="${sy - 3}" stroke="${RED}" stroke-width="2.5" stroke-dasharray="9 5" marker-end="url(#mid)"/>` : '',
+      label(cx, sy + 126, `${Math.round(deg)}°`, { size: 17, weight: 600, fill: '#2a64d6' }),
+      label(cx, 292, cap, { size: 18, weight: kind === 'total' ? 700 : undefined }),
+    ].join('\n    ');
+  };
+  const body = [
+    `<rect x="0" y="${sy}" width="${W}" height="${H - sy - 72}" fill="#cfe3ee"/>`,
+    `<line x1="0" y1="${sy}" x2="${W}" y2="${sy}" stroke="${INK}" stroke-width="2.5"/>`,
+    label(12, sy - 14, t.air, { anchor: 'start' }),
+    label(12, sy + 24, t.water, { anchor: 'start' }),
+    panel(112, 30, t.a, 'part'),
+    panel(312, 48.6, t.b, 'graze'),
+    panel(526, 60, t.c, 'total'),
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
+// ---------------------------------------------------------------- 9. 광섬유 (2026-12-17)
+// 코어 안의 빛은 축에서 20도(경계의 수직선에서 70도). 실제보다 크게 그린 각도다.
+
+const FIBER = {
+  ko: { title: '광섬유 속에서 되풀이되는 전반사', core: '코어', clad: '클래딩',
+    desc: '광섬유를 길이 방향으로 자른 모습. 왼쪽 끝으로 들어온 빛이 가운데 코어와 바깥 클래딩의 경계에서 전반사를 되풀이하며 지그재그로 오른쪽 끝까지 나아갑니다. 각도는 알아보기 쉽게 실제보다 크게 그렸습니다.' },
+  en: { title: 'Repeated total internal reflection in an optical fiber', core: 'core', clad: 'cladding',
+    desc: 'an optical fiber cut lengthwise. Light enters at the left end and zigzags to the right end, totally reflected again and again at the boundary between the core in the middle and the cladding around it. The angles are drawn larger than in a real fiber so they are easy to see.' },
+  ja: {
+    title: '光ファイバーの中でくり返される全反射',
+    core: 'コア',
+    clad: 'クラッド',
+    desc: '光ファイバーを長さの方向に切ったところ。左の端から入った光が、中心のコアとまわりのクラッドの境界面で全反射をくり返しながら、ジグザグに右の端まで進みます。角度は、見やすいように実際より大きくかいてあります。',
+  },
+  'zh-Hans': { title: '光纤里反复发生的全反射', core: '纤芯', clad: '包层', desc: '沿长度方向剖开的光纤。从左端射入的光，在中间的纤芯和外面的包层的分界面上反复发生全反射，沿锯齿形路线一直传到右端。为了看得清楚，图中的角度画得比实际大。' },
+  es: {
+    title: 'Reflexión total repetida en una fibra óptica',
+    core: 'núcleo',
+    clad: 'revestimiento',
+    desc: 'Una fibra óptica cortada a lo largo. La luz entra por el extremo izquierdo y avanza en zigzag hasta el extremo derecho, con una reflexión total tras otra en la superficie de separación entre el núcleo, en el centro, y el revestimiento que lo rodea. Los ángulos están dibujados más grandes que en una fibra real para que se vean bien.',
+  },
+  fr: {
+    title: 'Réflexions totales répétées dans une fibre optique',
+    core: 'cœur',
+    clad: 'gaine',
+    desc: 'Une fibre optique coupée dans le sens de la longueur. La lumière entre par l’extrémité gauche et avance en zigzag jusqu’à l’extrémité droite, totalement réfléchie à de nombreuses reprises à la surface de séparation entre le cœur, au centre, et la gaine qui l’entoure. Les angles sont dessinés plus grands que dans une vraie fibre pour être bien visibles.',
+  },
+  id: {
+    title: 'Pemantulan sempurna yang berulang di dalam serat optik',
+    core: 'inti',
+    clad: 'selubung',
+    desc: 'Serat optik yang dibelah memanjang. Cahaya masuk dari ujung kiri dan bergerak zig-zag sampai ke ujung kanan, dipantulkan sempurna berulang kali di bidang batas antara inti di tengah dan selubung di sekelilingnya. Sudutnya digambar lebih besar daripada di serat sungguhan supaya mudah dilihat.',
+  },
+  de: {
+    title: 'Wiederholte Totalreflexion in einer Glasfaser',
+    core: 'Kern',
+    clad: 'Mantel',
+    desc: 'Eine Glasfaser, der Länge nach aufgeschnitten. Licht tritt am linken Ende ein und läuft im Zickzack bis zum rechten Ende. Dabei wird es an der Grenzfläche zwischen dem Kern in der Mitte und dem Mantel außen immer wieder totalreflektiert. Die Winkel sind größer gezeichnet als in einer echten Faser, damit man sie gut erkennt.',
+  },
+  'pt-BR': {
+    title: 'Reflexão total repetida em uma fibra óptica',
+    core: 'núcleo',
+    clad: 'casca',
+    desc: 'Uma fibra óptica cortada no sentido do comprimento. A luz entra pela ponta esquerda e avança em zigue-zague até a ponta direita, com uma reflexão total após a outra na superfície de separação entre o núcleo, no centro, e a casca que o envolve. Os ângulos estão desenhados maiores do que em uma fibra real para ficarem fáceis de ver.',
+  },
+  vi: {
+    title: 'Phản xạ toàn phần lặp đi lặp lại trong sợi quang',
+    core: 'lõi',
+    clad: 'lớp vỏ',
+    desc: 'Một sợi quang được cắt dọc theo chiều dài. Ánh sáng đi vào ở đầu bên trái và đi theo đường dích dắc đến đầu bên phải, bị phản xạ toàn phần hết lần này đến lần khác tại mặt phân cách giữa lõi ở giữa và lớp vỏ bao quanh. Các góc được vẽ lớn hơn so với sợi quang thật để dễ nhìn.',
+  },
+  it: {
+    title: 'Riflessioni totali ripetute in una fibra ottica',
+    core: 'nucleo',
+    clad: 'mantello',
+    desc: 'Una fibra ottica tagliata nel senso della lunghezza. La luce entra dall’estremità sinistra e avanza a zigzag fino all’estremità destra, riflessa totalmente più e più volte sulla superficie di separazione tra il nucleo, al centro, e il mantello che lo circonda. Gli angoli sono disegnati più grandi che in una fibra vera perché si vedano bene.',
+  },
+  tr: {
+    title: 'Optik lifin içinde yinelenen tam yansıma',
+    core: 'çekirdek',
+    clad: 'kılıf',
+    desc: 'Boylamasına kesilmiş bir optik lif. Işık sol uçtan girer ve ortadaki çekirdek ile onu saran kılıf arasındaki sınırda tekrar tekrar tam yansımaya uğrayarak sağ uca kadar zikzak çizer. Açılar kolay görülsün diye gerçek bir liftekinden daha büyük çizilmiştir.',
+  },
+  'zh-Hant': { title: '光纖裡反覆發生的全反射', core: '纖核', clad: '包層', desc: '沿長度方向剖開的光纖。從左端射入的光，在中央的纖核與外圍的包層的交界面上反覆發生全反射，以鋸齒狀路線一路前進到右端。為了方便看清楚，圖中的角度畫得比實際大。' },
+  th: {
+    title: 'การสะท้อนกลับหมดซ้ำ ๆ ในเส้นใยนำแสง',
+    core: 'แกน',
+    clad: 'ส่วนหุ้ม',
+    desc: 'เส้นใยนำแสงที่ผ่าตามแนวยาว แสงที่เข้าทางปลายด้านซ้ายสะท้อนกลับหมดซ้ำ ๆ ที่รอยต่อระหว่างแกนตรงกลางกับส่วนหุ้มด้านนอก และเดินทางแบบซิกแซกไปจนถึงปลายด้านขวา มุมในภาพวาดให้ใหญ่กว่าของจริงเพื่อให้มองเห็นได้ง่าย',
+  },
+  ru: {
+    title: 'Многократное полное внутреннее отражение в оптическом волокне',
+    core: 'сердцевина',
+    clad: 'оболочка',
+    desc: 'оптическое волокно, разрезанное вдоль. Свет входит с левого конца и зигзагом идёт к правому, снова и снова полностью отражаясь на границе между сердцевиной в середине и оболочкой вокруг неё. Углы нарисованы больше, чем в настоящем волокне, чтобы их было легко рассмотреть.',
+  },
+};
+
+function opticalFiber(lang) {
+  const t = FIBER[lang];
+  const W = 640, H = 240, x0 = 100, x1 = 540, top = 85, bot = 155, mid = 120;
+  const tan = Math.tan((20 * Math.PI) / 180);
+  const RED = '#d7262b';
+  const pts = [[x0, mid]];
+  let x = x0 + (mid - top) / tan, y = top;
+  while (x < x1) {
+    pts.push([x, y]);
+    y = y === top ? bot : top;
+    x += (bot - top) / tan;
+  }
+  const [lx, ly] = pts[pts.length - 1];
+  const dy = ly === top ? 1 : -1;
+  const ey = ly + dy * (x1 - lx) * tan;
+  pts.push([x1, ey]);
+  const outA = Math.asin(1.46 * Math.sin((20 * Math.PI) / 180));
+  const f = (n) => n.toFixed(1);
+  const body = [
+    `<rect x="${x0}" y="50" width="${x1 - x0}" height="140" fill="#dcd6c8" stroke="${INK}" stroke-width="2"/>`,
+    `<rect x="${x0}" y="${top}" width="${x1 - x0}" height="${bot - top}" fill="#cfe3ee" stroke="${INK}" stroke-width="2"/>`,
+    ray(f(x0 - 55 * Math.cos(outA)), f(mid + 55 * Math.sin(outA)), x0, mid, RED, 4.5),
+    ...pts.slice(1).map((p, i) => ray(f(pts[i][0]), f(pts[i][1]), f(p[0]), f(p[1]), RED, 4.5)),
+    ray(x1, f(ey), f(x1 + 55 * Math.cos(outA)), f(ey + dy * 55 * Math.sin(outA)), RED, 4.5),
+    label(320, 74, t.clad, { size: 18 }),
+    label(320, 222, t.core, { size: 18 }),
+    `<line x1="320" y1="204" x2="320" y2="148" stroke="${INK}" stroke-width="1.5"/><circle cx="320" cy="146" r="3.5" fill="${INK}"/>`,
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
 const JOBS = [
   ['reflection-law', reflection, Object.keys(REFLECTION)],
   ['beam-splitter', beamSplitter, Object.keys(SPLIT)],
@@ -478,6 +747,8 @@ const JOBS = [
   ['polarization', polarization, Object.keys(POL)],
   ['spectrum', spectroscopy, Object.keys(SPEC)],
   ['dispersion-prism', dispersion, Object.keys(DISP)],
+  ['total-reflection', totalReflection, Object.keys(TIR)],
+  ['optical-fiber', opticalFiber, Object.keys(FIBER)],
 ];
 
 await mkdir(OUT, { recursive: true });

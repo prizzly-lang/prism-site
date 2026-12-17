@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-labelledby="t d" xml:lang="id">
+  <title id="t">Cahaya di dalam air mengenai permukaan: pembiasan, sudut kritis, pemantulan sempurna</title>
+  <desc id="d">Tiga keadaan ketika cahaya naik di dalam air dan mengenai permukaannya. Pada sudut 30° terhadap garis normal, sebagian besar cahaya berbelok dan keluar ke udara, dan sedikit dipantulkan. Pada sudut kritis, sekitar 49°, cahaya yang keluar menyusuri permukaan air. Pada sudut 60°, tidak ada cahaya yang keluar dan semuanya dipantulkan kembali ke dalam air.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+    <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+  </defs>
+  <rect width="640" height="340" fill="#f4f0e8"/>
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'PingFang TC', 'Noto Sans CJK JP', 'Noto Sans CJK TC', 'Thonburi', 'Noto Sans Thai', sans-serif">
+<rect x="0" y="130" width="640" height="138" fill="#cfe3ee"/>
+    <line x1="0" y1="130" x2="640" y2="130" stroke="#1d1d1b" stroke-width="2.5"/>
+    <text x="12" y="116" font-size="18" text-anchor="start" fill="#1d1d1b">udara</text>
+    <text x="12" y="154" font-size="18" text-anchor="start" fill="#1d1d1b">air</text>
+    <line x1="112" y1="40" x2="112" y2="230" stroke="#1d1d1b" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <path d="M112 166 A36 36 0 0 1 94.0 161.2" fill="none" stroke="#2a64d6" stroke-width="2.5"/>
+    <line x1="53" y1="232.2" x2="112" y2="130" stroke="#d7262b" stroke-width="5" stroke-linecap="round"/><line x1="53" y1="232.2" x2="85.45" y2="175.98999999999998" stroke="none" marker-end="url(#mid)"/>
+    <line x1="112" y1="130" x2="171" y2="232.2" stroke="#d7262b" stroke-width="2" stroke-linecap="round"/><line x1="112" y1="130" x2="144.45" y2="186.21" stroke="none" marker-end="url(#mid)"/>
+    <line x1="112" y1="130" x2="175.2" y2="59" stroke="#d7262b" stroke-width="4" stroke-linecap="round"/><line x1="112" y1="130" x2="146.76" y2="90.94999999999999" stroke="none" marker-end="url(#mid)"/>
+    
+    <text x="112" y="256" font-size="17" text-anchor="middle" fill="#2a64d6" font-weight="600">30°</text>
+    <text x="112" y="292" font-size="18" text-anchor="middle" fill="#1d1d1b"><tspan x="112" dy="0">kebanyakan keluar,</tspan><tspan x="112" dy="22.5">sedikit dipantulkan</tspan></text>
+    <line x1="312" y1="40" x2="312" y2="230" stroke="#1d1d1b" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <path d="M312 166 A36 36 0 0 1 285.0 153.8" fill="none" stroke="#2a64d6" stroke-width="2.5"/>
+    <line x1="223.5" y1="208" x2="312" y2="130" stroke="#d7262b" stroke-width="5" stroke-linecap="round"/><line x1="223.5" y1="208" x2="272.175" y2="165.1" stroke="none" marker-end="url(#mid)"/>
+    <line x1="312" y1="130" x2="400.5" y2="208" stroke="#d7262b" stroke-width="5" stroke-linecap="round"/><line x1="312" y1="130" x2="360.675" y2="172.9" stroke="none" marker-end="url(#mid)"/>
+    
+    <line x1="312" y1="127" x2="404" y2="127" stroke="#d7262b" stroke-width="2.5" stroke-dasharray="9 5" marker-end="url(#mid)"/>
+    <text x="312" y="256" font-size="17" text-anchor="middle" fill="#2a64d6" font-weight="600">49°</text>
+    <text x="312" y="292" font-size="18" text-anchor="middle" fill="#1d1d1b"><tspan x="312" dy="0">sudut kritis</tspan><tspan x="312" dy="22.5">sekitar 49°</tspan></text>
+    <line x1="526" y1="40" x2="526" y2="230" stroke="#1d1d1b" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <path d="M526 166 A36 36 0 0 1 494.8 148.0" fill="none" stroke="#2a64d6" stroke-width="2.5"/>
+    <line x1="423.8" y1="189" x2="526" y2="130" stroke="#d7262b" stroke-width="5" stroke-linecap="round"/><line x1="423.8" y1="189" x2="480.01" y2="156.55" stroke="none" marker-end="url(#mid)"/>
+    <line x1="526" y1="130" x2="628.2" y2="189" stroke="#d7262b" stroke-width="5" stroke-linecap="round"/><line x1="526" y1="130" x2="582.21" y2="162.45" stroke="none" marker-end="url(#mid)"/>
+    
+    
+    <text x="526" y="256" font-size="17" text-anchor="middle" fill="#2a64d6" font-weight="600">60°</text>
+    <text x="526" y="292" font-size="18" text-anchor="middle" fill="#1d1d1b" font-weight="700"><tspan x="526" dy="0">pantulan sempurna</tspan><tspan x="526" dy="22.5">semua dipantulkan</tspan></text>
+  </g>
+</svg>

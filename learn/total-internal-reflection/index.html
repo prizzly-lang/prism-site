@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>전반사란: 임계각과 광섬유의 원리, 물컵 실험 | PRISM</title>
+    <meta name="description" content="물속에서 올려다본 수면은 왜 거울처럼 보일까요? 물컵과 물줄기 실험으로 전반사를 확인하고, 임계각의 뜻과 광섬유가 빛을 멀리 보내는 원리를 쉽게 설명합니다." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/total-internal-reflection/" />
+    <meta property="og:title" content="전반사란: 임계각과 광섬유의 원리, 물컵 실험 | PRISM" />
+    <meta property="og:description" content="물속에서 올려다본 수면은 왜 거울처럼 보일까요? 물컵과 물줄기 실험으로 전반사를 확인하고, 임계각의 뜻과 광섬유가 빛을 멀리 보내는 원리를 쉽게 설명합니다." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/learn/total-internal-reflection/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="흰 빛이 프리즘을 지나 빨강과 초록으로 갈라져 결정 두 개를 켠 PRISM 퍼즐 판" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-kr-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "전반사와 광섬유",
+      "description": "물속에서 올려다본 수면은 왜 거울처럼 보일까요? 물컵과 물줄기 실험으로 전반사를 확인하고, 임계각의 뜻과 광섬유가 빛을 멀리 보내는 원리를 쉽게 설명합니다.",
+      "inLanguage": "ko",
+      "url": "https://prism.adriven.co/learn/total-internal-reflection/",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "전반사와 광섬유",
+        "description": "전반사는 물이나 유리 같은 물질 속을 지나던 빛이 공기와의 경계에 충분히 비스듬히 닿을 때, 밖으로 나가지 못하고 모두 안쪽으로 반사되는 현상입니다. 빛이 더 느리게 가는 물질에서 더 빠르게 가는 물질로 나가려 하고, 경계에 수직으로 세운 선과 빛이 이루는 각도가 임계각이라는 정해진 각도보다 클 때만 일어납니다."
+      },
+      "teaches": "전반사와 광섬유",
+      "educationalLevel": "중학생",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/total-reflection-ko.svg",
+        "https://prism.adriven.co/img/learn/optical-fiber-ko.svg"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "배우기",
+          "item": "https://prism.adriven.co/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "전반사와 광섬유"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/">PRISM</a>
+        <nav class="site-nav" aria-label="주 메뉴">
+          <ul>
+          <li><a href="/learn/" aria-current="true">배우기</a></li>
+          <li><a href="/worksheets/">학습지</a></li>
+          <li><a href="/daily/">오늘의 퍼즐</a></li>
+          <li><a href="/play/">해 보기</a></li>
+          <li><a href="/">앱</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="언어"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="ko">한국어</span></summary><ul><li><a href="/learn/total-internal-reflection/" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="/en/learn/total-internal-reflection/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/total-internal-reflection/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/total-internal-reflection/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/total-internal-reflection/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/total-internal-reflection/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/total-internal-reflection/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/total-internal-reflection/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/total-internal-reflection/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/total-internal-reflection/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/learn/total-internal-reflection/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/total-internal-reflection/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/learn/total-internal-reflection/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/th/learn/total-internal-reflection/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/learn/total-internal-reflection/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="현재 위치"><ol><li><a href="/">PRISM</a></li><li><a href="/learn/">배우기</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>개념 목록 · 14 / 14 전반사와 광섬유</summary>
+          <nav aria-label="개념 목록"><ol><li><a href="/learn/reflection/">빛의 반사</a></li><li><a href="/learn/beam-splitter/">반투명 거울</a></li><li><a href="/learn/dispersion/">빛의 분산</a></li><li><a href="/learn/light-mixing/">빛의 합성</a></li><li><a href="/learn/color-filters/">색 필터</a></li><li><a href="/learn/spectroscopy/">분광</a></li><li><a href="/learn/polarization/">편광</a></li><li><a href="/learn/straight-light/">빛의 직진과 그림자</a></li><li><a href="/learn/refraction/">빛의 굴절</a></li><li><a href="/learn/lenses/">볼록·오목 렌즈</a></li><li><a href="/learn/plane-mirror/">평면거울의 상</a></li><li><a href="/learn/object-color/">물체의 색</a></li><li><a href="/learn/rainbow/">무지개</a></li><li><a href="/learn/total-internal-reflection/" aria-current="page">전반사와 광섬유</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">14 / 14</p>
+          <h1>전반사와 광섬유</h1>
+          <p class="page-head__sub">물컵과 물줄기 실험 · 심화</p>
+          <p class="page-head__date">최종 수정 <time datetime="2026-12-17">2026년 12월 17일</time> · A Driven Inc.</p>
+          <p class="definition">전반사는 물이나 유리 같은 물질 속을 지나던 빛이 공기와의 경계에 충분히 비스듬히 닿을 때, 밖으로 나가지 못하고 모두 안쪽으로 반사되는 현상입니다. 빛이 더 느리게 가는 물질에서 더 빠르게 가는 물질로 나가려 하고, 경계에 수직으로 세운 선과 빛이 이루는 각도가 임계각이라는 정해진 각도보다 클 때만 일어납니다.</p>
+          <dl class="meta"><dt>대상</dt><dd>중학생</dd><dt>시간</dt><dd>25분</dd><dt>준비물</dt><dd>옆면이 곧고 바닥이 평평한 투명한 플라스틱 컵, 연필, 물. 둘째 실험에는 투명한 페트병, 송곳(어른이 씁니다), 테이프, 건전지로 켜는 밝은 손전등, 물을 받을 대야와 수건.</dd><dt>교육과정</dt><dd>반사와 굴절을 배운 뒤에 읽는 심화 활동입니다. 전반사의 성취기준은 따로 확인하지 못해 적지 않았습니다.</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>작은 실험</h2>
+        <h3>1. 수면이 거울이 된다</h3>
+        <ol><li>투명한 컵에 물을 3분의 2쯤 담고 연필을 비스듬히 넣습니다. 연필의 일부는 물 위로 나오게 둡니다.</li><li>컵을 두 손으로 잡고 눈보다 조금 높이 듭니다. 물이 닿은 옆면을 통해 수면의 아래쪽을 완만하게 비스듬히 올려다봅니다. 너무 가파르게 보지 않습니다.</li><li>수면에 무엇이 보이는지, 물 위로 나온 연필이 수면 너머로 보이는지 적습니다. 수면보다 위쪽 옆면을 통해 바로 보이는 연필은 치지 않습니다.</li><li>이번에는 컵 바닥 밑에서 똑바로 위를 올려다봅니다. 수면 너머로 천장이 보이는지 봅니다.</li></ol>
+        <p>대개 이렇게 나옵니다. 옆에서 비스듬히 올려다보면 수면이 은빛으로 반짝이고, 물에 잠긴 연필이 거울처럼 뒤집혀 비칩니다. 물 위로 나온 부분은 수면 너머로 보이지 않습니다. 바닥 밑에서 곧게 올려다보면 같은 수면이 투명해서 천장이 보입니다.</p>
+        <h3>2. 물줄기를 따라가는 빛</h3>
+        <ol><li>페트병의 상표지를 뗍니다. 물을 넣기 전에 어른이 옆면 아래쪽을 송곳으로 뚫고, 돌려 넓혀 지름 5밀리미터쯤 되는 매끈한 구멍을 만든 뒤 테이프로 막습니다.</li><li>병에 물을 가득 채우고 대야 옆 높은 곳에 놓습니다. 구멍이 대야 쪽을 향하게 합니다.</li><li>방을 어둡게 하고, 구멍의 반대쪽 옆면에 손전등을 바짝 대어 구멍을 향해 비춥니다.</li><li>병뚜껑을 열고 테이프를 떼어 물줄기가 대야로 떨어지게 합니다. 물줄기에 손바닥을 대 봅니다. 처음에는 구멍 가까이에 대고 차츰 아래로 옮깁니다.</li></ol>
+        <p>물줄기는 휘어 떨어지는데, 손바닥의 물줄기가 닿은 자리에 밝은 빛이 생깁니다. 빛의 일부가 물줄기 안에 갇혀 함께 내려온 것입니다. 물줄기가 흔들리거나 방울로 끊어지면 빛이 새어 나가 잘 보이지 않습니다.</p>
+        <div class="callout callout--note"><p><strong>안전</strong>: 컵 밑에서 볼 때는 물이 얼굴에 쏟아지지 않게 두 손으로 단단히 잡습니다. 구멍은 어른이 뚫습니다. 손전등은 건전지로 켜는 것만 쓰고 물에 담그지 않으며, 전기 콘센트와 멀리 떨어져서 합니다. 손전등 빛을 눈에 바로 비추지 않습니다. 병은 넘어지지 않게 놓고, 어두운 방의 젖은 바닥은 미끄러우니 흘린 물은 바로 닦습니다.</p></div>
+        <h2>무슨 일이 일어났나</h2>
+        <p>물에서 공기로 비스듬히 나가는 빛은 경계에서 꺾입니다(<a href="/learn/refraction/">빛의 굴절</a>). 이때 빛은 수면에 수직으로 세운 선에서 멀어지는 쪽, 곧 수면에 가까워지는 쪽으로 눕습니다. 그리고 모두 나가는 것은 아니어서, 일부는 수면에서 반사되어 물속으로 되돌아옵니다.</p>
+        <p>물속의 빛이 더 비스듬히 닿을수록 나가는 빛은 더 누워서, 마침내 수면을 스치는 방향이 됩니다. 이때 물속의 빛이 수직선과 이루는 각도가 <strong>임계각</strong>입니다. 이보다 더 비스듬히 닿은 빛은 나갈 방향이 없으므로 <strong>모두</strong> 물속으로 반사됩니다. 이것이 전반사입니다. 반사될 때는 거울에서처럼 들어온 각과 나가는 각이 같습니다(<a href="/learn/reflection/">빛의 반사</a>).</p>
+        <figure class="figure"><img src="/img/learn/total-reflection-ko.svg" alt="그림: 물속에서 올라온 빛이 수면에 닿는 세 경우. 수직선에서 30도로 닿으면 대부분 꺾여 공기로 나가고 일부만 반사됩니다. 임계각인 약 49도에서는 나가는 빛이 수면을 스칩니다. 60도에서는 공기로 나가는 빛 없이 모두 물속으로 반사됩니다." width="640" height="340" loading="lazy" decoding="async" /></figure>
+        <p>첫째 실험에서 컵 옆으로 비스듬히 올려다볼 때 눈에 들어온 빛은 수면에 임계각보다 비스듬히 닿아 전반사된 빛입니다. 그래서 수면 너머가 아니라 물속의 모습이 비쳐 보입니다. 바닥 밑에서 곧게 볼 때는 빛이 수면을 거의 수직으로 지나므로 바깥이 보입니다.</p>
+        <h3>물질마다 다른 임계각</h3>
+        <p>물질 속에서 빛이 느릴수록 임계각이 작아서 전반사가 더 쉽게 일어납니다. 아래는 바깥이 공기일 때의 어림값입니다.</p>
+        <div class="table-wrap" tabindex="0"><table>
+          <thead><tr><th scope="col">빛이 지나던 물질</th><th scope="col">임계각</th></tr></thead>
+          <tbody><tr><td>물</td><td>약 49도</td></tr><tr><td>보통 유리</td><td>약 42도</td></tr><tr><td>다이아몬드</td><td>약 24도</td></tr></tbody>
+        </table></div>
+        <h3>반대 방향에서는 일어나지 않는다</h3>
+        <p>공기에서 물로 들어가는 빛은 수직선 쪽으로 꺾이므로, 아무리 비스듬히 닿아도 들어갈 방향이 있습니다. 그래서 일부는 반사되어도 전부 반사되지는 않습니다. 전반사는 물에서 공기로, 유리에서 공기로처럼 빛이 더 빠르게 갈 수 있는 쪽으로 나가려 할 때만 일어납니다.</p>
+        <h2>광섬유는 빛을 어떻게 나를까</h2>
+        <p>광섬유는 유리나 플라스틱으로 만든 가느다란 실입니다. 가운데의 <strong>코어</strong>를 <strong>클래딩</strong>이라는 층이 둘러싸고 있고, 빛은 코어에서 더 느리게 갑니다. 한쪽 끝으로 알맞은 방향으로 들어간 빛은 코어와 클래딩의 경계에 아주 비스듬히 닿아 전반사되고, 이것을 되풀이하며 반대쪽 끝까지 갑니다.</p>
+        <figure class="figure"><img src="/img/learn/optical-fiber-ko.svg" alt="그림: 광섬유를 길이 방향으로 자른 모습. 왼쪽 끝으로 들어온 빛이 가운데 코어와 바깥 클래딩의 경계에서 전반사를 되풀이하며 지그재그로 오른쪽 끝까지 나아갑니다. 각도는 알아보기 쉽게 실제보다 크게 그렸습니다." width="640" height="240" loading="lazy" decoding="async" /></figure>
+        <p>광섬유가 완만하게 휘어도 빛은 안에서 반사되며 따라갑니다. 빛이 스스로 휘는 것이 아니라, 곧게 가다가 경계에서 반사되는 일을 되풀이하는 것입니다. 그러나 너무 세게 구부리면 빛이 경계에 덜 비스듬히 닿아 일부가 밖으로 샙니다. 둘째 실험의 물줄기도 이와 같은 방식으로 빛을 날랐습니다. 그때는 물이 코어, 둘레의 공기가 클래딩 역할을 했습니다.</p>
+        <h2>생활 속 예</h2>
+        <ul><li><strong>인터넷 통신</strong>: 바다 밑 케이블과 집으로 들어오는 광케이블은 빛을 빠르게 깜박여 정보를 보냅니다. 주로 눈에 보이지 않는 적외선을 씁니다.</li><li><strong>내시경</strong>: 가느다란 광섬유 다발로 몸속에 빛을 보내 의사가 안을 살펴볼 수 있게 합니다.</li><li><strong>쌍안경</strong>: 많은 쌍안경 안에는 유리 프리즘이 들어 있어, 전반사로 빛의 길을 접고 뒤집힌 상을 바로 세웁니다.</li><li><strong>다이아몬드의 반짝임</strong>: 임계각이 작아서, 위로 들어간 빛이 안에서 전반사되어 다시 위로 나오도록 깎을 수 있습니다.</li></ul>
+        <h2>게임 속 장면</h2>
+        <p>A Driven의 빛 퍼즐 PRISM에는 물도 광섬유도 나오지 않고, 전반사를 계산하지도 않습니다. 이 페이지와 가장 가까운 것은 1챕터 「반사」의 거울입니다. 게임의 거울은 들어온 빛을 잃지 않고 모두 다른 방향으로 보냅니다. 거울 여러 장으로 빛을 결정까지 이어 보내는 일은, 광섬유 안에서 빛이 반사를 되풀이하며 나아가는 모습과 닮았습니다.</p>
+        <p>2챕터의 반투명 거울은 다릅니다. 빛이 지나가는 빛과 반사되는 빛 둘로 나뉘므로, 임계각보다 작은 각도로 수면에 닿은 빛과 비교해 볼 만합니다. 다만 게임은 나뉜 빛의 밝기를 따지지 않습니다. <a href="/learn/beam-splitter/">반투명 거울</a> 페이지를 읽거나 <a href="/daily/">오늘의 빛 퍼즐</a>에서 거울로 빛의 길을 이어 보세요.</p>
+          <h2>확인 문제</h2>
+          <div><details class="disclosure"><summary>공기에서 물로 들어가는 빛도 전반사될 수 있을까요?</summary><div class="disclosure__body"><p>없습니다. 전반사는 빛이 더 느리게 가는 물질에서 더 빠르게 가는 물질로 나가려 할 때만 일어납니다. 공기에서 물로 갈 때는 일부가 반사되어도 나머지는 물속으로 들어갑니다.</p></div></details><details class="disclosure"><summary>임계각은 무엇일까요?</summary><div class="disclosure__body"><p>나가는 빛이 경계면을 스치게 될 때, 안쪽에서 경계에 닿는 빛이 경계에 수직으로 세운 선과 이루는 각도입니다. 이 각도보다 더 비스듬히 닿으면 빛은 모두 안쪽으로 반사됩니다. 물에서 공기로 나갈 때는 약 49도입니다.</p></div></details><details class="disclosure"><summary>유리 속의 빛이 공기와의 경계에 수직선에서 45도로 닿으면 어떻게 될까요?</summary><div class="disclosure__body"><p>보통 유리의 임계각은 약 42도이고 45도는 그보다 크므로 전반사됩니다. 쌍안경 속 프리즘이 이 성질을 씁니다.</p></div></details><details class="disclosure"><summary>광섬유가 휘어 있어도 빛이 끝까지 가는 까닭은 무엇일까요?</summary><div class="disclosure__body"><p>빛이 코어와 클래딩의 경계에 닿을 때마다 전반사되어 코어 안에 머물기 때문입니다. 너무 세게 구부리면 일부가 샐 수 있습니다.</p></div></details></div>
+          <h2>게임과 실제는 여기가 다릅니다</h2>
+          <ul><li>게임의 거울은 어느 쪽에서 빛이 와도 반사합니다. 실제 수면이나 유리의 안쪽 면은 빛이 임계각보다 비스듬히 닿을 때만 모두 반사합니다.</li><li>게임의 빛은 거울에서 언제나 직각으로 꺾입니다. 광섬유 안의 빛은 훨씬 얕은 각도로 경계를 스치듯 반사됩니다.</li><li>게임에서는 빛이 아무리 멀리 가도 약해지지 않습니다. 실제 광섬유에서는 유리가 빛을 조금씩 흡수하고 흩어지게 해서, 먼 거리에서는 중간에 신호를 다시 키웁니다.</li><li>실제 금속 거울은 반사할 때마다 빛을 조금씩 흡수하지만, 전반사는 경계에서 잃는 빛이 거의 없습니다. 게임의 거울은 이런 손실을 따지지 않습니다.</li></ul>
+          <h2>이어서 해 보기</h2>
+          <ul>
+            
+            <li><a href="/play/">브라우저에서 PRISM 1챕터 해 보기</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="이전·다음 개념"><a class="pager__prev" href="/learn/rainbow/"><span>이전</span>무지개</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/learn/">배우기</a></li><li><a href="/worksheets/">학습지</a></li><li><a href="/daily/">오늘의 퍼즐</a></li><li><a href="/play/">해 보기</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-ko-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-ko-footer">Google Play</a></li><li><a href="https://www.youtube.com/@prism-adriven" rel="noopener">YouTube</a></li></ul>
+          </nav>
+          <nav aria-label="읽을거리">
+            <h2>읽을거리</h2>
+            <ul><li><a href="/optics/">퍼즐로 배우는 빛: PRISM 일곱 챕터 수업 안내</a></li><li><a href="/teach-reflection/">빛의 반사 20분 수업안</a></li><li><a href="/proven-unique/">퍼즐 판을 손으로 만들지 않았습니다</a></li><li><a href="/light-beam-games/">Lazors 같은 빛 퍼즐 게임</a></li></ul>
+          </nav>
+          <nav aria-label="에이드리븐">
+            <h2>에이드리븐</h2>
+            <ul><li><a href="/about/">에이드리븐 소개</a></li><li><a href="/support.html">지원 · 문의</a></li><li><a href="/privacy.html">개인정보 처리방침</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="에이드리븐 패밀리 사이트">
+          <h2>에이드리븐 패밀리 사이트</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">하루연산</a><span class="family__desc">아이 맞춤 연산 문제지를 매번 새로 만들어 주는 무료 서비스. 초1~6</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">해빗리 Habitly</a><span class="family__desc">가입 없이 바로 쓰는 쉬운 습관 도장 앱</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/ko?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">템플로</a><span class="family__desc">한국 사찰 지도 · 체크인 · 순례</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">브랜드메리디언</a><span class="family__desc">ChatGPT·Gemini·네이버 AI 브리핑 등 AI 답변에서 브랜드가 어떻게 언급되는지 측정하고 진단하는 플랫폼</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">카드 한 장 한 장이 원소인 화학 카드 게임과 매일 화학 문제·학습지(영어)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">세계 역사 지도</a><span class="family__desc">기원전 5000년부터 지금까지 나라들의 영역 변천을 연도 슬라이더와 지구본으로 보는 무료 역사 지도</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">에이드리븐</a><span class="family__desc">이용자가 직접 제공한 데이터로 마케팅을 돕는 회사 사이트</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="회사 정보">
+          <h2>에이드리븐 주식회사</h2>
+          <dl class="company__info"><div><dt>대표자</dt><dd>김완림</dd></div><div><dt>사업자등록번호</dt><dd>150-87-01606 <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=1508701606">사업자정보 확인</a></dd></div><div><dt>통신판매업신고번호</dt><dd>제2022-서울강남-06176호</dd></div><div><dt>주소</dt><dd>(06120) 서울시 강남구 봉은사로 125 리스트 빌딩 B218~219호</dd></div><div><dt>전화</dt><dd><a href="tel:+82-2-6274-0420">02-6274-0420</a></dd></div><div><dt>고객문의</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="인증"><li>메인비즈 인증(경영혁신형 중소기업)</li><li>이노비즈 인증(기술혁신형 중소기업)</li><li>ISO 9001:2015 인증(품질경영시스템)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 인증번호 QSC6320 · 한국국제규격인증원(KIC) · 유효기간 2026.11.02~2029.11.01 · 범위: AI 솔루션 및 마케팅 애플리케이션 개발 및 서비스</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

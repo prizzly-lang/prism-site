@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reflexão total da luz: ângulo limite (crítico) e fibra óptica | PRISM</title>
+    <meta name="description" content="Por que a superfície da água parece um espelho quando vista de baixo? Observe a reflexão total com um copo e um jato de água e descubra o que é o ângulo limite e como a fibra óptica leva a luz para longe." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/pt-BR/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/total-internal-reflection/" />
+    <meta property="og:title" content="Reflexão total da luz: ângulo limite (crítico) e fibra óptica | PRISM" />
+    <meta property="og:description" content="Por que a superfície da água parece um espelho quando vista de baixo? Observe a reflexão total com um copo e um jato de água e descubra o que é o ângulo limite e como a fibra óptica leva a luz para longe." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/pt-BR/learn/total-internal-reflection/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Tabuleiro de PRISM: a luz branca se separa em vermelho e verde num prisma e acende dois cristais" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "A reflexão total e a fibra óptica",
+      "description": "Por que a superfície da água parece um espelho quando vista de baixo? Observe a reflexão total com um copo e um jato de água e descubra o que é o ângulo limite e como a fibra óptica leva a luz para longe.",
+      "inLanguage": "pt-BR",
+      "url": "https://prism.adriven.co/pt-BR/learn/total-internal-reflection/",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "A reflexão total e a fibra óptica",
+        "description": "A reflexão total é o fenômeno em que a luz que avança dentro de um material como a água ou o vidro chega bastante inclinada à superfície de separação com o ar e, em vez de sair, é toda refletida para dentro. Ela só acontece quando a luz vai de um material em que é mais lenta para outro em que é mais rápida, e só se o ângulo que ela forma com a linha perpendicular à superfície (a reta normal) for maior que um valor fixo chamado ângulo limite, ou ângulo crítico."
+      },
+      "teaches": "A reflexão total e a fibra óptica",
+      "educationalLevel": "7º ao 9º ano do Ensino Fundamental",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/total-reflection-pt-BR.svg",
+        "https://prism.adriven.co/img/learn/optical-fiber-pt-BR.svg"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/pt-BR/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Aprender",
+          "item": "https://prism.adriven.co/pt-BR/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "A reflexão total e a fibra óptica"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Pular para o conteúdo principal</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/pt-BR/">PRISM</a>
+        <nav class="site-nav" aria-label="Menu principal">
+          <ul>
+          <li><a href="/pt-BR/learn/" aria-current="true">Aprender</a></li>
+          <li><a href="/pt-BR/worksheets/">Atividades</a></li>
+          <li><a href="/pt-BR/daily/">Desafio do dia</a></li>
+          <li><a href="/pt-BR/play/">Jogar</a></li>
+          <li><a href="/pt-BR/">App</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Idioma"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="pt-BR">Português (Brasil)</span></summary><ul><li><a href="/learn/total-internal-reflection/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/total-internal-reflection/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/total-internal-reflection/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/total-internal-reflection/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/total-internal-reflection/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/total-internal-reflection/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/total-internal-reflection/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/total-internal-reflection/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/total-internal-reflection/" hreflang="pt-BR" lang="pt-BR" aria-current="true">Português (Brasil)</a></li><li><a href="/vi/learn/total-internal-reflection/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/learn/total-internal-reflection/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/total-internal-reflection/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/learn/total-internal-reflection/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/th/learn/total-internal-reflection/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/learn/total-internal-reflection/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="Você está aqui"><ol><li><a href="/pt-BR/">PRISM</a></li><li><a href="/pt-BR/learn/">Aprender</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>Conceitos · 14 / 14 Reflexão total e fibra óptica</summary>
+          <nav aria-label="Conceitos"><ol><li><a href="/pt-BR/learn/reflection/">Reflexão da luz</a></li><li><a href="/pt-BR/learn/beam-splitter/">Espelhos semitransparentes</a></li><li><a href="/pt-BR/learn/dispersion/">Dispersão da luz</a></li><li><a href="/pt-BR/learn/light-mixing/">Mistura de luzes coloridas</a></li><li><a href="/pt-BR/learn/color-filters/">Filtros de cor</a></li><li><a href="/pt-BR/learn/spectroscopy/">Espectroscopia</a></li><li><a href="/pt-BR/learn/polarization/">Polarização</a></li><li><a href="/pt-BR/learn/straight-light/">Propagação retilínea da luz e sombras</a></li><li><a href="/pt-BR/learn/refraction/">Refração da luz</a></li><li><a href="/pt-BR/learn/lenses/">Lentes convergentes e divergentes</a></li><li><a href="/pt-BR/learn/plane-mirror/">Imagens no espelho plano</a></li><li><a href="/pt-BR/learn/object-color/">A cor dos objetos</a></li><li><a href="/pt-BR/learn/rainbow/">O arco-íris</a></li><li><a href="/pt-BR/learn/total-internal-reflection/" aria-current="page">Reflexão total e fibra óptica</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">14 / 14</p>
+          <h1>A reflexão total e a fibra óptica</h1>
+          <p class="page-head__sub">Experimentos com um copo e um jato de água · aprofundamento</p>
+          <p class="page-head__date">Última atualização <time datetime="2026-12-17">17 de dezembro de 2026</time> · A Driven Inc.</p>
+          <p class="definition">A reflexão total é o fenômeno em que a luz que avança dentro de um material como a água ou o vidro chega bastante inclinada à superfície de separação com o ar e, em vez de sair, é toda refletida para dentro. Ela só acontece quando a luz vai de um material em que é mais lenta para outro em que é mais rápida, e só se o ângulo que ela forma com a linha perpendicular à superfície (a reta normal) for maior que um valor fixo chamado ângulo limite, ou ângulo crítico.</p>
+          <dl class="meta"><dt>Para</dt><dd>7º ao 9º ano do Ensino Fundamental</dd><dt>Tempo</dt><dd>25 minutos</dd><dt>Materiais</dt><dd>Um copo de plástico transparente de paredes retas e fundo plano, um lápis e água. Para o segundo experimento: uma garrafa PET transparente, um furador pontudo (para um adulto usar), fita adesiva, uma lanterna forte a pilha, uma bacia para recolher a água e uma toalha.</dd><dt>Currículo</dt><dd>É uma atividade de aprofundamento para ler depois da reflexão e da refração. Não conseguimos confirmar uma habilidade do currículo que trate da reflexão total, por isso não indicamos nenhuma.</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>Um pequeno experimento</h2>
+        <h3>1. A superfície vira um espelho</h3>
+        <ol><li>Coloque água em cerca de dois terços do copo transparente e ponha o lápis inclinado dentro dele, deixando uma parte do lápis fora da água.</li><li>Segure o copo com as duas mãos, um pouco acima dos olhos. Através da parte da parede que está em contato com a água, olhe para cima, com pouca inclinação, para o lado de baixo da superfície da água. Não olhe muito na vertical.</li><li>Anote o que você vê na superfície. Dá para ver através dela a parte seca do lápis? Não conte o que você vê diretamente pela parede, acima da água.</li><li>Agora olhe reto para cima, por baixo do fundo do copo. Você vê o teto através da superfície?</li></ol>
+        <p>Em geral, acontece o seguinte. De lado, olhando para cima de forma inclinada, a superfície brilha como prata e mostra o reflexo invertido da parte do lápis que está dentro da água. A parte seca não aparece através da superfície. Olhando reto por baixo, a mesma superfície fica transparente e dá para ver o teto.</p>
+        <h3>2. A luz que acompanha um jato de água</h3>
+        <ol><li>Tire o rótulo da garrafa. Antes de colocar água, um adulto fura a parede perto do fundo com o furador, gira-o para alargar o furo até uns 5 milímetros, com a borda lisa, e tampa o furo com fita adesiva.</li><li>Encha a garrafa de água e coloque-a em um lugar alto ao lado da bacia, com o furo virado para a bacia.</li><li>Escureça o cômodo. Encoste a lanterna na parede da garrafa oposta ao furo e aponte-a para o furo.</li><li>Abra a tampa e tire a fita para que o jato caia na bacia. Coloque a palma da mão no jato, primeiro perto do furo e depois cada vez mais para baixo.</li></ol>
+        <p>O jato se curva ao cair e, mesmo assim, aparece uma mancha de luz onde ele bate na palma da mão. Uma parte da luz ficou presa dentro do jato e desceu com ele. Onde o jato balança ou se quebra em gotas, a luz escapa e fica difícil ver a mancha.</p>
+        <div class="callout callout--note"><p><strong>Segurança</strong>: segure o copo com firmeza, com as duas mãos, quando olhar por baixo, para a água não cair no seu rosto. Quem faz o furo é um adulto. Use só uma lanterna a pilha, não a coloque na água e trabalhe longe das tomadas. Não aponte a lanterna para os olhos de ninguém. Coloque a garrafa de modo que ela não possa tombar e enxugue na hora a água derramada, porque o chão molhado em um cômodo escuro escorrega.</p></div>
+        <h2>O que aconteceu?</h2>
+        <p>A luz que sai da água para o ar de forma inclinada se desvia na superfície de separação (<a href="/pt-BR/learn/refraction/">a refração da luz</a>). Ela se afasta da reta normal, a linha perpendicular à superfície, e por isso fica mais próxima da superfície. Mas nem toda a luz sai: uma parte é refletida na superfície e volta para a água.</p>
+        <p>Quanto mais inclinada a luz chega de dentro da água, mais a luz que sai se deita em direção à superfície, até passar rente a ela. O ângulo que a luz dentro da água forma com a reta normal nesse momento é o <strong>ângulo limite</strong>. A luz que chega com um ângulo ainda maior não tem nenhuma direção por onde sair, então é <strong>toda</strong> refletida para dentro da água. Essa é a reflexão total. Como em um espelho, o ângulo de chegada é igual ao de saída (<a href="/pt-BR/learn/reflection/">a reflexão da luz</a>).</p>
+        <figure class="figure"><img src="/img/learn/total-reflection-pt-BR.svg" alt="Figura: Três casos de luz que sobe pela água e chega à superfície. A 30° da reta normal, a linha perpendicular à superfície, a maior parte se desvia e sai para o ar, e um pouco é refletido. No ângulo limite, cerca de 49°, a luz que sai passa rente à superfície. A 60°, nenhuma luz sai para o ar e toda ela é refletida para dentro da água." width="640" height="340" loading="lazy" decoding="async" /></figure>
+        <p>No primeiro experimento, a luz que você viu pelo lado do copo tinha chegado à superfície com um ângulo maior que o ângulo limite e sofrido reflexão total. Por isso você viu o que estava dentro da água, e não o que estava acima da superfície. Quando você olha reto por baixo, a luz atravessa a superfície quase na direção da reta normal, e por isso dá para ver o lado de fora.</p>
+        <h3>Cada material tem seu ângulo limite</h3>
+        <p>Quanto mais lenta é a luz em um material, menor é o ângulo limite e mais facilmente acontece a reflexão total. Estes são valores aproximados quando há ar do lado de fora.</p>
+        <div class="table-wrap" tabindex="0"><table>
+          <thead><tr><th scope="col">A luz avança em</th><th scope="col">Ângulo limite</th></tr></thead>
+          <tbody><tr><td>Água</td><td>cerca de 49°</td></tr><tr><td>Vidro comum</td><td>cerca de 42°</td></tr><tr><td>Diamante</td><td>cerca de 24°</td></tr></tbody>
+        </table></div>
+        <h3>No sentido contrário não acontece</h3>
+        <p>A luz que passa do ar para a água se desvia aproximando-se da reta normal; então, por mais inclinada que chegue, sempre há uma direção por onde ela pode entrar. Uma parte pode ser refletida, mas nunca toda. A reflexão total só acontece quando a luz tenta sair para um material em que pode ir mais rápido, como da água para o ar ou do vidro para o ar.</p>
+        <h2>Como a fibra óptica leva a luz</h2>
+        <p>Uma fibra óptica é um fio muito fino de vidro ou de plástico. Uma camada chamada <strong>casca</strong> envolve o <strong>núcleo</strong>, que fica no centro, e no núcleo a luz é mais lenta. A luz que entra por uma ponta em uma direção adequada chega quase rente à superfície de separação entre o núcleo e a casca e sofre reflexão total. Isso se repete até a outra ponta.</p>
+        <figure class="figure"><img src="/img/learn/optical-fiber-pt-BR.svg" alt="Figura: Uma fibra óptica cortada no sentido do comprimento. A luz entra pela ponta esquerda e avança em zigue-zague até a ponta direita, com uma reflexão total após a outra na superfície de separação entre o núcleo, no centro, e a casca que o envolve. Os ângulos estão desenhados maiores do que em uma fibra real para ficarem fáceis de ver." width="640" height="240" loading="lazy" decoding="async" /></figure>
+        <p>Mesmo quando a fibra faz uma curva suave, a luz a acompanha. A luz em si não se curva: ela segue em linha reta, é refletida na superfície de separação e segue de novo em linha reta. Se a fibra for dobrada demais, a luz chega a essa superfície com um ângulo menor em relação à reta normal e uma parte escapa. O jato de água do segundo experimento levou a luz do mesmo jeito: a água fez o papel do núcleo, e o ar em volta, o da casca.</p>
+        <h2>Onde você a encontra</h2>
+        <ul><li><strong>Cabos de internet</strong>: os cabos submarinos e a fibra que chega às casas enviam informações como piscadas de luz muito rápidas, quase sempre de luz infravermelha, que os olhos não veem.</li><li><strong>Endoscópios</strong>: um feixe fino de fibras ópticas leva luz para dentro do corpo, para que o médico ou a médica possa examiná-lo por dentro.</li><li><strong>Binóculos</strong>: muitos binóculos têm prismas de vidro que usam a reflexão total para dobrar o caminho da luz e desvirar a imagem invertida.</li><li><strong>O brilho do diamante</strong>: como seu ângulo limite é pequeno, um diamante pode ser lapidado para que a luz que entra por cima sofra reflexão total lá dentro e volte a sair por cima.</li></ul>
+        <h2>Uma cena do jogo</h2>
+        <p>Em PRISM, o quebra-cabeça de luz da A Driven, não há água nem fibra óptica, e o jogo não calcula a reflexão total. O que mais se aproxima desta página é o espelho do capítulo 1, “Reflect” (refletir). Um espelho do jogo manda toda a luz que recebe para outra direção, sem perder nada. Passar um raio de espelho em espelho até um cristal lembra um pouco a luz que avança por uma fibra, uma reflexão depois da outra.</p>
+        <p>O espelho semitransparente do capítulo 2 é diferente. Ele divide a luz em um raio que o atravessa e outro que é refletido, então você pode compará-lo com a luz que chega à superfície da água com um ângulo menor que o ângulo limite. Só que o jogo não leva em conta o brilho de cada raio. Leia a página sobre o <a href="/pt-BR/learn/beam-splitter/">espelho semitransparente</a> ou monte um caminho de luz com espelhos nos <a href="/pt-BR/daily/">quebra-cabeças de luz do dia</a>.</p>
+          <h2>Verifique o que você aprendeu</h2>
+          <div><details class="disclosure"><summary>A luz que passa do ar para a água pode sofrer reflexão total?</summary><div class="disclosure__body"><p>Não. A reflexão total só acontece quando a luz vai de um material em que é mais lenta para outro em que é mais rápida. Do ar para a água, uma parte da luz pode ser refletida, mas o resto entra na água.</p></div></details><details class="disclosure"><summary>O que é o ângulo limite?</summary><div class="disclosure__body"><p>É o ângulo que a luz dentro do material forma com a reta normal (a linha perpendicular à superfície de separação) quando a luz que sai passa bem rente a essa superfície. Com qualquer ângulo maior, toda a luz é refletida para dentro. Para a luz que passa da água para o ar, ele é de cerca de 49°.</p></div></details><details class="disclosure"><summary>A luz dentro do vidro chega à superfície de separação com o ar a 45° da reta normal. O que acontece?</summary><div class="disclosure__body"><p>O ângulo limite do vidro comum é de cerca de 42°. Como 45° é maior, a luz sofre reflexão total. Os prismas dos binóculos usam essa propriedade.</p></div></details><details class="disclosure"><summary>Por que a luz chega à outra ponta de uma fibra óptica mesmo quando a fibra está curvada?</summary><div class="disclosure__body"><p>Porque, cada vez que chega à superfície de separação entre o núcleo e a casca, a luz sofre reflexão total e continua no núcleo. Se a fibra for dobrada demais, uma parte da luz pode escapar.</p></div></details></div>
+          <h2>Aqui o jogo é diferente da luz real</h2>
+          <ul><li>Um espelho do jogo reflete a luz venha ela de que lado vier. O lado de dentro de uma superfície real de água ou de vidro só reflete toda a luz quando ela chega com um ângulo maior que o ângulo limite.</li><li>No jogo, um raio sempre vira em ângulo reto ao chegar a um espelho. Em uma fibra óptica, a luz é refletida quase rente à superfície de separação, e sua direção muda muito menos.</li><li>No jogo, a luz nunca enfraquece, por mais longe que vá. Em uma fibra real, o vidro absorve e espalha um pouco da luz, então em longas distâncias o sinal é reforçado no caminho.</li><li>Um espelho de metal real absorve um pouco de luz a cada reflexão, enquanto a reflexão total quase não perde luz na superfície de separação. Os espelhos do jogo não levam em conta essas perdas.</li></ul>
+          <h2>Continue</h2>
+          <ul>
+            
+            <li><a href="/pt-BR/play/">Jogue o capítulo 1 de PRISM no navegador</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="Conceito anterior e próximo"><a class="pager__prev" href="/pt-BR/learn/rainbow/"><span>Anterior</span>O arco-íris</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/pt-BR/learn/">Aprender</a></li><li><a href="/pt-BR/worksheets/">Atividades</a></li><li><a href="/pt-BR/daily/">Desafio do dia</a></li><li><a href="/pt-BR/play/">Jogar</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-pt-br-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-pt-br-footer">Google Play</a></li><li><a href="https://www.youtube.com/@prism-adriven" rel="noopener">YouTube</a></li></ul>
+          </nav>
+          <nav aria-label="Leituras">
+            <h2>Leituras</h2>
+            <ul><li><a href="/pt-BR/optics/">Aprender sobre a luz com um jogo de quebra-cabeça: os sete capítulos de PRISM</a></li><li><a href="/pt-BR/teach-reflection/">Reflexão da luz: aula de 20 minutos</a></li><li><a href="/pt-BR/proven-unique/">Não montei os tabuleiros do quebra-cabeça à mão</a></li><li><a href="/pt-BR/light-beam-games/">Jogos de luz como Lazors</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/pt-BR/about/">Sobre a A Driven</a></li><li><a href="/pt-BR/support.html">Ajuda e contato</a></li><li><a href="/pt-BR/privacy.html">Política de Privacidade</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="Sites da família A Driven">
+          <h2>Sites da família A Driven</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(só em coreano)</span><span class="family__desc">Atividades de cálculo gratuitas, novas a cada vez e sob medida para cada criança, do 1º ao 6º ano</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(só em coreano)</span><span class="family__desc">Um app simples de carimbos de hábitos, sem precisar se cadastrar</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">Mapa de templos da Coreia, check-ins e peregrinações (em inglês)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(só em coreano)</span><span class="family__desc">Mede como as marcas aparecem nas respostas de IA, do ChatGPT e Gemini ao Naver AI Briefing</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">Jogo de cartas de química em que cada carta é um elemento, com perguntas diárias e atividades (em inglês)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(só em coreano)</span><span class="family__desc">Mapa histórico gratuito: as mudanças de fronteiras de 5000 a.C. até hoje, com controle de ano e globo</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">Site da empresa: marketing baseado em dados que as pessoas escolhem compartilhar</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="Informações da empresa">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>Diretor-presidente</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>Nº de registro empresarial (Coreia)</dt><dd>150-87-01606</dd></div><div><dt>Nº de registro de venda a distância (Coreia)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>Endereço</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>Telefone</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>Contato</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="Certificações"><li>Certificação Main-Biz (PME de inovação em gestão, Coreia)</li><li>Certificação Inno-Biz (PME de inovação tecnológica, Coreia)</li><li>Certificação ISO 9001:2015 (sistema de gestão da qualidade)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015, certificado nº QSC6320 · Korea International Standards Certification (KIC) · válido de 2 de novembro de 2026 a 1º de novembro de 2029 · escopo: desenvolvimento e serviço de soluções de IA e aplicativos de marketing</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

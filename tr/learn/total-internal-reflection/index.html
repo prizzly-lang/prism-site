@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tam yansıma nedir? Sınır açısı ve fiber optiğin çalışması | PRISM</title>
+    <meta name="description" content="Su yüzeyi alttan bakınca neden ayna gibi görünür? Tam yansımayı bir bardak ve bir su akıntısıyla gözlemle; sınır açısının ne olduğunu ve optik liflerin ışığı nasıl taşıdığını öğren." />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/tr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/total-internal-reflection/" />
+    <meta property="og:title" content="Tam yansıma nedir? Sınır açısı ve fiber optiğin çalışması | PRISM" />
+    <meta property="og:description" content="Su yüzeyi alttan bakınca neden ayna gibi görünür? Tam yansımayı bir bardak ve bir su akıntısıyla gözlemle; sınır açısının ne olduğunu ve optik liflerin ışığı nasıl taşıdığını öğren." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/tr/learn/total-internal-reflection/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="PRISM tahtası: beyaz ışık bir prizmada kırmızı ve yeşile ayrılır ve iki kristali yakar" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "Tam yansıma ve fiber optik",
+      "description": "Su yüzeyi alttan bakınca neden ayna gibi görünür? Tam yansımayı bir bardak ve bir su akıntısıyla gözlemle; sınır açısının ne olduğunu ve optik liflerin ışığı nasıl taşıdığını öğren.",
+      "inLanguage": "tr",
+      "url": "https://prism.adriven.co/tr/learn/total-internal-reflection/",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "Tam yansıma ve fiber optik",
+        "description": "Tam yansıma, su ya da cam gibi bir maddenin içinde ilerleyen ışığın hava ile olan sınıra yeterince eğik gelip tamamının içeriye geri yansımasıdır. Yalnızca ışık daha yavaş ilerlediği bir maddeden daha hızlı ilerlediği bir maddeye doğru giderken ve yalnızca ışığın normalle (sınıra dik doğruyla) yaptığı açı, sınır açısı denen belirli bir değerden büyük olduğunda gerçekleşir."
+      },
+      "teaches": "Tam yansıma ve fiber optik",
+      "educationalLevel": "ortaokul üst sınıflardan lise başına (12 ile 15 yaş arası)",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/total-reflection-tr.svg",
+        "https://prism.adriven.co/img/learn/optical-fiber-tr.svg"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/tr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Öğren",
+          "item": "https://prism.adriven.co/tr/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tam yansıma ve fiber optik"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Ana içeriğe geç</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/tr/">PRISM</a>
+        <nav class="site-nav" aria-label="Ana menü">
+          <ul>
+          <li><a href="/tr/learn/" aria-current="true">Öğren</a></li>
+          <li><a href="/tr/worksheets/">Çalışma kâğıtları</a></li>
+          <li><a href="/tr/daily/">Günün bulmacası</a></li>
+          <li><a href="/tr/play/">Oyna</a></li>
+          <li><a href="/tr/">Uygulama</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Dil"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="tr">Türkçe</span></summary><ul><li><a href="/learn/total-internal-reflection/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/total-internal-reflection/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/total-internal-reflection/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/total-internal-reflection/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/learn/total-internal-reflection/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/total-internal-reflection/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/total-internal-reflection/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/total-internal-reflection/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/total-internal-reflection/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/total-internal-reflection/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/learn/total-internal-reflection/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/total-internal-reflection/" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li><li><a href="/zh-Hant/learn/total-internal-reflection/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/th/learn/total-internal-reflection/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/learn/total-internal-reflection/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="Buradasın"><ol><li><a href="/tr/">PRISM</a></li><li><a href="/tr/learn/">Öğren</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>Konular · 14 / 14 Tam yansıma ve fiber optik</summary>
+          <nav aria-label="Konular"><ol><li><a href="/tr/learn/reflection/">Işığın yansıması</a></li><li><a href="/tr/learn/beam-splitter/">Yarı geçirgen aynalar (ışın bölücüler)</a></li><li><a href="/tr/learn/dispersion/">Işığın dispersiyonu</a></li><li><a href="/tr/learn/light-mixing/">Renkli ışıkları karıştırma</a></li><li><a href="/tr/learn/color-filters/">Renk filtreleri</a></li><li><a href="/tr/learn/spectroscopy/">Spektroskopi</a></li><li><a href="/tr/learn/polarization/">Polarizasyon</a></li><li><a href="/tr/learn/straight-light/">Işığın doğrusal yayılması ve gölgeler</a></li><li><a href="/tr/learn/refraction/">Işığın kırılması</a></li><li><a href="/tr/learn/lenses/">Yakınsak ve ıraksak mercekler</a></li><li><a href="/tr/learn/plane-mirror/">Düz aynada görüntü</a></li><li><a href="/tr/learn/object-color/">Cisimlerin rengi</a></li><li><a href="/tr/learn/rainbow/">Gökkuşağı</a></li><li><a href="/tr/learn/total-internal-reflection/" aria-current="page">Tam yansıma ve fiber optik</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">14 / 14</p>
+          <h1>Tam yansıma ve fiber optik</h1>
+          <p class="page-head__sub">Bardak ve su akıntısıyla deneyler · ek konu</p>
+          <p class="page-head__date">Son güncelleme <time datetime="2026-12-17">17 Aralık 2026</time> · A Driven Inc.</p>
+          <p class="definition">Tam yansıma, su ya da cam gibi bir maddenin içinde ilerleyen ışığın hava ile olan sınıra yeterince eğik gelip tamamının içeriye geri yansımasıdır. Yalnızca ışık daha yavaş ilerlediği bir maddeden daha hızlı ilerlediği bir maddeye doğru giderken ve yalnızca ışığın normalle (sınıra dik doğruyla) yaptığı açı, sınır açısı denen belirli bir değerden büyük olduğunda gerçekleşir.</p>
+          <dl class="meta"><dt>Kimler için</dt><dd>ortaokul üst sınıflardan lise başına (12 ile 15 yaş arası)</dd><dt>Süre</dt><dd>25 dakika</dd><dt>Malzemeler</dt><dd>Kenarları düz, tabanı düz, saydam bir plastik bardak, bir kurşun kalem ve su. İkinci deney için: saydam bir plastik şişe, bir biz (sivri uçlu delme aleti; bir yetişkin kullanır), bant, parlak ve pilli bir el feneri, suyu toplamak için bir leğen ve bir havlu.</dd><dt>Öğretim programı</dt><dd>Yansıma ve kırılmadan sonra okunacak ek bir etkinliktir. Tam yansımayı kapsayan bir kazanımı doğrulayamadık, bu yüzden burada kazanım belirtmedik.</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>Küçük bir deney</h2>
+        <h3>1. Su yüzeyi aynaya dönüşür</h3>
+        <ol><li>Saydam bardağın yaklaşık üçte ikisini suyla doldur ve kalemi eğik olarak içine koy. Kalemin bir kısmı suyun üstünde kalsın.</li><li>Bardağı iki elinle, göz hizandan biraz yukarıda tut. Bardağın su dolu kısmının yan yüzünden, hafif bir eğimle yukarıya, su yüzeyinin alt tarafına bak. Çok dik bakma.</li><li>Yüzeyde ne gördüğünü yaz. Kalemin kuru kısmını su yüzeyinin ardında görebiliyor musun? Suyun üstündeki yan yüzden doğrudan gördüklerini sayma.</li><li>Şimdi bardağın tabanının altından dimdik yukarı bak. Su yüzeyinin ardında tavanı görebiliyor musun?</li></ol>
+        <p>Genellikle şöyle olur. Yandan, eğik olarak yukarı bakınca yüzey gümüş gibi parlar ve kalemin su içindeki kısmının ters dönmüş yansımasını gösterir. Kuru kısım yüzeyin ardında görünmez. Tam alttan bakınca aynı yüzey saydamdır ve tavanı görürsün.</p>
+        <h3>2. Su akıntısını izleyen ışık</h3>
+        <ol><li>Şişenin etiketini çıkar. Su koymadan önce bir yetişkin, şişenin yan yüzünü tabana yakın bir yerden bizle deler, bizi çevirerek deliği kenarı pürüzsüz olacak şekilde yaklaşık 5 milimetreye genişletir ve üzerini bantla kapatır.</li><li>Şişeyi suyla doldur ve leğenin yanında yüksek bir yere koy. Delik leğene baksın.</li><li>Odayı karart. El fenerini şişenin deliğin karşısındaki yan yüzüne daya ve deliğe doğru tut.</li><li>Kapağı aç ve bandı çıkar; su leğene doğru aksın. Avucunu akan suya tut: önce deliğin yakınında, sonra giderek daha aşağıda.</li></ol>
+        <p>Su düşerken kavis çizer, yine de avucuna değdiği yerde parlak bir leke belirir. Işığın bir kısmı akan suyun içinde hapsolmuş ve onunla birlikte aşağı inmiştir. Suyun titrediği ya da damlalara ayrıldığı yerde ışık dışarı sızar ve leke zor görülür.</p>
+        <div class="callout callout--note"><p><strong>Güvenlik</strong>: alttan bakarken bardağı iki elinle sıkıca tut ki yüzüne su dökülmesin. Deliği bir yetişkin açar. Yalnızca pilli el feneri kullan, feneri suya sokma ve prizlerden uzakta çalış. Feneri kimsenin gözüne tutma. Şişeyi devrilmeyecek şekilde yerleştir ve dökülen suyu hemen sil; çünkü karanlık odada ıslak zemin kaygandır.</p></div>
+        <h2>Ne oldu?</h2>
+        <p>Sudan havaya eğik çıkan ışık sınırda yön değiştirir (<a href="/tr/learn/refraction/">ışığın kırılması</a>). Normalden uzaklaşacak şekilde sapar, yani su yüzeyine daha çok yatar. Işığın tamamı dışarı çıkmaz: bir kısmı yüzeyde yansır ve suya geri döner.</p>
+        <p>Sudaki ışık ne kadar eğik gelirse dışarı çıkan ışık da o kadar yatar ve sonunda yüzeyi sıyırarak ilerler. O anda sudaki ışığın normalle yaptığı açıya <strong>sınır açısı</strong> denir. Daha da büyük bir açıyla gelen ışığın çıkabileceği bir yön yoktur, bu yüzden ışığın <strong>tamamı</strong> suya geri yansır. Tam yansıma budur. Aynada olduğu gibi gelme açısı yansıma açısına eşittir (<a href="/tr/learn/reflection/">ışığın yansıması</a>).</p>
+        <figure class="figure"><img src="/img/learn/total-reflection-tr.svg" alt="Çizim: Suyun içinden yükselen ışığın yüzeye geldiği üç durum. Normalle 30° açı yaptığında ışığın çoğu kırılıp havaya çıkar, birazı yansır. Yaklaşık 49° olan sınır açısında dışarı çıkan ışık yüzeyi sıyırır. 60°’de hiç ışık dışarı çıkmaz ve tamamı suya geri yansır." width="640" height="340" loading="lazy" decoding="async" /></figure>
+        <p>İlk deneyde bardağın yanından gördüğün ışık, su yüzeyine sınır açısından büyük bir açıyla gelmiş ve tam yansımaya uğramıştı. Bu yüzden yüzeyin üstünde olanları değil, suyun içini gördün. Tam alttan bakınca ışık yüzeyden neredeyse normal boyunca geçer, bu yüzden dışarıyı görürsün.</p>
+        <h3>Her maddenin kendi sınır açısı vardır</h3>
+        <p>Işık bir maddede ne kadar yavaş ilerlerse sınır açısı o kadar küçük olur ve tam yansıma o kadar kolay gerçekleşir. Aşağıdakiler, dışarıda hava varken geçerli olan yaklaşık değerlerdir.</p>
+        <div class="table-wrap" tabindex="0"><table>
+          <thead><tr><th scope="col">Işığın içinde ilerlediği madde</th><th scope="col">Sınır açısı</th></tr></thead>
+          <tbody><tr><td>Su</td><td>yaklaşık 49°</td></tr><tr><td>Sıradan cam</td><td>yaklaşık 42°</td></tr><tr><td>Elmas</td><td>yaklaşık 24°</td></tr></tbody>
+        </table></div>
+        <h3>Ters yönde gerçekleşmez</h3>
+        <p>Havadan suya giren ışık normale yaklaşacak şekilde sapar; bu yüzden ne kadar eğik gelirse gelsin, girebileceği bir yön her zaman vardır. Bir kısmı yansıyabilir ama hiçbir zaman tamamı yansımaz. Tam yansıma yalnızca ışık, sudan havaya ya da camdan havaya geçişte olduğu gibi, daha hızlı ilerleyebileceği bir maddeye çıkmak üzereyken gerçekleşir.</p>
+        <h2>Optik lifler ışığı nasıl taşır?</h2>
+        <p>Optik lif (fiber optik), camdan ya da plastikten yapılmış ince bir teldir. Ortadaki <strong>çekirdeği</strong>, <strong>kılıf</strong> denen bir katman sarar ve ışık çekirdekte daha yavaş ilerler. Bir uçtan uygun bir yönde giren ışık, çekirdek ile kılıf arasındaki sınıra çok eğik gelir ve tam yansımaya uğrar. Bu, öbür uca kadar yinelenir.</p>
+        <figure class="figure"><img src="/img/learn/optical-fiber-tr.svg" alt="Çizim: Boylamasına kesilmiş bir optik lif. Işık sol uçtan girer ve ortadaki çekirdek ile onu saran kılıf arasındaki sınırda tekrar tekrar tam yansımaya uğrayarak sağ uca kadar zikzak çizer. Açılar kolay görülsün diye gerçek bir liftekinden daha büyük çizilmiştir." width="640" height="240" loading="lazy" decoding="async" /></figure>
+        <p>Lif hafifçe kıvrıldığında da ışık lifi izler. Işığın kendisi kıvrılmaz: düz ilerler, sınırda yansır ve yeniden düz ilerler. Lif çok keskin bükülürse ışık sınıra normalle daha küçük bir açı yaparak gelir ve bir kısmı dışarı sızar. İkinci deneydeki su akıntısı da ışığı aynı şekilde taşıdı: su çekirdeğin, çevresindeki hava ise kılıfın görevini gördü.</p>
+        <h2>Nerelerde karşına çıkar?</h2>
+        <ul><li><strong>İnternet kabloları</strong>: deniz altı kabloları ve evlere gelen fiber hatlar bilgiyi hızlı ışık parıltıları hâlinde, çoğunlukla gözün göremediği kızılötesi ışıkla gönderir.</li><li><strong>Endoskoplar</strong>: ince bir optik lif demeti, doktorun içeriyi görebilmesi için vücudun içine ışık taşır.</li><li><strong>Dürbünler</strong>: birçok dürbünde, tam yansımadan yararlanarak ışığın yolunu katlayan ve ters görüntüyü düzelten cam prizmalar bulunur.</li><li><strong>Elmasın parıltısı</strong>: sınır açısı küçük olduğu için elmas, üstten giren ışık içeride tam yansımaya uğrayıp yine üstten çıkacak biçimde kesilebilir.</li></ul>
+        <h2>Oyundan bir sahne</h2>
+        <p>A Driven’ın ışık bulmacası PRISM’de su da optik lif de yoktur ve oyun tam yansımayı hesaplamaz. Bu sayfaya en yakın şey, 1. bölüm “Reflect” (yansıtmak) içindeki aynadır. Oyundaki ayna, gelen ışığın tamamını hiç kayıp olmadan yeni bir yöne gönderir. Bir ışını kristale ulaşana kadar aynadan aynaya aktarmak, ışığın bir lif boyunca art arda yansıyarak ilerlemesine biraz benzer.</p>
+        <p>2. bölümdeki yarı geçirgen ayna ise farklıdır. Işığı, içinden geçen bir ışın ile yansıyan bir ışına ayırır; bu yüzden onu su yüzeyine sınır açısından küçük bir açıyla gelen ışıkla karşılaştırabilirsin. Oyun, ışınların ne kadar parlak olduğunu hesaba katmaz. <a href="/tr/learn/beam-splitter/">Yarı geçirgen ayna</a> sayfasını oku ya da <a href="/tr/daily/">günün bulmacasında</a> aynalarla ışığın yolunu birleştir.</p>
+          <h2>Ne kadar anladığını kontrol et</h2>
+          <div><details class="disclosure"><summary>Havadan suya giren ışık tam yansımaya uğrayabilir mi?</summary><div class="disclosure__body"><p>Hayır. Tam yansıma yalnızca ışık daha yavaş ilerlediği bir maddeden daha hızlı ilerlediği bir maddeye doğru giderken gerçekleşir. Havadan suya geçerken ışığın bir kısmı yansıyabilir ama geri kalanı suya girer.</p></div></details><details class="disclosure"><summary>Sınır açısı nedir?</summary><div class="disclosure__body"><p>Dışarı çıkan ışığın sınırı tam sıyırarak ilerlediği durumda, maddenin içindeki ışığın sınırın normaliyle yaptığı açıdır. Bundan büyük her açıda ışığın tamamı içeri geri yansır. Sudan havaya çıkan ışık için yaklaşık 49°’dir.</p></div></details><details class="disclosure"><summary>Camın içindeki ışık, hava ile olan sınıra normalle 45° açı yaparak geliyor. Ne olur?</summary><div class="disclosure__body"><p>Sıradan camın sınır açısı yaklaşık 42°’dir. 45° bundan büyük olduğu için ışık tam yansımaya uğrar. Dürbünlerdeki prizmalar bundan yararlanır.</p></div></details><details class="disclosure"><summary>Optik lif kıvrılmış olsa bile ışık neden öbür uca ulaşır?</summary><div class="disclosure__body"><p>Işık çekirdek ile kılıf arasındaki sınıra her gelişinde tam yansımaya uğrar ve böylece çekirdeğin içinde kalır. Lif çok keskin bükülürse ışığın bir kısmı dışarı sızabilir.</p></div></details></div>
+          <h2>Oyunun gerçek ışıktan ayrıldığı yer</h2>
+          <ul><li>Oyundaki ayna, ışık hangi taraftan gelirse gelsin onu yansıtır. Gerçek bir su ya da cam yüzeyinin iç tarafı ise ışığın tamamını yalnızca ışık sınır açısından büyük bir açıyla geldiğinde yansıtır.</li><li>Oyundaki ışın aynada her zaman dik açıyla döner. Optik lifin içindeki ışık ise sınıra çok daha yatık gelir ve onu sıyırır gibi yansır.</li><li>Oyunda ışık ne kadar uzağa giderse gitsin zayıflamaz. Gerçek bir lifte cam, ışığın birazını soğurur ve saçar; bu yüzden uzun mesafelerde sinyal yol boyunca güçlendirilir.</li><li>Gerçek bir metal ayna her yansımada biraz ışık soğurur; tam yansımada ise sınırda neredeyse hiç ışık kaybolmaz. Oyundaki aynalar bu tür kayıpları hesaba katmaz.</li></ul>
+          <h2>Devam et</h2>
+          <ul>
+            
+            <li><a href="/tr/play/">PRISM’in 1. bölümünü tarayıcıda oyna</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="Önceki ve sonraki konu"><a class="pager__prev" href="/tr/learn/rainbow/"><span>Önceki</span>Gökkuşağı</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/tr/learn/">Öğren</a></li><li><a href="/tr/worksheets/">Çalışma kâğıtları</a></li><li><a href="/tr/daily/">Günün bulmacası</a></li><li><a href="/tr/play/">Oyna</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-tr-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-tr-footer">Google Play</a></li><li><a href="https://www.youtube.com/@prism-adriven" rel="noopener">YouTube</a></li></ul>
+          </nav>
+          <nav aria-label="Okumalar">
+            <h2>Okumalar</h2>
+            <ul><li><a href="/tr/optics/">Işığı bir bulmaca oyunuyla öğrenmek: PRISM'in yedi bölümü</a></li><li><a href="/tr/teach-reflection/">Işığın yansıması: 20 dakikalık ders</a></li><li><a href="/tr/proven-unique/">Bulmaca seviyelerini elle yapmadım</a></li><li><a href="/tr/light-beam-games/">Lazors gibi ışık oyunları</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/tr/about/">A Driven hakkında</a></li><li><a href="/tr/support.html">Destek ve iletişim</a></li><li><a href="/tr/privacy.html">Gizlilik Politikası</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="A Driven ailesinin siteleri">
+          <h2>A Driven ailesinin siteleri</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(yalnızca Korece)</span><span class="family__desc">Her seferinde yeniden hazırlanan, her çocuğa göre ayarlanmış ücretsiz hesaplama çalışma kâğıtları (1. sınıftan 6. sınıfa)</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(yalnızca Korece)</span><span class="family__desc">Kayıt olmadan hemen kullanabileceğin basit bir alışkanlık damgası uygulaması</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/en?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">Kore tapınakları haritası, check-in’ler ve hac yolculukları (İngilizce)</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(yalnızca Korece)</span><span class="family__desc">Markaların ChatGPT ve Gemini’den Naver AI Briefing’e kadar yapay zekâ yanıtlarında nasıl yer aldığını ölçer</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">Her kartın bir element olduğu kimya kart oyunu; günlük sorular ve çalışma kâğıtları da var (İngilizce)</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(yalnızca Korece)</span><span class="family__desc">Ücretsiz tarih haritası: M.Ö. 5000’den bugüne sınırların değişimini yıl çubuğu ve küreyle izle</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">Şirket sitesi: insanların kendi isteğiyle paylaştığı verilerle pazarlama</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="Şirket bilgileri">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>Genel müdür</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>İşletme kayıt no. (Kore)</dt><dd>150-87-01606</dd></div><div><dt>Uzaktan satış kayıt no. (Kore)</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>Adres</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>Telefon</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>İletişim</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="Sertifikalar"><li>Main-Biz sertifikalı (yönetim yeniliği odaklı KOBİ, Kore)</li><li>Inno-Biz sertifikalı (teknoloji yeniliği odaklı KOBİ, Kore)</li><li>ISO 9001:2015 sertifikalı (kalite yönetim sistemi)</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015, sertifika no. QSC6320 · Korea International Standards Certification (KIC) · geçerlilik: 2 Kasım 2026 – 1 Kasım 2029 · kapsam: yapay zekâ çözümlerinin ve pazarlama uygulamalarının geliştirilmesi ve hizmete sunulması</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>

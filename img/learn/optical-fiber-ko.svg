@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240" role="img" aria-labelledby="t d" xml:lang="ko">
+  <title id="t">광섬유 속에서 되풀이되는 전반사</title>
+  <desc id="d">광섬유를 길이 방향으로 자른 모습. 왼쪽 끝으로 들어온 빛이 가운데 코어와 바깥 클래딩의 경계에서 전반사를 되풀이하며 지그재그로 오른쪽 끝까지 나아갑니다. 각도는 알아보기 쉽게 실제보다 크게 그렸습니다.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+    <marker id="mid" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker>
+  </defs>
+  <rect width="640" height="240" fill="#f4f0e8"/>
+  <g font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Hiragino Sans', 'PingFang SC', 'PingFang TC', 'Noto Sans CJK JP', 'Noto Sans CJK TC', 'Thonburi', 'Noto Sans Thai', sans-serif">
+<rect x="100" y="50" width="440" height="140" fill="#dcd6c8" stroke="#1d1d1b" stroke-width="2"/>
+    <rect x="100" y="85" width="440" height="70" fill="#cfe3ee" stroke="#1d1d1b" stroke-width="2"/>
+    <line x1="52.3" y1="147.5" x2="100" y2="120" stroke="#d7262b" stroke-width="4.5" stroke-linecap="round"/><line x1="52.3" y1="147.5" x2="78.535" y2="132.375" stroke="none" marker-end="url(#mid)"/>
+    <line x1="100" y1="120" x2="196.2" y2="85" stroke="#d7262b" stroke-width="4.5" stroke-linecap="round"/><line x1="100" y1="120" x2="152.91" y2="100.75" stroke="none" marker-end="url(#mid)"/>
+    <line x1="196.2" y1="85" x2="388.5" y2="155" stroke="#d7262b" stroke-width="4.5" stroke-linecap="round"/><line x1="196.2" y1="85" x2="301.96500000000003" y2="123.5" stroke="none" marker-end="url(#mid)"/>
+    <line x1="388.5" y1="155" x2="540" y2="99.9" stroke="#d7262b" stroke-width="4.5" stroke-linecap="round"/><line x1="388.5" y1="155" x2="471.825" y2="124.695" stroke="none" marker-end="url(#mid)"/>
+    <line x1="540" y1="99.9" x2="587.7" y2="72.4" stroke="#d7262b" stroke-width="4.5" stroke-linecap="round"/><line x1="540" y1="99.9" x2="566.235" y2="84.775" stroke="none" marker-end="url(#mid)"/>
+    <text x="320" y="74" font-size="18" text-anchor="middle" fill="#1d1d1b">클래딩</text>
+    <text x="320" y="222" font-size="18" text-anchor="middle" fill="#1d1d1b">코어</text>
+    <line x1="320" y1="204" x2="320" y2="148" stroke="#1d1d1b" stroke-width="1.5"/><circle cx="320" cy="146" r="3.5" fill="#1d1d1b"/>
+  </g>
+</svg>

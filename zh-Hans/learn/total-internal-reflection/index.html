@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>什么是全反射：临界角与光纤的原理，水杯小实验 | PRISM</title>
+    <meta name="description" content="从水里往上看，水面为什么像镜子一样？用水杯和水流两个小实验观察全反射，弄懂什么是临界角，以及光纤怎样把光传到远处。" />
+    <meta name="author" content="A Driven Inc." />
+    <meta name="theme-color" content="#F3EFE6" />
+    <link rel="canonical" href="https://prism.adriven.co/zh-Hans/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ko" href="https://prism.adriven.co/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="en" href="https://prism.adriven.co/en/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ja" href="https://prism.adriven.co/ja/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://prism.adriven.co/zh-Hans/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="es" href="https://prism.adriven.co/es/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="fr" href="https://prism.adriven.co/fr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="id" href="https://prism.adriven.co/id/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="de" href="https://prism.adriven.co/de/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://prism.adriven.co/pt-BR/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="vi" href="https://prism.adriven.co/vi/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="it" href="https://prism.adriven.co/it/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="tr" href="https://prism.adriven.co/tr/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://prism.adriven.co/zh-Hant/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="th" href="https://prism.adriven.co/th/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/learn/total-internal-reflection/" />
+    <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/learn/total-internal-reflection/" />
+    <meta property="og:title" content="什么是全反射：临界角与光纤的原理，水杯小实验 | PRISM" />
+    <meta property="og:description" content="从水里往上看，水面为什么像镜子一样？用水杯和水流两个小实验观察全反射，弄懂什么是临界角，以及光纤怎样把光传到远处。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PRISM" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="vi_VN" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:locale:alternate" content="th_TH" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:url" content="https://prism.adriven.co/zh-Hans/learn/total-internal-reflection/" />
+    <meta property="og:image" content="https://prism.adriven.co/img/og-prism.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="白光经过棱镜分成红色和绿色、点亮两颗晶体的 PRISM 棋盘" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://adriven.co/#org",
+      "name": "A Driven Inc.",
+      "alternateName": [
+        "A Driven",
+        "Adriven",
+        "에이드리븐"
+      ],
+      "url": "https://adriven.co/",
+      "sameAs": [
+        "https://apps.apple.com/developer/id1655290007",
+        "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://prism.adriven.co/img/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "prism@adriven.co",
+        "availableLanguage": [
+          "ko",
+          "en",
+          "ja",
+          "zh-Hans"
+        ]
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "全反射和光纤",
+      "description": "从水里往上看，水面为什么像镜子一样？用水杯和水流两个小实验观察全反射，弄懂什么是临界角，以及光纤怎样把光传到远处。",
+      "inLanguage": "zh-Hans",
+      "url": "https://prism.adriven.co/zh-Hans/learn/total-internal-reflection/",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://adriven.co/#org",
+        "name": "A Driven Inc.",
+        "alternateName": [
+          "A Driven",
+          "Adriven",
+          "에이드리븐"
+        ],
+        "url": "https://adriven.co/",
+        "sameAs": [
+          "https://apps.apple.com/developer/id1655290007",
+          "https://play.google.com/store/apps/developer?id=Adriven+Corp."
+        ]
+      },
+      "isAccessibleForFree": true,
+      "about": {
+        "@type": "DefinedTerm",
+        "name": "全反射和光纤",
+        "description": "全反射是指光在水或玻璃这样的物质里传播，足够倾斜地射到与空气的分界面上时，无法射出，全部反射回物质内部的现象。只有当光要从传播较慢的物质射向传播较快的物质，并且光与分界面的垂线（法线）的夹角大于一个固定的角度，也就是临界角时，才会发生全反射。"
+      },
+      "teaches": "全反射和光纤",
+      "educationalLevel": "初中（拓展内容）",
+      "mentions": {
+        "@type": "MobileApplication",
+        "@id": "https://prism.adriven.co/#app",
+        "name": "PRISM"
+      },
+      "image": [
+        "https://prism.adriven.co/img/learn/total-reflection-zh-Hans.svg",
+        "https://prism.adriven.co/img/learn/optical-fiber-zh-Hans.svg"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PRISM",
+          "item": "https://prism.adriven.co/zh-Hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "学习",
+          "item": "https://prism.adriven.co/zh-Hans/learn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "全反射和光纤"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-logo" href="/zh-Hans/">PRISM</a>
+        <nav class="site-nav" aria-label="主菜单">
+          <ul>
+          <li><a href="/zh-Hans/learn/" aria-current="true">学习</a></li>
+          <li><a href="/zh-Hans/worksheets/">学习单</a></li>
+          <li><a href="/zh-Hans/daily/">每日谜题</a></li>
+          <li><a href="/zh-Hans/play/">试玩</a></li>
+          <li><a href="/zh-Hans/">应用</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="语言"><details><summary><svg class="lang-switch__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/></g></svg><span lang="zh-Hans">简体中文</span></summary><ul><li><a href="/learn/total-internal-reflection/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/en/learn/total-internal-reflection/" hreflang="en" lang="en">English</a></li><li><a href="/ja/learn/total-internal-reflection/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-Hans/learn/total-internal-reflection/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="/es/learn/total-internal-reflection/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/learn/total-internal-reflection/" hreflang="fr" lang="fr">Français</a></li><li><a href="/id/learn/total-internal-reflection/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/learn/total-internal-reflection/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/pt-BR/learn/total-internal-reflection/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/vi/learn/total-internal-reflection/" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="/it/learn/total-internal-reflection/" hreflang="it" lang="it">Italiano</a></li><li><a href="/tr/learn/total-internal-reflection/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/zh-Hant/learn/total-internal-reflection/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/th/learn/total-internal-reflection/" hreflang="th" lang="th">ไทย</a></li><li><a href="/ru/learn/total-internal-reflection/" hreflang="ru" lang="ru">Русский</a></li></ul></details></nav>
+      </div>
+    </header>
+    <nav class="crumbs" aria-label="当前位置"><ol><li><a href="/zh-Hans/">PRISM</a></li><li><a href="/zh-Hans/learn/">学习</a></li></ol></nav>
+    <main id="main" class="with-sidebar" tabindex="-1">
+      <div>
+        <details class="side-nav" open>
+          <summary>概念列表 · 14 / 14 全反射与光纤</summary>
+          <nav aria-label="概念列表"><ol><li><a href="/zh-Hans/learn/reflection/">光的反射</a></li><li><a href="/zh-Hans/learn/beam-splitter/">半透镜</a></li><li><a href="/zh-Hans/learn/dispersion/">光的色散</a></li><li><a href="/zh-Hans/learn/light-mixing/">色光的混合</a></li><li><a href="/zh-Hans/learn/color-filters/">滤色片</a></li><li><a href="/zh-Hans/learn/spectroscopy/">分光</a></li><li><a href="/zh-Hans/learn/polarization/">偏振</a></li><li><a href="/zh-Hans/learn/straight-light/">光的直线传播与影子</a></li><li><a href="/zh-Hans/learn/refraction/">光的折射</a></li><li><a href="/zh-Hans/learn/lenses/">凸透镜与凹透镜</a></li><li><a href="/zh-Hans/learn/plane-mirror/">平面镜成像</a></li><li><a href="/zh-Hans/learn/object-color/">物体的颜色</a></li><li><a href="/zh-Hans/learn/rainbow/">彩虹</a></li><li><a href="/zh-Hans/learn/total-internal-reflection/" aria-current="page">全反射与光纤</a></li></ol></nav>
+        </details>
+        <script>
+          /* 좁은 화면에서는 개념 목록을 접어 본문이 먼저 보이게 한다. 스크립트가 없으면 펼친 채다. */
+          if (matchMedia('(max-width: 49.99rem)').matches) document.currentScript.previousElementSibling.open = false;
+        </script>
+      </div>
+      <article>
+        <header class="page-head">
+          <p class="page-head__kicker">14 / 14</p>
+          <h1>全反射和光纤</h1>
+          <p class="page-head__sub">水杯和水流实验 · 拓展内容</p>
+          <p class="page-head__date">最后更新 <time datetime="2026-12-17">2026年12月17日</time> · A Driven Inc.</p>
+          <p class="definition">全反射是指光在水或玻璃这样的物质里传播，足够倾斜地射到与空气的分界面上时，无法射出，全部反射回物质内部的现象。只有当光要从传播较慢的物质射向传播较快的物质，并且光与分界面的垂线（法线）的夹角大于一个固定的角度，也就是临界角时，才会发生全反射。</p>
+          <dl class="meta"><dt>适合</dt><dd>初中（拓展内容）</dd><dt>时间</dt><dd>25 分钟</dd><dt>准备</dt><dd>一个侧壁笔直、杯底平的透明塑料杯，一支铅笔，水。第二个实验还需要：一个透明塑料瓶、一把锥子（由大人使用）、胶带、一支用电池的明亮手电筒、接水的盆和毛巾。</dd><dt>课程标准</dt><dd>适合学过光的反射和折射之后阅读的拓展活动。我们没有确认到课程标准中与全反射对应的条目，所以没有列出。</dd></dl>
+        </header>
+        <div class="prose">
+        <h2>一个小实验</h2>
+        <h3>1. 水面变成镜子</h3>
+        <ol><li>在透明杯子里倒入约三分之二的水，把铅笔斜着放进去，让铅笔的一部分露出水面。</li><li>双手拿住杯子，举到比眼睛稍高的位置。透过有水的那部分杯壁，以平缓的角度斜着向上看水面的底面。不要看得太陡。</li><li>记下在水面上看到了什么，透过水面能不能看到露出水面的那段铅笔。从水面以上的杯壁直接看到的铅笔不算。</li><li>再从杯底下方竖直向上看，看看透过水面能不能看到天花板。</li></ol>
+        <p>通常会看到这样的结果。从侧面斜着向上看，水面闪着银光，像镜子一样映出水中那段铅笔的倒影，露出水面的部分透过水面看不到。从杯底下方竖直向上看，同一个水面却是透明的，能看到天花板。</p>
+        <h3>2. 跟着水流走的光</h3>
+        <ol><li>撕掉塑料瓶上的标签。装水之前，由大人用锥子在瓶身侧面靠下的地方扎一个孔，转动锥子把孔扩大到直径约 5 毫米，使孔边光滑，再用胶带封住。</li><li>把瓶子装满水，放在水盆旁边较高的地方，让小孔朝向水盆。</li><li>把房间弄暗，将手电筒紧贴在小孔对面的瓶壁上，对准小孔照。</li><li>打开瓶盖，撕下胶带，让水流落进盆里。把手掌伸到水流中，先靠近小孔，再慢慢往下移。</li></ol>
+        <p>水流是弯着落下的，可是手掌上被水流冲到的地方会出现一块亮光。这是因为一部分光被困在水流里，跟着水流一起下来了。水流晃动或断成水滴时，光会漏出去，就不容易看清了。</p>
+        <div class="callout callout--note"><p><strong>安全</strong>：从杯子下方往上看时，要用双手拿稳，别让水洒到脸上。小孔由大人来扎。只用电池供电的手电筒，不要把它浸到水里，并且要远离电源插座。不要把手电筒的光直接照向眼睛。瓶子要放稳，不要让它翻倒。黑暗的房间里，湿地面很滑，水洒了要马上擦干。</p></div>
+        <h2>发生了什么</h2>
+        <p>光从水中斜着射入空气时，会在分界面上发生偏折（<a href="/zh-Hans/learn/refraction/">光的折射</a>）。这时光向远离水面垂线（法线）的方向偏折，也就是更靠近水面。而且光并不会全部射出去，有一部分在水面上反射，回到水中。</p>
+        <p>水中的光射得越斜，射出的光就越贴近水面，最后变成贴着水面掠过。这时水中的光与法线的夹角就是<strong>临界角</strong>。比这更斜的光没有可以射出的方向，所以<strong>全部</strong>反射回水中。这就是全反射。反射时和镜子一样，反射角等于入射角（<a href="/zh-Hans/learn/reflection/">光的反射</a>）。</p>
+        <figure class="figure"><img src="/img/learn/total-reflection-zh-Hans.svg" alt="图：水中的光向上射到水面的三种情况。与法线成 30 度角时，大部分光偏折后射入空气，只有少量反射。在约 49 度的临界角时，射出的光贴着水面掠过。在 60 度时，没有光射入空气，全部反射回水中。" width="640" height="340" loading="lazy" decoding="async" /></figure>
+        <p>在第一个实验中，从杯子侧面斜着向上看时，进入眼睛的光射到水面时的角度超过了临界角，是全反射的光。所以看到的是水中景物的倒影，而不是水面上方的东西。从杯底下方竖直向上看时，光几乎垂直地穿过水面，所以能看到外面。</p>
+        <h3>不同物质的临界角不同</h3>
+        <p>光在物质中传播得越慢，临界角就越小，也就越容易发生全反射。下面是外面为空气时的近似值。</p>
+        <div class="table-wrap" tabindex="0"><table>
+          <thead><tr><th scope="col">光原来所在的物质</th><th scope="col">临界角</th></tr></thead>
+          <tbody><tr><td>水</td><td>约 49 度</td></tr><tr><td>普通玻璃</td><td>约 42 度</td></tr><tr><td>钻石</td><td>约 24 度</td></tr></tbody>
+        </table></div>
+        <h3>反过来就不会发生</h3>
+        <p>光从空气射入水中时，会向靠近法线的方向偏折，所以无论射得多斜，总有可以进入水中的方向。因此即使有一部分被反射，也不会全部反射。只有当光要射向它能传播得更快的一侧时，比如从水射向空气、从玻璃射向空气，才会发生全反射。</p>
+        <h2>光纤怎样传光</h2>
+        <p>光纤是用玻璃或塑料做成的细丝。中间的<strong>纤芯</strong>外面包着一层<strong>包层</strong>，光在纤芯里传播得更慢。从一端以合适的方向射入的光，会非常倾斜地射到纤芯和包层的分界面上，发生全反射。这样一次又一次地反射，光就一直传到另一端。</p>
+        <figure class="figure"><img src="/img/learn/optical-fiber-zh-Hans.svg" alt="图：沿长度方向剖开的光纤。从左端射入的光，在中间的纤芯和外面的包层的分界面上反复发生全反射，沿锯齿形路线一直传到右端。为了看得清楚，图中的角度画得比实际大。" width="640" height="240" loading="lazy" decoding="async" /></figure>
+        <p>光纤平缓地弯曲时，光仍会在里面不断反射，跟着光纤前进。光本身并没有变弯，而是沿直线前进，到分界面上反射，再沿直线前进，如此反复。不过如果弯得太厉害，光射到分界面时与法线的夹角变小，就会有一部分漏到外面。第二个实验里的水流也是这样传光的，那时水相当于纤芯，周围的空气相当于包层。</p>
+        <h2>生活中的例子</h2>
+        <ul><li><strong>网络通信</strong>：海底光缆和接到家里的光纤让光快速闪烁来传送信息，主要使用眼睛看不见的红外线。</li><li><strong>内窥镜</strong>：用一束很细的光纤把光送进身体里，让医生能够看清里面的情况。</li><li><strong>双筒望远镜</strong>：许多双筒望远镜里装有玻璃棱镜，利用全反射把光路折叠起来，并把倒立的像正过来。</li><li><strong>钻石的光芒</strong>：钻石的临界角小，所以可以切割成这样的形状：从上面射入的光在里面发生全反射，又从上面射出来。</li></ul>
+        <h2>游戏里的样子</h2>
+        <p>A Driven 开发的光线解谜游戏 PRISM 里没有水，也没有光纤，也不计算全反射。和本页最接近的是第 1 章“反射”里的镜子。游戏里的镜子把射来的光毫无损失地全部送往另一个方向。用好几面镜子把光一路接到结晶上，有点像光在光纤里一次次反射着前进。</p>
+        <p>第 2 章的半透镜就不同了。它把光分成透过的光和反射的光两束，可以拿来和以小于临界角的角度射到水面的光作比较。不过游戏不计算分开后每束光的亮度。可以读一读<a href="/zh-Hans/learn/beam-splitter/">半透镜</a>页面，或者到<a href="/zh-Hans/daily/">每日谜题</a>里用镜子接出一条光路。</p>
+          <h2>检查一下</h2>
+          <div><details class="disclosure"><summary>光从空气射入水中时，也能发生全反射吗？</summary><div class="disclosure__body"><p>不能。只有当光要从传播较慢的物质射向传播较快的物质时，才会发生全反射。光从空气射入水中时，即使有一部分被反射，其余的光也会进入水中。</p></div></details><details class="disclosure"><summary>什么是临界角？</summary><div class="disclosure__body"><p>当射出的光刚好贴着分界面掠过时，物质内部射到分界面的光与分界面的垂线（法线）的夹角，就是临界角。如果射得比这个角度更斜，光就全部反射回内部。光从水射向空气时，临界角约为 49 度。</p></div></details><details class="disclosure"><summary>玻璃中的光射到与空气的分界面上，与法线成 45 度角，会怎样？</summary><div class="disclosure__body"><p>普通玻璃的临界角约为 42 度，45 度比它大，所以会发生全反射。双筒望远镜里的棱镜就利用了这个性质。</p></div></details><details class="disclosure"><summary>光纤弯着，光为什么也能传到另一端？</summary><div class="disclosure__body"><p>因为光每次射到纤芯和包层的分界面上都会发生全反射，一直留在纤芯里。如果弯得太厉害，可能会有一部分光漏出去。</p></div></details></div>
+          <h2>游戏和真实的光在这些地方不同</h2>
+          <ul><li>游戏里的镜子，不管光从哪一面射来都会反射。真实的水面或玻璃的内侧表面，只有在光射来的角度超过临界角时才会把光全部反射。</li><li>游戏里的光遇到镜子总是转一个直角。光纤里的光则以浅得多的角度，像擦过分界面一样反射。</li><li>游戏里的光无论传多远都不会变弱。真实的光纤里，玻璃会一点点地吸收和散射光，所以远距离传输时，中途要把信号重新放大。</li><li>真实的金属镜子每反射一次都会吸收一点光，而全反射时在分界面上几乎没有光损失。游戏里的镜子不考虑这类损失。</li></ul>
+          <h2>接着试试</h2>
+          <ul>
+            
+            <li><a href="/zh-Hans/play/">在浏览器里玩 PRISM 第 1 章</a></li>
+          </ul>
+        </div>
+        <nav class="pager" aria-label="上一个和下一个概念"><a class="pager__prev" href="/zh-Hans/learn/rainbow/"><span>上一个</span>彩虹</a></nav>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__map">
+          <nav aria-label="PRISM">
+            <h2>PRISM</h2>
+            <ul><li><a href="/zh-Hans/learn/">学习</a></li><li><a href="/zh-Hans/worksheets/">学习单</a></li><li><a href="/zh-Hans/daily/">每日谜题</a></li><li><a href="/zh-Hans/play/">试玩</a></li><li><a href="https://apps.apple.com/app/id6803019903?pt=125735609&ct=site-zh-hans-footer&mt=8">App Store</a> · <a href="https://play.google.com/store/apps/details?id=co.adriven.prism&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-zh-hans-footer">Google Play</a></li><li><a href="https://www.youtube.com/@prism-adriven" rel="noopener">YouTube</a></li></ul>
+          </nav>
+          <nav aria-label="文章">
+            <h2>文章</h2>
+            <ul><li><a href="/zh-Hans/optics/">用解谜游戏学光学：PRISM 的七个章节与真实的光</a></li><li><a href="/zh-Hans/teach-reflection/">光的反射 20 分钟教案</a></li><li><a href="/zh-Hans/proven-unique/">我没有手工设计谜题关卡</a></li><li><a href="/zh-Hans/light-beam-games/">类似 Lazors 的游戏</a></li></ul>
+          </nav>
+          <nav aria-label="A Driven">
+            <h2>A Driven</h2>
+            <ul><li><a href="/zh-Hans/about/">关于 A Driven</a></li><li><a href="/zh-Hans/support.html">支持与联系</a></li><li><a href="/zh-Hans/privacy.html">隐私政策</a></li></ul>
+          </nav>
+        </div>
+        <nav class="family" aria-label="A Driven 旗下网站">
+          <h2>A Driven 旗下网站</h2>
+          <ul><li><a href="https://harumath.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">하루연산</a> <span class="family__lang">(仅韩语)</span><span class="family__desc">每次为孩子新出一份计算练习的免费服务（小学 1 至 6 年级）</span><span class="family__host">harumath.kr</span></li><li><a href="https://habitly.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">해빗리 Habitly</a> <span class="family__lang">(仅韩语)</span><span class="family__desc">无需注册即可使用的简单习惯打卡应用</span><span class="family__host">habitly.kr</span></li><li><a href="https://templo.kr/zh-CN?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Templo</a><span class="family__desc">韩国寺院地图、打卡与巡礼</span><span class="family__host">templo.kr</span></li><li><a href="https://brandmeridian.kr/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">브랜드메리디언</a> <span class="family__lang">(仅韩语)</span><span class="family__desc">衡量品牌在 ChatGPT、Gemini、Naver AI 简报等 AI 回答中如何被提及，并给出诊断</span><span class="family__host">brandmeridian.kr</span></li><li><a href="https://valence-2b95b.web.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">Valence</a><span class="family__desc">每张卡都是一种元素的化学卡牌游戏，另有每日化学题和学习单（英文）</span><span class="family__host">valence-2b95b.web.app</span></li><li><a href="https://worldhistorymap.app/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer" lang="ko" hreflang="ko">세계 역사 지도</a> <span class="family__lang">(仅韩语)</span><span class="family__desc">免费历史地图：用年份滑块和地球仪查看公元前 5000 年至今各国疆域的变迁</span><span class="family__host">worldhistorymap.app</span></li><li><a href="https://adriven.co/?utm_source=prism&amp;utm_medium=referral&amp;utm_campaign=family&amp;utm_content=footer">A Driven</a><span class="family__desc">公司网站：用用户主动提供的数据做营销</span><span class="family__host">adriven.co</span></li></ul>
+        </nav>
+        <section class="company" aria-label="公司信息">
+          <h2>A Driven Inc.</h2>
+          <dl class="company__info"><div><dt>代表</dt><dd><span lang="ko">김완림</span></dd></div><div><dt>企业登记号</dt><dd>150-87-01606</dd></div><div><dt>通信销售业申报号</dt><dd><span lang="ko">제2022-서울강남-06176호</span></dd></div><div><dt>地址</dt><dd>Rm. B218, B219, 125 Bongeunsa-ro, Gangnam-gu, Seoul 06120, Republic of Korea</dd></div><div><dt>电话</dt><dd><a href="tel:+82-2-6274-0420">+82-2-6274-0420</a></dd></div><div><dt>咨询</dt><dd><a href="mailto:info@adriven.co">info@adriven.co</a></dd></div></dl>
+          <ul class="company__certs" aria-label="认证"><li>Main-Biz 认证（韩国经营创新型中小企业）</li><li>Inno-Biz 认证（韩国技术创新型中小企业）</li><li>ISO 9001:2015 认证（质量管理体系）</li></ul>
+          <p class="company__cert-detail">ISO 9001:2015 证书编号 QSC6320 · 韩国国际规格认证院（KIC） · 有效期 2026年11月2日至2029年11月1日 · 范围：AI 解决方案及营销应用的开发与服务</p>
+        </section>
+        <p class="site-footer__legal">© 2026 A Driven Inc. All rights reserved. · PRISM <a href="mailto:prism@adriven.co">prism@adriven.co</a></p>
+      </div>
+    </footer>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a1ce7305b8ce452eaedd3ed8ee44f568"}'></script>
+  </body>
+</html>
