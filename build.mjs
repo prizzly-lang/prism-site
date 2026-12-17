@@ -106,7 +106,7 @@ const VIDEO_SEC = { ko: 28, en: 26, ja: 27, 'zh-Hans': 27 };
 const L = {
   ko: {
     title: 'PRISM: 빛의 퍼즐 · 빛을 접어 결정을 밝힌다',
-    desc: '탭하면 빛이 꺾입니다. 규칙이 하나뿐인 미니멀 퍼즐. 300레벨, 정답은 모두 하나. 광고도 구독도 없이 한 번 결제로 전부.',
+    desc: '탭하면 빛이 꺾입니다. 규칙이 하나뿐인 미니멀 퍼즐. 300레벨, 정답은 모두 하나. 구독 없이 한 번 결제로 전부. 광고는 iOS에서 힌트를 다 쓴 뒤 직접 누를 때만.',
     /*
       「접어」다. 「꺾어」가 아니다.
 
@@ -139,14 +139,14 @@ const L = {
       '<strong>300개</strong> 퍼즐, 일곱 개의 챕터',
       '모든 퍼즐의 <strong>정답은 하나뿐</strong>입니다',
       '표시되는 최소 탭 수는 <strong>전수 탐색으로 증명한</strong> 실제 최솟값입니다',
-      '광고 없음 · 구독 없음 · 회원가입 없음',
-      '결제할 때 말고는 네트워크를 쓰지 않습니다',
+      '강제 광고 없음 · 구독 없음 · 회원가입 없음',
+      '결제와 직접 고른 힌트 광고 말고는 네트워크를 쓰지 않습니다',
     ],
     stats: [
       ['300', '퍼즐'],
       ['7', '챕터'],
       ['1', '판마다 정답'],
-      ['0', '광고 · 구독 · 가입'],
+      ['0', '강제 광고 · 구독 · 가입'],
     ],
     chaptersH: '일곱 개의 챕터',
     chaptersLead: '레벨이 순서대로 광학을 가르칩니다. 새 조각은 챕터가 시작될 때 하나씩만 들어옵니다.',
@@ -174,8 +174,8 @@ const L = {
     langsP: '한국어, English, 日本語, 简体中文을 지원합니다. 기기 언어를 따르거나 설정에서 직접 고를 수 있습니다.',
     faqH: '자주 묻는 것',
     faq: [
-      ["광고가 정말 없나요?", "없습니다. 구독도, 회원가입도, 로그인도 없습니다. iPhone·iPad에서는 무료로 받아 1챕터 14판을 해 보고, 한 번 결제하면 나머지 286판이 전부 열립니다. Android에서는 한 번 결제로 받으면 300판이 처음부터 전부 열려 있습니다. 광고 없는 퍼즐 게임을 찾고 계셨다면 그것이 이 앱을 만든 이유입니다."],
-      ["인터넷 없이 되나요?", "됩니다. 결제할 때 말고는 네트워크를 쓰지 않습니다. 비행기 안에서도, 지하철에서도, 신호가 없는 곳에서도 그대로 동작합니다. 진행 상황은 이 기기 안에만 저장되고 어디로도 전송되지 않습니다."],
+      ["광고가 있나요?", "화면을 가리는 광고는 없습니다. iPhone·iPad에서 힌트를 다 썼을 때 「광고 보고 힌트 받기」를 직접 눌러야만 보상형 광고가 나오고, 한 번 결제로 잠금을 풀면 그 광고도 힌트 제한도 없습니다. Android 앱에는 광고가 없습니다. 구독도, 회원가입도, 로그인도 없습니다. iPhone·iPad에서는 무료로 받아 1챕터 14판을 해 보고, 한 번 결제하면 나머지 286판이 전부 열립니다. Android에서는 한 번 결제로 받으면 300판이 처음부터 전부 열려 있습니다. 광고에 방해받지 않는 퍼즐 게임을 찾고 계셨다면 그것이 이 앱을 만든 이유입니다."],
+      ["인터넷 없이 되나요?", "됩니다. 결제와, iOS에서 직접 고른 힌트 광고 말고는 네트워크를 쓰지 않습니다. 비행기 안에서도, 지하철에서도, 신호가 없는 곳에서도 그대로 동작합니다. 진행 상황은 이 기기 안에만 저장되고 어디로도 전송되지 않습니다."],
       ['색약인데 할 수 있나요?', '할 수 있습니다. 모든 결정에 요구하는 색이 도형으로 함께 새겨져 있어(빨강은 삼각형, 초록은 사각형, 파랑은 원) 색을 전혀 보지 못해도 300판 전부를 풀 수 있습니다.'],
       ['몇 판이고 얼마나 어렵나요?', '일곱 챕터에 300판입니다. 모든 판에 정답이 하나뿐이라 운으로 풀리지 않고, 막히면 반드시 이유가 있습니다. 표시되는 최소 탭 수는 전수 탐색으로 증명한 실제 최솟값입니다.'],
       ["안드로이드 버전이 있나요?", "있습니다. 같은 300판이고, 어느 쪽이든 한 번만 결제하면 됩니다. iOS는 무료로 받아 앱 안에서 열고, Android는 받을 때 결제합니다."],
@@ -188,7 +188,7 @@ const L = {
 
   en: {
     title: 'PRISM: Light Puzzle · Bend light. Wake the crystals.',
-    desc: 'Tap and the light bends. A minimal puzzle with exactly one rule. 300 levels, one solution each. No ads, no subscription, one purchase for everything.',
+    desc: 'Tap and the light bends. A minimal puzzle with exactly one rule. 300 levels, one solution each. No intrusive ads, no subscription, one purchase for everything.',
     tagline: 'Bend light. Wake the crystals.',
     what: 'A light puzzle game for iPhone, iPad and Android. On iPhone and iPad it is free to download with chapter 1, and one purchase opens the rest; on Android you buy it once.',
     videoPlay: 'Play video',
@@ -213,8 +213,8 @@ const L = {
       '<strong>300</strong> puzzles across seven chapters',
       'Every puzzle has <strong>exactly one solution</strong>',
       'The par shown is the <strong>true minimum</strong>, found by exhaustive search',
-      'No ads · no subscription · no sign-up',
-      'No networking except to make a purchase',
+      'No intrusive ads · no subscription · no sign-up',
+      'No networking except purchases and ads you choose to watch (iOS)',
     ],
     stats: [
       ['300', 'puzzles'],
@@ -248,8 +248,8 @@ const L = {
     langsP: 'Korean, English, Japanese and Simplified Chinese. Follows your device language, or pick one in Settings.',
     faqH: 'Questions people ask',
     faq: [
-      ["Are there really no ads?", "None. No subscription, no sign-up, no sign-in. On iPhone and iPad it is free to download: play chapter 1 (14 levels), and one purchase opens the other 286. On Android you pay once when you get it, and all 300 are open from the start. If you were looking for a puzzle game with no ads, that is why this one exists."],
-      ["Does it work without internet?", "Yes. It only goes online to make a purchase. It works on a plane, underground, anywhere with no signal. Your progress is stored only on this device and is never sent anywhere."],
+      ["Are there ads?", "None that get in the way. On iPhone and iPad an optional rewarded ad appears only if you run out of hints and tap \"Watch an ad for a hint\"; once you unlock the game with the in-app purchase there are no ads and no hint limit. The Android app has no ads. No subscription, no sign-up, no sign-in. On iPhone and iPad it is free to download: play chapter 1 (14 levels), and one purchase opens the other 286. On Android you pay once when you get it, and all 300 are open from the start. If you were looking for a puzzle game that ads do not get in the way of, that is why this one exists."],
+      ["Does it work without internet?", "Yes. It only goes online to make a purchase or, on iOS, to show an ad you chose to watch for a hint. It works on a plane, underground, anywhere with no signal. Your progress is stored only on this device and is never sent anywhere."],
       ['Can I play if I am colorblind?', 'Yes. Every crystal carries its required color as a shape as well (red is a triangle, green a square, blue a circle), so all 300 puzzles can be finished without distinguishing color at all.'],
       ['How many levels, and how hard?', 'Seven chapters, 300 boards. Every board has exactly one solution, so nothing is solved by luck, and if you are stuck there is always a reason. The par shown is the true minimum, proven by exhaustive search.'],
       ["Is there an Android version?", "Yes. Same 300 puzzles, and either way you pay only once: on iOS it is free to download and unlocked in the app, on Android you pay when you get it."],
@@ -261,7 +261,7 @@ const L = {
 
   ja: {
     title: 'PRISM：光のパズル｜光を折り、結晶を灯す',
-    desc: 'タップすると光が曲がります。ルールがひとつだけのミニマルなパズル。300レベル、答えはすべてひとつ。広告もサブスクもなく、一度の購入ですべて。',
+    desc: 'タップすると光が曲がります。ルールがひとつだけのミニマルなパズル。300レベル、答えはすべてひとつ。サブスクなしで、一度の購入ですべて。広告はiOSでヒントを使い切ったあと自分で押したときだけ。',
     tagline: '光を折り、結晶を灯す',
     what: 'iPhone・iPad・Android向けの光のパズルゲームです。iPhone・iPadでは無料でダウンロードしてチャプター1を遊べ、一度の購入ですべて開きます。Androidでは一度購入してダウンロードします。',
     videoPlay: '動画を再生',
@@ -286,14 +286,14 @@ const L = {
       '<strong>300</strong>のパズル、7つのチャプター',
       'すべてのパズルに<strong>答えはひとつだけ</strong>',
       '表示される最小タップ数は<strong>全探索で証明した</strong>本当の最小値です',
-      '広告なし · サブスクなし · 会員登録なし',
-      '購入するとき以外はネットワークを使いません',
+      '邪魔な広告なし · サブスクなし · 会員登録なし',
+      '購入と、自分で選んだヒント用の広告（iOS）以外ではネットワークを使いません',
     ],
     stats: [
       ['300', 'パズル'],
       ['7', 'チャプター'],
       ['1', '盤面ごとの答え'],
-      ['0', '広告 · 課金 · 登録'],
+      ['0', '邪魔な広告 · 課金 · 登録'],
     ],
     chaptersH: '7つのチャプター',
     chaptersLead: 'レベルが順に光のしくみを教えます。新しいピースはチャプターごとにひとつずつ増えます。',
@@ -321,8 +321,8 @@ const L = {
     langsP: '한국어、English、日本語、简体中文に対応しています。端末の言語に従うか、設定で直接選べます。',
     faqH: 'よくある質問',
     faq: [
-      ["本当に広告はありませんか？", "ありません。サブスクも、会員登録も、ログインもありません。iPhone・iPadでは無料でダウンロードしてチャプター1の14面を遊べ、一度購入すれば残りの286面がすべて開きます。Androidでは一度購入してダウンロードすれば、300面すべてが最初から開いています。広告のないパズルゲームを探していたなら、それがこのアプリを作った理由です。"],
-      ["インターネットなしで遊べますか？", "遊べます。購入するとき以外はネットワークを使いません。飛行機の中でも、地下鉄でも、電波のない場所でもそのまま動きます。進行状況はこの端末の中だけに保存され、どこにも送信されません。"],
+      ["広告はありますか？", "遊びをさえぎる広告はありません。iPhone・iPadでは、ヒントを使い切ったあとに「広告を見てヒントをもらう」を自分で押したときだけリワード広告が表示され、一度の購入でロックを解除するとその広告もヒントの制限もなくなります。Android版に広告はありません。サブスクも、会員登録も、ログインもありません。iPhone・iPadでは無料でダウンロードしてチャプター1の14面を遊べ、一度購入すれば残りの286面がすべて開きます。Androidでは一度購入してダウンロードすれば、300面すべてが最初から開いています。広告にじゃまされないパズルゲームを探していたなら、それがこのアプリを作った理由です。"],
+      ["インターネットなしで遊べますか？", "遊べます。購入と、iOSで自分で選んだヒント用の広告以外ではネットワークを使いません。飛行機の中でも、地下鉄でも、電波のない場所でもそのまま動きます。進行状況はこの端末の中だけに保存され、どこにも送信されません。"],
       ['色覚に特性がありますが遊べますか？', '遊べます。すべての結晶に求める色が図形としても刻まれているので（赤は三角、緑は四角、青は円）、色がまったく見えなくても300面すべてを解けます。'],
       ['何面あって、どのくらい難しいですか？', '7チャプターに300面です。すべての面に答えがひとつだけなので運では解けず、詰まったときは必ず理由があります。表示される最小タップ数は全探索で証明した本当の最小値です。'],
       ["Android版はありますか？", "あります。同じ300面で、どちらも購入は一度だけです。iOSは無料でダウンロードしてアプリ内で開き、Androidはダウンロードするときに購入します。"],
@@ -334,7 +334,7 @@ const L = {
 
   'zh-Hans': {
     title: 'PRISM：光线解谜｜折转光线，点亮结晶',
-    desc: '点一下，光就会拐弯。只有一条规则的极简解谜。300 个关卡，每关只有一个答案。没有广告，没有订阅，一次购买解锁全部。',
+    desc: '点一下，光就会拐弯。只有一条规则的极简解谜。300 个关卡，每关只有一个答案。没有订阅，一次购买解锁全部。广告仅在 iOS 上提示用完后由你主动点击时才会出现。',
     tagline: '折转光线，点亮结晶',
     what: '适用于 iPhone、iPad 和 Android 的光线解谜游戏。在 iPhone 和 iPad 上可免费下载并试玩第 1 章，一次购买即可解锁全部；在 Android 上下载时付费一次。',
     videoPlay: '播放视频',
@@ -359,14 +359,14 @@ const L = {
       '<strong>300</strong> 个谜题，七个章节',
       '每个谜题<strong>只有一个答案</strong>',
       '显示的最少点击次数是<strong>穷举验证过</strong>的真实最小值',
-      '没有广告 · 没有订阅 · 无需注册',
-      '除了购买时，不使用网络',
+      '没有打扰的广告 · 没有订阅 · 无需注册',
+      '除购买和你主动选择的提示广告（iOS）外，不使用网络',
     ],
     stats: [
       ['300', '谜题'],
       ['7', '章节'],
       ['1', '每关唯一解'],
-      ['0', '广告 · 订阅 · 注册'],
+      ['0', '打扰的广告 · 订阅 · 注册'],
     ],
     chaptersH: '七个章节',
     chaptersLead: '关卡会按顺序教你光的原理。每个章节只引入一种新元件。',
@@ -394,8 +394,8 @@ const L = {
     langsP: '支持 한국어、English、日本語、简体中文。跟随设备语言，也可以在设置里直接选择。',
     faqH: '常见问题',
     faq: [
-      ["真的没有广告吗？", "没有。也没有订阅、注册和登录。在 iPhone 和 iPad 上可以免费下载，先玩第 1 章的 14 关，一次购买即可解锁其余 286 关。在 Android 上下载时付费一次，300 关从一开始就全部开放。如果你在找一款没有广告的解谜游戏，这就是它存在的理由。"],
-      ["没有网络能玩吗？", "能。除了购买时，它不使用网络。在飞机上、地铁里、没有信号的地方都照常运行。进度只保存在这台设备上，不会发送到任何地方。"],
+      ["有广告吗？", "没有会打断游戏的广告。在 iPhone 和 iPad 上，只有提示用完并由你主动点击“观看广告获得提示”时才会出现激励广告，通过一次购买解锁后不再有广告，提示也不受限制。Android 版没有广告。也没有订阅、注册和登录。在 iPhone 和 iPad 上可以免费下载，先玩第 1 章的 14 关，一次购买即可解锁其余 286 关。在 Android 上下载时付费一次，300 关从一开始就全部开放。如果你在找一款不被广告打扰的解谜游戏，这就是它存在的理由。"],
+      ["没有网络能玩吗？", "能。除购买和 iOS 上你主动选择的提示广告外，它不使用网络。在飞机上、地铁里、没有信号的地方都照常运行。进度只保存在这台设备上，不会发送到任何地方。"],
       ['我有色觉障碍，能玩吗？', '能。每个结晶都把要求的颜色同时刻成了图形（红是三角形，绿是方形，蓝是圆形），即使完全看不到颜色，300 关也都能解开。'],
       ['一共多少关？难吗？', '七个章节，300 关。每关只有一个答案，所以不会靠运气解开；卡住的时候一定有原因。显示的最少点击次数是穷举验证过的真实最小值。'],
       ["有 Android 版本吗？", "有。同样的 300 关，两边都只需付费一次：iOS 免费下载、在应用内解锁，Android 在下载时付费。"],
@@ -1266,7 +1266,7 @@ const DESC_LEAD = {
   해외 검색·답변 엔진이 기본으로 읽는 문장이다. 가격 문구를 바꿀 때 여기도 같이 본다.
 */
 const META_DESC = {
-  en: 'PRISM is a light puzzle game: turn mirrors and prisms to bend light onto crystals. 300 levels, one solution each. No ads, no subscription, one purchase.',
+  en: 'PRISM is a light puzzle game: turn mirrors and prisms to bend light onto crystals. 300 levels, one solution each. No intrusive ads, no subscription, one purchase.',
   es: 'PRISM es un juego de puzles de luz: gira espejos y prismas para llevar la luz a los cristales. 300 niveles, una solución cada uno. Sin anuncios, un solo pago.',
   fr: 'PRISM est un jeu de puzzle de lumière : tournez miroirs et prismes vers les cristaux. 300 niveaux, une solution chacun. Sans pub ni abonnement, un seul achat.',
   id: 'PRISM adalah gim teka-teki cahaya: putar cermin dan prisma untuk membelokkan cahaya ke kristal. 300 level, satu solusi masing-masing. Tanpa iklan, sekali bayar.',
@@ -1592,10 +1592,10 @@ writeFileSync(
   `# PRISM
 
 > 빛을 배우는 곳과, 탭 한 번으로 빛을 접어 결정을 밝히는 iOS·Android 퍼즐 게임. 게임은 300판,
-> 모든 판의 정답은 하나뿐. 광고·구독·회원가입이 없고, 한 번 결제로 전부 열린다. iOS는 무료로
+> 모든 판의 정답은 하나뿐. 강제 광고·구독·회원가입이 없고(iOS의 힌트용 선택 광고만 있다), 한 번 결제로 전부 열린다. iOS는 무료로
 > 받아 1챕터 14판을 해 보고 앱 안에서 열고, Android는 받을 때 결제한다.
 > A place to learn about light, and a tap-to-rotate light puzzle game for iOS and Android.
-> 300 boards, each with exactly one solution. No ads, no subscription, no sign-up; one
+> 300 boards, each with exactly one solution. No intrusive ads, no subscription, no sign-up (on iOS only an optional rewarded ad for hints); one
 > purchase opens everything. Free to download on iOS with chapter 1 (14 levels) free and a
 > one-time unlock in the app; a one-time purchase on Android.
 

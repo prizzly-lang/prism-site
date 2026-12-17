@@ -91,7 +91,7 @@ const TEXT = {
         [
           '<strong>판마다 정답이 하나뿐입니다.</strong> 300판 모두 전수 탐색으로 증명했고, 표시되는 최소 탭 수도 실제 최솟값입니다(<a href="/proven-unique/">만든 방법</a>).',
           '<strong>챕터가 실제 광학 순서를 따릅니다.</strong> 반사, 반투명 거울, 분산, 색의 합성, 필터, 분광, 편광. 챕터마다 원리 카드가 있어 수업에도 씁니다(<a href="/optics/">교사용 안내</a>).',
-          '<strong>색을 못 봐도 끝까지 할 수 있습니다.</strong> 결정마다 색이 도형(빨강 삼각형, 초록 사각형, 파랑 원)으로도 표시됩니다. 광고가 없고 인터넷 없이 됩니다.',
+          '<strong>색을 못 봐도 끝까지 할 수 있습니다.</strong> 결정마다 색이 도형(빨강 삼각형, 초록 사각형, 파랑 원)으로도 표시됩니다. 화면을 가리는 광고가 없고(iOS의 힌트용 광고는 직접 눌러야만 나옵니다) 인터넷 없이 됩니다.',
         ],
       ],
       ['p', '<a href="/">PRISM 소개와 스토어 링크</a>'],
@@ -150,7 +150,7 @@ const TEXT = {
         [
           '<strong>Every board has exactly one solution.</strong> All 300 are proven by exhaustive search, and the tap count shown is the true minimum (<a href="/en/proven-unique/">how we built them</a>).',
           '<strong>The chapters follow real optics.</strong> Reflection, half-silvered mirrors, dispersion, additive color, filters, spectroscopy and polarization, each opened by a card on the real physics, so teachers use it in class (<a href="/en/optics/">teacher\'s guide</a>).',
-          '<strong>You can finish it without seeing color.</strong> Every crystal shows its color as a shape too (red triangle, green square, blue circle). No ads, and it works offline.',
+          '<strong>You can finish it without seeing color.</strong> Every crystal shows its color as a shape too (red triangle, green square, blue circle). No ads in the way (on iOS the optional ad for hints appears only if you tap for it), and it works offline.',
         ],
       ],
       ['p', '<a href="/en/">About PRISM and store links</a>'],
@@ -209,7 +209,7 @@ const TEXT = {
         [
           '<strong>どの盤面も答えはひとつだけ。</strong>300面すべてを全探索で証明し、表示される最少タップ数も本当の最小値です。',
           '<strong>章が本物の光学の順に並んでいます。</strong>反射、ハーフミラー、分散、加法混色、フィルター、分光、偏光。章ごとに原理のカードがあり、授業にも使えます（<a href="/ja/optics/">先生向けの案内</a>）。',
-          '<strong>色が見えなくても最後まで遊べます。</strong>結晶の色は図形（赤は三角、緑は四角、青は丸）でも示されます。広告はなく、オフラインで遊べます。',
+          '<strong>色が見えなくても最後まで遊べます。</strong>結晶の色は図形（赤は三角、緑は四角、青は丸）でも示されます。遊びをさえぎる広告はなく（iOSのヒント用広告は自分で選んだときだけ表示）、オフラインで遊べます。',
         ],
       ],
       ['p', '<a href="/ja/">PRISMの紹介とストアへのリンク</a>'],
@@ -268,7 +268,7 @@ const TEXT = {
         [
           '<strong>每关只有一个答案。</strong>300 关全部经穷举搜索证明，显示的最少点击数也是真正的最小值。',
           '<strong>章节按真实光学顺序编排。</strong>反射、半透镜、色散、加色混合、滤色、分光、偏振，每章开头有原理卡片，也可用于课堂（<a href="/zh-Hans/optics/">教师指南</a>）。',
-          '<strong>看不清颜色也能玩到最后。</strong>每个结晶的颜色同时用形状表示（红色三角、绿色方块、蓝色圆形）。没有广告，可离线游玩。',
+          '<strong>看不清颜色也能玩到最后。</strong>每个结晶的颜色同时用形状表示（红色三角、绿色方块、蓝色圆形）。没有打断游戏的广告（iOS 上的提示广告只有主动点击才会出现），可离线游玩。',
         ],
       ],
       ['p', '<a href="/zh-Hans/">PRISM 介绍与商店链接</a>'],

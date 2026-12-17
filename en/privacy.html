@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Privacy Policy | PRISM</title>
-    <meta name="description" content="PRISM does not collect any personal data." />
+    <meta name="description" content="PRISM itself collects no personal data. The optional ad you can watch for a hint is provided by Google AdMob." />
     <meta name="author" content="A Driven Inc." />
     <meta name="theme-color" content="#F3EFE6" />
     <link rel="canonical" href="https://prism.adriven.co/en/privacy.html" />
@@ -25,7 +25,7 @@
     <link rel="alternate" hreflang="ru" href="https://prism.adriven.co/ru/privacy.html" />
     <link rel="alternate" hreflang="x-default" href="https://prism.adriven.co/en/privacy.html" />
     <meta property="og:title" content="Privacy Policy | PRISM" />
-    <meta property="og:description" content="PRISM does not collect any personal data." />
+    <meta property="og:description" content="PRISM itself collects no personal data. The optional ad you can watch for a hint is provided by Google AdMob." />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="PRISM" />
     <meta property="og:locale" content="en_US" />
@@ -96,7 +96,7 @@
       "name": "Privacy Policy",
       "inLanguage": "en",
       "url": "https://prism.adriven.co/en/privacy.html",
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-12-17",
       "publisher": {
         "@type": "Organization",
         "@id": "https://adriven.co/#org",
@@ -154,15 +154,15 @@
     <main id="main" class="page" tabindex="-1">
       <header class="page-head">
         <h1>Privacy Policy</h1>
-        <p class="page-head__date">Last updated: 26 November 2026</p>
-        <p class="callout">PRISM does not collect any personal data.</p>
+        <p class="page-head__date">Last updated: 17 December 2026</p>
+        <p class="callout">PRISM itself collects no personal data. The optional ad you can watch for a hint is provided by Google AdMob.</p>
       </header>
       <div class="prose">
         <h2>What we collect</h2>
-        <p>Nothing. PRISM does <strong>not</strong>:</p>
-        <ul><li>ask for or store any personally identifying information such as your name, email address or phone number</li><li>require a sign-up or sign-in</li><li>read the advertising identifier (IDFA on iOS, advertising ID on Android)</li><li>include analytics that collect usage, play patterns or events</li><li>include crash-reporting tools</li><li>access your location, contacts, photos, microphone or camera</li><li>use cookies or similar tracking technologies</li></ul>
+        <p>PRISM itself collects nothing. PRISM does <strong>not</strong>: (What the ad provider collects when you choose to watch an ad on iOS is described separately under "Ads (iOS)" below.)</p>
+        <ul><li>ask for or store any personally identifying information such as your name, email address or phone number</li><li>require a sign-up or sign-in</li><li>include analytics that collect usage, play patterns or events</li><li>access your location, contacts, photos, microphone or camera</li><li>use an advertising identifier, include crash-reporting tools, or use cookies or similar tracking technologies in the Android app; in the iOS app, the information described under "Ads (iOS)" is processed only when you choose to watch an ad</li></ul>
         <h2>Networking</h2>
-        <p>On iOS, PRISM contacts no server except the App Store (Apple StoreKit) when you make a purchase. The Android app contacts no server at all. The game itself works with no internet connection.</p>
+        <p>On iOS, PRISM contacts no server except the App Store (Apple StoreKit) when you make a purchase, and the ad provider when you choose to watch an ad for a hint. The Android app contacts no server at all. Every puzzle works with no internet connection; only ads need one.</p>
         <h2>What is stored on your device</h2>
         <p>The app stores the following <strong>on your device only</strong>:</p>
         <ul><li>your best tap count for each level</li><li>your sound, haptics, language and text size settings</li><li>which hints (such as principle cards) you have already seen, and whether the store rating prompt was already shown</li><li>(iOS) whether the game is unlocked (you paid once, or you got it while it was a paid app)</li><li>(Android) a marker that a paid copy was installed and run on this device</li></ul>
@@ -171,16 +171,21 @@
         <p>The browser demo (prism.adriven.co/play/) keeps the same progress and settings in your browser's storage (localStorage), in that browser only. It is never sent to a server, and clearing the browser's site data removes it.</p>
         <p>This website and the demo use Cloudflare Web Analytics (Cloudflare, Inc.) to count visits. It uses no cookies or browser storage, does not identify you and does not follow you across other sites. What is sent is the page address, the address you came from (referrer), your browser and device type and how long the page took to load; the country is estimated from the connection. Cloudflare states that it does not identify individuals by IP address or browser details, under Cloudflare's privacy policy. A Driven sees only totals by page and by source. There are no advertising scripts. The website is served by GitHub Pages (GitHub, Inc.), which may process technical logs such as visitors' IP addresses to operate and secure the service, under GitHub's privacy statement. PRISM and A Driven do not receive these logs.</p>
         <h2>Third parties</h2>
-        <p>There is no data to share, so nothing is shared with third parties. PRISM has no third-party SDK that collects data. It uses an open-source plugin (@capgo/native-purchases) that calls Apple StoreKit for purchases and makes no network requests of its own.</p>
+        <p>The iOS app includes the Google Mobile Ads SDK (Google LLC) for ads. When you choose to watch an ad, this SDK contacts Google to serve it (see "Ads (iOS)"). There is no other third-party SDK that collects data. PRISM uses an open-source plugin (@capgo/native-purchases) that calls Apple StoreKit for purchases and makes no network requests of its own. The Android app has no third-party SDK.</p>
         <h2>Payment</h2>
         <p>On iOS, PRISM is free to download and one purchase (a non-consumable in-app purchase) opens everything after chapter 1. Purchases go through the App Store and are handled by Apple. PRISM never sees payment information such as your card number, name or Apple ID; the app records only whether it is unlocked, on the device. If you got PRISM while it was a paid app (through version 1.5), the app recognises this on the device from the app transaction Apple provides (the version you first downloaded) and unlocks automatically. That is not sent anywhere either.</p>
         <p>On Android, PRISM is a one-time paid app. The purchase goes through Google Play and is handled by Google. The Android app has no in-app purchases.</p>
+        <h2>Ads (iOS)</h2>
+        <p>On iOS, when you run out of hints and tap "Watch an ad for a hint", PRISM shows a rewarded ad. The ad is provided by Google AdMob, and no ad is requested before you tap that button. While the ad is shown, Google may collect:</p>
+        <ul><li>a device identifier (an advertising identifier or an app-level identifier)</li><li>an approximate location derived from your IP address</li><li>the ad you saw and how you interacted with it (opened, watched)</li><li>app performance and diagnostic information (launch time, hangs, non-identifying error logs)</li></ul>
+        <p>This is used to serve and measure ads; PRISM does not receive or keep it. PRISM does not ask for app-tracking permission and does not track you by combining data with other companies' apps or websites. Google handles the data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+        <p>Where the law requires (for example the EEA and UK), Google's consent message appears before any ad is requested, and if you decline, no ad is shown. Ad content is limited to the General rating. People who unlocked the game with the in-app purchase never see ads and have unlimited hints. You can limit personalized ads in iOS Settings (Privacy & Security → Apple Advertising) or at adssettings.google.com.</p>
         <h2>Children</h2>
-        <p>PRISM is for all ages (4+). Because it collects no information from anyone, it collects none from children. It performs no processing that would require parental consent under COPPA or Korea's Personal Information Protection Act.</p>
+        <p>PRISM is made for all ages (4+) and does not itself collect information from anyone. Ads on iOS are limited to the General content rating, but because the ad provider may use device identifiers for advertising, we recommend that children play together with a parent or guardian. The Android app has no ads.</p>
         <h2>Your rights</h2>
-        <p>Because no personal data is collected or kept, there is no data to access, correct, delete or restrict. To clear the progress stored on your device, delete the app.</p>
+        <p>PRISM itself keeps no personal data, so there is nothing to access, correct, delete or restrict. To clear the progress stored on your device, delete the app. The information Google processes for ads can be limited with the settings described under "Ads (iOS)".</p>
         <h2>Changes to this policy</h2>
-        <p>If this policy changes, we will update the date at the top of this page and note the change in the app's release notes. There are no plans to start collecting data.</p>
+        <p>If this policy changes, we will update the date at the top of this page and note the change in the app's release notes.</p>
         <h2>Contact</h2>
         <p>Privacy questions: <a href="mailto:prism@adriven.co">prism@adriven.co</a><br />Operator: A Driven Inc. (에이드리븐(주))</p>
       </div>

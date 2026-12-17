@@ -22,7 +22,8 @@
  * **가격은 쓰지 않는다.** 1.5(유료)와 1.6(iOS 무료 + 잠금해제)이 2주 간격으로 나가서,
  * 글에 적으면 어느 한쪽에서 거짓이 된다. 가격은 랜딩 페이지와 JSON-LD가 한 곳에서 맡는다.
  * 같은 이유로 「인앱결제 없음」, 「완전 오프라인」도 쓰지 않고 두 버전 모두에서 참인
- * 「광고·회원가입 없음」, 「플레이 중에는 인터넷이 필요 없음」만 쓴다.
+ * 「회원가입 없음」, 「플레이 중에는 인터넷이 필요 없음」만 쓴다. 「광고 없음」은 iOS에서 힌트용 선택 광고가
+ * 생긴 뒤로 참이 아니다(2026-12-17).
  *
  * 2026-12-03: 스페인어·프랑스어를 더했다. 앱에 두 언어가 없어 카드 문구는 영어·한국어 카드를
  * 충실히 옮겼고, 원리 카드 사진은 영어판(en-chN.webp, 영어 크기)을 쓰며 알트에 카드 글이 영어라고 밝혔다.
@@ -268,7 +269,7 @@ const TEXT = {
         [
           `1챕터 14판은 설치 없이 <a href="/play/">브라우저 체험판</a>으로 해 볼 수 있습니다. 수업 전에 미리 보기 좋습니다.`,
           `1~4챕터의 판 네 개로 만든 <a href="/worksheets/path-of-light/">인쇄용 학습지 「빛의 길 찾기」</a>가 있습니다. 흑백으로 인쇄해도 풀리고, 정답지가 따로 있습니다.`,
-          '광고와 회원가입이 없습니다. 플레이하는 동안 인터넷이 필요 없습니다.',
+          '회원가입이 없고, 광고는 iOS에서 힌트용으로 직접 고를 때만 나옵니다. 플레이하는 동안 인터넷이 필요 없습니다.',
           '색을 구별하기 어려워도 전부 풀 수 있습니다. 결정마다 색을 나타내는 도형이 새겨져 있습니다(빨강은 삼각형, 초록은 사각형, 파랑은 원. 노란 결정에는 삼각형과 사각형이 함께).',
           '글자 크기를 세 단계로 바꿀 수 있고, 기기의 「동작 줄이기」 설정을 따릅니다.',
           '원리 카드는 챕터에 처음 들어갈 때 뜨고, 앱의 「빛의 원리」 화면에서 언제든 다시 볼 수 있습니다. 덧붙인 이야기(LIGO, 뉴턴, 헬륨 등)는 그 화면에 있습니다.',
@@ -384,7 +385,7 @@ const TEXT = {
         [
           `Chapter 1 (14 levels) is playable in the browser with nothing to install: <a href="/play/">try the demo</a>. Handy for a look before class.`,
           `A <a href="/en/worksheets/path-of-light/">printable worksheet, Path of Light</a>, uses four boards from chapters 1 to 4. It works in black and white and has a separate answer key.`,
-          'No ads and no sign-up. No internet connection is needed while playing.',
+          'No sign-up, and ads appear only if you choose to watch one for a hint (iOS). No internet connection is needed while playing.',
           'Fully playable without telling colors apart. Every crystal carries a shape for each color it needs (red is a triangle, green a square, blue a circle; a yellow crystal shows a triangle and a square).',
           'Three text sizes, and the game follows the device\'s Reduce Motion setting.',
           'Each principle card appears the first time you enter its chapter and can be reopened any time from the app\'s "How light works" screen. The extra stories (LIGO, Newton, helium and more) are on that screen.',
@@ -499,7 +500,7 @@ const TEXT = {
         'ul',
         [
           `1章の14面は、インストールなしで<a href="/play/">ブラウザ体験版</a>で遊べます。授業の前に下見するのに便利です。`,
-          '広告も会員登録もありません。遊んでいるあいだはインターネットが要りません。',
+          '会員登録はなく、広告はiOSでヒントのために自分で選んだときだけ表示されます。遊んでいるあいだはインターネットが要りません。',
           '色の見分けがつきにくくても、すべて解けます。結晶には色ごとの図形が刻まれています（赤は三角、緑は四角、青は丸。黄の結晶には三角と四角）。',
           '文字の大きさを3段階で変えられ、端末の「視差効果を減らす」設定に従います。',
           '原理カードは章に初めて入るときに表示され、アプリの「光のしくみ」画面からいつでも見直せます。LIGO、ニュートン、ヘリウムなどの補足はその画面にあります。',
@@ -614,7 +615,7 @@ const TEXT = {
         'ul',
         [
           `第 1 章的 14 关无需安装，可以在<a href="/play/">浏览器试玩版</a>里玩。适合课前先看一看。`,
-          '没有广告，无需注册。游戏过程中不需要联网。',
+          '无需注册，广告仅在 iOS 上你主动选择观看以获得提示时才会出现。游戏过程中不需要联网。',
           '分不清颜色也能全部通关。每颗结晶上都刻有代表颜色的图形（红是三角形，绿是正方形，蓝是圆形；黄色结晶上同时有三角形和正方形）。',
           '文字大小可调三档，并遵循设备的「减弱动态效果」设置。',
           '原理卡片在第一次进入章节时出现，之后随时可以在应用的「光的原理」页面重看。LIGO、牛顿、氦等补充故事也在那个页面里。',

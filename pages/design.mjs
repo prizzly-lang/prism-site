@@ -70,7 +70,7 @@ ${blocks([
         </div>`)}
 ${section('접기', `        <div>${disclosure('질문은 이렇게 접힙니다', '답은 접혀 있어도 문서 안에 있습니다.', true)}${disclosure('두 번째 질문', '답.')}</div>`)}
 ${section('사실 · 숫자', `        <ul class="facts"><li><strong>300개</strong> 퍼즐</li><li>모든 퍼즐의 정답은 하나</li></ul>
-        <ul class="stats"><li><b>300</b><span>퍼즐</span></li><li><b>7</b><span>챕터</span></li><li><b>1</b><span>판마다 정답</span></li><li><b>0</b><span>광고</span></li></ul>`)}
+        <ul class="stats"><li><b>300</b><span>퍼즐</span></li><li><b>7</b><span>챕터</span></li><li><b>1</b><span>판마다 정답</span></li><li><b>0</b><span>구독</span></li></ul>`)}
 ${section('도형 범례 · 챕터 띠', `        <ul class="shape-legend">
           <li><svg class="glyph glyph--r" viewBox="0 0 20 20" aria-hidden="true"><polygon points="10,3 18,17 2,17" /></svg>빨강 = 삼각형</li>
           <li><svg class="glyph glyph--g" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2" /></svg>초록 = 사각형</li>
