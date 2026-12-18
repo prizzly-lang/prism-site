@@ -739,6 +739,69 @@ function opticalFiber(lang) {
   return svg(lang, W, H, t.title, t.desc, body);
 }
 
+// ---------------------------------------------------------------- 10. 원뿔세포 반응 곡선 (2026-12-19)
+// S·M·L 원뿔세포의 반응 세기를 파장 400~700nm에서 대략 그린다. 가장 큰 값을 1로 맞춘 가우스 근사
+// (S 420nm σ 22, M 532nm σ 40, L 562nm σ 45). 노란 빛(580nm)에 세로 점선을 긋고 M·L이 함께 반응함을 적는다.
+
+const CONE = {
+  ko: { title: '세 종류 원뿔세포가 빛의 색에 따라 반응하는 세기', x: '빛의 색(파장, nm)', y: '반응 세기', yellow: ['노란 빛: M과 L이', '함께 반응'],
+    desc: '세 종류 원뿔세포가 빛의 색(파장)에 따라 반응하는 세기. S는 파랑 쪽, M은 초록 쪽, L은 연두와 노랑 사이(약 560nm)에서 가장 크게 반응하고 L은 빨강 쪽까지 넓게 반응하며, 세 곡선은 서로 겹칩니다. 노란 빛에는 M과 L이 함께 반응합니다. 곡선은 각각 가장 큰 값을 같게 맞추어 대략 그렸습니다.' },
+  en: { title: 'How strongly the three kinds of cone cells respond to each color of light', x: 'color of light (wavelength, nm)', y: 'response', yellow: ['yellow light: M and L', 'respond together'],
+    desc: 'how strongly each of the three kinds of cone cells responds to light of different colors (wavelengths). S responds most toward blue and M toward green, while L peaks between green and yellow (about 560 nm) and reaches well into the red, and the three curves overlap. Yellow light makes M and L respond together. The curves are drawn roughly, each scaled to the same peak height.' },
+  "ja": {"title":"3種類の錐体細胞が光の色ごとに反応する強さ","x":"光の色（波長、nm）","y":"反応の強さ","yellow":["黄色い光：MとLが","いっしょに反応"],"desc":"3種類の錐体細胞が、光の色（波長）ごとにどれくらい強く反応するか。Sは青のほう、Mは緑のほうでいちばん強く反応し、Lは緑と黄のあいだ（約560nm）で最大になって赤のほうまで広く反応します。3本の曲線はおたがいに重なっています。黄色い光にはMとLがいっしょに反応します。曲線はそれぞれいちばん大きな値をそろえて、おおまかにかいています。"},
+  "zh-Hans": {"title":"三种视锥细胞对不同颜色光的反应强度","x":"光的颜色（波长，nm）","y":"反应强度","yellow":["黄光：M 和 L","一起反应"],"desc":"三种视锥细胞对不同颜色（波长）的光反应有多强。S 在蓝色一侧反应最强，M 在绿色一侧，L 的峰值在绿色和黄色之间（约 560 nm），并一直延伸到红色一侧；三条曲线互相重叠。黄光会让 M 和 L 一起反应。曲线是大致画出的，每条都把最高点调成同样的高度。"},
+  "es": {"title":"Con qué intensidad responden los tres tipos de conos a cada color de luz","x":"color de la luz (longitud de onda, nm)","y":"respuesta","yellow":["luz amarilla: M y L","responden a la vez"],"desc":"Con qué intensidad responde cada uno de los tres tipos de conos a la luz de distintos colores (longitudes de onda). S responde más hacia el azul y M hacia el verde, mientras que L tiene su máximo entre el verde y el amarillo (unos 560 nm) y llega bastante dentro del rojo; las tres curvas se solapan. La luz amarilla hace responder a la vez a M y L. Las curvas están dibujadas de forma aproximada, cada una ajustada a la misma altura máxima."},
+  "fr": {"title":"Avec quelle intensité les trois types de cônes réagissent à chaque couleur de lumière","x":"couleur (longueur d’onde, nm)","y":"réponse","yellow":["lumière jaune : M et L","réagissent ensemble"],"desc":"Avec quelle intensité chacun des trois types de cônes réagit à la lumière de différentes couleurs (longueurs d’onde). S réagit surtout vers le bleu et M vers le vert, tandis que L atteint son maximum entre le vert et le jaune (environ 560 nm) et s’étend loin dans le rouge ; les trois courbes se chevauchent. La lumière jaune fait réagir M et L ensemble. Les courbes sont tracées de façon approximative, chacune ramenée à la même hauteur maximale."},
+  "id": {"title":"Seberapa kuat tiga jenis sel kerucut bereaksi terhadap tiap warna cahaya","x":"warna cahaya (panjang gelombang, nm)","y":"kekuatan reaksi","yellow":["cahaya kuning: M dan L","bereaksi bersama"],"desc":"Seberapa kuat masing-masing dari tiga jenis sel kerucut bereaksi terhadap cahaya dengan warna (panjang gelombang) yang berbeda. S paling kuat bereaksi ke arah biru dan M ke arah hijau, sedangkan L mencapai puncaknya di antara hijau dan kuning (sekitar 560 nm) dan masih bereaksi cukup jauh ke arah merah; ketiga kurva saling bertumpang tindih. Cahaya kuning membuat M dan L bereaksi bersama. Kurvanya digambar secara kasar, masing-masing disamakan tinggi puncaknya."},
+  "de": {"title":"Wie stark die drei Zapfenarten auf jede Lichtfarbe reagieren","x":"Farbe des Lichts (Wellenlänge, nm)","y":"Reaktion","yellow":["gelbes Licht: M und L","reagieren zusammen"],"desc":"Wie stark jede der drei Zapfenarten auf Licht verschiedener Farben (Wellenlängen) reagiert. S reagiert am stärksten Richtung Blau und M Richtung Grün, während L sein Maximum zwischen Grün und Gelb hat (etwa 560 nm) und weit in den roten Bereich reicht; die drei Kurven überlappen sich. Gelbes Licht bringt M und L zusammen zum Reagieren. Die Kurven sind grob gezeichnet und jeweils auf dieselbe Höhe des Maximums gebracht."},
+  "pt-BR": {"title":"Com que intensidade os três tipos de cones respondem a cada cor de luz","x":"cor da luz (comprimento de onda, nm)","y":"resposta","yellow":["luz amarela: M e L","respondem juntos"],"desc":"Com que intensidade cada um dos três tipos de cones responde à luz de cores (comprimentos de onda) diferentes. S responde mais perto do azul e M perto do verde, enquanto L tem o pico entre o verde e o amarelo (cerca de 560 nm) e vai bem longe no vermelho; as três curvas se sobrepõem. A luz amarela faz M e L responderem juntos. As curvas estão desenhadas de forma aproximada, cada uma ajustada à mesma altura máxima."},
+  "vi": {"title":"Mức độ phản ứng của ba loại tế bào nón với từng màu ánh sáng","x":"màu ánh sáng (bước sóng, nm)","y":"mức phản ứng","yellow":["ánh sáng vàng: M và L","cùng phản ứng"],"desc":"Mức độ phản ứng của từng loại trong ba loại tế bào nón với ánh sáng có màu (bước sóng) khác nhau. S phản ứng mạnh nhất ở phía xanh dương, M ở phía xanh lá, còn L đạt đỉnh ở giữa xanh lá và vàng (khoảng 560 nm) và vẫn phản ứng khá xa sang phía đỏ; ba đường cong chồng lấn lên nhau. Ánh sáng vàng làm M và L cùng phản ứng. Các đường cong được vẽ gần đúng, mỗi đường được chỉnh cho đỉnh cao bằng nhau."},
+  "it": {"title":"Con quale intensità i tre tipi di coni rispondono a ogni colore di luce","x":"colore della luce (lunghezza d’onda, nm)","y":"risposta","yellow":["luce gialla: M e L","rispondono insieme"],"desc":"Con quale intensità ciascuno dei tre tipi di coni risponde alla luce di colori (lunghezze d’onda) diversi. S risponde di più verso il blu e M verso il verde, mentre L ha il massimo tra il verde e il giallo (circa 560 nm) e arriva ben dentro il rosso; le tre curve si sovrappongono. La luce gialla fa rispondere insieme M e L. Le curve sono disegnate in modo approssimativo, ciascuna portata alla stessa altezza massima."},
+  "tr": {"title":"Üç çeşit koni hücresinin her ışık rengine verdiği yanıtın gücü","x":"ışığın rengi (dalga boyu, nm)","y":"yanıt","yellow":["sarı ışık: M ve L","birlikte yanıt verir"],"desc":"Üç çeşit koni hücresinin her birinin farklı renkteki (dalga boyundaki) ışığa ne kadar güçlü yanıt verdiği. S en çok maviye doğru, M yeşile doğru yanıt verir; L ise yeşil ile sarı arasında (yaklaşık 560 nm) en yüksek değerine ulaşır ve kırmızının epey içine kadar uzanır. Üç eğri birbirine biner. Sarı ışık M ile L’nin birlikte yanıt vermesini sağlar. Eğriler kabaca çizilmiş ve her birinin tepe yüksekliği eşitlenmiştir."},
+  "zh-Hant": {"title":"三種視錐細胞對不同顏色光的反應強度","x":"光的顏色（波長，nm）","y":"反應強度","yellow":["黃光：M 和 L","一起反應"],"desc":"三種視錐細胞對不同顏色（波長）的光反應有多強。S 在藍色那一側反應最強，M 在綠色那一側，L 的峰值在綠色和黃色之間（約 560 nm），而且一直延伸到紅色那一側；三條曲線互相重疊。黃光會讓 M 和 L 一起反應。曲線是大致畫出來的，每條都把最高點調成一樣的高度。"},
+  "th": {"title":"เซลล์รูปกรวย 3 ชนิดตอบสนองต่อแสงแต่ละสีแรงแค่ไหน","x":"สีของแสง (ความยาวคลื่น, nm)","y":"การตอบสนอง","yellow":["แสงเหลือง: M และ L","ตอบสนองพร้อมกัน"],"desc":"เซลล์รูปกรวยแต่ละชนิดจาก 3 ชนิดตอบสนองต่อแสงสีต่าง ๆ (ความยาวคลื่นต่าง ๆ) แรงแค่ไหน S ตอบสนองมากที่สุดทางด้านสีน้ำเงิน M ทางด้านสีเขียว ส่วน L ตอบสนองสูงสุดระหว่างสีเขียวกับสีเหลือง (ประมาณ 560 nm) และยังตอบสนองไปไกลถึงด้านสีแดง เส้นโค้งทั้งสามซ้อนทับกัน แสงสีเหลืองทำให้ M และ L ตอบสนองพร้อมกัน เส้นโค้งวาดแบบคร่าว ๆ โดยปรับให้จุดสูงสุดของแต่ละเส้นสูงเท่ากัน"},
+  "ru": {"title":"Как сильно три вида колбочек реагируют на свет разных цветов","x":"цвет света (длина волны, нм)","y":"реакция","yellow":["жёлтый свет: M и L","реагируют вместе"],"desc":"как сильно каждый из трёх видов колбочек реагирует на свет разных цветов (длин волн). S сильнее всего реагирует ближе к синему, M ближе к зелёному, а у L максимум между зелёным и жёлтым (около 560 нм), и L реагирует далеко в красную область; три кривые перекрываются. Жёлтый свет заставляет M и L реагировать вместе. Кривые нарисованы приблизительно, у каждой высота максимума одинаковая."},
+};
+
+/** 파장(nm)의 대략적인 색. 그림의 띠에만 쓴다. */
+function waveColor(nm) {
+  const stops = [[400, [120, 0, 170]], [440, [40, 40, 255]], [490, [0, 200, 220]], [520, [40, 200, 40]], [570, [230, 230, 0]], [600, [255, 140, 0]], [650, [235, 20, 20]], [700, [150, 0, 0]]];
+  for (let i = 1; i < stops.length; i++) {
+    const [a, ca] = stops[i - 1], [b, cb] = stops[i];
+    if (nm <= b) { const t = (nm - a) / (b - a); return `rgb(${ca.map((v, k) => Math.round(v + (cb[k] - v) * t)).join(',')})`; }
+  }
+  return 'rgb(150,0,0)';
+}
+
+function coneSensitivity(lang) {
+  const t = CONE[lang];
+  const W = 640, H = 330, x0 = 80, x1 = 610, yb = 230, yt = 60;
+  const X = (nm) => x0 + ((nm - 400) / 300) * (x1 - x0);
+  const Y = (v) => yb - v * (yb - yt);
+  const f = (n) => n.toFixed(1);
+  const curves = [['S', 420, 22, '#2a4fd6'], ['M', 532, 40, '#1f9a3a'], ['L', 562, 45, '#d7262b']];
+  const path = ([, mu, sg]) => {
+    const pts = [];
+    for (let nm = 400; nm <= 700; nm += 4) pts.push(`${f(X(nm))},${f(Y(Math.exp(-((nm - mu) ** 2) / (2 * sg * sg))))}`);
+    return `M${pts.join(' L')}`;
+  };
+  const band = [];
+  for (let nm = 400; nm < 700; nm += 5) band.push(`<rect x="${f(X(nm))}" y="${yb + 6}" width="${f(X(nm + 5) - X(nm) + 0.6)}" height="16" fill="${waveColor(nm + 2.5)}"/>`);
+  const body = [
+    ...band,
+    `<line x1="${x0}" y1="${yb}" x2="${x1}" y2="${yb}" stroke="${INK}" stroke-width="2"/>`,
+    `<line x1="${x0}" y1="${yb}" x2="${x0}" y2="${yt - 20}" stroke="${INK}" stroke-width="2" marker-end="url(#ah)"/>`,
+    ...[400, 500, 600, 700].map((nm) => `<line x1="${f(X(nm))}" y1="${yb + 22}" x2="${f(X(nm))}" y2="${yb + 30}" stroke="${INK}" stroke-width="1.5"/>` + label(f(X(nm)), yb + 48, String(nm), { size: 15 })),
+    label((x0 + x1) / 2, yb + 82, t.x, { size: 17 }),
+    `<text x="0" y="0" font-size="17" text-anchor="middle" fill="${INK}" transform="translate(40 ${(yb + yt) / 2}) rotate(-90)">${esc(t.y)}</text>`,
+    `<line x1="${f(X(580))}" y1="${yb}" x2="${f(X(580))}" y2="${yt - 10}" stroke="${INK}" stroke-width="1.6" stroke-dasharray="6 5"/>`,
+    label(f(X(580) + 8), yt - 22, t.yellow, { size: 15, anchor: 'start' }),
+    ...curves.map((c) => `<path d="${path(c)}" fill="none" stroke="${c[3]}" stroke-width="4" stroke-linejoin="round"/>`),
+    ...curves.map(([n, , , col]) => { const [nm, v] = { S: [420, 1.06], M: [478, 0.72], L: [622, 0.72] }[n]; return label(f(X(nm)), f(Y(v)), n, { size: 22, weight: 700, fill: col }); }),
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
 const JOBS = [
   ['reflection-law', reflection, Object.keys(REFLECTION)],
   ['beam-splitter', beamSplitter, Object.keys(SPLIT)],
@@ -749,6 +812,7 @@ const JOBS = [
   ['dispersion-prism', dispersion, Object.keys(DISP)],
   ['total-reflection', totalReflection, Object.keys(TIR)],
   ['optical-fiber', opticalFiber, Object.keys(FIBER)],
+  ['cone-sensitivity', coneSensitivity, Object.keys(CONE)],
 ];
 
 await mkdir(OUT, { recursive: true });
