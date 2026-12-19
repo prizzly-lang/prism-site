@@ -1,0 +1,631 @@
+{
+  "coordinates": "Columns A, B, C... left to right; rows 1, 2, 3... top to bottom. Letters and numbers are printed on the board edges.",
+  "glyphs": {
+    "R": "triangle",
+    "G": "square",
+    "B": "circle"
+  },
+  "sourceMarker": "Colored source: white box with its glyphs. White source: solid black box with all three glyphs knocked out in white.",
+  "filterMarker": "Color filter: gray circle with the glyph of the one color it lets through.",
+  "beamStyles": {
+    "white": "solid line",
+    "R": "long dashes (triangle tag)",
+    "G": "dash-dot line (square tag)",
+    "B": "dots (circle tag)",
+    "overlap": "two components on the same cell edge are drawn as parallel lines"
+  },
+  "tapBadge": "Answer key: a black circle with a number next to a piece = how many times to tap it.",
+  "levels": [
+    {
+      "id": 172,
+      "chapter": 5,
+      "chapterName": {
+        "en": "Refine",
+        "ko": "정제"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 8,
+      "why": {
+        "en": "Par 8: white light becomes green at the filter in C5, goes round three mirrors and passes the same filter again from below, still green, on its way to a green crystal; without the filter that crystal gets white light and stays dark.",
+        "ko": "흰빛이 C5 필터에서 초록이 되고, 거울 셋을 돌아 같은 필터를 아래에서 다시 지나(초록 그대로) 초록 결정에 닿는다. 필터가 없으면 그 결정에 흰빛이 닿아 꺼진다."
+      },
+      "rotate": [
+        {
+          "cell": "C4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "B5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D5",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "B6",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "C6",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D6",
+          "piece": "prism",
+          "taps": 3,
+          "from": "apex left",
+          "to": "apex down"
+        }
+      ],
+      "leaveAlone": [],
+      "sources": [
+        {
+          "cell": "F5",
+          "facing": "left",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "D4",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "E6",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        }
+      ],
+      "filters": [
+        {
+          "cell": "C5",
+          "passes": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "172-puzzle.svg",
+        "answer": "172-answer.svg"
+      }
+    },
+    {
+      "id": 174,
+      "chapter": 5,
+      "chapterName": {
+        "en": "Refine",
+        "ko": "정제"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 8,
+      "why": {
+        "en": "Par 8 with two prisms: the cyan crystal takes blue from one prism and green from the other, and the magenta crystal takes blue from the second prism and red from the filter; one splitter stays as it is.",
+        "ko": "프리즘이 둘이다. 청록 결정은 한 프리즘의 파랑과 다른 프리즘의 초록을, 자홍 결정은 둘째 프리즘의 파랑과 필터의 빨강을 받는다. 반투명 거울 하나는 그대로 둔다."
+      },
+      "rotate": [
+        {
+          "cell": "E1",
+          "piece": "prism",
+          "taps": 3,
+          "from": "apex right",
+          "to": "apex up"
+        },
+        {
+          "cell": "E2",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E4",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "F4",
+          "piece": "prism",
+          "taps": 1,
+          "from": "apex up",
+          "to": "apex right"
+        },
+        {
+          "cell": "E6",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "D2",
+          "piece": "splitter"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "A2",
+          "facing": "right",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "F1",
+          "needs": {
+            "name": {
+              "en": "cyan",
+              "ko": "시안"
+            },
+            "components": [
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "F6",
+          "needs": {
+            "name": {
+              "en": "magenta",
+              "ko": "마젠타"
+            },
+            "components": [
+              "R",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "circle"
+            ]
+          }
+        }
+      ],
+      "filters": [
+        {
+          "cell": "E5",
+          "passes": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "174-puzzle.svg",
+        "answer": "174-answer.svg"
+      }
+    },
+    {
+      "id": 178,
+      "chapter": 5,
+      "chapterName": {
+        "en": "Refine",
+        "ko": "정제"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 8,
+      "why": {
+        "en": "Par 8: white light meets the prism twice, splitting from the base and passing unsplit from below; the unsplit white light becomes green at the filter, and a white crystal lit by green and white together stays lit.",
+        "ko": "흰빛이 프리즘을 두 번 만나 밑면으로는 갈라지고 아래에서는 갈라지지 않고 지난다. 갈라지지 않은 흰빛은 필터에서 초록이 되고, 초록과 흰빛을 함께 받은 흰 결정도 켜진다."
+      },
+      "rotate": [
+        {
+          "cell": "D2",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "C3",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D3",
+          "piece": "prism",
+          "taps": 3,
+          "from": "apex down",
+          "to": "apex right"
+        },
+        {
+          "cell": "C4",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "C5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [],
+      "sources": [
+        {
+          "cell": "F5",
+          "facing": "left",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "D1",
+          "needs": {
+            "name": {
+              "en": "white",
+              "ko": "흰빛"
+            },
+            "components": [
+              "R",
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "C1",
+          "needs": {
+            "name": {
+              "en": "white",
+              "ko": "흰빛"
+            },
+            "components": [
+              "R",
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "F2",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "F3",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "filters": [
+        {
+          "cell": "E2",
+          "passes": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "178-puzzle.svg",
+        "answer": "178-answer.svg"
+      }
+    },
+    {
+      "id": 184,
+      "chapter": 5,
+      "chapterName": {
+        "en": "Refine",
+        "ko": "정제"
+      },
+      "grid": {
+        "cols": 6,
+        "rows": 6
+      },
+      "par": 8,
+      "why": {
+        "en": "Par 8 with a wall: the red filter in C2 turns white light from the right into red for a red crystal and stops blue coming up from the prism; one red branch ends at the wall.",
+        "ko": "벽이 있는 판. C2 빨강 필터가 오른쪽에서 온 흰빛은 빨강으로 바꿔 빨간 결정으로 보내고, 프리즘에서 올라온 파랑은 막는다. 빨강 한 갈래는 벽에서 끝난다."
+      },
+      "rotate": [
+        {
+          "cell": "B2",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D2",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "A3",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "B3",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "C3",
+          "piece": "prism",
+          "taps": 3,
+          "from": "apex up",
+          "to": "apex left"
+        },
+        {
+          "cell": "A4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "D3",
+          "piece": "splitter"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "D6",
+          "facing": "up",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "F4",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        },
+        {
+          "cell": "D1",
+          "needs": {
+            "name": {
+              "en": "white",
+              "ko": "흰빛"
+            },
+            "components": [
+              "R",
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "B6",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "filters": [
+        {
+          "cell": "C2",
+          "passes": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "184-puzzle.svg",
+        "answer": "184-answer.svg"
+      }
+    }
+  ]
+}
