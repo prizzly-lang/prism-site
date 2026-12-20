@@ -802,6 +802,59 @@ function coneSensitivity(lang) {
   return svg(lang, W, H, t.title, t.desc, body);
 }
 
+// ---------------------------------------------------------------- 11. 레일리 산란 세기 (2026-12-21)
+// 공기 분자처럼 파장보다 훨씬 작은 알갱이가 빛을 흩뜨리는 세기는 파장의 네제곱에 반비례한다(레일리 산란).
+// 700nm를 1로 놓고 400~700nm를 50nm마다 (700/λ)^4로 계산해 막대로 그린다(400: 9.38, 450: 5.86, 500: 3.84,
+// 550: 2.62, 600: 1.85, 650: 1.35). 막대 위 숫자는 소수 한 자리로 반올림한다. desc는 learn/scattering.mjs 그림 alt와 같은 문장.
+
+const RAYLEIGH = {
+  ko: { title: '공기 분자가 빛의 색(파장)마다 빛을 흩뜨리는 세기', x: '빛의 색(파장, nm)', y: '흩어지는 세기(700nm = 1)', note: ['450nm 파란빛은', '700nm 빨간빛보다', '약 5.9배 많이 흩어짐'],
+    desc: '공기 분자가 빛을 흩뜨리는 세기를 빛의 색(파장)마다 막대로 견준 그림. 700nm 빨간빛을 1로 놓으면 650nm는 약 1.3, 600nm는 약 1.9, 550nm는 약 2.6, 500nm는 약 3.8, 450nm 파란빛은 약 5.9, 400nm 보랏빛은 약 9.4입니다. 파장이 짧을수록 훨씬 많이 흩어집니다. 흩어지는 세기가 파장의 네제곱에 반비례한다는 관계로 계산했습니다.' },
+  en: { title: 'How strongly air molecules scatter each color (wavelength) of light', x: 'color of light (wavelength, nm)', y: 'scattering (700 nm = 1)', note: ['450 nm blue light', 'is scattered about', '5.9 times as much', 'as 700 nm red light'],
+    desc: 'bars comparing how strongly air molecules scatter light of each color (wavelength). Taking 700 nm red light as 1, 650 nm is about 1.3, 600 nm about 1.9, 550 nm about 2.6, 500 nm about 3.8, 450 nm blue light about 5.9 and 400 nm violet light about 9.4. The shorter the wavelength, the more the light is scattered. The values come from the rule that scattering strength is inversely proportional to the fourth power of the wavelength.' },
+  'ja': {"title":"空気の分子が光の色（波長）ごとに光を散乱させる強さ","x":"光の色（波長、nm）","y":"散乱の強さ（700nm＝1）","note":["450nmの青い光は","700nmの赤い光より","約5.9倍多く散乱される"],"desc":"空気の分子が光を散乱させる強さを、光の色（波長）ごとに棒で比べた図。700nmの赤い光を1とすると、650nmは約1.3、600nmは約1.9、550nmは約2.6、500nmは約3.8、450nmの青い光は約5.9、400nmの紫の光は約9.4です。波長が短いほど、ずっと多く散乱されます。散乱の強さが波長の4乗に反比例するという関係から計算しました。"},
+  'zh-Hans': {"title":"空气分子对不同颜色（波长）的光的散射强度","x":"光的颜色（波长，nm）","y":"散射强度（700 nm = 1）","note":["450 nm 的蓝光","散射程度约是","700 nm 红光的 5.9 倍"],"desc":"用柱子比较空气分子对不同颜色（波长）的光散射得有多强。把 700 nm 的红光定为 1，650 nm 约为 1.3，600 nm 约为 1.9，550 nm 约为 2.6，500 nm 约为 3.8，450 nm 的蓝光约为 5.9，400 nm 的紫光约为 9.4。波长越短，光被散射得越多。这些数值是根据“散射强度与波长的四次方成反比”这一关系算出来的。"},
+  'zh-Hant': {"title":"空氣分子對不同顏色（波長）的光的散射強度","x":"光的顏色（波長，nm）","y":"散射強度（700 nm = 1）","note":["450 nm 的藍光","散射程度約是","700 nm 紅光的 5.9 倍"],"desc":"用長條比較空氣分子對不同顏色（波長）的光散射得有多強。把 700 nm 的紅光當作 1，650 nm 約為 1.3，600 nm 約為 1.9，550 nm 約為 2.6，500 nm 約為 3.8，450 nm 的藍光約為 5.9，400 nm 的紫光約為 9.4。波長越短，光被散射得越多。這些數值是根據「散射強度與波長的四次方成反比」這個關係算出來的。"},
+  'th': {"title":"โมเลกุลของอากาศกระเจิงแสงแต่ละสี (ความยาวคลื่น) แรงแค่ไหน","x":"สีของแสง (ความยาวคลื่น, nm)","y":"การกระเจิง (700 nm = 1)","note":["แสงสีน้ำเงิน 450 nm","ถูกกระเจิงมากกว่า","แสงสีแดง 700 nm","ประมาณ 5.9 เท่า"],"desc":"แผนภูมิแท่งเปรียบเทียบว่าโมเลกุลของอากาศกระเจิงแสงแต่ละสี (แต่ละความยาวคลื่น) แรงแค่ไหน ถ้าให้แสงสีแดง 700 nm เท่ากับ 1 แสง 650 nm จะประมาณ 1.3 แสง 600 nm ประมาณ 1.9 แสง 550 nm ประมาณ 2.6 แสง 500 nm ประมาณ 3.8 แสงสีน้ำเงิน 450 nm ประมาณ 5.9 และแสงสีม่วง 400 nm ประมาณ 9.4 ยิ่งความยาวคลื่นสั้น แสงยิ่งถูกกระเจิงมากขึ้นอย่างมาก ค่าเหล่านี้คำนวณจากความสัมพันธ์ที่ว่าความแรงของการกระเจิงแปรผกผันกับความยาวคลื่นยกกำลังสี่"},
+  'es': {"title":"Con qué intensidad las moléculas del aire difunden cada color (longitud de onda) de la luz","x":"color de la luz (longitud de onda, nm)","y":"difusión (700 nm = 1)","note":["la luz azul de 450 nm","se difunde unas","5,9 veces más que","la roja de 700 nm"],"desc":"barras que comparan con qué intensidad las moléculas del aire difunden la luz de cada color (longitud de onda). Tomando como 1 la luz roja de 700 nm, la de 650 nm vale cerca de 1,3, la de 600 nm cerca de 1,9, la de 550 nm cerca de 2,6, la de 500 nm cerca de 3,8, la luz azul de 450 nm cerca de 5,9 y la luz violeta de 400 nm cerca de 9,4. Cuanto más corta es la longitud de onda, más se difunde la luz. Los valores salen de la regla de que la intensidad de la difusión es inversamente proporcional a la cuarta potencia de la longitud de onda."},
+  'fr': {"title":"Avec quelle intensité les molécules de l’air diffusent chaque couleur (longueur d’onde) de la lumière","x":"couleur de la lumière (longueur d’onde, nm)","y":"diffusion (700 nm = 1)","note":["la lumière bleue de 450 nm","est diffusée environ","5,9 fois plus que","la rouge de 700 nm"],"desc":"barres comparant avec quelle intensité les molécules de l’air diffusent la lumière de chaque couleur (longueur d’onde). En prenant la lumière rouge de 700 nm comme 1, 650 nm vaut environ 1,3, 600 nm environ 1,9, 550 nm environ 2,6, 500 nm environ 3,8, la lumière bleue de 450 nm environ 5,9 et la lumière violette de 400 nm environ 9,4. Plus la longueur d’onde est courte, plus la lumière est diffusée. Ces valeurs viennent de la règle selon laquelle l’intensité de la diffusion est inversement proportionnelle à la puissance quatre de la longueur d’onde."},
+  'it': {"title":"Con quale intensità le molecole dell’aria diffondono ogni colore (lunghezza d’onda) della luce","x":"colore della luce (lunghezza d’onda, nm)","y":"diffusione (700 nm = 1)","note":["la luce blu di 450 nm","viene diffusa circa","5,9 volte più della","luce rossa di 700 nm"],"desc":"barre che confrontano con quale intensità le molecole dell’aria diffondono la luce di ogni colore (lunghezza d’onda). Prendendo come 1 la luce rossa di 700 nm, quella di 650 nm vale circa 1,3, quella di 600 nm circa 1,9, quella di 550 nm circa 2,6, quella di 500 nm circa 3,8, la luce blu di 450 nm circa 5,9 e la luce viola di 400 nm circa 9,4. Più la lunghezza d’onda è corta, più la luce viene diffusa. I valori derivano dalla regola secondo cui l’intensità della diffusione è inversamente proporzionale alla quarta potenza della lunghezza d’onda."},
+  'pt-BR': {"title":"Com que intensidade as moléculas do ar espalham cada cor (comprimento de onda) da luz","x":"cor da luz (comprimento de onda, nm)","y":"espalhamento (700 nm = 1)","note":["a luz azul de 450 nm","é espalhada cerca de","5,9 vezes mais que a","luz vermelha de 700 nm"],"desc":"barras que comparam com que intensidade as moléculas do ar espalham a luz de cada cor (comprimento de onda). Tomando a luz vermelha de 700 nm como 1, a de 650 nm vale cerca de 1,3, a de 600 nm cerca de 1,9, a de 550 nm cerca de 2,6, a de 500 nm cerca de 3,8, a luz azul de 450 nm cerca de 5,9 e a luz violeta de 400 nm cerca de 9,4. Quanto mais curto o comprimento de onda, mais a luz é espalhada. Os valores vêm da regra de que a intensidade do espalhamento é inversamente proporcional à quarta potência do comprimento de onda."},
+  'id': {"title":"Seberapa kuat molekul udara menghamburkan setiap warna (panjang gelombang) cahaya","x":"warna cahaya (panjang gelombang, nm)","y":"kuat hamburan (700 nm = 1)","note":["cahaya biru 450 nm","dihamburkan sekitar","5,9 kali lebih banyak","daripada merah 700 nm"],"desc":"batang-batang yang membandingkan seberapa kuat molekul udara menghamburkan cahaya dari setiap warna (panjang gelombang). Jika cahaya merah 700 nm dianggap 1, maka 650 nm sekitar 1,3, 600 nm sekitar 1,9, 550 nm sekitar 2,6, 500 nm sekitar 3,8, cahaya biru 450 nm sekitar 5,9, dan cahaya ungu 400 nm sekitar 9,4. Makin pendek panjang gelombangnya, makin banyak cahaya dihamburkan. Nilai-nilai ini dihitung dari aturan bahwa kuat hamburan berbanding terbalik dengan pangkat empat panjang gelombang."},
+  'de': {"title":"Wie stark Luftmoleküle jede Farbe (Wellenlänge) des Lichts streuen","x":"Farbe des Lichts (Wellenlänge, nm)","y":"Streuung (700 nm = 1)","note":["Blaues Licht (450 nm)","wird etwa 5,9-mal","so stark gestreut","wie rotes (700 nm)"],"desc":"Balken, die vergleichen, wie stark Luftmoleküle Licht jeder Farbe (Wellenlänge) streuen. Setzt man rotes Licht mit 700 nm gleich 1, liegt 650 nm bei etwa 1,3, 600 nm bei etwa 1,9, 550 nm bei etwa 2,6, 500 nm bei etwa 3,8, blaues Licht mit 450 nm bei etwa 5,9 und violettes Licht mit 400 nm bei etwa 9,4. Je kürzer die Wellenlänge, desto stärker wird das Licht gestreut. Die Werte folgen aus der Regel, dass die Stärke der Streuung umgekehrt proportional zur vierten Potenz der Wellenlänge ist."},
+  'vi': {"title":"Mức độ các phân tử không khí tán xạ từng màu (bước sóng) ánh sáng","x":"màu ánh sáng (bước sóng, nm)","y":"mức tán xạ (700 nm = 1)","note":["ánh sáng xanh dương 450 nm","bị tán xạ nhiều gấp","khoảng 5,9 lần","ánh sáng đỏ 700 nm"],"desc":"các cột so sánh mức độ các phân tử không khí tán xạ ánh sáng của từng màu (bước sóng). Lấy ánh sáng đỏ 700 nm là 1 thì 650 nm khoảng 1,3, 600 nm khoảng 1,9, 550 nm khoảng 2,6, 500 nm khoảng 3,8, ánh sáng xanh dương 450 nm khoảng 5,9 và ánh sáng tím 400 nm khoảng 9,4. Bước sóng càng ngắn, ánh sáng càng bị tán xạ nhiều. Các giá trị được tính từ quy luật mức độ tán xạ tỉ lệ nghịch với lũy thừa bậc bốn của bước sóng."},
+  'tr': {"title":"Hava moleküllerinin ışığın her rengini (dalga boyunu) ne kadar güçlü saçtığı","x":"ışığın rengi (dalga boyu, nm)","y":"saçılma (700 nm = 1)","note":["450 nm mavi ışık,","700 nm kırmızı ışıktan","yaklaşık 5,9 kat","daha çok saçılır"],"desc":"hava moleküllerinin her renkteki (dalga boyundaki) ışığı ne kadar güçlü saçtığını karşılaştıran çubuklar. 700 nm kırmızı ışık 1 alınırsa 650 nm yaklaşık 1,3, 600 nm yaklaşık 1,9, 550 nm yaklaşık 2,6, 500 nm yaklaşık 3,8, 450 nm mavi ışık yaklaşık 5,9 ve 400 nm mor ışık yaklaşık 9,4 olur. Dalga boyu ne kadar kısaysa ışık o kadar çok saçılır. Değerler, saçılmanın gücünün dalga boyunun dördüncü kuvvetiyle ters orantılı olduğu kuraldan hesaplanmıştır."},
+  'ru': {"title":"Насколько сильно молекулы воздуха рассеивают свет каждого цвета (длины волны)","x":"цвет света (длина волны, нм)","y":"рассеяние (700 нм = 1)","note":["синий свет 450 нм","рассеивается","примерно в 5,9 раза","сильнее красного 700 нм"],"desc":"столбики, которые сравнивают, насколько сильно молекулы воздуха рассеивают свет каждого цвета (длины волны). Если принять красный свет 700 нм за 1, то для 650 нм получается около 1,3, для 600 нм около 1,9, для 550 нм около 2,6, для 500 нм около 3,8, для синего света 450 нм около 5,9, а для фиолетового света 400 нм около 9,4. Чем короче длина волны, тем сильнее рассеивается свет. Значения рассчитаны по правилу: сила рассеяния обратно пропорциональна четвёртой степени длины волны."},
+};
+
+function rayleigh(lang) {
+  const t = RAYLEIGH[lang];
+  const W = 640, H = 340, x0 = 100, x1 = 620, yb = 260, yt = 50, vmax = 10;
+  const waves = [400, 450, 500, 550, 600, 650, 700];
+  const slot = (x1 - x0) / waves.length, bw = 46;
+  const Y = (v) => yb - (v / vmax) * (yb - yt);
+  const f = (n) => n.toFixed(1);
+  const bars = waves.map((nm, i) => {
+    const v = (700 / nm) ** 4;
+    const cx = x0 + slot * (i + 0.5);
+    const txt = nm === 700 ? '1' : (['ko', 'en', 'ja', 'zh-Hans', 'zh-Hant', 'th'].includes(lang) ? v.toFixed(1) : v.toFixed(1).replace('.', ','));
+    return `<rect x="${f(cx - bw / 2)}" y="${f(Y(v))}" width="${bw}" height="${f(yb - Y(v))}" fill="${waveColor(nm)}" stroke="${INK}" stroke-width="1.2"/>` +
+      label(f(cx), f(Y(v) - 8), txt, { size: 16, weight: 700 }) +
+      label(f(cx), yb + 24, String(nm), { size: 15 });
+  });
+  const ticks = [0, 2, 4, 6, 8, 10].map((v) => `<line x1="${x0 - 6}" y1="${f(Y(v))}" x2="${x0}" y2="${f(Y(v))}" stroke="${INK}" stroke-width="1.5"/>` + label(x0 - 10, f(Y(v) + 5), String(v), { size: 14, anchor: 'end' }));
+  const body = [
+    ...ticks,
+    ...bars,
+    `<line x1="${x0}" y1="${yb}" x2="${x1}" y2="${yb}" stroke="${INK}" stroke-width="2"/>`,
+    `<line x1="${x0}" y1="${yb}" x2="${x0}" y2="${yt - 20}" stroke="${INK}" stroke-width="2" marker-end="url(#ah)"/>`,
+    label((x0 + x1) / 2, yb + 58, t.x, { size: 17 }),
+    `<text x="0" y="0" font-size="16" text-anchor="middle" fill="${INK}" transform="translate(38 ${(yb + yt) / 2}) rotate(-90)">${esc(t.y)}</text>`,
+    label(x0 + slot * 3.2, yt + 10, t.note, { size: 16, anchor: 'start' }),
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
 const JOBS = [
   ['reflection-law', reflection, Object.keys(REFLECTION)],
   ['beam-splitter', beamSplitter, Object.keys(SPLIT)],
@@ -813,6 +866,7 @@ const JOBS = [
   ['total-reflection', totalReflection, Object.keys(TIR)],
   ['optical-fiber', opticalFiber, Object.keys(FIBER)],
   ['cone-sensitivity', coneSensitivity, Object.keys(CONE)],
+  ['rayleigh-scattering', rayleigh, Object.keys(RAYLEIGH)],
 ];
 
 await mkdir(OUT, { recursive: true });
