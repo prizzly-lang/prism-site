@@ -44,12 +44,13 @@ import lightMixingChallenge from './worksheets/light-mixing-challenge.mjs';
 import colorFiltersBasics from './worksheets/color-filters-basics.mjs';
 import colorFiltersPractice from './worksheets/color-filters-practice.mjs';
 import colorFiltersChallenge from './worksheets/color-filters-challenge.mjs';
+import opticalDevicesBasics from './worksheets/optical-devices-basics.mjs';
 import { harumathHref } from './crosslinks.mjs';
 import { ORIGIN, ORG, APP_ID, UI, LEARN_LANGS, esc, plain, homeOf, worksheetsPath, learnPath, prefix } from './site.mjs';
 import { page } from './ui/page.mjs';
 
 /** 학습지. 목록 페이지가 이 순서로 카드를 늘어놓는다(새 것이 앞). */
-export const WORKSHEETS = [colorFiltersChallenge, colorFiltersPractice, colorFiltersBasics, lightMixingChallenge, lightMixingPractice, lightMixingBasics, prismChallenge, prismPractice, prismBasics, beamSplitterChallenge, beamSplitterPractice, beamSplitterBasics, reflectionChallenge, reflectionTwoMirrors, reflectionBasics, pathOfLight];
+export const WORKSHEETS = [opticalDevicesBasics, colorFiltersChallenge, colorFiltersPractice, colorFiltersBasics, lightMixingChallenge, lightMixingPractice, lightMixingBasics, prismChallenge, prismPractice, prismBasics, beamSplitterChallenge, beamSplitterPractice, beamSplitterBasics, reflectionChallenge, reflectionTwoMirrors, reflectionBasics, pathOfLight];
 export const worksheetOf = (slug) => WORKSHEETS.find((w) => w.slug === slug);
 export const WS_LANGS = LEARN_LANGS;
 /** 이 학습지를 쓴 언어(`text`에 있는 언어). 일본어·중국어는 학습지마다 원고가 생기는 대로 연다. */

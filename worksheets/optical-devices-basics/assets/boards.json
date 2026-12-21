@@ -1,0 +1,571 @@
+{
+  "coordinates": "Columns A, B, C... left to right; rows 1, 2, 3... top to bottom. Letters and numbers are printed on the board edges.",
+  "glyphs": {
+    "R": "triangle",
+    "G": "square",
+    "B": "circle"
+  },
+  "sourceMarker": "Colored source: white box with its glyphs. White source: solid black box with all three glyphs knocked out in white.",
+  "filterMarker": "Color filter: gray circle with the glyph of the one color it lets through.",
+  "beamStyles": {
+    "white": "solid line",
+    "R": "long dashes (triangle tag)",
+    "G": "dash-dot line (square tag)",
+    "B": "dots (circle tag)",
+    "overlap": "two components on the same cell edge are drawn as parallel lines"
+  },
+  "tapBadge": "Answer key: a black circle with a number next to a piece = how many times to tap it.",
+  "levels": [
+    {
+      "id": 197,
+      "chapter": 6,
+      "chapterName": {
+        "en": "Converge",
+        "ko": "수렴"
+      },
+      "grid": {
+        "cols": 7,
+        "rows": 7
+      },
+      "par": 2,
+      "why": {
+        "en": "Par 2: the cyan crystal already gets blue from the prism on the white beam; turning the splitter under the green source sends green to it as well, and one mirror serves both beams.",
+        "ko": "청록 결정은 처음부터 흰빛 광원의 프리즘에서 파랑을 받는다. 초록 광원 아래 반투명 거울을 돌려 초록도 보내면 켜진다. 거울 하나를 두 빛이 함께 쓴다."
+      },
+      "rotate": [
+        {
+          "cell": "E5",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "C6",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "C2",
+          "piece": "prism"
+        },
+        {
+          "cell": "C5",
+          "piece": "mirror"
+        },
+        {
+          "cell": "B5",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "A2",
+          "facing": "right",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        },
+        {
+          "cell": "E1",
+          "facing": "down",
+          "name": {
+            "en": "green",
+            "ko": "초록"
+          },
+          "components": [
+            "G"
+          ],
+          "glyphs": [
+            "square"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "B6",
+          "needs": {
+            "name": {
+              "en": "cyan",
+              "ko": "시안"
+            },
+            "components": [
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "E7",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "197-puzzle.svg",
+        "answer": "197-answer.svg"
+      }
+    },
+    {
+      "id": 198,
+      "chapter": 6,
+      "chapterName": {
+        "en": "Converge",
+        "ko": "수렴"
+      },
+      "grid": {
+        "cols": 7,
+        "rows": 7
+      },
+      "par": 2,
+      "why": {
+        "en": "Par 2: the yellow crystal gets green from the green source from the start; the red has to come from the white source, split by a prism and passed unchanged by a red filter.",
+        "ko": "노란 결정은 처음부터 초록 광원의 초록을 받는다. 빨강은 흰빛 광원의 빛을 프리즘으로 갈라 얻고, 빨강 필터는 그 빨강을 그대로 넘긴다."
+      },
+      "rotate": [
+        {
+          "cell": "E4",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "C5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "C4",
+          "piece": "prism"
+        },
+        {
+          "cell": "B5",
+          "piece": "mirror"
+        },
+        {
+          "cell": "B4",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "C7",
+          "facing": "up",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        },
+        {
+          "cell": "G7",
+          "facing": "left",
+          "name": {
+            "en": "green",
+            "ko": "초록"
+          },
+          "components": [
+            "G"
+          ],
+          "glyphs": [
+            "square"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "E7",
+          "needs": {
+            "name": {
+              "en": "yellow",
+              "ko": "노랑"
+            },
+            "components": [
+              "R",
+              "G"
+            ],
+            "glyphs": [
+              "triangle",
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "C1",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        }
+      ],
+      "filters": [
+        {
+          "cell": "D4",
+          "passes": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "198-puzzle.svg",
+        "answer": "198-answer.svg"
+      }
+    },
+    {
+      "id": 196,
+      "chapter": 6,
+      "chapterName": {
+        "en": "Converge",
+        "ko": "수렴"
+      },
+      "grid": {
+        "cols": 7,
+        "rows": 7
+      },
+      "par": 2,
+      "why": {
+        "en": "Par 2: a red source sits near the magenta crystal but cannot reach it; both the red and the blue come from the white source, whose light passes the prism unsplit once and splits on the way back.",
+        "ko": "자홍 결정 가까이에 빨강 광원이 있지만 그 빛은 닿지 못한다. 빨강과 파랑 모두 흰빛 광원에서 오고, 흰빛은 프리즘을 한 번은 갈라지지 않고 지나고 돌아올 때 갈라진다."
+      },
+      "rotate": [
+        {
+          "cell": "D6",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "D7",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "C5",
+          "piece": "mirror"
+        },
+        {
+          "cell": "C6",
+          "piece": "prism"
+        },
+        {
+          "cell": "C7",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "A6",
+          "facing": "right",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        },
+        {
+          "cell": "G5",
+          "facing": "left",
+          "name": {
+            "en": "red",
+            "ko": "빨강"
+          },
+          "components": [
+            "R"
+          ],
+          "glyphs": [
+            "triangle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "E5",
+          "needs": {
+            "name": {
+              "en": "red",
+              "ko": "빨강"
+            },
+            "components": [
+              "R"
+            ],
+            "glyphs": [
+              "triangle"
+            ]
+          }
+        },
+        {
+          "cell": "D5",
+          "needs": {
+            "name": {
+              "en": "magenta",
+              "ko": "마젠타"
+            },
+            "components": [
+              "R",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "196-puzzle.svg",
+        "answer": "196-answer.svg"
+      }
+    },
+    {
+      "id": 205,
+      "chapter": 6,
+      "chapterName": {
+        "en": "Converge",
+        "ko": "수렴"
+      },
+      "grid": {
+        "cols": 7,
+        "rows": 7
+      },
+      "par": 8,
+      "why": {
+        "en": "Par 8: green from the prism and blue from the blue source travel the same path through two splitters and light three cyan crystals together; the blue passes the prism unsplit.",
+        "ko": "프리즘의 초록과 파랑 광원의 파랑이 같은 길로 반투명 거울 둘을 지나 청록 결정 셋을 함께 밝힌다. 파랑은 프리즘을 갈라지지 않고 지난다."
+      },
+      "rotate": [
+        {
+          "cell": "D3",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "C4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "D4",
+          "piece": "prism",
+          "taps": 3,
+          "from": "apex left",
+          "to": "apex down"
+        },
+        {
+          "cell": "F4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E5",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "F6",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "E4",
+          "piece": "splitter"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "D1",
+          "facing": "down",
+          "name": {
+            "en": "white",
+            "ko": "흰빛"
+          },
+          "components": [
+            "R",
+            "G",
+            "B"
+          ],
+          "glyphs": [
+            "triangle",
+            "square",
+            "circle"
+          ]
+        },
+        {
+          "cell": "C7",
+          "facing": "up",
+          "name": {
+            "en": "blue",
+            "ko": "파랑"
+          },
+          "components": [
+            "B"
+          ],
+          "glyphs": [
+            "circle"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "E3",
+          "needs": {
+            "name": {
+              "en": "white",
+              "ko": "흰빛"
+            },
+            "components": [
+              "R",
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "triangle",
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "G6",
+          "needs": {
+            "name": {
+              "en": "cyan",
+              "ko": "시안"
+            },
+            "components": [
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "G5",
+          "needs": {
+            "name": {
+              "en": "cyan",
+              "ko": "시안"
+            },
+            "components": [
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "F7",
+          "needs": {
+            "name": {
+              "en": "cyan",
+              "ko": "시안"
+            },
+            "components": [
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "square",
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "205-puzzle.svg",
+        "answer": "205-answer.svg"
+      }
+    }
+  ]
+}
