@@ -53,12 +53,12 @@ import { storeLinks, disclosure } from './ui/content.mjs';
 const HERE = dirname(fileURLToPath(import.meta.url));
 
 /** 스토어에 실제로 올라간 버전. JSON-LD가 이 값을 그대로 쓴다. 버전을 올릴 때 잊지 않도록 한 곳에 둔다. */
-const VERSION = '1.7';
+const VERSION = '1.8';
 /*
   Android 1.7이 먼저 나갔고(2026-12-07) iOS 1.7은 2026-12-08에 출시했다. JSON-LD의 softwareVersion은
   값이 하나라 iOS(VERSION)를 따르고, llms.txt에는 둘을 따로 적는다.
 */
-const ANDROID_VERSION = '1.7';
+const ANDROID_VERSION = '1.8';
 
 /**
  * 앱 소개 첫 화면 내용을 마지막으로 고친 날. sitemap의 lastmod가 이 값을 쓴다.

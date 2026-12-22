@@ -58,7 +58,7 @@ export default {
         ['h2', '제3자 제공'],
         ['p', "앱에는 광고를 위한 Google Mobile Ads SDK(Google LLC)가 들어 있습니다. 사용자가 광고를 보기로 선택하면 이 SDK가 광고를 제공하기 위해 Google과 통신합니다(「광고」 참조). 그 밖에 데이터를 수집하는 제3자 SDK는 없습니다. iOS에서는 이전 구매를 알아보기 위해 Apple StoreKit을 부르는 오픈소스 플러그인(@capgo/native-purchases)을 쓰며, 이 플러그인은 따로 네트워크 통신을 하지 않습니다."],
         ['h2', '결제'],
-        ['p', "300판은 iOS와 Android 모두 무료입니다. 예전에 PRISM을 구입한 분(유료 앱, 또는 앱 안 잠금해제 결제)은 App Store나 Google Play가 기기에 주는 거래 정보로 기기 안에서 알아보고, 힌트 무제한·광고 없음을 유지합니다. PRISM은 카드 번호, 이름, Apple ID 같은 결제 정보에 접근하지 않으며, 이 정보도 어디로도 보내지 않습니다. 구매 복원은 App Store나 Google Play를 통해 이루어지며 Apple 또는 Google이 처리합니다."],
+        ['p', "300판은 iOS와 Android 모두 무료입니다. 예전에 PRISM을 구입한 분(유료 앱, 또는 앱 안 잠금해제 결제)은 iOS에서는 App Store가 기기에 주는 거래 정보로, Android에서 유료 앱을 받은 분은 이전 버전이 앱 전용 저장 공간에 남긴 표시로 기기 안에서 알아보고, 힌트 무제한·광고 없음을 유지합니다. 앱을 지우고 다시 설치하거나 기기를 바꾸면 이 표시가 사라질 수 있으며, 그때는 문의해 주세요. PRISM은 카드 번호, 이름, Apple ID 같은 결제 정보에 접근하지 않으며, 이 정보도 어디로도 보내지 않습니다. 구매 복원은 App Store나 Google Play를 통해 이루어지며 Apple 또는 Google이 처리합니다."],
         ['h2', '광고'],
         ['p', "힌트를 다 썼을 때 「광고 보고 힌트 받기」를 누르면 보상형 광고를 보여줍니다. 광고는 Google AdMob이 제공하며, 이 버튼을 누르기 전에는 광고를 요청하지 않습니다. 광고를 보여주는 동안 Google이 다음 정보를 수집할 수 있습니다."],
         ['ul', [
@@ -115,7 +115,7 @@ export default {
         ['h2', 'Third parties'],
         ['p', "The app includes the Google Mobile Ads SDK (Google LLC) for ads. When you choose to watch an ad, this SDK contacts Google to serve it (see \"Ads\"). There is no other third-party SDK that collects data. On iOS, PRISM uses an open-source plugin (@capgo/native-purchases) that calls Apple StoreKit to recognise earlier purchases and makes no network requests of its own."],
         ['h2', 'Payment'],
-        ['p', "All 300 levels of PRISM are free on both iOS and Android. If you bought PRISM before (the paid app, or the in-app unlock), the app recognises that on your device from the transaction information the App Store or Google Play provides, and keeps unlimited hints and no ads for you. PRISM never sees payment information such as your card number, name or Apple ID, and nothing about this is sent anywhere. Restoring a purchase goes through the App Store or Google Play and is handled by Apple or Google."],
+        ['p', "All 300 levels of PRISM are free on both iOS and Android. If you bought PRISM before (the paid app, or the in-app unlock), the app recognises that on your device and keeps unlimited hints and no ads for you: on iOS from the transaction information the App Store provides, and on Android (paid app) from a marker the earlier version left in the app's private storage. Deleting and reinstalling the app or switching devices can remove that marker; if that happens, contact us. PRISM never sees payment information such as your card number, name or Apple ID, and nothing about this is sent anywhere. Restoring a purchase goes through the App Store or Google Play and is handled by Apple or Google."],
         ['h2', 'Ads'],
         ['p', "When you run out of hints and tap \"Watch an ad for a hint\", PRISM shows a rewarded ad. The ad is provided by Google AdMob, and no ad is requested before you tap that button. While the ad is shown, Google may collect:"],
         ['ul', [
