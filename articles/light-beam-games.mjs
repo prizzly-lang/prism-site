@@ -91,7 +91,7 @@ const TEXT = {
         [
           '<strong>판마다 정답이 하나뿐입니다.</strong> 300판 모두 전수 탐색으로 증명했고, 표시되는 최소 탭 수도 실제 최솟값입니다(<a href="/proven-unique/">만든 방법</a>).',
           '<strong>챕터가 실제 광학 순서를 따릅니다.</strong> 반사, 반투명 거울, 분산, 색의 합성, 필터, 분광, 편광. 챕터마다 원리 카드가 있어 수업에도 씁니다(<a href="/optics/">교사용 안내</a>).',
-          '<strong>색을 못 봐도 끝까지 할 수 있습니다.</strong> 결정마다 색이 도형(빨강 삼각형, 초록 사각형, 파랑 원)으로도 표시됩니다. 광고가 없고 인터넷 없이 됩니다.',
+          '<strong>색을 못 봐도 끝까지 할 수 있습니다.</strong> 결정마다 색이 도형(빨강 삼각형, 초록 사각형, 파랑 원)으로도 표시됩니다. 300판 모두 무료이고, 화면을 가리는 광고가 없습니다(힌트가 0일 때 직접 눌러야만 나오는 선택 광고뿐). 인터넷 없이 됩니다.',
         ],
       ],
       ['p', '<a href="/">PRISM 소개와 스토어 링크</a>'],
@@ -150,7 +150,7 @@ const TEXT = {
         [
           '<strong>Every board has exactly one solution.</strong> All 300 are proven by exhaustive search, and the tap count shown is the true minimum (<a href="/en/proven-unique/">how we built them</a>).',
           '<strong>The chapters follow real optics.</strong> Reflection, half-silvered mirrors, dispersion, additive color, filters, spectroscopy and polarization, each opened by a card on the real physics, so teachers use it in class (<a href="/en/optics/">teacher\'s guide</a>).',
-          '<strong>You can finish it without seeing color.</strong> Every crystal shows its color as a shape too (red triangle, green square, blue circle). No ads, and it works offline.',
+          '<strong>You can finish it without seeing color.</strong> Every crystal shows its color as a shape too (red triangle, green square, blue circle). All 300 levels are free, no ads get in the way (only an optional ad you tap for a hint when you are out), and it works offline.',
         ],
       ],
       ['p', '<a href="/en/">About PRISM and store links</a>'],
@@ -209,7 +209,7 @@ const TEXT = {
         [
           '<strong>どの盤面も答えはひとつだけ。</strong>300面すべてを全探索で証明し、表示される最少タップ数も本当の最小値です。',
           '<strong>章が本物の光学の順に並んでいます。</strong>反射、ハーフミラー、分散、加法混色、フィルター、分光、偏光。章ごとに原理のカードがあり、授業にも使えます（<a href="/ja/optics/">先生向けの案内</a>）。',
-          '<strong>色が見えなくても最後まで遊べます。</strong>結晶の色は図形（赤は三角、緑は四角、青は丸）でも示されます。広告はなく、オフラインで遊べます。',
+          '<strong>色が見えなくても最後まで遊べます。</strong>結晶の色は図形（赤は三角、緑は四角、青は丸）でも示されます。300面はすべて無料で、遊びをさえぎる広告はありません（ヒントが0のとき自分で押したときだけ出る任意の広告のみ）。オフラインで遊べます。',
         ],
       ],
       ['p', '<a href="/ja/">PRISMの紹介とストアへのリンク</a>'],
@@ -268,7 +268,7 @@ const TEXT = {
         [
           '<strong>每关只有一个答案。</strong>300 关全部经穷举搜索证明，显示的最少点击数也是真正的最小值。',
           '<strong>章节按真实光学顺序编排。</strong>反射、半透镜、色散、加色混合、滤色、分光、偏振，每章开头有原理卡片，也可用于课堂（<a href="/zh-Hans/optics/">教师指南</a>）。',
-          '<strong>看不清颜色也能玩到最后。</strong>每个结晶的颜色同时用形状表示（红色三角、绿色方块、蓝色圆形）。没有广告，可离线游玩。',
+          '<strong>看不清颜色也能玩到最后。</strong>每个结晶的颜色同时用形状表示（红色三角、绿色方块、蓝色圆形）。300 关全部免费，没有打断游戏的广告（只有提示用完后主动点击才会出现的可选广告），可离线游玩。',
         ],
       ],
       ['p', '<a href="/zh-Hans/">PRISM 介绍与商店链接</a>'],
@@ -327,7 +327,7 @@ const TEXT = {
         [
           '<strong>Cada tablero tiene una sola solución.</strong> Los 300 están demostrados por búsqueda exhaustiva, y el número mínimo de toques que se muestra es el mínimo real (<a href="/es/proven-unique/">cómo los hicimos</a>).',
           '<strong>Los capítulos siguen el orden real de la óptica.</strong> Reflexión, espejos semitransparentes, dispersión, mezcla de colores, filtros, espectroscopia y polarización. Cada capítulo tiene una tarjeta con el principio físico, así que también se usa en clase (<a href="/es/optics/">guía para docentes</a>).',
-          '<strong>Puedes terminarlo aunque no distingas los colores.</strong> En cada cristal, el color también se indica con una forma (rojo, triángulo; verde, cuadrado; azul, círculo). No tiene anuncios y se juega sin internet.',
+          '<strong>Puedes terminarlo aunque no distingas los colores.</strong> En cada cristal, el color también se indica con una forma (rojo, triángulo; verde, cuadrado; azul, círculo). Los 300 niveles son gratis, no hay anuncios que estorben (solo uno opcional que tocas para conseguir una pista) y se juega sin internet.',
         ],
       ],
       ['p', '<a href="/es/">Presentación de PRISM y enlaces a las tiendas</a>'],
@@ -386,7 +386,7 @@ const TEXT = {
         [
           '<strong>Chaque plateau n’a qu’une seule solution.</strong> Les 300 ont été prouvés par recherche exhaustive, et le nombre minimal de touches affiché est le vrai minimum (<a href="/fr/proven-unique/">comment nous les avons construits</a>).',
           '<strong>Les chapitres suivent l’ordre réel de l’optique.</strong> Réflexion, miroirs semi-réfléchissants, dispersion, synthèse additive des couleurs, filtres, spectroscopie et polarisation. Chaque chapitre s’ouvre sur une carte expliquant le principe physique, si bien que des enseignants l’utilisent en classe (<a href="/fr/optics/">guide pour les enseignants</a>).',
-          '<strong>On peut le finir sans distinguer les couleurs.</strong> Sur chaque cristal, la couleur est aussi indiquée par une forme (rouge : triangle, vert : carré, bleu : cercle). Il n’y a pas de publicité et on joue sans connexion internet.',
+          '<strong>On peut le finir sans distinguer les couleurs.</strong> Sur chaque cristal, la couleur est aussi indiquée par une forme (rouge : triangle, vert : carré, bleu : cercle). Les 300 niveaux sont gratuits, aucune publicité ne gêne (seulement une publicité facultative que l’on touche pour un indice) et on joue sans connexion internet.',
         ],
       ],
       ['p', '<a href="/fr/">Présentation de PRISM et liens vers les boutiques</a>'],
@@ -444,7 +444,7 @@ const TEXT = {
         [
           '<strong>Setiap papan hanya punya satu jawaban.</strong> Ke-300 papan dibuktikan dengan pencarian menyeluruh, dan jumlah ketukan minimum yang ditampilkan adalah minimum yang sebenarnya (<a href="/id/proven-unique/">cara kami membuatnya</a>).',
           '<strong>Bab-babnya mengikuti urutan optika yang sebenarnya.</strong> Pemantulan, cermin setengah tembus, dispersi, pencampuran warna, filter, spektroskopi, dan polarisasi. Setiap bab punya kartu prinsip fisika, sehingga juga dipakai di kelas (<a href="/id/optics/">panduan untuk guru</a>).',
-          '<strong>Kamu bisa menamatkannya meski tidak bisa membedakan warna.</strong> Di setiap kristal, warna juga ditandai dengan bentuk (merah segitiga, hijau persegi, biru lingkaran). Tanpa iklan, dan bisa dimainkan tanpa internet.',
+          '<strong>Kamu bisa menamatkannya meski tidak bisa membedakan warna.</strong> Di setiap kristal, warna juga ditandai dengan bentuk (merah segitiga, hijau persegi, biru lingkaran). Ke-300 level gratis, tidak ada iklan yang mengganggu (hanya satu iklan opsional yang kamu ketuk untuk mendapat petunjuk), dan bisa dimainkan tanpa internet.',
         ],
       ],
       ['p', '<a href="/id/">Tentang PRISM dan tautan ke toko aplikasi</a>'],
@@ -503,7 +503,7 @@ const TEXT = {
         [
           '<strong>Jedes Spielfeld hat genau eine Lösung.</strong> Alle 300 sind durch vollständige Suche bewiesen, und die angezeigte Mindestzahl an Tipps ist das echte Minimum (<a href="/de/proven-unique/">wie wir sie gebaut haben</a>).',
           '<strong>Die Kapitel folgen der echten Reihenfolge der Optik.</strong> Reflexion, halbdurchlässige Spiegel, Dispersion, additive Farbmischung, Filter, Spektroskopie und Polarisation. Jedes Kapitel hat eine Karte zum physikalischen Prinzip, deshalb wird es auch im Unterricht eingesetzt (<a href="/de/optics/">Leitfaden für Lehrkräfte</a>).',
-          '<strong>Du kannst es auch ohne Farbsehen durchspielen.</strong> Auf jedem Kristall wird die Farbe zusätzlich als Form angezeigt (Rot Dreieck, Grün Quadrat, Blau Kreis). Keine Werbung, und es läuft offline.',
+          '<strong>Du kannst es auch ohne Farbsehen durchspielen.</strong> Auf jedem Kristall wird die Farbe zusätzlich als Form angezeigt (Rot Dreieck, Grün Quadrat, Blau Kreis). Alle 300 Level sind kostenlos, keine Werbung stört (nur eine optionale, die du für einen Tipp antippst), und es läuft offline.',
         ],
       ],
       ['p', '<a href="/de/">Über PRISM und Links zu den Stores</a>'],
@@ -562,7 +562,7 @@ const TEXT = {
         [
           '<strong>Cada tabuleiro tem uma única solução.</strong> Os 300 foram comprovados por busca exaustiva, e o número mínimo de toques exibido é o mínimo real (<a href="/pt-BR/proven-unique/">como os criamos</a>).',
           '<strong>Os capítulos seguem a ordem real da óptica.</strong> Reflexão, espelhos semitransparentes, dispersão, mistura aditiva de cores, filtros, espectroscopia e polarização. Cada capítulo tem um cartão com o princípio físico, por isso também é usado em sala de aula (<a href="/pt-BR/optics/">guia para professores</a>).',
-          '<strong>Você consegue terminar mesmo sem distinguir as cores.</strong> Em cada cristal, a cor também aparece como forma (vermelho, triângulo; verde, quadrado; azul, círculo). Não tem anúncios e funciona sem internet.',
+          '<strong>Você consegue terminar mesmo sem distinguir as cores.</strong> Em cada cristal, a cor também aparece como forma (vermelho, triângulo; verde, quadrado; azul, círculo). Os 300 níveis são gratuitos, nenhum anúncio atrapalha (só um opcional em que você toca para ganhar uma dica) e funciona sem internet.',
         ],
       ],
       ['p', '<a href="/pt-BR/">Sobre PRISM e links para as lojas</a>'],
@@ -620,7 +620,7 @@ const TEXT = {
         [
           '<strong>Mỗi bàn chơi chỉ có một đáp án duy nhất.</strong> Cả 300 bàn đều được chứng minh bằng cách tìm kiếm vét cạn, và số lần chạm tối thiểu được hiển thị là mức tối thiểu thật sự (<a href="/vi/proven-unique/">cách chúng tôi làm ra chúng</a>).',
           '<strong>Các chương theo đúng thứ tự của quang học.</strong> Phản xạ, gương bán mờ, tán sắc, trộn màu cộng, kính lọc, quang phổ học và phân cực. Mỗi chương có một thẻ về nguyên lý vật lí, nên cũng được dùng trong lớp học (<a href="/vi/optics/">hướng dẫn cho giáo viên</a>).',
-          '<strong>Bạn vẫn chơi hết được dù không phân biệt được màu.</strong> Trên mỗi tinh thể, màu còn được thể hiện bằng hình dạng (đỏ hình tam giác, xanh lá hình vuông, xanh dương hình tròn). Không có quảng cáo, và chơi được khi không có mạng.',
+          '<strong>Bạn vẫn chơi hết được dù không phân biệt được màu.</strong> Trên mỗi tinh thể, màu còn được thể hiện bằng hình dạng (đỏ hình tam giác, xanh lá hình vuông, xanh dương hình tròn). Cả 300 màn đều miễn phí, không có quảng cáo gây cản trở (chỉ có một quảng cáo tùy chọn bạn chạm vào để nhận gợi ý), và chơi được khi không có mạng.',
         ],
       ],
       ['p', '<a href="/vi/">Về PRISM và các liên kết đến cửa hàng ứng dụng</a>'],
@@ -679,7 +679,7 @@ const TEXT = {
         [
           '<strong>Ogni campo di gioco ha una sola soluzione.</strong> Tutti e 300 sono stati dimostrati con una ricerca esaustiva, e il numero minimo di tocchi mostrato è il minimo reale (<a href="/it/proven-unique/">come li abbiamo creati</a>).',
           '<strong>I capitoli seguono l\'ordine reale dell\'ottica.</strong> Riflessione, specchi semiriflettenti, dispersione, mescolanza additiva dei colori, filtri, spettroscopia e polarizzazione. Ogni capitolo ha una carta con il principio fisico, per questo viene usato anche in classe (<a href="/it/optics/">guida per gli insegnanti</a>).',
-          '<strong>Puoi finirlo anche se non distingui i colori.</strong> Su ogni cristallo il colore compare anche come forma (rosso triangolo, verde quadrato, blu cerchio). Niente pubblicità, e funziona senza connessione.',
+          '<strong>Puoi finirlo anche se non distingui i colori.</strong> Su ogni cristallo il colore compare anche come forma (rosso triangolo, verde quadrato, blu cerchio). Tutti i 300 livelli sono gratis, nessuna pubblicità dà fastidio (solo una facoltativa che tocchi per un indizio) e funziona senza connessione.',
         ],
       ],
       ['p', '<a href="/it/">Su PRISM e link agli store</a>'],
@@ -797,7 +797,7 @@ const TEXT = {
         [
           '<strong>每個棋盤只有一個答案。</strong>300 個棋盤全部經窮舉搜尋證明，顯示的最少點擊數也是真正的最小值（<a href="/zh-Hant/proven-unique/">我們怎麼做的</a>）。',
           '<strong>章節依真實光學的順序編排。</strong>反射、半透鏡、色散、加色混合、濾色、光譜分析、偏振，每章開頭有原理卡片，也可用於課堂（<a href="/zh-Hant/optics/">教師指南</a>）。',
-          '<strong>看不清顏色也能玩到最後。</strong>每顆水晶的顏色同時用形狀表示（紅色三角、綠色方塊、藍色圓形）。沒有廣告，可離線遊玩。',
+          '<strong>看不清顏色也能玩到最後。</strong>每顆水晶的顏色同時用形狀表示（紅色三角、綠色方塊、藍色圓形）。300 關全部免費，沒有打斷遊戲的廣告（只有提示用完後主動點擊才會出現的選用廣告），可離線遊玩。',
         ],
       ],
       ['p', '<a href="/zh-Hant/">PRISM 介紹與商店連結</a>'],
@@ -856,7 +856,7 @@ const TEXT = {
         [
           '<strong>ทุกกระดานมีคำตอบเดียว</strong> ทั้ง 300 กระดานพิสูจน์แล้วด้วยการค้นหาแบบครบทุกกรณี และจำนวนครั้งที่แตะน้อยที่สุดซึ่งแสดงไว้ก็เป็นค่าต่ำสุดจริง (<a href="/th/proven-unique/">วิธีที่เราสร้างด่าน</a>)',
           '<strong>บทเรียงตามลำดับของทัศนศาสตร์จริง</strong> ได้แก่ การสะท้อน กระจกกึ่งสะท้อน การกระจายแสง การผสมสี ฟิลเตอร์ สเปกโทรสโกปี และการโพลาไรซ์ ทุกบทมีการ์ดอธิบายหลักการทางฟิสิกส์ จึงใช้ในห้องเรียนได้ด้วย (<a href="/th/optics/">คู่มือสำหรับครู</a>)',
-          '<strong>แยกสีไม่ออกก็เล่นจนจบได้</strong> สีของคริสตัลแต่ละก้อนแสดงเป็นรูปร่างด้วย (แดงเป็นสามเหลี่ยม เขียวเป็นสี่เหลี่ยมจัตุรัส น้ำเงินเป็นวงกลม) ไม่มีโฆษณา และเล่นได้โดยไม่ต้องใช้อินเทอร์เน็ต',
+          '<strong>แยกสีไม่ออกก็เล่นจนจบได้</strong> สีของคริสตัลแต่ละก้อนแสดงเป็นรูปร่างด้วย (แดงเป็นสามเหลี่ยม เขียวเป็นสี่เหลี่ยมจัตุรัส น้ำเงินเป็นวงกลม) ทั้ง 300 ด่านเล่นฟรี ไม่มีโฆษณามารบกวน (มีเพียงโฆษณาที่เลือกได้ซึ่งแตะเพื่อรับคำใบ้) และเล่นได้โดยไม่ต้องใช้อินเทอร์เน็ต',
         ],
       ],
       ['p', '<a href="/th/">เกี่ยวกับ PRISM และลิงก์ไปยังสโตร์</a>'],
@@ -915,7 +915,7 @@ const TEXT = {
         [
           '<strong>У каждого поля только одно решение.</strong> Все 300 полей доказаны полным перебором, а показанное минимальное число нажатий – настоящий минимум (<a href="/ru/proven-unique/">как мы их делали</a>).',
           '<strong>Главы идут в порядке настоящей оптики.</strong> Отражение, полупрозрачные зеркала, дисперсия, смешение цветов, светофильтры, спектроскопия и поляризация. В каждой главе есть карточка с физическим принципом, поэтому игру используют и на уроках (<a href="/ru/optics/">руководство для учителей</a>).',
-          '<strong>Игру можно пройти, даже если не различаете цвета.</strong> На каждом кристалле цвет дополнительно обозначен фигурой (красный – треугольник, зелёный – квадрат, синий – круг). Нет рекламы, играть можно без интернета.',
+          '<strong>Игру можно пройти, даже если не различаете цвета.</strong> На каждом кристалле цвет дополнительно обозначен фигурой (красный – треугольник, зелёный – квадрат, синий – круг). Все 300 уровней бесплатны, реклама не мешает (только необязательная, на которую нажимаешь ради подсказки), играть можно без интернета.',
         ],
       ],
       ['p', '<a href="/ru/">О PRISM и ссылки на магазины</a>'],

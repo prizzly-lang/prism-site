@@ -22,7 +22,8 @@
  * **가격은 쓰지 않는다.** 1.5(유료)와 1.6(iOS 무료 + 잠금해제)이 2주 간격으로 나가서,
  * 글에 적으면 어느 한쪽에서 거짓이 된다. 가격은 랜딩 페이지와 JSON-LD가 한 곳에서 맡는다.
  * 같은 이유로 「인앱결제 없음」, 「완전 오프라인」도 쓰지 않고 두 버전 모두에서 참인
- * 「광고·회원가입 없음」, 「플레이 중에는 인터넷이 필요 없음」만 쓴다.
+ * 「회원가입 없음」, 「플레이 중에는 인터넷이 필요 없음」만 쓴다. 「광고 없음」은 힌트용 선택 광고가
+ * 생긴 뒤로 참이 아니다(2026-12-17).
  *
  * 2026-12-03: 스페인어·프랑스어를 더했다. 앱에 두 언어가 없어 카드 문구는 영어·한국어 카드를
  * 충실히 옮겼고, 원리 카드 사진은 영어판(en-chN.webp, 영어 크기)을 쓰며 알트에 카드 글이 영어라고 밝혔다.
@@ -268,7 +269,7 @@ const TEXT = {
         [
           `1챕터 14판은 설치 없이 <a href="/play/">브라우저 체험판</a>으로 해 볼 수 있습니다. 수업 전에 미리 보기 좋습니다.`,
           `1~4챕터의 판 네 개로 만든 <a href="/worksheets/path-of-light/">인쇄용 학습지 「빛의 길 찾기」</a>가 있습니다. 흑백으로 인쇄해도 풀리고, 정답지가 따로 있습니다.`,
-          '광고와 회원가입이 없습니다. 플레이하는 동안 인터넷이 필요 없습니다.',
+          '회원가입이 없고, 광고는 힌트용으로 직접 고를 때만 나옵니다. 플레이하는 동안 인터넷이 필요 없습니다.',
           '색을 구별하기 어려워도 전부 풀 수 있습니다. 결정마다 색을 나타내는 도형이 새겨져 있습니다(빨강은 삼각형, 초록은 사각형, 파랑은 원. 노란 결정에는 삼각형과 사각형이 함께).',
           '글자 크기를 세 단계로 바꿀 수 있고, 기기의 「동작 줄이기」 설정을 따릅니다.',
           '원리 카드는 챕터에 처음 들어갈 때 뜨고, 앱의 「빛의 원리」 화면에서 언제든 다시 볼 수 있습니다. 덧붙인 이야기(LIGO, 뉴턴, 헬륨 등)는 그 화면에 있습니다.',
@@ -384,7 +385,7 @@ const TEXT = {
         [
           `Chapter 1 (14 levels) is playable in the browser with nothing to install: <a href="/play/">try the demo</a>. Handy for a look before class.`,
           `A <a href="/en/worksheets/path-of-light/">printable worksheet, Path of Light</a>, uses four boards from chapters 1 to 4. It works in black and white and has a separate answer key.`,
-          'No ads and no sign-up. No internet connection is needed while playing.',
+          'No sign-up, and ads appear only if you choose to watch one for a hint (iOS). No internet connection is needed while playing.',
           'Fully playable without telling colors apart. Every crystal carries a shape for each color it needs (red is a triangle, green a square, blue a circle; a yellow crystal shows a triangle and a square).',
           'Three text sizes, and the game follows the device\'s Reduce Motion setting.',
           'Each principle card appears the first time you enter its chapter and can be reopened any time from the app\'s "How light works" screen. The extra stories (LIGO, Newton, helium and more) are on that screen.',
@@ -499,7 +500,7 @@ const TEXT = {
         'ul',
         [
           `1章の14面は、インストールなしで<a href="/play/">ブラウザ体験版</a>で遊べます。授業の前に下見するのに便利です。`,
-          '広告も会員登録もありません。遊んでいるあいだはインターネットが要りません。',
+          '会員登録はなく、広告はヒントのために自分で選んだときだけ表示されます。遊んでいるあいだはインターネットが要りません。',
           '色の見分けがつきにくくても、すべて解けます。結晶には色ごとの図形が刻まれています（赤は三角、緑は四角、青は丸。黄の結晶には三角と四角）。',
           '文字の大きさを3段階で変えられ、端末の「視差効果を減らす」設定に従います。',
           '原理カードは章に初めて入るときに表示され、アプリの「光のしくみ」画面からいつでも見直せます。LIGO、ニュートン、ヘリウムなどの補足はその画面にあります。',
@@ -614,7 +615,7 @@ const TEXT = {
         'ul',
         [
           `第 1 章的 14 关无需安装，可以在<a href="/play/">浏览器试玩版</a>里玩。适合课前先看一看。`,
-          '没有广告，无需注册。游戏过程中不需要联网。',
+          '无需注册，广告仅在你主动选择观看以获得提示时才会出现。游戏过程中不需要联网。',
           '分不清颜色也能全部通关。每颗结晶上都刻有代表颜色的图形（红是三角形，绿是正方形，蓝是圆形；黄色结晶上同时有三角形和正方形）。',
           '文字大小可调三档，并遵循设备的「减弱动态效果」设置。',
           '原理卡片在第一次进入章节时出现，之后随时可以在应用的「光的原理」页面重看。LIGO、牛顿、氦等补充故事也在那个页面里。',
@@ -730,7 +731,7 @@ const TEXT = {
         [
           `Los 14 niveles del capítulo 1 se pueden jugar en el navegador sin instalar nada: <a href="/play/">prueba la demo</a> (el juego está en inglés). Viene bien para echarle un vistazo antes de clase.`,
           `Hay una <a href="/es/worksheets/path-of-light/">ficha imprimible, «El camino de la luz»</a>, hecha con cuatro tableros de los capítulos 1 a 4. Se puede resolver impresa en blanco y negro y tiene una hoja de soluciones aparte.`,
-          'Sin anuncios ni registro. No hace falta conexión a internet mientras juegas.',
+          'Sin registro, y el único anuncio es uno opcional que tocas para conseguir una pista. No hace falta conexión a internet mientras juegas.',
           'Se puede completar entero aunque te cueste distinguir los colores. Cada cristal lleva grabada una forma por cada color (rojo, triángulo; verde, cuadrado; azul, círculo; un cristal amarillo lleva un triángulo y un cuadrado).',
           'El tamaño del texto se puede cambiar en tres niveles, y el juego respeta el ajuste «Reducir movimiento» del dispositivo.',
           'Cada tarjeta de principio aparece la primera vez que entras en su capítulo, y puedes volver a verla cuando quieras en la pantalla «How light works» de la aplicación. Las historias adicionales (LIGO, Newton, el helio, etc.) están en esa pantalla.',
@@ -846,7 +847,7 @@ const TEXT = {
         [
           `Les 14 niveaux du chapitre 1 se jouent dans le navigateur, sans rien installer : <a href="/play/">essayer la démo</a> (le jeu est en anglais). Pratique pour y jeter un œil avant le cours.`,
           `Une <a href="/fr/worksheets/path-of-light/">fiche à imprimer, « Le chemin de la lumière »</a>, reprend quatre plateaux des chapitres 1 à 4. Elle se résout aussi imprimée en noir et blanc et a un corrigé séparé.`,
-          'Pas de publicité ni d’inscription. Aucune connexion Internet n’est nécessaire pendant la partie.',
+          'Pas d’inscription, et la seule publicité est une publicité facultative que l’on touche pour un indice. Aucune connexion Internet n’est nécessaire pendant la partie.',
           'Entièrement jouable même si l’on distingue mal les couleurs. Chaque cristal porte une forme gravée pour chaque couleur (rouge : triangle, vert : carré, bleu : cercle ; un cristal jaune porte un triangle et un carré).',
           'La taille du texte se règle sur trois niveaux, et le jeu respecte le réglage « Réduire les animations » de l’appareil.',
           'Chaque carte de principe s’affiche la première fois que l’on entre dans son chapitre et peut être revue à tout moment depuis l’écran « How light works » de l’application. Les histoires complémentaires (LIGO, Newton, l’hélium, etc.) se trouvent sur cet écran.',
@@ -962,7 +963,7 @@ const TEXT = {
         [
           `14 level bab 1 bisa dimainkan di peramban tanpa memasang apa pun: <a href="/play/">coba demonya</a> (gimnya berbahasa Inggris). Cocok untuk melihat-lihat sebelum pelajaran.`,
           `Ada <a href="/id/worksheets/path-of-light/">lembar kerja cetak “Jalan Cahaya”</a> yang dibuat dari empat papan bab 1 sampai 4. Bisa dikerjakan meski dicetak hitam-putih, dan ada lembar kunci jawaban terpisah.`,
-          'Tanpa iklan dan tanpa pendaftaran. Tidak perlu koneksi internet selama bermain.',
+          'Tanpa pendaftaran, dan satu-satunya iklan adalah iklan opsional yang diketuk untuk mendapat petunjuk. Tidak perlu koneksi internet selama bermain.',
           'Bisa diselesaikan seluruhnya meski kamu sulit membedakan warna. Setiap kristal diukir bentuk untuk tiap warna yang dibutuhkannya (merah segitiga, hijau persegi, biru lingkaran; kristal kuning memuat segitiga dan persegi).',
           'Ukuran teks bisa diubah dalam tiga tingkat, dan gim mengikuti pengaturan “Kurangi Gerakan” di perangkat.',
           'Setiap kartu prinsip muncul saat pertama kali kamu masuk ke babnya, dan bisa dibuka lagi kapan saja dari layar “How light works” di aplikasi. Cerita tambahan (LIGO, Newton, helium, dan lainnya) ada di layar itu.',
@@ -1078,7 +1079,7 @@ const TEXT = {
         [
           `Die 14 Level von Kapitel 1 lassen sich ohne Installation im Browser spielen: <a href="/play/">Demo ausprobieren</a> (das Spiel ist auf Englisch). Praktisch, um vor dem Unterricht einen Blick darauf zu werfen.`,
           `Es gibt ein <a href="/de/worksheets/path-of-light/">Arbeitsblatt zum Ausdrucken, „Der Weg des Lichts“</a>, mit vier Spielfeldern aus den Kapiteln 1 bis 4. Es lässt sich auch schwarz-weiß gedruckt lösen und hat ein eigenes Lösungsblatt.`,
-          'Keine Werbung und keine Registrierung. Während des Spielens ist keine Internetverbindung nötig.',
+          'Keine Registrierung, und die einzige Werbung ist eine optionale, die man für einen Tipp antippt. Während des Spielens ist keine Internetverbindung nötig.',
           'Vollständig lösbar, auch wenn man Farben schlecht unterscheiden kann. Jeder Kristall trägt für jede Farbe ein eingraviertes Symbol (Rot ein Dreieck, Grün ein Quadrat, Blau ein Kreis; ein gelber Kristall trägt ein Dreieck und ein Quadrat).',
           'Die Textgröße lässt sich in drei Stufen einstellen, und das Spiel folgt der Geräteeinstellung „Bewegung reduzieren“.',
           'Jede Prinzipkarte erscheint, wenn du ihr Kapitel zum ersten Mal betrittst, und lässt sich jederzeit über den Bildschirm „How light works“ in der App wieder aufrufen. Die zusätzlichen Geschichten (LIGO, Newton, Helium und mehr) stehen auf diesem Bildschirm.',
@@ -1194,7 +1195,7 @@ const TEXT = {
         [
           `As 14 fases do capítulo 1 podem ser jogadas no navegador sem instalar nada: <a href="/play/">experimente a demo</a> (o jogo está em inglês). É útil para dar uma olhada antes da aula.`,
           `Há uma <a href="/pt-BR/worksheets/path-of-light/">folha de atividades para imprimir, “O caminho da luz”</a>, feita com quatro tabuleiros dos capítulos 1 a 4. Dá para resolver impressa em preto e branco, e ela tem uma folha de respostas separada.`,
-          'Sem anúncios nem cadastro. Não é preciso conexão com a internet enquanto você joga.',
+          'Sem cadastro, e o único anúncio é um opcional em que se toca para ganhar uma dica. Não é preciso conexão com a internet enquanto você joga.',
           'Dá para completar tudo mesmo com dificuldade para distinguir cores. Cada cristal tem gravada uma forma para cada cor (vermelho, triângulo; verde, quadrado; azul, círculo; um cristal amarelo tem um triângulo e um quadrado).',
           'O tamanho do texto pode ser ajustado em três níveis, e o jogo respeita a configuração “Reduzir movimento” do aparelho.',
           'Cada cartão de princípio aparece na primeira vez que você entra no capítulo dele, e você pode revê-lo quando quiser na tela “How light works” do aplicativo. As histórias extras (LIGO, Newton, o hélio etc.) ficam nessa tela.',
@@ -1309,7 +1310,7 @@ const TEXT = {
         [
           `14 màn của chương 1 có thể chơi ngay trên trình duyệt mà không cần cài gì: <a href="/play/">thử bản chơi thử</a> (trò chơi bằng tiếng Anh). Hữu ích để xem qua trước giờ học.`,
           `Có <a href="/vi/worksheets/path-of-light/">phiếu học tập để in, “Đường đi của ánh sáng”</a>, làm từ bốn bàn chơi của các chương 1 đến 4. In đen trắng vẫn giải được, và có một tờ đáp án riêng.`,
-          'Không có quảng cáo và không cần đăng ký. Không cần kết nối mạng trong khi chơi.',
+          'Không cần đăng ký, và quảng cáo duy nhất là quảng cáo tùy chọn chạm vào để nhận gợi ý. Không cần kết nối mạng trong khi chơi.',
           'Vẫn hoàn thành được mọi thứ dù khó phân biệt màu. Mỗi tinh thể được khắc một hình cho mỗi màu (đỏ hình tam giác; xanh lá hình vuông; xanh dương hình tròn; tinh thể vàng có một hình tam giác và một hình vuông).',
           'Cỡ chữ chỉnh được ở ba mức, và trò chơi tôn trọng cài đặt “Giảm chuyển động” của thiết bị.',
           'Mỗi thẻ nguyên lý hiện ra lần đầu bạn vào chương của nó, và bạn có thể xem lại bất cứ lúc nào ở màn hình “How light works” của ứng dụng. Các câu chuyện thêm (LIGO, Newton, heli, v.v.) nằm trong màn hình đó.',
@@ -1425,7 +1426,7 @@ const TEXT = {
         [
           `I 14 livelli del capitolo 1 si possono giocare nel browser senza installare nulla: <a href="/play/">prova la demo</a> (il gioco è in inglese). Utile per dare un\'occhiata prima della lezione.`,
           `C'è una <a href="/it/worksheets/path-of-light/">scheda di lavoro da stampare, «Il cammino della luce»</a>, fatta con quattro campi di gioco dei capitoli da 1 a 4. Si può risolvere stampata in bianco e nero, e ha un foglio di soluzioni a parte.`,
-          'Niente pubblicità né registrazione. Non serve connessione a internet mentre si gioca.',
+          'Nessuna registrazione, e l’unica pubblicità è una facoltativa che si tocca per un indizio. Non serve connessione a internet mentre si gioca.',
           'Si può completare tutto anche con difficoltà a distinguere i colori. Ogni cristallo ha impressa una forma per ogni colore (rosso, triangolo; verde, quadrato; blu, cerchio; un cristallo giallo ha un triangolo e un quadrato).',
           'La dimensione del testo si regola su tre livelli, e il gioco rispetta l\'impostazione «Riduci movimento» del dispositivo.',
           'Ogni carta del principio compare la prima volta che entri nel suo capitolo, e puoi rivederla quando vuoi dalla schermata «How light works» dell\'app. Le storie extra (LIGO, Newton, l\'elio ecc.) stanno in quella schermata.',
@@ -1541,7 +1542,7 @@ const TEXT = {
         [
           `1. bölümün 14 seviyesi, hiçbir şey kurmadan tarayıcıda oynanabilir: <a href="/play/">demoyu dene</a> (oyun İngilizce). Derse girmeden önce göz atmak için kullanışlı.`,
           `1. ile 4. bölümlerden dört tahtayla hazırlanmış <a href="/tr/worksheets/path-of-light/">yazdırılabilir çalışma kâğıdı, “Işığın Yolu”</a> var. Siyah beyaz basılmış hâliyle çözülebilir ve ayrı bir cevap kâğıdı var.`,
-          'Reklam ve kayıt yok. Oynarken internet bağlantısı gerekmez.',
+          'Kayıt yok, tek reklam ipucu için dokunulan isteğe bağlı bir reklamdır. Oynarken internet bağlantısı gerekmez.',
           'Renkleri ayırt etmekte zorlanılsa bile her şey tamamlanabilir. Her kristalin her rengi için üzerinde bir şekil vardır (kırmızı, üçgen; yeşil, kare; mavi, daire; sarı bir kristalde bir üçgen ve bir kare bulunur).',
           'Yazı boyutu üç kademede ayarlanabilir ve oyun cihazın “Hareketi azalt” ayarına uyar.',
           'Her ilke kartı, bölümüne ilk girdiğinde çıkar ve istediğin zaman uygulamanın “How light works” ekranından yeniden açılabilir. Ek hikâyeler (LIGO, Newton, helyum vb.) o ekrandadır.',
@@ -1657,7 +1658,7 @@ const TEXT = {
         [
           `第 1 章的 14 關不用安裝，可以在<a href="/play/">瀏覽器試玩版</a>裡玩（遊戲為英文）。適合上課前先看一看。`,
           `第 1 到第 4 章的四個棋盤做成了<a href="/zh-Hant/worksheets/path-of-light/">可列印的學習單「光的路徑」</a>。黑白列印也能做，另有獨立的解答頁。`,
-          '沒有廣告，不用註冊。遊玩過程中不需要連網。',
+          '不用註冊，廣告只在你主動選擇觀看以獲得提示時才會出現。遊玩過程中不需要連網。',
           '分不清顏色也能全部通關。每顆水晶上都刻有代表顏色的圖形（紅是三角形，綠是正方形，藍是圓形；黃色水晶上同時有三角形和正方形）。',
           '文字大小可調三檔，並遵循裝置的「減少動態效果」設定。',
           '原理卡片在第一次進入章節時出現，之後隨時可以在應用程式的「How light works」頁面重看。LIGO、牛頓、氦等補充故事也在那個頁面裡。',
@@ -1773,7 +1774,7 @@ const TEXT = {
         [
           `บทที่ 1 ทั้ง 14 ด่านเล่นได้ในเบราว์เซอร์โดยไม่ต้องติดตั้งอะไร: <a href="/play/">ลองเล่นเดโม</a> (เกมเป็นภาษาอังกฤษ) สะดวกสำหรับดูก่อนเข้าสอน`,
           `มี<a href="/th/worksheets/path-of-light/">ใบงานสำหรับพิมพ์ “เส้นทางของแสง”</a> ที่ทำจากกระดานสี่แผ่นในบทที่ 1 ถึง 4 พิมพ์ขาวดำแล้วทำได้ และมีใบเฉลยแยกต่างหาก`,
-          'ไม่มีโฆษณาและไม่ต้องสมัครสมาชิก ระหว่างเล่นไม่ต้องใช้อินเทอร์เน็ต',
+          'ไม่ต้องสมัครสมาชิก และโฆษณาเดียวคือโฆษณาแบบเลือกได้ที่แตะเพื่อรับคำใบ้ ระหว่างเล่นไม่ต้องใช้อินเทอร์เน็ต',
           'ถึงแยกสีไม่ออกก็เล่นผ่านได้ทั้งหมด คริสตัลทุกก้อนมีรูปร่างที่แทนแต่ละสี (แดงเป็นสามเหลี่ยม เขียวเป็นสี่เหลี่ยมจัตุรัส น้ำเงินเป็นวงกลม ส่วนคริสตัลสีเหลืองมีทั้งสามเหลี่ยมและสี่เหลี่ยมจัตุรัส)',
           'ปรับขนาดตัวอักษรได้สามระดับ และเกมทำตามการตั้งค่า “ลดการเคลื่อนไหว” ของอุปกรณ์',
           'การ์ดหลักการแต่ละใบจะขึ้นเมื่อเข้าสู่บทนั้นครั้งแรก และเปิดดูซ้ำได้ทุกเมื่อจากหน้า “How light works” ในแอป เรื่องเล่าเพิ่มเติม (LIGO นิวตัน ฮีเลียม ฯลฯ) อยู่ในหน้านั้น',
@@ -1889,7 +1890,7 @@ const TEXT = {
         [
           `14 уровней 1-й главы можно пройти в браузере без установки: <a href="/play/">попробуйте демо</a> (игра на английском). Удобно просмотреть перед уроком.`,
           `Из четырёх полей глав 1–4 сделан <a href="/ru/worksheets/path-of-light/">печатный рабочий лист «Путь света»</a>. Его можно решать в чёрно-белой распечатке, а ответы вынесены на отдельный лист.`,
-          'Нет рекламы и регистрации. Во время игры интернет не нужен.',
+          'Регистрации нет, а единственная реклама – необязательная, на которую нажимают ради подсказки. Во время игры интернет не нужен.',
           'Все уровни можно пройти, даже если трудно различать цвета. На каждом кристалле для каждого цвета есть своя фигура (красный – треугольник, зелёный – квадрат, синий – круг; на жёлтом кристалле есть и треугольник, и квадрат).',
           'Размер шрифта настраивается в три шага, а игра учитывает системную настройку «Уменьшение движения».',
           'Каждая карточка с принципом появляется при первом входе в главу, и её можно в любой момент открыть снова на экране «How light works» в приложении. Дополнительные истории (LIGO, Ньютон, гелий и другие) находятся на том же экране.',

@@ -1,12 +1,11 @@
 # PRISM
 
 > 빛을 배우는 곳과, 탭 한 번으로 빛을 접어 결정을 밝히는 iOS·Android 퍼즐 게임. 게임은 300판,
-> 모든 판의 정답은 하나뿐. 광고·구독·회원가입이 없고, 한 번 결제로 전부 열린다. iOS는 무료로
-> 받아 1챕터 14판을 해 보고 앱 안에서 열고, Android는 받을 때 결제한다.
+> 모든 판의 정답은 하나뿐. 300판이 iOS·Android 모두 무료로 처음부터 열려 있고, 구독·회원가입이 없다. 광고는 힌트가 0일 때
+> 사용자가 직접 누르는 보상형 영상 광고뿐이다(힌트 3개로 시작, 4시간마다 1개 충전, 최대 3개). 유료이던 때 구입한 사람은 힌트 무제한·광고 없음.
 > A place to learn about light, and a tap-to-rotate light puzzle game for iOS and Android.
-> 300 boards, each with exactly one solution. No ads, no subscription, no sign-up; one
-> purchase opens everything. Free to download on iOS with chapter 1 (14 levels) free and a
-> one-time unlock in the app; a one-time purchase on Android.
+> 300 boards, each with exactly one solution, all free on iOS and Android, no subscription, no sign-up. The only ad is an optional rewarded
+> video the player taps when out of hints (3 hints to start, +1 every 4 hours, max 3). People who bought the game when it was paid keep unlimited hints and no ads.
 
 ## 사실 / Facts
 
@@ -15,7 +14,7 @@
 - 플랫폼 / Platform: iOS 16.0+ (iPhone, iPad), Android 7.0+
 - 버전 / Version: iOS 1.7, Android 1.7. 첫 출시 / First released: 2026-08-27. 이 파일 갱신 / Updated: 2026-12-09
 - 스토어 / Stores: [App Store](https://apps.apple.com/app/id6803019903), [Google Play](https://play.google.com/store/apps/details?id=co.adriven.prism)
-- 가격 / Price: iOS 무료 다운로드 + 잠금해제 ₩3,900, Android ₩3,900(대한민국 기준, 지역별 파생) / iOS free download with a KRW 3,900 unlock, Android KRW 3,900
+- 가격 / Price: iOS·Android 모두 무료, 300판 전부 열림. 힌트 3개 시작·4시간마다 +1(최대 3), 0일 때 선택형 보상 광고 / free on iOS and Android, all 300 levels open; hints start at 3, +1 per 4 hours (max 3), optional rewarded ad only when out
 - 용량 / Size: 5MB 미만. 이미지 파일이 없고 전부 코드로 그린다 / under 5MB, no image files, everything drawn in code
 - 언어 / Languages: 한국어, English, 日本語, 简体中文
 - 접근성 / Accessibility: 색을 보지 못해도 전부 플레이 가능(결정마다 도형 표시), 글자 크기 3단계, 「동작 줄이기」 지원 / fully playable without color vision
@@ -265,21 +264,21 @@
 
 ## 앱 소개 / The app
 
-- [한국어](https://prism.adriven.co/): 탭하면 빛이 꺾입니다. 규칙이 하나뿐인 미니멀 퍼즐. 300레벨, 정답은 모두 하나. 광고도 구독도 없이 한 번 결제로 전부.
-- [English](https://prism.adriven.co/en/): Tap and the light bends. A minimal puzzle with exactly one rule. 300 levels, one solution each. No ads, no subscription, one purchase for everything.
-- [日本語](https://prism.adriven.co/ja/): タップすると光が曲がります。ルールがひとつだけのミニマルなパズル。300レベル、答えはすべてひとつ。広告もサブスクもなく、一度の購入ですべて。
-- [简体中文](https://prism.adriven.co/zh-Hans/): 点一下，光就会拐弯。只有一条规则的极简解谜。300 个关卡，每关只有一个答案。没有广告，没有订阅，一次购买解锁全部。
-- [Español](https://prism.adriven.co/es/): Toca y la luz cambia de dirección. Un puzle minimalista con una sola regla. 300 niveles, una única solución en cada uno. Sin anuncios ni suscripciones, y un solo pago lo abre todo.
-- [Français](https://prism.adriven.co/fr/): Touchez, et la lumière change de direction. Un puzzle minimaliste avec une seule règle. 300 niveaux, une seule solution pour chacun. Sans publicité ni abonnement, et un seul achat ouvre tout.
-- [Bahasa Indonesia](https://prism.adriven.co/id/): Ketuk, dan cahaya berbelok. Teka-teki minimalis dengan satu aturan saja. 300 level, masing-masing hanya punya satu solusi. Tanpa iklan dan tanpa langganan, dan satu kali pembayaran membuka semuanya.
-- [Deutsch](https://prism.adriven.co/de/): Tippen, und das Licht ändert die Richtung. Ein minimalistisches Rätsel mit nur einer Regel. 300 Level, jedes mit genau einer Lösung. Ohne Werbung und ohne Abo, ein einziger Kauf schaltet alles frei.
-- [Português (Brasil)](https://prism.adriven.co/pt-BR/): Toque e a luz muda de direção. Um quebra-cabeça minimalista com uma regra só. 300 níveis, cada um com uma única solução. Sem anúncios e sem assinatura, e um único pagamento libera tudo.
-- [Tiếng Việt](https://prism.adriven.co/vi/): Chạm một cái, ánh sáng đổi hướng. Trò chơi giải đố tối giản chỉ có một luật. 300 màn, mỗi màn chỉ có một lời giải. Không quảng cáo, không đăng ký gói, chỉ trả một lần là mở khóa tất cả.
-- [Italiano](https://prism.adriven.co/it/): Tocca, e la luce cambia direzione. Un puzzle minimalista con una sola regola. 300 livelli, ognuno con una sola soluzione. Senza pubblicità e senza abbonamento, un solo acquisto sblocca tutto.
-- [Türkçe](https://prism.adriven.co/tr/): Dokun, ışık yön değiştirsin. Tek kuralı olan minimalist bir bulmaca. 300 seviye, her birinin tek bir çözümü var. Reklamsız, aboneliksiz; tek seferlik ödeme her şeyi açar.
-- [繁體中文](https://prism.adriven.co/zh-Hant/): 點一下，光就會轉彎。只有一條規則的極簡謎題遊戲。300 個關卡，每關只有一個解答。沒有廣告，沒有訂閱，一次購買解鎖全部。
-- [ไทย](https://prism.adriven.co/th/): แตะหนึ่งครั้ง แสงก็เปลี่ยนทิศ เกมปริศนาแนวมินิมอลที่มีกติกาข้อเดียว 300 ด่าน แต่ละด่านมีคำตอบเดียว ไม่มีโฆษณา ไม่มีการสมัครสมาชิก จ่ายครั้งเดียวปลดล็อกทั้งหมด
-- [Русский](https://prism.adriven.co/ru/): Нажмите, и свет изменит направление. Минималистичная головоломка с единственным правилом. 300 уровней, у каждого одно решение. Без рекламы и подписки, один платёж открывает всё.
+- [한국어](https://prism.adriven.co/): 탭하면 빛이 꺾입니다. 규칙이 하나뿐인 미니멀 퍼즐. 300레벨, 정답은 모두 하나, 전부 무료. 구독도 가입도 없고, 광고는 힌트를 위해 직접 고를 때만.
+- [English](https://prism.adriven.co/en/): Tap and the light bends. A minimal puzzle with exactly one rule. 300 levels, one solution each, all free. No subscription, no sign-up; an optional ad only if you choose it for a hint.
+- [日本語](https://prism.adriven.co/ja/): タップすると光が曲がります。ルールがひとつだけのミニマルなパズル。300レベル、答えはすべてひとつで、すべて無料。サブスクも会員登録もなく、広告はヒントのために自分で選んだときだけ。
+- [简体中文](https://prism.adriven.co/zh-Hans/): 点一下，光就会拐弯。只有一条规则的极简解谜。300 个关卡，每关只有一个答案，全部免费。没有订阅，无需注册；只有在你主动选择换取提示时才会出现广告。
+- [Español](https://prism.adriven.co/es/): Toca y la luz cambia de dirección. Un puzle minimalista con una sola regla. 300 niveles, una única solución en cada uno, todos gratis. Sin suscripciones ni registro; un anuncio opcional solo si eliges verlo para conseguir una pista.
+- [Français](https://prism.adriven.co/fr/): Touchez et la lumière tourne. Un puzzle minimaliste avec une seule règle. 300 niveaux, une seule solution chacun, tous gratuits. Ni abonnement ni inscription ; une publicité facultative seulement si vous choisissez de la regarder pour un indice.
+- [Bahasa Indonesia](https://prism.adriven.co/id/): Ketuk dan cahaya pun berbelok. Teka-teki minimalis dengan satu aturan saja. 300 level, tiap level hanya punya satu solusi, semuanya gratis. Tanpa langganan dan pendaftaran; iklan opsional hanya jika kamu memilih menontonnya untuk mendapat petunjuk.
+- [Deutsch](https://prism.adriven.co/de/): Tippen, und das Licht knickt ab. Ein minimalistisches Rätsel mit nur einer Regel. 300 Level, jeweils genau eine Lösung, alle kostenlos. Kein Abo, keine Registrierung; eine optionale Werbung nur, wenn du sie für einen Tipp wählst.
+- [Português (Brasil)](https://prism.adriven.co/pt-BR/): Toque e a luz muda de direção. Um quebra-cabeça minimalista com uma única regra. 300 níveis, uma única solução em cada um, todos de graça. Sem assinatura nem cadastro; um anúncio opcional só se você escolher assisti-lo para ganhar uma dica.
+- [Tiếng Việt](https://prism.adriven.co/vi/): Chạm một cái, ánh sáng sẽ rẽ hướng. Trò giải đố tối giản chỉ có một luật. 300 màn, mỗi màn chỉ có một đáp án, tất cả đều miễn phí. Không gói đăng ký, không cần tài khoản; chỉ có quảng cáo tùy chọn khi bạn tự chọn xem để nhận gợi ý.
+- [Italiano](https://prism.adriven.co/it/): Tocca e la luce cambia direzione. Un puzzle minimalista con una sola regola. 300 livelli, una sola soluzione per ciascuno, tutti gratis. Niente abbonamento né registrazione; una pubblicità facoltativa solo se scegli di guardarla per avere un indizio.
+- [Türkçe](https://prism.adriven.co/tr/): Dokun, ışık yön değiştirsin. Tek kuralı olan minimalist bir bulmaca. 300 seviye, her birinin tek çözümü var, hepsi ücretsiz. Abonelik ve kayıt yok; isteğe bağlı reklam yalnızca ipucu için izlemeyi seçersen çıkar.
+- [繁體中文](https://prism.adriven.co/zh-Hant/): 點一下，光就會轉彎。只有一條規則的極簡謎題遊戲。300 個關卡，每關只有一個解答，全部免費。沒有訂閱，不用註冊；只有在你主動選擇換取提示時才會出現廣告。
+- [ไทย](https://prism.adriven.co/th/): แตะแล้วแสงจะเลี้ยวทิศทาง เกมปริศนาแบบมินิมอลที่มีกติกาเดียว 300 ด่าน แต่ละด่านมีคำตอบเดียว เล่นฟรีทั้งหมด ไม่มีการสมัครสมาชิกหรือลงทะเบียน มีโฆษณาแบบเลือกได้เฉพาะเมื่อคุณเลือกดูเพื่อรับคำใบ้
+- [Русский](https://prism.adriven.co/ru/): Нажмите, и свет изменит направление. Минималистичная головоломка с единственным правилом. 300 уровней, у каждого одно решение, все бесплатно. Без подписки и регистрации; необязательная реклама только если вы сами решите посмотреть её ради подсказки.
 
 ## 글 / Writing
 
