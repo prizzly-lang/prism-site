@@ -855,6 +855,67 @@ function rayleigh(lang) {
   return svg(lang, W, H, t.title, t.desc, body);
 }
 
+// ---------------------------------------------------------------- 12. 오목거울과 볼록거울 (2026-12-23)
+// 나란한 빛 네 줄기가 굽은 거울에서 반사되는 길. 거울은 포물면 x = y²/(4f)로 계산해 반사된 빛(볼록거울은 뒤로 이은 점선)이
+// 정확히 초점을 지난다. desc는 learn/curved-mirrors.mjs 그림 alt와 같은 문장(alt 앞의 「그림: 」 말만 다르다).
+
+const CURVED = {
+  ko: { title: '오목거울과 볼록거울에서 나란한 빛이 반사되는 모습', concave: ['오목거울'], convex: ['볼록거울'], focus: '초점', gather: ['반사된 빛이', '초점에 모인다'], spread: ['거울 뒤 초점에서', '나온 것처럼 퍼진다'],
+    desc: '왼쪽은 오목거울입니다. 나란히 들어온 빛 네 줄기가 움푹한 면에서 반사되어 거울 앞의 한 점, 초점에 모였다가 지나갑니다. 오른쪽은 볼록거울입니다. 나란히 들어온 빛 네 줄기가 볼록한 면에서 반사되어 바깥쪽으로 퍼집니다. 퍼진 빛을 거울 뒤로 거꾸로 이은 점선은 거울 뒤의 한 점, 초점에서 만납니다.' },
+  en: { title: 'How parallel light reflects from a concave and a convex mirror', concave: ['concave mirror'], convex: ['convex mirror'], focus: 'focus', gather: ['reflected light', 'meets at the focus'], spread: ['light spreads as if from', 'a focus behind the mirror'],
+    desc: 'on the left, a concave mirror. Four parallel rays reflect from the hollow surface, meet at one point in front of the mirror, the focus, and pass on. On the right, a convex mirror. Four parallel rays reflect from the bulging surface and spread outward. Dashed lines that trace the spreading rays back behind the mirror meet at one point there, the focus.' },
+  'ja': {"title":"凹面鏡と凸面鏡で平行な光が反射するようす","concave":["凹面鏡"],"convex":["凸面鏡"],"focus":"焦点","gather":["反射した光が","焦点に集まる"],"spread":["鏡の後ろの焦点から","出たように広がる"],"desc":"左は凹面鏡です。平行に入ってきた4本の光が、へこんだ面で反射して鏡の前の1点、焦点に集まり、そこを通りすぎていきます。右は凸面鏡です。平行に入ってきた4本の光が、ふくらんだ面で反射して外側に広がります。広がった光を鏡の後ろへ逆向きにのばした点線は、鏡の後ろの1点、焦点で交わります。"},
+  'zh-Hans': {"title":"平行光在凹面镜和凸面镜上的反射","concave":["凹面镜"],"convex":["凸面镜"],"focus":"焦点","gather":["反射光","会聚到焦点"],"spread":["光散开，像是从","镜后的焦点发出"],"desc":"左边是凹面镜。四束平行光射到凹进去的镜面上，反射后会聚到镜子前面的一点，也就是焦点，然后继续前进。右边是凸面镜。四束平行光射到鼓起来的镜面上，反射后向外散开。把散开的光向镜子后面反向延长，画成的虚线相交于镜子后面的一点，也就是焦点。"},
+  'zh-Hant': {"title":"平行光在凹面鏡和凸面鏡上的反射","concave":["凹面鏡"],"convex":["凸面鏡"],"focus":"焦點","gather":["反射光","聚集到焦點"],"spread":["光散開，像是從","鏡後的焦點發出"],"desc":"左邊是凹面鏡。四束平行光照到凹進去的鏡面上，反射後聚集到鏡子前面的一點，也就是焦點，然後繼續前進。右邊是凸面鏡。四束平行光照到鼓起來的鏡面上，反射後向外散開。把散開的光往鏡子後面反向延長，畫成的虛線會交在鏡子後面的一點，也就是焦點。"},
+  'th': {"title":"การสะท้อนของแสงขนานจากกระจกเว้าและกระจกนูน","concave":["กระจกเว้า"],"convex":["กระจกนูน"],"focus":"จุดโฟกัส","gather":["แสงสะท้อน","รวมกันที่จุดโฟกัส"],"spread":["แสงกระจายออกเหมือนมาจาก","จุดโฟกัสหลังกระจก"],"desc":"ด้านซ้ายคือกระจกเว้า แสงขนานสี่ลำสะท้อนจากผิวที่เว้าเข้าไป มารวมกันที่จุดเดียวหน้ากระจกคือจุดโฟกัส แล้วเดินทางต่อไป ด้านขวาคือกระจกนูน แสงขนานสี่ลำสะท้อนจากผิวที่นูนออกมาแล้วกระจายออกด้านนอก เส้นประที่ต่อแสงซึ่งกระจายออกย้อนกลับไปหลังกระจกมาพบกันที่จุดเดียวหลังกระจกคือจุดโฟกัส"},
+  'es': {"title":"Cómo se refleja la luz paralela en un espejo cóncavo y en uno convexo","concave":["espejo cóncavo"],"convex":["espejo convexo"],"focus":"foco","gather":["la luz reflejada","se reúne en el foco"],"spread":["se esparce como si saliera","del foco, tras el espejo"],"desc":"a la izquierda, un espejo cóncavo. Cuatro rayos paralelos se reflejan en la superficie hundida, se reúnen en un punto delante del espejo, el foco, y siguen su camino. A la derecha, un espejo convexo. Cuatro rayos paralelos se reflejan en la superficie abombada y se esparcen hacia fuera. Las líneas discontinuas que prolongan hacia atrás los rayos esparcidos se cruzan en un punto detrás del espejo, el foco."},
+  'fr': {"title":"Comment des rayons parallèles se réfléchissent sur un miroir concave et sur un miroir convexe","concave":["miroir concave"],"convex":["miroir convexe"],"focus":"foyer","gather":["la lumière réfléchie","se concentre au foyer"],"spread":["rayons écartés, comme venus","du foyer derrière le miroir"],"desc":"à gauche, un miroir concave. Quatre rayons parallèles se réfléchissent sur la surface creuse, se rejoignent en un point devant le miroir, le foyer, puis continuent leur chemin. À droite, un miroir convexe. Quatre rayons parallèles se réfléchissent sur la surface bombée et s’écartent vers l’extérieur. Les lignes en pointillés qui prolongent ces rayons vers l’arrière se rejoignent en un point derrière le miroir, le foyer."},
+  'it': {"title":"Come i raggi paralleli si riflettono su uno specchio concavo e su uno convesso","concave":["specchio concavo"],"convex":["specchio convesso"],"focus":"fuoco","gather":["la luce riflessa","si riunisce nel fuoco"],"spread":["si disperde come se uscisse","dal fuoco dietro lo specchio"],"desc":"a sinistra, uno specchio concavo. Quattro raggi paralleli si riflettono sulla superficie incavata, si incontrano in un punto davanti allo specchio, il fuoco, e proseguono. A destra, uno specchio convesso. Quattro raggi paralleli si riflettono sulla superficie bombata e si disperdono verso l’esterno. Le linee tratteggiate che prolungano all’indietro questi raggi si incontrano in un punto dietro lo specchio, il fuoco."},
+  'pt-BR': {"title":"Como raios paralelos são refletidos em um espelho côncavo e em um convexo","concave":["espelho côncavo"],"convex":["espelho convexo"],"focus":"foco","gather":["a luz refletida","se reúne no foco"],"spread":["se espalha como se saísse","do foco atrás do espelho"],"desc":"à esquerda, um espelho côncavo. Quatro raios paralelos são refletidos na superfície funda, encontram-se num ponto na frente do espelho, o foco, e seguem adiante. À direita, um espelho convexo. Quatro raios paralelos são refletidos na superfície abaulada e se espalham para fora. As linhas tracejadas que prolongam esses raios para trás se encontram num ponto atrás do espelho, o foco."},
+  'id': {"title":"Cara cermin cekung dan cermin cembung memantulkan cahaya sejajar","concave":["cermin cekung"],"convex":["cermin cembung"],"focus":"titik fokus","gather":["cahaya pantul bertemu","di titik fokus"],"spread":["cahaya menyebar seolah dari","titik fokus di balik cermin"],"desc":"Di sebelah kiri ada cermin cekung. Empat sinar sejajar dipantulkan oleh permukaan yang melengkung ke dalam, bertemu di satu titik di depan cermin, yaitu titik fokus, lalu terus merambat. Di sebelah kanan ada cermin cembung. Empat sinar sejajar dipantulkan oleh permukaan yang menggembung dan menyebar ke luar. Garis putus-putus yang memperpanjang sinar yang menyebar itu ke belakang cermin bertemu di satu titik di sana, yaitu titik fokus."},
+  'de': {"title":"Wie Hohlspiegel und Wölbspiegel paralleles Licht reflektieren","concave":["Hohlspiegel"],"convex":["Wölbspiegel"],"focus":"Brennpunkt","gather":["reflektiertes Licht trifft","sich im Brennpunkt"],"spread":["Licht scheint vom Brennpunkt","hinter dem Spiegel zu kommen"],"desc":"Links ein Hohlspiegel. Vier parallele Strahlen werden an der nach innen gewölbten Fläche reflektiert, treffen sich in einem Punkt vor dem Spiegel, dem Brennpunkt, und laufen weiter. Rechts ein Wölbspiegel. Vier parallele Strahlen werden an der nach außen gewölbten Fläche reflektiert und laufen nach außen auseinander. Gestrichelte Linien, die die auseinanderlaufenden Strahlen hinter den Spiegel verlängern, treffen sich dort in einem Punkt, dem Brennpunkt."},
+  'vi': {"title":"Gương cầu lõm và gương cầu lồi phản xạ ánh sáng song song như thế nào","concave":["gương cầu lõm"],"convex":["gương cầu lồi"],"focus":"tiêu điểm","gather":["ánh sáng phản xạ","gặp nhau ở tiêu điểm"],"spread":["ánh sáng tỏa ra như từ","tiêu điểm phía sau gương"],"desc":"Bên trái là gương cầu lõm. Bốn tia sáng song song phản xạ trên mặt lõm, gặp nhau tại một điểm phía trước gương, gọi là tiêu điểm, rồi đi tiếp. Bên phải là gương cầu lồi. Bốn tia sáng song song phản xạ trên mặt lồi và tỏa ra ngoài. Các đường nét đứt kéo dài ngược những tia tỏa ra về phía sau gương gặp nhau tại một điểm ở đó, chính là tiêu điểm."},
+  'tr': {"title":"Çukur ve tümsek ayna paralel ışığı nasıl yansıtır","concave":["çukur ayna"],"convex":["tümsek ayna"],"focus":"odak noktası","gather":["yansıyan ışık","odak noktasında toplanır"],"spread":["ışık, aynanın arkasındaki","odaktan çıkar gibi dağılır"],"desc":"Solda bir çukur ayna var. Dört paralel ışın içe doğru kavisli yüzeyden yansır, aynanın önündeki bir noktada, odak noktasında buluşur ve yoluna devam eder. Sağda bir tümsek ayna var. Dört paralel ışın dışa doğru bombeli yüzeyden yansır ve dışarı doğru dağılır. Dağılan ışınları aynanın arkasına doğru uzatan kesik çizgiler orada bir noktada, odak noktasında buluşur."},
+  'ru': {"title":"Как вогнутое и выпуклое зеркала отражают параллельный свет","concave":["вогнутое зеркало"],"convex":["выпуклое зеркало"],"focus":"фокус","gather":["отражённый свет","собирается в фокусе"],"spread":["свет расходится, как будто","из фокуса за зеркалом"],"desc":"слева вогнутое зеркало. Четыре параллельных луча отражаются от вогнутой поверхности, сходятся в одной точке перед зеркалом, в фокусе, и идут дальше. Справа выпуклое зеркало. Четыре параллельных луча отражаются от выпуклой поверхности и расходятся в стороны. Пунктирные линии, продолжающие расходящиеся лучи назад за зеркало, сходятся там в одной точке, в фокусе."},
+};
+
+function curvedMirrors(lang) {
+  const t = CURVED[lang];
+  const W = 640, H = 340, ay = 158, f = 110, hs = [-72, -36, 36, 72], hm = 88, RED = '#d7262b';
+  const n = (v) => v.toFixed(1);
+  const sag = (h) => (h * h) / (4 * f);
+  /* 거울 면(s = -1이면 가장자리가 왼쪽으로 굽은 오목, 1이면 오른쪽으로 굽은 볼록)과 뒷면(오른쪽) 빗금. */
+  const mirror = (xm, s) => {
+    const X = (h) => xm + s * sag(h);
+    const pts = Array.from({ length: 23 }, (_, k) => -hm + (k * hm * 2) / 22);
+    return `<path d="M${pts.map((h) => `${n(X(h))} ${n(ay + h)}`).join(' L')}" fill="none" stroke="${INK}" stroke-width="4"/>` +
+      pts.slice(1, -1).filter((_, k) => k % 2 === 0).map((h) => `<line x1="${n(X(h) + 2)}" y1="${n(ay + h)}" x2="${n(X(h) + 13)}" y2="${n(ay + h + 9)}" stroke="${INK}" stroke-width="1.5"/>`).join('');
+  };
+  const dot = (x) => `<circle cx="${x}" cy="${ay}" r="5.5" fill="${INK}"/>`;
+  const axis = (a, b) => `<line x1="${a}" y1="${ay}" x2="${b}" y2="${ay}" stroke="${INK}" stroke-width="1" stroke-dasharray="2 5"/>`;
+  const cm = 272, cf = cm - f, vm = 470, vf = vm + f;
+  const concave = hs.map((h) => {
+    const x = cm - sag(h), dx = cf - x, k = (cf - 62 - x) / dx;
+    /* 화살촉이 초점에 몰리지 않게 거울~초점 구간에만 하나 둔다. */
+    return [ray(24, ay + h, 130, ay + h, RED, 3.5) + ray(130, ay + h, n(x), ay + h, RED, 3.5, { arrow: false }), ray(n(x), ay + h, cf, ay, RED, 3.5) + ray(cf, ay, n(x + dx * k), n(ay + h - h * k), RED, 3.5, { arrow: false })];
+  });
+  const convex = hs.map((h) => {
+    const x = vm + sag(h), dx = x - vf, L = Math.hypot(dx, h), r = 72 / L;
+    return `<line x1="${n(x)}" y1="${ay + h}" x2="${vf}" y2="${ay}" stroke="${RED}" stroke-width="1.8" stroke-dasharray="6 5"/>` +
+      ray(344, ay + h, n(x), ay + h, RED, 3.5) + ray(n(x), ay + h, n(x + dx * r), n(ay + h + h * r), RED, 3.5);
+  });
+  const body = [
+    `<line x1="320" y1="24" x2="320" y2="${H - 24}" stroke="${INK}" stroke-width="1" opacity="0.35"/>`,
+    axis(24, cm), axis(344, vf + 24),
+    ...concave.map((c) => c[0]), ...concave.map((c) => c[1]), ...convex,
+    mirror(cm, -1), mirror(vm, 1), dot(cf), dot(vf),
+    ...[cf, vf].map((x) => `<line x1="${x}" y1="${ay + 8}" x2="${x}" y2="${ay + 92}" stroke="${INK}" stroke-width="1.2"/>` + label(x, ay + 108, t.focus, { size: 17, weight: 700 })),
+    label(160, 32, t.concave, { size: 18, weight: 700 }), label(480, 32, t.convex, { size: 18, weight: 700 }),
+    label(160, 300, t.gather, { size: 16 }), label(480, 300, t.spread, { size: 16 }),
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
 const JOBS = [
   ['reflection-law', reflection, Object.keys(REFLECTION)],
   ['beam-splitter', beamSplitter, Object.keys(SPLIT)],
@@ -867,6 +928,7 @@ const JOBS = [
   ['optical-fiber', opticalFiber, Object.keys(FIBER)],
   ['cone-sensitivity', coneSensitivity, Object.keys(CONE)],
   ['rayleigh-scattering', rayleigh, Object.keys(RAYLEIGH)],
+  ['curved-mirrors', curvedMirrors, Object.keys(CURVED)],
 ];
 
 await mkdir(OUT, { recursive: true });
