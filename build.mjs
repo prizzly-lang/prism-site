@@ -1532,12 +1532,18 @@ writeFileSync(resolve(HERE, 'sheet.css'), css(['sheet']), 'utf8');
   robots.txt: **전부 허용한다.** 2026년의 일반적 조언은 학습 크롤러를 막으라는 것인데, 그건
   지킬 콘텐츠 자산이 있는 퍼블리셔의 논리다. 이 사이트는 빛을 배우는 곳이고 앱을 알리는
   곳이라 학습 데이터에 들어가는 것조차 이득이다. 명시하면 의도가 기록된다.
+
+  **단 하나 뺀다: 정답지 PDF.** 정답지 HTML 페이지는 noindex이고 어느 sitemap에도 없는데, PDF는
+  GitHub Pages가 응답 헤더(X-Robots-Tag)를 못 붙여 같은 약속을 지킬 길이 없었다. 그래서
+  크롤링 자체를 막는다. 가장 긴 규칙이 이기므로(Google·Bing) 위의 `Allow: /`보다 우선한다.
+  학습지 PDF(`prism-<slug>-<언어>.pdf`)는 `-answers-`가 없어 그대로 열려 있다.
 */
 writeFileSync(
   resolve(HERE, 'robots.txt'),
   `# PRISM. 전부 허용한다. 이유는 build.mjs의 주석에 있다.
 User-agent: *
 Allow: /
+Disallow: /worksheets/*-answers-*.pdf$
 
 Sitemap: ${ORIGIN}/sitemap.xml
 `,
