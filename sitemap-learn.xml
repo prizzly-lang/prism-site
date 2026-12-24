@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://prism.adriven.co/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -18,7 +18,8 @@
   <url><loc>https://prism.adriven.co/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/en/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/en/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/en/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/en/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/en/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -36,7 +37,8 @@
   <url><loc>https://prism.adriven.co/en/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/en/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/en/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/ja/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/en/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/ja/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/ja/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/ja/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/ja/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -54,7 +56,8 @@
   <url><loc>https://prism.adriven.co/ja/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/ja/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/ja/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/zh-Hans/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/ja/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hans/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/zh-Hans/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/zh-Hans/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/zh-Hans/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -72,7 +75,8 @@
   <url><loc>https://prism.adriven.co/zh-Hans/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/zh-Hans/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/zh-Hans/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/es/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hans/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/es/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/es/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/es/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/es/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -90,7 +94,8 @@
   <url><loc>https://prism.adriven.co/es/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/es/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/es/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/fr/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/es/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/fr/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/fr/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/fr/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/fr/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -108,7 +113,8 @@
   <url><loc>https://prism.adriven.co/fr/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/fr/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/fr/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/id/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/fr/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/id/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/id/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/id/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/id/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -126,7 +132,8 @@
   <url><loc>https://prism.adriven.co/id/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/id/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/id/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/de/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/id/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/de/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/de/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/de/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/de/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -144,7 +151,8 @@
   <url><loc>https://prism.adriven.co/de/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/de/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/de/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/pt-BR/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/de/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/pt-BR/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/pt-BR/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/pt-BR/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/pt-BR/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -162,7 +170,8 @@
   <url><loc>https://prism.adriven.co/pt-BR/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/pt-BR/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/pt-BR/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/vi/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/pt-BR/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/vi/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/vi/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/vi/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/vi/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -180,7 +189,8 @@
   <url><loc>https://prism.adriven.co/vi/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/vi/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/vi/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/it/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/vi/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/it/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/it/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/it/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/it/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -198,7 +208,8 @@
   <url><loc>https://prism.adriven.co/it/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/it/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/it/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/tr/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/it/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/tr/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/tr/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/tr/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/tr/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -216,7 +227,8 @@
   <url><loc>https://prism.adriven.co/tr/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/tr/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/tr/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/zh-Hant/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/tr/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hant/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/zh-Hant/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/zh-Hant/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/zh-Hant/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -234,7 +246,8 @@
   <url><loc>https://prism.adriven.co/zh-Hant/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/zh-Hant/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/zh-Hant/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/th/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/zh-Hant/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/th/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/th/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/th/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/th/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -252,7 +265,8 @@
   <url><loc>https://prism.adriven.co/th/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/th/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/th/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://prism.adriven.co/ru/learn/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/th/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://prism.adriven.co/ru/learn/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://prism.adriven.co/ru/learn/reflection/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/ru/learn/beam-splitter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://prism.adriven.co/ru/learn/dispersion/</loc><lastmod>2026-12-03</lastmod></url>
@@ -270,4 +284,5 @@
   <url><loc>https://prism.adriven.co/ru/learn/color-vision/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://prism.adriven.co/ru/learn/scattering/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://prism.adriven.co/ru/learn/curved-mirrors/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://prism.adriven.co/ru/learn/eclipses/</loc><lastmod>2026-12-25</lastmod></url>
 </urlset>

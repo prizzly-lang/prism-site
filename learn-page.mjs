@@ -32,9 +32,10 @@ import totalInternalReflection from './learn/total-internal-reflection.mjs';
 import colorVision from './learn/color-vision.mjs';
 import scattering from './learn/scattering.mjs';
 import curvedMirrors from './learn/curved-mirrors.mjs';
+import eclipses from './learn/eclipses.mjs';
 
 /** 개념 페이지. 하나 더할 때 여기에 import 한 줄과 항목 하나. 순서는 site.mjs의 CONCEPTS가 정한다. */
-export const LEARN = [reflection, beamSplitter, dispersion, lightMixing, colorFilters, spectroscopy, polarization, straightLight, refraction, lenses, planeMirror, objectColor, rainbow, totalInternalReflection, colorVision, scattering, curvedMirrors];
+export const LEARN = [reflection, beamSplitter, dispersion, lightMixing, colorFilters, spectroscopy, polarization, straightLight, refraction, lenses, planeMirror, objectColor, rainbow, totalInternalReflection, colorVision, scattering, curvedMirrors, eclipses];
 /** 그 언어로 쓴 개념만. 일본어·중국어는 개념마다 따로 연다(site.mjs CONCEPT_LANGS). */
 const learnIn = (lang) => LEARN.filter((c) => c.langs.includes(lang));
 const availableIn = (lang) => learnIn(lang).map((c) => c.slug);

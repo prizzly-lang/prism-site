@@ -916,6 +916,67 @@ function curvedMirrors(lang) {
   return svg(lang, W, H, t.title, t.desc, body);
 }
 
+// ---------------------------------------------------------------- 13. 일식과 월식 (2026-12-25)
+// 태양과 가리는 천체의 공통접선(바깥 접선 = 본그림자, 안쪽 접선 = 반그림자)을 계산해 그린다. 크기와 거리는 실제 비율이 아니다.
+// desc는 learn/eclipses.mjs 그림 alt와 같은 문장(alt 앞의 「그림: 」 말만 다르다).
+
+const ECLIPSE = {
+  ko: { title: '일식과 월식이 일어날 때 태양, 달, 지구의 자리', solar: '일식', lunar: '월식', sun: '태양', moon: '달', earth: '지구', umbra: '본그림자', penumbra: '반그림자', scale: '크기와 거리는 실제 비율이 아닙니다', desc: '위쪽은 일식입니다. 왼쪽부터 태양, 달, 지구가 한 줄로 있습니다. 달의 짙은 본그림자는 점점 좁아져 지구의 아주 작은 곳에 닿고, 옅은 반그림자는 그 둘레의 더 넓은 곳에 닿습니다. 아래쪽은 월식입니다. 왼쪽부터 태양, 지구, 달이 한 줄로 있습니다. 지구 뒤로 뻗은 넓은 본그림자 속에 붉게 보이는 달이 통째로 들어가 있습니다. 크기와 거리는 실제 비율이 아닙니다.' },
+  en: { title: 'Where the Sun, Moon and Earth are in a solar and a lunar eclipse', solar: 'Solar eclipse', lunar: 'Lunar eclipse', sun: 'Sun', moon: 'Moon', earth: 'Earth', umbra: 'umbra', penumbra: 'penumbra', scale: 'Sizes and distances are not to scale', desc: 'at the top, a solar eclipse. From left to right, the Sun, the Moon and Earth are in a line. The Moon’s dark umbra narrows until it touches a very small part of Earth, and the paler penumbra falls on a wider area around it. At the bottom, a lunar eclipse. From left to right, the Sun, Earth and the Moon are in a line. The Moon, which looks red, is completely inside the wide umbra that stretches out behind Earth. Sizes and distances are not to scale.' },
+  'ja': {"title":"日食と月食のときの太陽、月、地球の位置","solar":"日食","lunar":"月食","sun":"太陽","moon":"月","earth":"地球","umbra":"本影","penumbra":"半影","scale":"大きさと距離は実際の比率ではありません","desc":"上は日食です。左から太陽、月、地球が一列にならんでいます。月のこい本影はしだいに細くなって地球のごくせまい部分にとどき、うすい半影はそのまわりのもっと広い部分に落ちています。下は月食です。左から太陽、地球、月が一列にならんでいます。地球の後ろにのびる広い本影の中に、赤く見える月がすっぽり入っています。大きさと距離は実際の比率ではありません。"},
+  'zh-Hans': {"title":"日食和月食时太阳、月球、地球的位置","solar":"日食","lunar":"月食","sun":"太阳","moon":"月球","earth":"地球","umbra":"本影","penumbra":"半影","scale":"大小和距离不是实际比例","desc":"上方是日食。从左到右，太阳、月球、地球排成一条直线。月球浓黑的本影越来越窄，落在地球上很小的一块地方；较淡的半影落在它周围更大的范围。下方是月食。从左到右，太阳、地球、月球排成一条直线。看起来发红的月球，整个处在地球背后宽大的本影里。大小和距离不是实际比例。"},
+  'zh-Hant': {"title":"日食和月食時太陽、月球、地球的位置","solar":"日食","lunar":"月食","sun":"太陽","moon":"月球","earth":"地球","umbra":"本影","penumbra":"半影","scale":"大小和距離不是實際比例","desc":"上方是日食。從左到右，太陽、月球、地球排成一直線。月球濃黑的本影越來越窄，落在地球上很小的一塊地方；較淡的半影落在它周圍更大的範圍。下方是月食。從左到右，太陽、地球、月球排成一直線。看起來發紅的月球，整個位在地球背後寬大的本影裡。大小和距離不是實際比例。"},
+  'th': {"title":"ตำแหน่งของดวงอาทิตย์ ดวงจันทร์ และโลกเมื่อเกิดสุริยุปราคาและจันทรุปราคา","solar":"สุริยุปราคา","lunar":"จันทรุปราคา","sun":"ดวงอาทิตย์","moon":"ดวงจันทร์","earth":"โลก","umbra":"เงามืด","penumbra":"เงามัว","scale":"ขนาดและระยะทางไม่เป็นไปตามสัดส่วนจริง","desc":"ด้านบนคือสุริยุปราคา จากซ้ายไปขวา ดวงอาทิตย์ ดวงจันทร์ และโลกเรียงกันเป็นแนวเดียว เงามืดของดวงจันทร์ค่อย ๆ แคบลงจนตกบนบริเวณเล็กมากของโลก ส่วนเงามัวที่จางกว่าตกบนบริเวณที่กว้างกว่ารอบ ๆ ด้านล่างคือจันทรุปราคา จากซ้ายไปขวา ดวงอาทิตย์ โลก และดวงจันทร์เรียงกันเป็นแนวเดียว ดวงจันทร์ที่ดูเป็นสีแดงเข้าไปอยู่ทั้งดวงในเงามืดกว้างที่ทอดออกไปด้านหลังโลก ขนาดและระยะทางไม่เป็นไปตามสัดส่วนจริง"},
+  'es': {"title":"Dónde están el Sol, la Luna y la Tierra en un eclipse solar y en uno lunar","solar":"Eclipse solar","lunar":"Eclipse lunar","sun":"Sol","moon":"Luna","earth":"Tierra","umbra":"umbra","penumbra":"penumbra","scale":"Los tamaños y las distancias no están a escala","desc":"arriba, un eclipse solar. De izquierda a derecha, el Sol, la Luna y la Tierra están en línea. La umbra de la Luna, oscura, se va estrechando hasta tocar una parte muy pequeña de la Tierra, y la penumbra, más clara, cae sobre una zona más amplia a su alrededor. Abajo, un eclipse lunar. De izquierda a derecha, el Sol, la Tierra y la Luna están en línea. La Luna, que se ve roja, está por completo dentro de la ancha umbra que se extiende detrás de la Tierra. Los tamaños y las distancias no están a escala."},
+  'fr': {"title":"Position du Soleil, de la Lune et de la Terre lors d’une éclipse de Soleil et d’une éclipse de Lune","solar":"Éclipse de Soleil","lunar":"Éclipse de Lune","sun":"Soleil","moon":"Lune","earth":"Terre","umbra":"cône d’ombre","penumbra":"pénombre","scale":"Les tailles et les distances ne sont pas à l’échelle","desc":"en haut, une éclipse de Soleil. De gauche à droite, le Soleil, la Lune et la Terre sont alignés. Le cône d’ombre de la Lune, foncé, se rétrécit jusqu’à toucher une toute petite partie de la Terre, et la pénombre, plus claire, tombe sur une zone plus large tout autour. En bas, une éclipse de Lune. De gauche à droite, le Soleil, la Terre et la Lune sont alignés. La Lune, qui paraît rouge, se trouve entièrement dans le large cône d’ombre qui s’étend derrière la Terre. Les tailles et les distances ne sont pas à l’échelle."},
+  'it': {"title":"Dove si trovano il Sole, la Luna e la Terra in un’eclissi di Sole e in una di Luna","solar":"Eclissi di Sole","lunar":"Eclissi di Luna","sun":"Sole","moon":"Luna","earth":"Terra","umbra":"cono d’ombra","penumbra":"penombra","scale":"Le dimensioni e le distanze non sono in scala","desc":"in alto, un’eclissi di Sole. Da sinistra a destra, il Sole, la Luna e la Terra sono allineati. Il cono d’ombra della Luna, scuro, si restringe fino a toccare una parte piccolissima della Terra, e la penombra, più chiara, cade su una zona più ampia tutto intorno. In basso, un’eclissi di Luna. Da sinistra a destra, il Sole, la Terra e la Luna sono allineati. La Luna, che appare rossa, è completamente dentro l’ampio cono d’ombra che si estende dietro la Terra. Le dimensioni e le distanze non sono in scala."},
+  'pt-BR': {"title":"Onde ficam o Sol, a Lua e a Terra em um eclipse solar e em um lunar","solar":"Eclipse solar","lunar":"Eclipse lunar","sun":"Sol","moon":"Lua","earth":"Terra","umbra":"umbra","penumbra":"penumbra","scale":"Os tamanhos e as distâncias não estão em escala","desc":"em cima, um eclipse solar. Da esquerda para a direita, o Sol, a Lua e a Terra estão alinhados. A umbra da Lua, escura, vai se estreitando até tocar uma parte muito pequena da Terra, e a penumbra, mais clara, cai sobre uma área maior em volta. Embaixo, um eclipse lunar. Da esquerda para a direita, o Sol, a Terra e a Lua estão alinhados. A Lua, que aparece vermelha, está totalmente dentro da umbra larga que se estende atrás da Terra. Os tamanhos e as distâncias não estão em escala."},
+  'id': {"title":"Posisi Matahari, Bulan, dan Bumi saat gerhana matahari dan gerhana bulan","solar":"Gerhana matahari","lunar":"Gerhana bulan","sun":"Matahari","moon":"Bulan","earth":"Bumi","umbra":"umbra","penumbra":"penumbra","scale":"Ukuran dan jarak tidak sesuai skala sebenarnya","desc":"Di bagian atas ada gerhana matahari. Dari kiri ke kanan, Matahari, Bulan, dan Bumi berada dalam satu garis. Umbra Bulan yang gelap makin menyempit sampai menyentuh bagian Bumi yang sangat kecil, sedangkan penumbra yang lebih terang jatuh di daerah yang lebih luas di sekelilingnya. Di bagian bawah ada gerhana bulan. Dari kiri ke kanan, Matahari, Bumi, dan Bulan berada dalam satu garis. Bulan yang tampak merah berada sepenuhnya di dalam umbra lebar yang memanjang di belakang Bumi. Ukuran dan jarak tidak sesuai skala sebenarnya."},
+  'de': {"title":"Wo Sonne, Mond und Erde bei einer Sonnenfinsternis und einer Mondfinsternis stehen","solar":"Sonnenfinsternis","lunar":"Mondfinsternis","sun":"Sonne","moon":"Mond","earth":"Erde","umbra":"Kernschatten","penumbra":"Halbschatten","scale":"Größen und Abstände sind nicht maßstabsgetreu","desc":"Oben eine Sonnenfinsternis. Von links nach rechts stehen Sonne, Mond und Erde in einer Linie. Der dunkle Kernschatten des Mondes wird immer schmaler, bis er eine sehr kleine Stelle der Erde trifft, und der hellere Halbschatten fällt auf ein größeres Gebiet ringsherum. Unten eine Mondfinsternis. Von links nach rechts stehen Sonne, Erde und Mond in einer Linie. Der rötlich aussehende Mond liegt vollständig in dem breiten Kernschatten, der sich hinter der Erde erstreckt. Größen und Abstände sind nicht maßstabsgetreu."},
+  'vi': {"title":"Vị trí của Mặt Trời, Mặt Trăng và Trái Đất khi có nhật thực và nguyệt thực","solar":"Nhật thực","lunar":"Nguyệt thực","sun":"Mặt Trời","moon":"Mặt Trăng","earth":"Trái Đất","umbra":"vùng tối","penumbra":"vùng nửa tối","scale":"Kích thước và khoảng cách không đúng tỉ lệ thật","desc":"Phía trên là nhật thực. Từ trái sang phải, Mặt Trời, Mặt Trăng và Trái Đất nằm trên một đường thẳng. Vùng tối của Mặt Trăng hẹp dần cho đến khi chạm vào một phần rất nhỏ của Trái Đất, còn vùng nửa tối nhạt hơn phủ lên một khu vực rộng hơn xung quanh. Phía dưới là nguyệt thực. Từ trái sang phải, Mặt Trời, Trái Đất và Mặt Trăng nằm trên một đường thẳng. Mặt Trăng trông có màu đỏ và nằm trọn trong vùng tối rộng kéo dài phía sau Trái Đất. Kích thước và khoảng cách không đúng tỉ lệ thật."},
+  'tr': {"title":"Güneş ve Ay tutulmasında Güneş, Ay ve Dünya’nın konumları","solar":"Güneş tutulması","lunar":"Ay tutulması","sun":"Güneş","moon":"Ay","earth":"Dünya","umbra":"tam gölge","penumbra":"yarı gölge","scale":"Büyüklükler ve uzaklıklar gerçek ölçekte değildir","desc":"Üstte bir Güneş tutulması var. Soldan sağa Güneş, Ay ve Dünya bir çizgi üzerinde duruyor. Ay’ın koyu tam gölgesi gitgide daralıp Dünya’nın çok küçük bir yerine değiyor, daha açık renkli yarı gölge ise onun çevresinde daha geniş bir alana düşüyor. Altta bir Ay tutulması var. Soldan sağa Güneş, Dünya ve Ay bir çizgi üzerinde duruyor. Kırmızı görünen Ay, Dünya’nın arkasına uzanan geniş tam gölgenin tümüyle içinde. Büyüklükler ve uzaklıklar gerçek ölçekte değildir."},
+  'ru': {"title":"Где находятся Солнце, Луна и Земля во время солнечного и лунного затмения","solar":"Солнечное затмение","lunar":"Лунное затмение","sun":"Солнце","moon":"Луна","earth":"Земля","umbra":"полная тень","penumbra":"полутень","scale":"Размеры и расстояния показаны не в масштабе","desc":"вверху солнечное затмение. Слева направо на одной линии находятся Солнце, Луна и Земля. Тёмная полная тень Луны сужается и касается очень маленького участка Земли, а более светлая полутень падает на более широкую область вокруг него. Внизу лунное затмение. Слева направо на одной линии находятся Солнце, Земля и Луна. Луна, которая выглядит красной, целиком находится в широкой полной тени, протянувшейся за Землёй. Размеры и расстояния показаны не в масштабе."},
+};
+
+function eclipses(lang) {
+  const t = ECLIPSE[lang];
+  const W = 640, H = 430, sx = 56, R = 30, n = (v) => v.toFixed(1);
+  const PEN = '#cfc8b8', UMB = '#55534e', SUN = '#f2b705', SEA = '#7fa8cf', NIGHT = '#34506e', RED = '#b5532b';
+  /* 반지름 r인 천체가 x에 있을 때 x축에서 X만큼 간 곳의 그림자 반너비. 접선은 두 원의 공통접선이다. */
+  const shadow = (x, r, y, x2) => {
+    const D = x - sx, so = (R - r) / D, si = (R + r) / D;
+    const po = r / Math.cos(Math.asin(so)), pi = r / Math.cos(Math.asin(si));
+    const to = Math.tan(Math.asin(so)), ti = Math.tan(Math.asin(si));
+    const u = Math.max(0, po - (x2 - x) * to), p = pi + (x2 - x) * ti;
+    const ux = x + r * so, uy = r * Math.sqrt(1 - so * so), px = x - r * si, py = r * Math.sqrt(1 - si * si);
+    const poly = (ax, ay, h, c) => `<path d="M${n(ax)} ${n(y - ay)} L${x2} ${n(y - h)} L${x2} ${n(y + h)} L${n(ax)} ${n(y + ay)} Z" fill="${c}"/>`;
+    const edge = (h, ax, ay, dash) => [-1, 1].map((k) => `<line x1="${n(ax)}" y1="${n(y + k * ay)}" x2="${x2}" y2="${n(y + k * h)}" stroke="${INK}" stroke-width="1"${dash}/>`).join('');
+    /* 태양 가장자리에서 천체까지의 접선. 바깥 접선은 같은 쪽, 안쪽 접선은 반대쪽 가장자리에서 온다. */
+    const sun = [-1, 1].map((k) => `<line x1="${n(sx + R * so)}" y1="${n(y + k * R * Math.sqrt(1 - so * so))}" x2="${n(ux)}" y2="${n(y + k * uy)}" stroke="${INK}" stroke-width="1"/>` +
+      `<line x1="${n(sx + R * si)}" y1="${n(y - k * R * Math.sqrt(1 - si * si))}" x2="${n(px)}" y2="${n(y + k * py)}" stroke="${INK}" stroke-width="1" stroke-dasharray="5 4"/>`).join('');
+    return poly(px, py, p, PEN) + poly(ux, uy, u, UMB) + edge(p, px, py, ' stroke-dasharray="5 4"') + edge(u, ux, uy, '') + sun;
+  };
+  const ball = (x, y, r, fill) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="${INK}" stroke-width="1.5"/>`;
+  /* 태양 쪽(왼쪽) 반은 낮, 오른쪽 반은 밤. */
+  const earth = (x, y) => ball(x, y, 26, SEA) + `<path d="M${x} ${y - 26} A26 26 0 0 1 ${x} ${y + 26} Z" fill="${NIGHT}"/>`;
+  const y1 = 108, y2 = 280, em = 511, mm = 386, ee = 330, ml = 480;
+  const name = (x, y, s) => label(x, y, s, { size: 16 });
+  const key = (x, c, s) => `<rect x="${x}" y="370" width="22" height="16" fill="${c}" stroke="${INK}" stroke-width="1"/>` + label(x + 30, 384, s, { size: 16, anchor: 'start' });
+  const body = [
+    label(24, 32, t.solar, { size: 19, weight: 700, anchor: 'start' }),
+    shadow(mm, 9, y1, em), ball(sx, y1, R, SUN), ball(mm, y1, 9, '#8d8a83'), earth(em, y1),
+    name(sx, y1 + 52, t.sun), name(mm, y1 + 52, t.moon), name(em, y1 + 52, t.earth),
+    `<line x1="24" y1="184" x2="${W - 24}" y2="184" stroke="${INK}" stroke-width="1" opacity="0.35"/>`,
+    label(24, 210, t.lunar, { size: 19, weight: 700, anchor: 'start' }),
+    shadow(ee, 26, y2, 612), ball(sx, y2, R, SUN), earth(ee, y2), ball(ml, y2, 9, RED),
+    name(sx, y2 + 54, t.sun), name(ee, y2 + 54, t.earth), name(ml, y2 + 46, t.moon),
+    `<line x1="${ml}" y1="${y2 + 12}" x2="${ml}" y2="${y2 + 27}" stroke="${BG}" stroke-width="1.5"/>`,
+    key(24, UMB, t.umbra), key(330, PEN, t.penumbra),
+    label(24, 414, t.scale, { size: 15, anchor: 'start' }),
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
 const JOBS = [
   ['reflection-law', reflection, Object.keys(REFLECTION)],
   ['beam-splitter', beamSplitter, Object.keys(SPLIT)],
@@ -929,6 +990,7 @@ const JOBS = [
   ['cone-sensitivity', coneSensitivity, Object.keys(CONE)],
   ['rayleigh-scattering', rayleigh, Object.keys(RAYLEIGH)],
   ['curved-mirrors', curvedMirrors, Object.keys(CURVED)],
+  ['eclipses', eclipses, Object.keys(ECLIPSE)],
 ];
 
 await mkdir(OUT, { recursive: true });
