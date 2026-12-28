@@ -73,7 +73,7 @@ export default {
 
         ['h2', '무슨 일이 일어났나'],
         ['p', '첫 번째 실험에서 물을 붓기 전에는 동전에서 나온 빛이 컵 가장자리에 막혀 눈에 오지 못했습니다. 물을 붓자 동전이 보인 것은 동전에서 나온 빛이 <strong>물과 공기의 경계에서 꺾여</strong> 컵 가장자리 위로 넘어와 눈에 들어왔기 때문입니다. 이것이 <strong>빛의 굴절</strong>입니다.'],
-        ['p', '빛이 꺾이는 까닭은 물질마다 빛의 속력이 다르기 때문입니다. 빛은 물속에서 느려져 공기에서의 약 4분의 3 속력으로 나아갑니다. 빛이 두 물질의 경계에 비스듬히 닿으면 한쪽부터 속력이 바뀌면서 나아가는 방향이 꺾입니다. 경계에 수직으로 들어가는 빛은 속력만 바뀌고 방향은 꺾이지 않습니다.'],
+        ['p', '빛이 꺾이는 까닭은 물질마다 <a href="/learn/speed-of-light/">빛의 속력</a>이 다르기 때문입니다. 빛은 물속에서 느려져 공기에서의 약 4분의 3 속력으로 나아갑니다. 빛이 두 물질의 경계에 비스듬히 닿으면 한쪽부터 속력이 바뀌면서 나아가는 방향이 꺾입니다. 경계에 수직으로 들어가는 빛은 속력만 바뀌고 방향은 꺾이지 않습니다.'],
         ['p', '빛이 공기에서 물로 들어갈 때는 경계면에 세운 수직선 쪽으로 꺾이고, 물에서 공기로 나올 때는 수직선에서 멀어지는 쪽으로 꺾입니다. 그런데 우리 눈은 빛이 꺾였다는 것을 알지 못하고, 빛이 곧게 온 것처럼 그 연장선 위에서 물체를 봅니다. 그래서 동전은 실제 자리보다 떠올라 보이고, 물속의 연필은 수면에서 꺾여 보입니다.'],
         ['h3', '수영장이 얕아 보이는 까닭'],
         ['p', '같은 까닭으로 물속의 바닥은 위에서 내려다보면 실제보다 얕아 보입니다. 거의 수직으로 내려다볼 때 실제 깊이의 약 4분의 3 깊이에 있는 것처럼 보입니다. 물이 얕아 보여도 방심하지 말고, 깊이를 모를 때는 들어가지 않습니다.'],
@@ -140,7 +140,7 @@ export default {
 
         ['h2', 'What happened'],
         ['p', 'In the first experiment, light from the coin was blocked by the cup’s edge before you poured water. The coin came into view after pouring because light from the coin <strong>bends at the boundary between the water and the air</strong>, passes over the cup’s edge and reaches your eye. This is <strong>refraction</strong> of light.'],
-        ['p', 'Light bends because it travels at different speeds in different materials. Light slows down in water, and in water it moves at about three quarters of its speed in air. When light reaches the boundary between two materials at an angle, its speed changes first on one side, and its direction of travel bends. Light reaching the boundary straight on (along the perpendicular) changes speed but does not change direction.'],
+        ['p', 'Light bends because it travels at <a href="/en/learn/speed-of-light/">different speeds</a> in different materials. Light slows down in water, and in water it moves at about three quarters of its speed in air. When light reaches the boundary between two materials at an angle, its speed changes first on one side, and its direction of travel bends. Light reaching the boundary straight on (along the perpendicular) changes speed but does not change direction.'],
         ['p', 'When light goes from air into water, it bends toward the perpendicular line drawn at the boundary. When it goes from water into air, it bends away from that line. Your eye cannot tell that the light bent, and it places the object along a straight line back from where the light arrives. So the coin looks higher than it really is, and the pencil looks bent at the water surface.'],
         ['h3', 'Why a pool looks shallower'],
         ['p', 'For the same reason, the bottom of a pool looks shallower than it is when you look down into it. When you look almost straight down, the bottom seems to be at about three quarters of its real depth. Do not be fooled by how shallow it looks, and do not go in when you do not know the depth.'],
