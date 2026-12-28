@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-27",
+ "boards": [
+  {
+   "difficulty": "easy",
+   "chapter": 1,
+   "chapterName": {
+    "en": "Reflect",
+    "ko": "반사"
+   },
+   "par": 3,
+   "grid": {
+    "cols": 5,
+    "rows": 5
+   },
+   "level": {
+    "id": 202612271,
+    "chapter": 1,
+    "w": 5,
+    "h": 5,
+    "pieces": [
+     {
+      "type": "emitter",
+      "x": 0,
+      "y": 0,
+      "rot": 1,
+      "color": 4
+     },
+     {
+      "type": "emitter",
+      "x": 4,
+      "y": 1,
+      "rot": 3,
+      "color": 4
+     },
+     {
+      "type": "mirror",
+      "x": 1,
+      "y": 1,
+      "rot": 1,
+      "color": 0
+     },
+     {
+      "type": "mirror",
+      "x": 1,
+      "y": 2,
+      "rot": 1,
+      "color": 0
+     },
+     {
+      "type": "mirror",
+      "x": 3,
+      "y": 0,
+      "rot": 0,
+      "color": 0
+     },
+     {
+      "type": "mirror",
+      "x": 3,
+      "y": 4,
+      "rot": 0,
+      "color": 0
+     },
+     {
+      "type": "crystal",
+      "x": 0,
+      "y": 2,
+      "rot": 0,
+      "color": 4
+     },
+     {
+      "type": "crystal",
+      "x": 0,
+      "y": 4,
+      "rot": 0,
+      "color": 4
+     }
+    ],
+    "par": 3
+   },
+   "solution": [
+    {
+     "cell": "D1",
+     "piece": "mirror",
+     "taps": 1
+    },
+    {
+     "cell": "B2",
+     "piece": "mirror",
+     "taps": 1
+    },
+    {
+     "cell": "B3",
+     "piece": "mirror",
+     "taps": 1
+    }
+   ]
+  },
+  {
+   "difficulty": "normal",
+   "chapter": 3,
+   "chapterName": {
+    "en": "Disperse",
+    "ko": "분산"
+   },
+   "par": 6,
+   "grid": {
+    "cols": 6,
+    "rows": 6
+   },
+   "level": {
+    "id": 202612272,
+    "chapter": 3,
+    "w": 6,
+    "h": 6,
+    "pieces": [
+     {
+      "type": "emitter",
+      "x": 2,
+      "y": 5,
+      "rot": 0,
+      "color": 7
+     },
+     {
+      "type": "prism",
+      "x": 2,
+      "y": 1,
+      "rot": 0,
+      "color": 0
+     },
+     {
+      "type": "mirror",
+      "x": 2,
+      "y": 2,
+      "rot": 1,
+      "color": 0
+     },
+     {
+      "type": "mirror",
+      "x": 5,
+      "y": 2,
+      "rot": 1,
+      "color": 0
+     },
+     {
+      "type": "mirror",
+      "x": 5,
+      "y": 0,
+      "rot": 0,
+      "color": 0
+     },
+     {
+      "type": "splitter",
+      "x": 5,
+      "y": 1,
+      "rot": 0,
+      "color": 0
+     },
+     {
+      "type": "crystal",
+      "x": 2,
+      "y": 0,
+      "rot": 0,
+      "color": 4
+     },
+     {
+      "type": "crystal",
+      "x": 0,
+      "y": 1,
+      "rot": 0,
+      "color": 1
+     },
+     {
+      "type": "crystal",
+      "x": 0,
+      "y": 2,
+      "rot": 0,
+      "color": 2
+     }
+    ],
+    "par": 6
+   },
+   "solution": [
+    {
+     "cell": "C2",
+     "piece": "prism",
+     "taps": 3
+    },
+    {
+     "cell": "F2",
+     "piece": "splitter",
+     "taps": 1
+    },
+    {
+     "cell": "C3",
+     "piece": "mirror",
+     "taps": 1
+    },
+    {
+     "cell": "F3",
+     "piece": "mirror",
+     "taps": 1
+    }
+   ]
+  },
+  {
+   "difficulty": "hard",
+   "chapter": 5,
+   "chapterName": {
+    "en": "Refine",
+    "ko": "정제"
+   },
+   "par": 8,
+   "grid": {
+    "cols": 6,
+    "rows": 6
+   },
+   "level": {
+    "id": 202612273,
+    "chapter": 5,
+    "w": 6,
+    "h": 6,
+    "pieces": [
+     {
+      "type": "emitter",
+      "x": 3,
+      "y": 5,
+      "rot": 0,
+      "color": 7
+     },
+     {
+      "type": "splitter",
+      "x": 3,
+      "y": 2,
+      "rot": 1,
+      "color": 0
+     },
+     {
+      "type": "mirror",
+      "x": 3,
+      "y": 0,
+      "rot": 1,
+      "color": 0
+     },
+     {
+      "type": "splitter",
+      "x": 3,
+      "y": 1,
+      "rot": 1,
+      "color": 0
+     },
+     {
+      "type": "prism",
+      "x": 4,
+      "y": 0,
+      "rot": 2,
+      "color": 0
+     },
+     {
+      "type": "mirror",
+      "x": 2,
+      "y": 1,
+      "rot": 1,
+      "color": 0
+     },
+     {
+      "type": "mirror",
+      "x": 4,
+      "y": 1,
+      "rot": 0,
+      "color": 0
+     },
+     {
+      "type": "mirror",
+      "x": 5,
+      "y": 1,
+      "rot": 0,
+      "color": 0
+     },
+     {
+      "type": "filter",
+      "x": 5,
+      "y": 0,
+      "rot": 0,
+      "color": 2
+     },
+     {
+      "type": "crystal",
+      "x": 5,
+      "y": 2,
+      "rot": 0,
+      "color": 4
+     },
+     {
+      "type": "crystal",
+      "x": 4,
+      "y": 2,
+      "rot": 0,
+      "color": 7
+     },
+     {
+      "type": "crystal",
+      "x": 2,
+      "y": 3,
+      "rot": 0,
+      "color": 7
+     }
+    ],
+    "par": 8
+   },
+   "solution": [
+    {
+     "cell": "D1",
+     "piece": "mirror",
+     "taps": 1
+    },
+    {
+     "cell": "E1",
+     "piece": "prism",
+     "taps": 3
+    },
+    {
+     "cell": "C2",
+     "piece": "mirror",
+     "taps": 1
+    },
+    {
+     "cell": "E2",
+     "piece": "mirror",
+     "taps": 1
+    },
+    {
+     "cell": "F2",
+     "piece": "mirror",
+     "taps": 1
+    },
+    {
+     "cell": "D3",
+     "piece": "splitter",
+     "taps": 1
+    }
+   ]
+  }
+ ]
+}
