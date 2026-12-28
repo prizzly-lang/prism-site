@@ -106,3 +106,5 @@ for (const path of paths) {
 ws.close(); chrome.kill(); server.close();
 if (problems.length) { console.error(problems.map((p) => `❌ ${p}`).join('\n')); process.exit(1); }
 console.log(`✅ ${paths.length}개 경로 × 375·1280: 가로 넘침·콘솔 오류·깨진 링크 없음 (링크 ${linkSeen.size}개 확인)`);
+// 남은 소켓이나 Chrome 자식 때문에 끝나지 않는 일이 있어 분명히 끝낸다(2026-12-29).
+process.exit(0);
