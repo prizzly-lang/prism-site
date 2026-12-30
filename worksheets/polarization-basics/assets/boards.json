@@ -1,0 +1,472 @@
+{
+  "coordinates": "Columns A, B, C... left to right; rows 1, 2, 3... top to bottom. Letters and numbers are printed on the board edges.",
+  "glyphs": {
+    "R": "triangle",
+    "G": "square",
+    "B": "circle"
+  },
+  "sourceMarker": "Colored source: white box with its glyphs. White source: solid black box with all three glyphs knocked out in white.",
+  "polarizerMarker": "Polarizer: white circle with three parallel stripes, vertical or horizontal; tapping turns it 90 degrees. A source with two stripes on each side of its color shape sends light already polarized that way.",
+  "beamStyles": {
+    "white": "solid line",
+    "R": "long dashes (triangle tag)",
+    "G": "dash-dot line (square tag)",
+    "B": "dots (circle tag)",
+    "overlap": "two components on the same cell edge are drawn as parallel lines"
+  },
+  "tapBadge": "Answer key: a black circle with a number next to a piece = how many times to tap it.",
+  "levels": [
+    {
+      "id": 241,
+      "chapter": 7,
+      "chapterName": {
+        "en": "Polarize",
+        "ko": "편광"
+      },
+      "grid": {
+        "cols": 7,
+        "rows": 7
+      },
+      "par": 2,
+      "why": {
+        "en": "Par 2: vertically polarized green light stops at a polarizer with horizontal stripes; turning the polarizer lets it through, and a splitter lights the second crystal.",
+        "ko": "세로로 편광된 초록빛이 가로 무늬 편광판에서 막힌다. 편광판을 돌리면 지나가고, 반투명 거울이 둘째 결정을 맡는다."
+      },
+      "rotate": [
+        {
+          "cell": "D5",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "F7",
+          "piece": "polarizer",
+          "taps": 1,
+          "from": "horizontal stripes",
+          "to": "vertical stripes"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "D7",
+          "piece": "mirror"
+        },
+        {
+          "cell": "G7",
+          "piece": "mirror"
+        },
+        {
+          "cell": "F5",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "D1",
+          "facing": "down",
+          "name": {
+            "en": "green",
+            "ko": "초록"
+          },
+          "components": [
+            "G"
+          ],
+          "glyphs": [
+            "square"
+          ],
+          "polarized": "vertical"
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "G1",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        },
+        {
+          "cell": "F1",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "241-puzzle.svg",
+        "answer": "241-answer.svg"
+      }
+    },
+    {
+      "id": 242,
+      "chapter": 7,
+      "chapterName": {
+        "en": "Polarize",
+        "ko": "편광"
+      },
+      "grid": {
+        "cols": 7,
+        "rows": 7
+      },
+      "par": 2,
+      "why": {
+        "en": "Par 2: the polarizer stands before the splitter, so one turn of it opens the way for both branches.",
+        "ko": "편광판이 반투명 거울 앞에 있어, 한 번 돌리면 두 갈래의 길이 함께 열린다."
+      },
+      "rotate": [
+        {
+          "cell": "E5",
+          "piece": "polarizer",
+          "taps": 1,
+          "from": "horizontal stripes",
+          "to": "vertical stripes"
+        },
+        {
+          "cell": "G7",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "E6",
+          "piece": "splitter"
+        },
+        {
+          "cell": "B6",
+          "piece": "mirror"
+        },
+        {
+          "cell": "E7",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "E1",
+          "facing": "down",
+          "name": {
+            "en": "blue",
+            "ko": "파랑"
+          },
+          "components": [
+            "B"
+          ],
+          "glyphs": [
+            "circle"
+          ],
+          "polarized": "vertical"
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "G1",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "B1",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "242-puzzle.svg",
+        "answer": "242-answer.svg"
+      }
+    },
+    {
+      "id": 243,
+      "chapter": 7,
+      "chapterName": {
+        "en": "Polarize",
+        "ko": "편광"
+      },
+      "grid": {
+        "cols": 7,
+        "rows": 7
+      },
+      "par": 2,
+      "why": {
+        "en": "Par 2: the source is horizontally polarized, so the polarizer has to be turned to horizontal; only one of the two branches meets it.",
+        "ko": "광원의 빛이 가로로 편광되어 있어 편광판을 가로로 돌려야 한다. 두 갈래 가운데 하나만 편광판을 지난다."
+      },
+      "rotate": [
+        {
+          "cell": "C1",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "A3",
+          "piece": "polarizer",
+          "taps": 1,
+          "from": "vertical stripes",
+          "to": "horizontal stripes"
+        }
+      ],
+      "leaveAlone": [
+        {
+          "cell": "A1",
+          "piece": "mirror"
+        },
+        {
+          "cell": "A2",
+          "piece": "splitter"
+        },
+        {
+          "cell": "G2",
+          "piece": "mirror"
+        }
+      ],
+      "sources": [
+        {
+          "cell": "C7",
+          "facing": "up",
+          "name": {
+            "en": "blue",
+            "ko": "파랑"
+          },
+          "components": [
+            "B"
+          ],
+          "glyphs": [
+            "circle"
+          ],
+          "polarized": "horizontal"
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "A7",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "G7",
+          "needs": {
+            "name": {
+              "en": "blue",
+              "ko": "파랑"
+            },
+            "components": [
+              "B"
+            ],
+            "glyphs": [
+              "circle"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "243-puzzle.svg",
+        "answer": "243-answer.svg"
+      }
+    },
+    {
+      "id": 247,
+      "chapter": 7,
+      "chapterName": {
+        "en": "Polarize",
+        "ko": "편광"
+      },
+      "grid": {
+        "cols": 7,
+        "rows": 7
+      },
+      "par": 9,
+      "why": {
+        "en": "Par 9: green light with no polarization passes polarizers of either direction, while vertically polarized blue is stopped by the horizontal one, so only green reaches the green crystal.",
+        "ko": "편광되지 않은 초록은 어느 방향 편광판이든 지나지만, 세로로 편광된 파랑은 가로 편광판에서 막힌다. 그래서 초록 결정에는 초록만 닿는다."
+      },
+      "rotate": [
+        {
+          "cell": "B1",
+          "piece": "polarizer",
+          "taps": 1,
+          "from": "horizontal stripes",
+          "to": "vertical stripes"
+        },
+        {
+          "cell": "C1",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "C2",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "D2",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "D3",
+          "piece": "polarizer",
+          "taps": 1,
+          "from": "horizontal stripes",
+          "to": "vertical stripes"
+        },
+        {
+          "cell": "D4",
+          "piece": "splitter",
+          "taps": 1,
+          "from": "\\",
+          "to": "/"
+        },
+        {
+          "cell": "E4",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        },
+        {
+          "cell": "E5",
+          "piece": "polarizer",
+          "taps": 1,
+          "from": "vertical stripes",
+          "to": "horizontal stripes"
+        },
+        {
+          "cell": "D6",
+          "piece": "mirror",
+          "taps": 1,
+          "from": "/",
+          "to": "\\"
+        }
+      ],
+      "leaveAlone": [],
+      "sources": [
+        {
+          "cell": "G6",
+          "facing": "left",
+          "name": {
+            "en": "blue",
+            "ko": "파랑"
+          },
+          "components": [
+            "B"
+          ],
+          "glyphs": [
+            "circle"
+          ],
+          "polarized": "vertical"
+        },
+        {
+          "cell": "A4",
+          "facing": "right",
+          "name": {
+            "en": "green",
+            "ko": "초록"
+          },
+          "components": [
+            "G"
+          ],
+          "glyphs": [
+            "square"
+          ]
+        }
+      ],
+      "crystals": [
+        {
+          "cell": "A1",
+          "needs": {
+            "name": {
+              "en": "cyan",
+              "ko": "시안"
+            },
+            "components": [
+              "G",
+              "B"
+            ],
+            "glyphs": [
+              "square",
+              "circle"
+            ]
+          }
+        },
+        {
+          "cell": "E7",
+          "needs": {
+            "name": {
+              "en": "green",
+              "ko": "초록"
+            },
+            "components": [
+              "G"
+            ],
+            "glyphs": [
+              "square"
+            ]
+          }
+        }
+      ],
+      "files": {
+        "puzzle": "247-puzzle.svg",
+        "answer": "247-answer.svg"
+      }
+    }
+  ]
+}
