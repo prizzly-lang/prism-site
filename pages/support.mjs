@@ -18,7 +18,7 @@ export default {
   text: {
     ko: {
       title: '지원 · 문의',
-      desc: 'PRISM 문의와 자주 묻는 질문.',
+      desc: 'PRISM 앱 문의, 구매 복원, 광고·힌트 관련 자주 묻는 질문과 답변을 한곳에 모았습니다. 문제가 있으면 이 페이지에서 바로 연락할 수 있습니다.',
       summary: '무엇이든 <a href="mailto:prism@adriven.co">prism@adriven.co</a>로 보내 주세요. 영업일 기준 2일 안에 답장합니다.',
       body: [
         ['h2', '자주 묻는 질문'],

@@ -1266,6 +1266,8 @@ const DESC_LEAD = {
   해외 검색·답변 엔진이 기본으로 읽는 문장이다. 가격 문구를 바꿀 때 여기도 같이 본다.
 */
 const META_DESC = {
+  // ko: 네이버 서치어드바이저가 80자 이내를 권한다(2026-12-30 진단). 다른 언어 앞머리+desc 방식은 그대로 둔다.
+  ko: "거울과 프리즘으로 빛을 꺾어 목표를 밝히는 미니멀 빛 퍼즐 PRISM. 300레벨 전부 무료, 가입 없음.",
   en: "PRISM is a light puzzle game: turn mirrors and prisms to bend light onto crystals. 300 levels, one solution each. Free, no subscription; ads only if you choose one for a hint.",
   es: "PRISM es un juego de puzles de luz: gira espejos y prismas para llevar la luz a los cristales. 300 niveles, una solución cada uno. Gratis; anuncio solo si lo eliges para una pista.",
   fr: "PRISM est un jeu de puzzle de lumière : tournez miroirs et prismes vers les cristaux. 300 niveaux, une solution chacun. Gratuit ; pub seulement si vous la choisissez pour un indice.",
