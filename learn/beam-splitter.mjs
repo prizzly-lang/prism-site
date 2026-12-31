@@ -95,7 +95,7 @@ export default {
           '<strong>프롬프터</strong>: 뉴스 진행자가 카메라를 보면서 원고를 읽을 수 있게 하는 장치입니다. 카메라 렌즈 앞에 비스듬히 놓은 유리가 아래 화면의 글자를 진행자 쪽으로 반사합니다. 카메라는 유리 뒤에서 유리를 통과한 빛으로 진행자를 찍습니다.',
           '<strong>한쪽에서만 보이는 거울</strong>: 금속을 얇게 입힌 유리를 밝은 방과 어두운 방 사이에 둡니다. 밝은 방에서는 자기 쪽 빛의 반사가 훨씬 밝아 거울로 보이고, 어두운 방에서는 건너온 빛이 더 밝아 창문으로 보입니다. 밤의 유리창과 같은 원리입니다.',
           '<strong>자동차 앞유리 표시 장치(헤드업 디스플레이)</strong>: 속도 같은 정보를 앞유리에 비춥니다. 유리가 그 빛을 운전자 쪽으로 반사하고, 길에서 오는 빛은 그대로 통과합니다.',
-          '<strong>간섭계</strong>: 반투명 거울로 빛을 둘로 나눠 서로 다른 길로 보냈다가 다시 합치면, 두 길의 길이가 아주 조금만 달라져도 알아챌 수 있습니다. 2015년 9월 14일에 중력파를 처음 검출한 LIGO가 바로 이런 간섭계입니다. 두 팔의 길이가 각각 4km입니다.',
+          '<strong>간섭계</strong>: 반투명 거울로 빛을 둘로 나눠 서로 다른 길로 보냈다가 다시 합치면(<a href="/learn/interference/">빛의 간섭</a>), 두 길의 길이가 아주 조금만 달라져도 알아챌 수 있습니다. 2015년 9월 14일에 중력파를 처음 검출한 LIGO가 바로 이런 간섭계입니다. 두 팔의 길이가 각각 4km입니다.',
         ]],
 
         ['h2', '게임 속 장면'],
@@ -175,7 +175,7 @@ export default {
           '<strong>Teleprompters:</strong> these let a news presenter read a script while looking into the camera. A slanted sheet of glass in front of the lens reflects the words from a screen below towards the presenter. The camera sits behind the glass and films the presenter with the light that passes through it.',
           '<strong>One-way mirrors:</strong> a thinly coated sheet of glass stands between a bright room and a dark one. In the bright room the reflection of that room\'s own light is much brighter than anything coming through, so the glass looks like a mirror. In the dark room the light coming through wins, so it looks like a window. It is the window at night again.',
           '<strong>Head-up displays in cars:</strong> the speed is projected onto the windshield. The glass reflects that light towards the driver while light from the road passes straight through.',
-          '<strong>Interferometers:</strong> split a beam in two, send the halves along different paths and bring them back together, and you can detect a tiny change in the length of either path. LIGO, which made the first detection of gravitational waves on 14 September 2015, is an interferometer of this kind with arms 4 km long.',
+          '<strong>Interferometers:</strong> split a beam in two, send the halves along different paths and bring them back together, and <a href="/en/learn/interference/">interference</a> lets you detect a tiny change in the length of either path. LIGO, which made the first detection of gravitational waves on 14 September 2015, is an interferometer of this kind with arms 4 km long.',
         ]],
 
         ['h2', 'In the game'],

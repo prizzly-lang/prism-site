@@ -1022,6 +1022,107 @@ function lightSpeed(lang) {
   return svg(lang, W, H, t.title, t.desc, body);
 }
 
+// ---------------------------------------------------------------- 15. 파동의 겹침, 16. 비누막 (interference)
+const INTERFERE = {
+  'ko': {"title":"두 파동이 겹쳐 커지거나 사라지는 모습","same":"마루와 마루가 만날 때","opp":"마루와 골이 만날 때","sumSame":"겹치면 더 커진다: 밝은 빛","sumOpp":"겹치면 사라진다: 어두움","desc":"왼쪽에서는 마루와 골의 자리가 같은 두 파동이 겹쳐 높이가 두 배인 파동이 되고 빛이 밝아진다. 오른쪽에서는 한 파동의 마루와 다른 파동의 골이 만나 높이가 0인 평평한 선이 되고 어두워진다."},
+  'en': {"title":"Two waves overlap and grow or cancel","same":"Crest meets crest","opp":"Crest meets trough","sumSame":"Together: taller, bright light","sumOpp":"Together: flat, darkness","desc":"On the left, two waves whose crests and troughs line up overlap to make a wave twice as tall, and the light is bright. On the right, the crests of one wave meet the troughs of the other and make a flat line of zero height, which is darkness."},
+  'ja': {"title":"2つの波が重なって、強め合ったり打ち消し合ったりするようす","same":"山と山が重なるとき","opp":"山と谷が重なるとき","sumSame":"重なると高くなる：明るい","sumOpp":"重なると平らになる：暗い","desc":"左側では、山と谷の位置がそろった2つの波が重なり、高さが2倍の波になって、光が明るくなります。右側では、一方の波の山ともう一方の波の谷が重なり、高さが0の平らな線になって、暗くなります。"},
+  'zh-Hans': {"title":"两列波叠加后增强或抵消","same":"波峰遇到波峰","opp":"波峰遇到波谷","sumSame":"叠加后更高：明亮","sumOpp":"叠加后变平：黑暗","desc":"左边，两列波的波峰和波谷位置一致，叠加成高度为两倍的波，光变亮。右边，一列波的波峰遇到另一列波的波谷，叠加成高度为零的平线，也就是黑暗。"},
+  'zh-Hant': {"title":"兩個波重疊後增強或抵消","same":"波峰遇到波峰","opp":"波峰遇到波谷","sumSame":"重疊後更高：明亮","sumOpp":"重疊後變平：黑暗","desc":"左邊，兩個波的波峰和波谷位置一致，重疊成高度為兩倍的波，光變亮。右邊，一個波的波峰遇到另一個波的波谷，重疊成高度為零的平線，也就是黑暗。"},
+  'th': {"title":"คลื่นสองขบวนซ้อนกันแล้วเสริมกันหรือหักล้างกัน","same":"สันคลื่นพบสันคลื่น","opp":"สันคลื่นพบท้องคลื่น","sumSame":"รวมกันแล้วสูงขึ้น: สว่าง","sumOpp":"รวมกันแล้วราบเรียบ: มืด","desc":"ด้านซ้าย คลื่นสองขบวนที่มีสันคลื่นและท้องคลื่นตรงกันซ้อนกันเป็นคลื่นที่สูงเป็นสองเท่า แสงจึงสว่าง ด้านขวา สันคลื่นของขบวนหนึ่งพบกับท้องคลื่นของอีกขบวนหนึ่ง รวมกันเป็นเส้นราบที่มีความสูงเป็นศูนย์ ซึ่งก็คือความมืด"},
+  'es': {"title":"Dos ondas se superponen y crecen o se anulan","same":"Cresta con cresta","opp":"Cresta con valle","sumSame":"Suma: más alta, luz brillante","sumOpp":"Suma: línea plana, oscuridad","desc":"A la izquierda, dos ondas cuyas crestas y valles coinciden se superponen y forman una onda el doble de alta, y la luz es brillante. A la derecha, las crestas de una onda se encuentran con los valles de la otra y forman una línea plana de altura cero, que es oscuridad."},
+  'fr': {"title":"Deux ondes se superposent et grandissent ou s’annulent","same":"Crête sur crête","opp":"Crête sur creux","sumSame":"Somme plus haute : lumière vive","sumOpp":"Somme nulle : obscurité","desc":"À gauche, deux ondes dont les crêtes et les creux coïncident se superposent et forment une onde deux fois plus haute : la lumière est vive. À droite, les crêtes d’une onde rencontrent les creux de l’autre et forment une ligne plate de hauteur nulle : c’est l’obscurité."},
+  'it': {"title":"Due onde si sovrappongono e crescono o si annullano","same":"Cresta con cresta","opp":"Cresta con ventre","sumSame":"Somma: più alta, luce intensa","sumOpp":"Somma: linea piatta, buio","desc":"A sinistra, due onde con le creste e i ventri allineati si sovrappongono e formano un’onda alta il doppio, e la luce è intensa. A destra, le creste di un’onda incontrano i ventri dell’altra e formano una linea piatta di altezza zero, cioè il buio."},
+  'pt-BR': {"title":"Duas ondas se sobrepõem e crescem ou se anulam","same":"Crista com crista","opp":"Crista com vale","sumSame":"Soma: mais alta, luz forte","sumOpp":"Soma: linha plana, escuridão","desc":"À esquerda, duas ondas com as cristas e os vales alinhados se sobrepõem e formam uma onda com o dobro da altura, e a luz é forte. À direita, as cristas de uma onda encontram os vales da outra e formam uma linha plana de altura zero, que é escuridão."},
+  'id': {"title":"Dua gelombang bertumpuk, lalu membesar atau saling menghapus","same":"Puncak bertemu puncak","opp":"Puncak bertemu lembah","sumSame":"Hasil: lebih tinggi, terang","sumOpp":"Hasil: datar, gelap","desc":"Di sebelah kiri, dua gelombang yang puncak dan lembahnya sejajar bertumpuk menjadi gelombang yang dua kali lebih tinggi, dan cahayanya terang. Di sebelah kanan, puncak gelombang yang satu bertemu lembah gelombang yang lain dan menghasilkan garis datar dengan ketinggian nol, yaitu gelap."},
+  'de': {"title":"Zwei Wellen überlagern sich und verstärken sich oder löschen sich aus","same":"Berg trifft auf Berg","opp":"Berg trifft auf Tal","sumSame":"Zusammen: höher, helles Licht","sumOpp":"Zusammen: flach, dunkel","desc":"Links überlagern sich zwei Wellen, deren Berge und Täler an denselben Stellen liegen, zu einer doppelt so hohen Welle, und das Licht ist hell. Rechts treffen die Berge der einen Welle auf die Täler der anderen und ergeben eine flache Linie mit der Höhe null, also Dunkelheit."},
+  'vi': {"title":"Hai sóng chồng lên nhau rồi mạnh lên hoặc triệt tiêu","same":"Đỉnh sóng gặp đỉnh sóng","opp":"Đỉnh sóng gặp hõm sóng","sumSame":"Chồng lên: cao hơn, sáng","sumOpp":"Chồng lên: phẳng, tối","desc":"Bên trái, hai sóng có đỉnh và hõm trùng vị trí chồng lên nhau thành một sóng cao gấp đôi, và ánh sáng mạnh lên. Bên phải, đỉnh của sóng này gặp hõm của sóng kia, tạo thành một đường phẳng có độ cao bằng không, tức là bóng tối."},
+  'tr': {"title":"İki dalga üst üste binince büyür ya da birbirini yok eder","same":"Tepe tepeyle buluşur","opp":"Tepe çukurla buluşur","sumSame":"Birlikte: daha yüksek, parlak","sumOpp":"Birlikte: düz çizgi, karanlık","desc":"Solda, tepeleri ve çukurları aynı hizada olan iki dalga üst üste binerek iki kat yüksek bir dalga oluşturuyor ve ışık parlak görünüyor. Sağda, bir dalganın tepeleri ötekinin çukurlarıyla buluşuyor ve yüksekliği sıfır olan düz bir çizgi, yani karanlık oluşuyor."},
+  'ru': {"title":"Две волны накладываются и усиливают или гасят друг друга","same":"Гребень и гребень","opp":"Гребень и впадина","sumSame":"Вместе: выше, яркий свет","sumOpp":"Вместе: ровная линия, темнота","desc":"Слева накладываются две волны, у которых гребни и впадины совпадают, и получается волна вдвое большей высоты, а свет становится ярким. Справа гребни одной волны встречаются со впадинами другой, и получается ровная линия нулевой высоты, то есть темнота."},
+};
+
+function waveInterference(lang) {
+  const t = INTERFERE[lang];
+  const W = 640, H = 400, L = 250, WL = 100, A = 24;
+  const wave = (x0, y, amp, phase, color, width) => {
+    const pts = [];
+    for (let i = 0; i <= L; i += 5) pts.push(`${x0 + i},${(y - amp * Math.sin(2 * Math.PI * i / WL + phase)).toFixed(1)}`);
+    return `<line x1="${x0}" y1="${y}" x2="${x0 + L}" y2="${y}" stroke="${INK}" stroke-width="1" stroke-dasharray="4 4" opacity="0.4"/>`
+      + `<polyline points="${pts.join(' ')}" fill="none" stroke="${color}" stroke-width="${width}" stroke-linejoin="round" stroke-linecap="round"/>`;
+  };
+  const col = (x0, head, phase, amp, sum) => [
+    label(x0 + L / 2, 34, head, { size: 18, weight: 700 }),
+    wave(x0, 86, A, 0, '#d7262b', 4), label(x0 - 16, 142, '+', { size: 24, weight: 700 }), wave(x0, 164, A, phase, '#d7262b', 4),
+    label(x0 - 16, 292, '=', { size: 24, weight: 700 }), wave(x0, 285, amp, 0, amp ? '#d7262b' : INK, 6),
+    label(x0 + L / 2, 372, sum, { size: 17 }),
+  ].join('');
+  const body = [
+    col(46, t.same, 0, 2 * A, t.sumSame), col(364, t.opp, Math.PI, 0, t.sumOpp),
+    `<line x1="322" y1="20" x2="322" y2="${H - 20}" stroke="${INK}" stroke-width="1" opacity="0.35"/>`,
+    `<line x1="46" y1="214" x2="296" y2="214" stroke="${INK}" stroke-width="1.5"/><line x1="364" y1="214" x2="614" y2="214" stroke="${INK}" stroke-width="1.5"/>`,
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
+const SOAPFILM = {
+  'ko': {"title":"비누막의 두 면에서 반사된 빛과 색 띠","side":"옆에서 본 비누막","front":"막을 마주 본 색","thin":"얇음","thick":"두꺼움","inn":"들어온 빛","r1":"앞면에서 반사","r2":"뒷면에서 반사","white":"흰빛","red":"빨간빛만","scale":"막의 두께는 크게 부풀려 그림","desc":"왼쪽은 위가 얇고 아래가 두꺼운 비누막을 옆에서 본 모습이다. 들어온 빛의 일부는 앞면에서 반사되고, 일부는 막 속으로 꺾여 들어가 뒷면에서 반사된 뒤 앞으로 나와 두 빛이 나란히 나아간다. 오른쪽은 막을 마주 본 색 띠다. 흰빛에서는 맨 위가 검고 아래로 갈수록 여러 색의 띠가 이어지며, 빨간빛만 볼 때는 어두운 띠와 빨간 띠가 번갈아 나타난다. 막의 두께는 크게 부풀려 그렸다."},
+  'en': {"title":"Light reflected from the two surfaces of a soap film, and its color bands","side":"Soap film, side view","front":"Film, front view","thin":"thin","thick":"thick","inn":"incoming light","r1":"reflected at front","r2":"reflected at back","white":"white light","red":"red light only","scale":"Film thickness greatly exaggerated","desc":"The left side shows a soap film from the side, thin at the top and thick at the bottom. Part of the incoming light reflects from the front surface. Part bends into the film, reflects from the back surface and comes out at the front, so the two beams travel side by side. The right side shows the color bands seen from the front. In white light the very top is black and bands of many colors follow below it. In red light only, dark bands and red bands take turns. The film thickness is greatly exaggerated."},
+  'ja': {"title":"せっけん膜の2つの面で反射した光と、色の帯","side":"横から見たせっけん膜","front":"正面から見た膜","thin":"うすい","thick":"厚い","inn":"入ってくる光","r1":"表の面で反射","r2":"裏の面で反射","white":"白い光","red":"赤い光だけ","scale":"膜の厚さは大きく誇張しています","desc":"左側は、上がうすく下が厚いせっけん膜を横から見たところです。入ってくる光の一部は表の面で反射します。一部は曲がって膜の中に入り、裏の面で反射して表側に出てくるので、2つの光は並んで進みます。右側は、正面から見た色の帯です。白い光では、いちばん上が黒く、その下にいろいろな色の帯が続きます。赤い光だけのときは、暗い帯と赤い帯が交互に並びます。膜の厚さは大きく誇張してかいています。"},
+  'zh-Hans': {"title":"肥皂膜两个表面反射的光和彩色条纹","side":"从侧面看肥皂膜","front":"从正面看肥皂膜","thin":"薄","thick":"厚","inn":"射来的光","r1":"前表面反射","r2":"后表面反射","white":"白光","red":"只看红光","scale":"膜的厚度经过大幅夸张","desc":"左边是从侧面看到的肥皂膜，上薄下厚。射来的光有一部分在前表面反射；另一部分偏折进入膜中，在后表面反射后又从前面射出，于是两束光并排前进。右边是从正面看到的彩色条纹。在白光下，最上端是黑色，往下依次是多种颜色的条纹。只看红光时，暗条纹和红条纹交替出现。图中膜的厚度经过大幅夸张。"},
+  'zh-Hant': {"title":"肥皂膜兩個表面反射的光和彩色條紋","side":"從側面看肥皂膜","front":"從正面看肥皂膜","thin":"薄","thick":"厚","inn":"射入的光","r1":"前表面反射","r2":"後表面反射","white":"白光","red":"只看紅光","scale":"膜的厚度經過大幅誇張","desc":"左邊是從側面看到的肥皂膜，上薄下厚。射入的光有一部分在前表面反射；另一部分偏折進入膜中，在後表面反射後又從前面射出，於是兩道光並排前進。右邊是從正面看到的彩色條紋。在白光下，最上端是黑色，往下依序是多種顏色的條紋。只看紅光時，暗紋和紅紋交替出現。圖中膜的厚度經過大幅誇張。"},
+  'th': {"title":"แสงที่สะท้อนจากผิวทั้งสองของฟิล์มสบู่ และแถบสีที่เกิดขึ้น","side":"ฟิล์มสบู่มองจากด้านข้าง","front":"ฟิล์มมองจากด้านหน้า","thin":"บาง","thick":"หนา","inn":"แสงที่เข้ามา","r1":"สะท้อนที่ผิวหน้า","r2":"สะท้อนที่ผิวหลัง","white":"แสงขาว","red":"เฉพาะแสงสีแดง","scale":"วาดความหนาของฟิล์มเกินจริงไปมาก","desc":"ด้านซ้ายเป็นฟิล์มสบู่ที่มองจากด้านข้าง ด้านบนบางและด้านล่างหนา แสงที่เข้ามาส่วนหนึ่งสะท้อนที่ผิวหน้า อีกส่วนหนึ่งหักเหเข้าไปในฟิล์ม สะท้อนที่ผิวหลัง แล้วออกมาทางด้านหน้า แสงทั้งสองจึงเดินทางเคียงข้างกันไป ด้านขวาเป็นแถบสีที่มองจากด้านหน้า ในแสงขาว ส่วนบนสุดเป็นสีดำและมีแถบหลากสีเรียงต่อลงมา เมื่อดูเฉพาะแสงสีแดง แถบมืดและแถบสีแดงจะสลับกัน ความหนาของฟิล์มวาดเกินจริงไปมาก"},
+  'es': {"title":"Luz reflejada en las dos caras de una película de jabón y sus bandas de color","side":"Película vista de lado","front":"Película vista de frente","thin":"fina","thick":"gruesa","inn":"luz que llega","r1":"reflejada delante","r2":"reflejada detrás","white":"luz blanca","red":"solo luz roja","scale":"Grosor de la película muy exagerado","desc":"El lado izquierdo muestra una película de jabón vista de lado, fina arriba y gruesa abajo. Una parte de la luz que llega se refleja en la cara delantera. Otra parte se desvía al entrar en la película, se refleja en la cara trasera y sale por delante, de modo que los dos haces avanzan uno al lado del otro. El lado derecho muestra las bandas de color vistas de frente. Con luz blanca, la parte más alta es negra y debajo siguen bandas de muchos colores. Con solo luz roja, se alternan bandas oscuras y bandas rojas. El grosor de la película está muy exagerado."},
+  'fr': {"title":"Lumière réfléchie par les deux faces d’un film de savon et ses bandes de couleur","side":"Film de savon, de côté","front":"Film de savon, de face","thin":"mince","thick":"épais","inn":"lumière entrante","r1":"réfléchie devant","r2":"réfléchie derrière","white":"lumière blanche","red":"rouge seulement","scale":"Épaisseur du film très exagérée","desc":"La partie gauche montre un film de savon vu de côté, mince en haut et épais en bas. Une partie de la lumière qui arrive est réfléchie par la face avant. Une autre partie est déviée en entrant dans le film, est réfléchie par la face arrière et ressort à l’avant : les deux faisceaux avancent alors côte à côte. La partie droite montre les bandes de couleur vues de face. En lumière blanche, le bord supérieur est noir et des bandes de nombreuses couleurs se suivent en dessous. En lumière rouge seulement, des bandes sombres et des bandes rouges alternent. L’épaisseur du film est très exagérée."},
+  'it': {"title":"Luce riflessa dalle due facce di una pellicola di sapone e le sue bande di colore","side":"Pellicola, di lato","front":"Pellicola, di fronte","thin":"sottile","thick":"spessa","inn":"luce in arrivo","r1":"riflessa davanti","r2":"riflessa dietro","white":"luce bianca","red":"solo luce rossa","scale":"Spessore della pellicola molto esagerato","desc":"La parte sinistra mostra una pellicola di sapone vista di lato, sottile in alto e spessa in basso. Una parte della luce in arrivo si riflette sulla faccia anteriore. Un’altra parte devia entrando nella pellicola, si riflette sulla faccia posteriore ed esce davanti, così i due fasci avanzano fianco a fianco. La parte destra mostra le bande di colore viste di fronte. Con la luce bianca il punto più alto è nero e sotto si susseguono bande di molti colori. Con la sola luce rossa si alternano bande scure e bande rosse. Lo spessore della pellicola è molto esagerato."},
+  'pt-BR': {"title":"Luz refletida nas duas faces de uma película de sabão e suas faixas de cor","side":"Película vista de lado","front":"Película vista de frente","thin":"fina","thick":"grossa","inn":"luz que chega","r1":"refletida na frente","r2":"refletida atrás","white":"luz branca","red":"só luz vermelha","scale":"Espessura da película muito exagerada","desc":"O lado esquerdo mostra uma película de sabão vista de lado, fina em cima e grossa embaixo. Parte da luz que chega é refletida na face da frente. Outra parte se desvia ao entrar na película, é refletida na face de trás e sai pela frente, de modo que os dois feixes seguem lado a lado. O lado direito mostra as faixas de cor vistas de frente. Com luz branca, a parte mais alta é preta e abaixo dela vêm faixas de muitas cores. Só com luz vermelha, faixas escuras e faixas vermelhas se alternam. A espessura da película está muito exagerada."},
+  'id': {"title":"Cahaya yang dipantulkan oleh kedua permukaan selaput sabun dan pita warnanya","side":"Selaput dari samping","front":"Selaput dari depan","thin":"tipis","thick":"tebal","inn":"cahaya datang","r1":"pantulan depan","r2":"pantulan belakang","white":"cahaya putih","red":"hanya merah","scale":"Tebal selaput sangat dibesar-besarkan","desc":"Bagian kiri menunjukkan selaput sabun dari samping, tipis di atas dan tebal di bawah. Sebagian cahaya yang datang dipantulkan oleh permukaan depan. Sebagian lagi berbelok masuk ke dalam selaput, dipantulkan oleh permukaan belakang, lalu keluar lewat depan, sehingga kedua berkas cahaya merambat berdampingan. Bagian kanan menunjukkan pita warna yang terlihat dari depan. Dalam cahaya putih, bagian paling atas hitam dan di bawahnya berderet pita dengan banyak warna. Dalam cahaya merah saja, pita gelap dan pita merah muncul bergantian. Tebal selaput sangat dibesar-besarkan."},
+  'de': {"title":"Licht, das an den beiden Oberflächen einer Seifenhaut reflektiert wird, und ihre Farbstreifen","side":"Seifenhaut von der Seite","front":"Seifenhaut von vorn","thin":"dünn","thick":"dick","inn":"einfallendes Licht","r1":"vorn reflektiert","r2":"hinten reflektiert","white":"weißes Licht","red":"nur rotes Licht","scale":"Dicke der Haut stark übertrieben","desc":"Links ist eine Seifenhaut von der Seite zu sehen, oben dünn und unten dick. Ein Teil des einfallenden Lichts wird an der vorderen Oberfläche reflektiert. Ein Teil wird in die Haut hinein gebrochen, an der hinteren Oberfläche reflektiert und tritt vorn wieder aus, sodass die beiden Strahlen nebeneinander weiterlaufen. Rechts sind die Farbstreifen von vorn zu sehen. In weißem Licht ist der oberste Rand schwarz, und darunter folgen Streifen in vielen Farben. Bei ausschließlich rotem Licht wechseln sich dunkle und rote Streifen ab. Die Dicke der Haut ist stark übertrieben."},
+  'vi': {"title":"Ánh sáng phản xạ từ hai mặt của màng xà phòng và các dải màu","side":"Màng xà phòng nhìn ngang","front":"Màng nhìn từ phía trước","thin":"mỏng","thick":"dày","inn":"ánh sáng tới","r1":"phản xạ ở mặt trước","r2":"phản xạ ở mặt sau","white":"ánh sáng trắng","red":"chỉ ánh sáng đỏ","scale":"Độ dày của màng được phóng đại rất nhiều","desc":"Bên trái là màng xà phòng nhìn từ bên cạnh, mỏng ở trên và dày ở dưới. Một phần ánh sáng tới phản xạ ở mặt trước. Một phần khác bị khúc xạ vào trong màng, phản xạ ở mặt sau rồi đi ra ở phía trước, nên hai tia sáng truyền đi cạnh nhau. Bên phải là các dải màu nhìn từ phía trước. Dưới ánh sáng trắng, phần trên cùng có màu đen, bên dưới là các dải nhiều màu nối tiếp nhau. Khi chỉ có ánh sáng đỏ, dải tối và dải đỏ xen kẽ nhau. Độ dày của màng được phóng đại rất nhiều."},
+  'tr': {"title":"Sabun zarının iki yüzeyinden yansıyan ışık ve zardaki renk şeritleri","side":"Sabun zarı, yandan","front":"Sabun zarı, önden","thin":"ince","thick":"kalın","inn":"gelen ışık","r1":"önden yansıyan","r2":"arkadan yansıyan","white":"beyaz ışık","red":"yalnız kırmızı","scale":"Zarın kalınlığı çok abartılmıştır","desc":"Sol tarafta, üstü ince ve altı kalın bir sabun zarı yandan görülüyor. Gelen ışığın bir kısmı ön yüzeyden yansıyor. Bir kısmı kırılarak zarın içine giriyor, arka yüzeyden yansıyor ve önden çıkıyor; böylece iki ışın yan yana ilerliyor. Sağ tarafta, önden bakınca görülen renk şeritleri var. Beyaz ışıkta en üst kısım siyah, onun altında çok renkli şeritler sıralanıyor. Yalnızca kırmızı ışıkta karanlık şeritlerle kırmızı şeritler birbirini izliyor. Zarın kalınlığı çok abartılmıştır."},
+  'ru': {"title":"Свет, отражённый от двух поверхностей мыльной плёнки, и её цветные полосы","side":"Плёнка, вид сбоку","front":"Плёнка, вид спереди","thin":"тонкая","thick":"толстая","inn":"падающий свет","r1":"отражён спереди","r2":"отражён сзади","white":"белый свет","red":"только красный","scale":"Толщина плёнки сильно преувеличена","desc":"Слева мыльная плёнка показана сбоку: вверху она тонкая, внизу толстая. Часть падающего света отражается от передней поверхности. Часть преломляется и входит в плёнку, отражается от задней поверхности и выходит спереди, так что оба луча идут рядом. Справа показаны цветные полосы, видимые спереди. В белом свете самый верх чёрный, а под ним идут полосы разных цветов. Если смотреть только в красном свете, тёмные и красные полосы чередуются. Толщина плёнки сильно преувеличена."},
+};
+
+/** 막 두께 d(nm)에서 반사된 흰빛의 색. sin²(2π·1.33·d/λ)에 CIE 1931 등색 함수(Wyman 2013 근사)를 곱해 더한다. */
+function filmColor(d) {
+  const g = (x, m, a, b) => Math.exp(-0.5 * ((x - m) * (x < m ? a : b)) ** 2);
+  let X = 0, Y = 0, Z = 0, N = 0;
+  for (let l = 390; l <= 710; l += 5) {
+    const x = 0.362 * g(l, 442, 0.0624, 0.0374) + 1.056 * g(l, 599.8, 0.0264, 0.0323) - 0.065 * g(l, 501.1, 0.049, 0.0382);
+    const y = 0.821 * g(l, 568.8, 0.0213, 0.0247) + 0.286 * g(l, 530.9, 0.0613, 0.0322);
+    const z = 1.217 * g(l, 437, 0.0845, 0.0278) + 0.681 * g(l, 459, 0.0385, 0.0725);
+    const I = Math.sin(2 * Math.PI * 1.33 * d / l) ** 2;
+    X += I * x; Y += I * y; Z += I * z; N += y;
+  }
+  [X, Y, Z] = [X / N * 0.9505, Y / N, Z / N * 1.089];
+  const rgb = [3.2406 * X - 1.5372 * Y - 0.4986 * Z, -0.9689 * X + 1.8758 * Y + 0.0415 * Z, 0.0557 * X - 0.204 * Y + 1.057 * Z];
+  return `rgb(${rgb.map((v) => { v = Math.min(1, Math.max(0, v)); return Math.round(255 * (v <= 0.0031308 ? 12.92 * v : 1.055 * v ** (1 / 2.4) - 0.055)); }).join(',')})`;
+}
+
+function soapFilm(lang) {
+  const t = SOAPFILM[lang];
+  const W = 640, H = 420, fx = 200, top = 66, bot = 350, MAX = 800;
+  const steps = Array.from({ length: 81 }, (_, i) => i / 80);
+  const grad = (id, f) => `<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1">${steps.map((s) => `<stop offset="${s.toFixed(4)}" stop-color="${f(s * MAX)}"/>`).join('')}</linearGradient>`;
+  const redAt = (d) => { const v = Math.sin(2 * Math.PI * 1.33 * d / 650) ** 2; return `rgb(${Math.round(18 + 212 * v)},${Math.round(14 + 14 * v)},${Math.round(14 + 18 * v)})`; };
+  /* 뒷면에서 온 빛은 점선. 화살촉은 그대로 둔다. */
+  const dash = (r) => r.replaceAll('stroke-linecap="round"', 'stroke-dasharray="9 6"');
+  const strip = (x, id, name) => `<rect x="${x}" y="${top}" width="86" height="${bot - top}" fill="url(#${id})" stroke="${INK}" stroke-width="1.5"/>` + label(x + 43, bot + 24, name, { size: 16 });
+  const body = [
+    `<defs>${grad('fw', filmColor)}${grad('fr', redAt)}</defs>`,
+    label(178, 34, t.side, { size: 18, weight: 700 }), label(505, 34, t.front, { size: 18, weight: 700 }),
+    `<path d="M${fx} ${top} L${fx + 10} ${top} L${fx + 98} ${bot} L${fx} ${bot} Z" fill="#cfe3ee" stroke="${INK}" stroke-width="1.5"/>`,
+    label(fx + 20, top + 14, t.thin, { size: 16, anchor: 'start' }), label(fx + 49, bot + 24, t.thick, { size: 16 }),
+    /* 앞면(수직)에 기울기 0.5로 들어와, 굴절률 1.33에 따라 막 안에서는 기울기 0.357로 간다. */
+    ray(50, 119, fx, 194, INK, 3), ray(fx, 194, 50, 269, INK, 4),
+    ray(fx, 194, fx + 58, 215, INK, 2.5, { arrow: false }), dash(ray(fx + 58, 215, fx, 236, INK, 3, { arrow: false })), dash(ray(fx, 236, 50, 311, INK, 4)),
+    label(24, 106, t.inn, { size: 16, anchor: 'start' }), `<line x1="24" y1="341" x2="46" y2="341" stroke="${INK}" stroke-width="4"/><line x1="24" y1="365" x2="46" y2="365" stroke="${INK}" stroke-width="4" stroke-dasharray="7 5"/>`,
+    label(54, 346, t.r1, { size: 15, anchor: 'start' }), label(54, 370, t.r2, { size: 15, anchor: 'start' }),
+    strip(400, 'fw', t.white), strip(524, 'fr', t.red),
+    label(24, 406, t.scale, { size: 15, anchor: 'start' }),
+  ].join('\n    ');
+  return svg(lang, W, H, t.title, t.desc, body);
+}
+
 const JOBS = [
   ['reflection-law', reflection, Object.keys(REFLECTION)],
   ['beam-splitter', beamSplitter, Object.keys(SPLIT)],
@@ -1037,6 +1138,8 @@ const JOBS = [
   ['curved-mirrors', curvedMirrors, Object.keys(CURVED)],
   ['eclipses', eclipses, Object.keys(ECLIPSE)],
   ['speed-of-light', lightSpeed, Object.keys(LIGHTSPEED)],
+  ['wave-interference', waveInterference, Object.keys(INTERFERE)],
+  ['soap-film', soapFilm, Object.keys(SOAPFILM)],
 ];
 
 await mkdir(OUT, { recursive: true });
