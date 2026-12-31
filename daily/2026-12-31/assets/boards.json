@@ -56,7 +56,19 @@
      }
     ],
     "par": 2
-   }
+   },
+   "solution": [
+    {
+     "cell": "C2",
+     "piece": "mirror",
+     "taps": 1
+    },
+    {
+     "cell": "D2",
+     "piece": "mirror",
+     "taps": 1
+    }
+   ]
   },
   {
    "difficulty": "normal",
@@ -141,7 +153,34 @@
      }
     ],
     "par": 6
-   }
+   },
+   "solution": [
+    {
+     "cell": "E2",
+     "piece": "splitter",
+     "taps": 1
+    },
+    {
+     "cell": "E3",
+     "piece": "prism",
+     "taps": 2
+    },
+    {
+     "cell": "F3",
+     "piece": "mirror",
+     "taps": 1
+    },
+    {
+     "cell": "E5",
+     "piece": "mirror",
+     "taps": 1
+    },
+    {
+     "cell": "F5",
+     "piece": "mirror",
+     "taps": 1
+    }
+   ]
   },
   {
    "difficulty": "hard",
@@ -254,7 +293,39 @@
      }
     ],
     "par": 8
-   }
+   },
+   "solution": [
+    {
+     "cell": "D2",
+     "piece": "mirror",
+     "taps": 1
+    },
+    {
+     "cell": "E2",
+     "piece": "prism",
+     "taps": 3
+    },
+    {
+     "cell": "B4",
+     "piece": "splitter",
+     "taps": 1
+    },
+    {
+     "cell": "A5",
+     "piece": "splitter",
+     "taps": 1
+    },
+    {
+     "cell": "B5",
+     "piece": "mirror",
+     "taps": 1
+    },
+    {
+     "cell": "E7",
+     "piece": "mirror",
+     "taps": 1
+    }
+   ]
   }
  ]
 }
